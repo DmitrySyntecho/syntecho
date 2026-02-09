@@ -1,10 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, Phone, FileSearch } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
-
-const trustLogos = [
-  "HubSpot", "Salesforce", "Stripe", "QuickBooks", "AWS", "Cloudflare", "OpenAI",
-];
 
 const stats = [
   { value: "50+", label: "Projects Delivered" },
@@ -34,45 +30,38 @@ export function HeroSection() {
         </FadeIn>
 
         <FadeIn delay={100}>
-          <h1 className="mx-auto max-w-5xl text-balance text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl xl:text-7xl">
-            <span className="text-foreground">
-              We Engineer the Systems That{" "}
-            </span>
-            <span className="gradient-text">Power Your Business</span>
+          <h1 className="mx-auto max-w-5xl text-balance text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl xl:text-7xl">
+            Software Development Company
           </h1>
         </FadeIn>
 
-        <FadeIn delay={200}>
-          <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-foreground/70 md:text-xl">
-            Vectris builds custom software, automates workflows with AI, and connects
-            your CRM, payments, and operations into one reliable system that scales with you.
-          </p>
+        <FadeIn delay={150}>
+          <h2 className="mx-auto mt-5 max-w-3xl text-balance text-xl leading-relaxed text-foreground/70 md:text-2xl">
+            Business Systems & AI Automation for Growing Companies
+          </h2>
         </FadeIn>
 
-        <FadeIn delay={250}>
-          <p className="mx-auto mt-4 max-w-xl text-pretty text-sm leading-relaxed text-foreground/50">
-            From business systems engineering to AI-powered automation, we help growth-stage
-            companies eliminate manual work, fix broken integrations, and build infrastructure
-            that actually works.
+        <FadeIn delay={200}>
+          <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-foreground/55 md:text-lg">
+            We build custom software, connect your CRM, billing, and operations, and
+            deploy AI automation so your business runs on systems -- not spreadsheets.
           </p>
         </FadeIn>
 
         <FadeIn delay={300}>
-          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <div className="mt-10 flex flex-col items-center justify-center gap-5 sm:flex-row">
             <Link
-              href="/contact"
+              href="/assessment"
               className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
             >
-              <Phone className="h-4 w-4" />
-              Book a Call
+              Get an Assessment
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
             <Link
-              href="/assessment"
-              className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+              href="/contact"
+              className="text-sm font-medium text-foreground/70 underline decoration-foreground/30 underline-offset-4 transition-colors hover:text-foreground hover:decoration-foreground/60"
             >
-              <FileSearch className="h-4 w-4" />
-              Get a Free Assessment
+              Book a Call
             </Link>
           </div>
         </FadeIn>
@@ -86,25 +75,6 @@ export function HeroSection() {
                 <div className="mt-1 text-xs font-medium uppercase tracking-wider text-foreground/40">{stat.label}</div>
               </div>
             ))}
-          </div>
-        </FadeIn>
-
-        {/* Trust Logos */}
-        <FadeIn delay={400}>
-          <div className="mt-16">
-            <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-foreground/40">
-              Trusted Platforms We Work With
-            </p>
-            <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 md:gap-x-12">
-              {trustLogos.map((platform) => (
-                <span
-                  key={platform}
-                  className="text-sm font-medium text-foreground/30 transition-colors hover:text-foreground/60"
-                >
-                  {platform}
-                </span>
-              ))}
-            </div>
           </div>
         </FadeIn>
       </div>

@@ -39,7 +39,7 @@ export function ProofSection() {
               </h2>
             </div>
             <Link
-              href="/case-studies"
+              href="/work"
               className="group inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
               View all case studies <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />

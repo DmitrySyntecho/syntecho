@@ -11,8 +11,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Vectris - Software Engineering & AI Automation for Growing Businesses',
-  description: 'We engineer business systems, build custom software, and deploy AI automation to help companies scale. From CRM integrations to AI agents.',
+  title: 'Software Development Company | Business Systems & AI Automation | Vectris',
+  description: 'Software development company specializing in business systems engineering and AI automation for growing companies. CRM integrations, custom software, workflow automation, and more.',
   generator: 'v0.app',
   icons: {
     icon: [
