@@ -138,7 +138,7 @@ export default function AssessmentPage() {
 
       {/* Progress + Form -- forced light theme */}
       <section className="relative pb-20">
-        <div className="mx-auto max-w-xl px-6">
+        <div className="mx-auto max-w-2xl px-6">
           {/* Step indicators */}
           <div className="mb-5">
             <div className="flex items-center justify-between">
@@ -213,7 +213,7 @@ export default function AssessmentPage() {
                 <div>
                   <h2 className="text-xl font-semibold text-gray-900">What industry are you in?</h2>
                   <p className="mt-1 text-sm text-gray-500">Select the option that best describes your business.</p>
-                  <div className="mt-6 grid gap-2.5">
+                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {INDUSTRIES.map((ind) => (
                       <button
                         key={ind}
@@ -223,18 +223,18 @@ export default function AssessmentPage() {
                           setTimeout(() => goTo(1), 350)
                         }}
                         className={cn(
-                          'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                          'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
                           data.industry === ind
                             ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
                             : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                         )}
                       >
                         <div className={cn(
-                          'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
+                          'flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 transition-all',
                           data.industry === ind ? 'border-primary bg-primary' : 'border-gray-300'
                         )}>
                           {data.industry === ind && (
-                            <div className="h-2 w-2 rounded-full bg-white" />
+                            <div className="h-1.5 w-1.5 rounded-full bg-white" />
                           )}
                         </div>
                         {ind}
@@ -249,7 +249,7 @@ export default function AssessmentPage() {
                 <div>
                   <h2 className="text-xl font-semibold text-gray-900">How many people work at your company?</h2>
                   <p className="mt-1 text-sm text-gray-500">Approximate headcount is fine.</p>
-                  <div className="mt-6 grid gap-2.5">
+                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {COMPANY_SIZES.map((size) => (
                       <button
                         key={size}
@@ -259,18 +259,18 @@ export default function AssessmentPage() {
                           setTimeout(() => goTo(2), 350)
                         }}
                         className={cn(
-                          'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                          'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
                           data.companySize === size
                             ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
                             : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                         )}
                       >
                         <div className={cn(
-                          'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
+                          'flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 transition-all',
                           data.companySize === size ? 'border-primary bg-primary' : 'border-gray-300'
                         )}>
                           {data.companySize === size && (
-                            <div className="h-2 w-2 rounded-full bg-white" />
+                            <div className="h-1.5 w-1.5 rounded-full bg-white" />
                           )}
                         </div>
                         {size} employees
@@ -322,7 +322,7 @@ export default function AssessmentPage() {
                 <div>
                   <h2 className="text-xl font-semibold text-gray-900">What do you want to build?</h2>
                   <p className="mt-1 text-sm text-gray-500">Select all that apply.</p>
-                  <div className="mt-6 grid gap-2.5">
+                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {BUILD_OPTIONS.map((option) => {
                       const selected = data.buildGoals.includes(option)
                       return (
@@ -331,14 +331,14 @@ export default function AssessmentPage() {
                           type="button"
                           onClick={() => toggleBuildGoal(option)}
                           className={cn(
-                            'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                            'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
                             selected
                               ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
                               : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                           )}
                         >
                           <div className={cn(
-                            'flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-all',
+                            'flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all',
                             selected ? 'border-primary bg-primary' : 'border-gray-300'
                           )}>
                             {selected && (
