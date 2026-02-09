@@ -169,21 +169,28 @@ export function SiteHeader() {
             <FileText className="h-4 w-4 text-primary" />
             Resources
           </Link>
-        </nav>
 
-        {/* Dual CTAs + Mobile Toggle */}
-        <div className="flex items-center gap-3">
-          <Link
-            href="/assessment"
-            className="hidden rounded-xl border border-primary/50 px-4 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10 lg:block"
-          >
-            Get an Assessment
-          </Link>
           <Link
             href="/contact"
-            className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          >
+            Contact
+          </Link>
+        </nav>
+
+        {/* CTAs + Mobile Toggle */}
+        <div className="flex items-center gap-4">
+          <Link
+            href="/contact"
+            className="hidden text-sm font-medium text-foreground/70 transition-colors hover:text-foreground lg:block"
           >
             Book a Call
+          </Link>
+          <Link
+            href="/assessment"
+            className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
+          >
+            Get an Assessment
           </Link>
           <button
             className="rounded-lg p-2 text-foreground/80 transition-colors hover:text-foreground lg:hidden"
@@ -270,21 +277,18 @@ export function SiteHeader() {
               <Link href="/resources" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
                 <FileText className="h-4 w-4 shrink-0 text-primary" />Resources
               </Link>
+              <Link href="/contact" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
+                Contact
+              </Link>
             </div>
 
-            {/* Mobile Dual CTAs */}
-            <div className="space-y-3 pt-4">
+            {/* Mobile CTA */}
+            <div className="pt-4">
               <Link
                 href="/assessment"
-                className="flex w-full items-center justify-center gap-2 rounded-xl border border-primary/50 px-5 py-3 text-sm font-medium text-primary"
-              >
-                Get an Assessment
-              </Link>
-              <Link
-                href="/contact"
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
               >
-                Book a Call <ArrowRight className="h-4 w-4" />
+                Get an Assessment <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>

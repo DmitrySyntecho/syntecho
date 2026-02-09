@@ -25,13 +25,11 @@ const footerLinks = {
     { name: 'Construction & Trades', href: '/industries/construction-trades-software' },
     { name: 'Events & Operations', href: '/industries/events-operations-software' },
   ],
-  Company: [
-    { name: 'Our Work', href: '/work' },
+  Explore: [
+    { name: 'Work', href: '/work' },
     { name: 'How We Work', href: '/how-we-work' },
     { name: 'Resources', href: '/resources' },
-    { name: 'Assessment', href: '/assessment' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Privacy Policy', href: '/privacy' },
   ],
 }
 
@@ -128,9 +126,15 @@ export function SiteFooter() {
           <p className="text-xs text-foreground/40">
             &copy; {new Date().getFullYear()} Vectris. All rights reserved.
           </p>
-          <Link href="/privacy" className="text-xs text-foreground/40 transition-colors hover:text-primary">
-            Privacy Policy
-          </Link>
+          <div className="flex items-center gap-4">
+            <Link href="/privacy" className="text-xs text-foreground/40 transition-colors hover:text-primary">
+              Privacy Policy
+            </Link>
+            <span className="text-foreground/20">|</span>
+            <Link href="/terms" className="text-xs text-foreground/40 transition-colors hover:text-primary">
+              Terms of Service
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

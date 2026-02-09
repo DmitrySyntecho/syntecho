@@ -172,4 +172,56 @@
     border-color: oklch(0.58 0.23 290 / 0.4);
     box-shadow: 0 4px 24px oklch(0.58 0.23 290 / 0.1);
   }
+
+  /* Article / long-form prose styles */
+  .prose-custom h2 {
+    @apply mt-12 mb-4 text-2xl font-bold tracking-tight text-foreground;
+    scroll-margin-top: 6rem;
+  }
+  .prose-custom h3 {
+    @apply mt-8 mb-3 text-xl font-semibold text-foreground;
+    scroll-margin-top: 6rem;
+  }
+  .prose-custom p {
+    @apply mb-5 text-base leading-7 text-foreground/70;
+  }
+  .prose-custom ul {
+    @apply mb-6 list-disc pl-6;
+  }
+  .prose-custom ol {
+    @apply mb-6 list-decimal pl-6;
+  }
+  .prose-custom li {
+    @apply mb-2 text-base leading-7 text-foreground/70;
+  }
+  .prose-custom a {
+    @apply font-medium text-primary underline decoration-primary/30 underline-offset-2 transition-colors hover:decoration-primary;
+  }
+  .prose-custom blockquote {
+    @apply my-6 border-l-2 border-primary/40 pl-5 italic text-foreground/60;
+  }
+  .prose-custom pre {
+    @apply my-6 overflow-x-auto rounded-xl border border-border/50 bg-card p-5 text-sm leading-relaxed;
+  }
+  .prose-custom code {
+    @apply rounded-md bg-secondary px-1.5 py-0.5 text-sm font-mono text-foreground/90;
+  }
+  .prose-custom pre code {
+    @apply bg-transparent p-0;
+  }
+  .prose-custom img {
+    @apply my-8 rounded-xl border border-border/50;
+  }
+  .prose-custom hr {
+    @apply my-10 border-border/50;
+  }
+  .prose-custom table {
+    @apply my-6 w-full border-collapse;
+  }
+  .prose-custom th {
+    @apply border-b border-border/50 px-4 py-3 text-left text-sm font-semibold text-foreground;
+  }
+  .prose-custom td {
+    @apply border-b border-border/30 px-4 py-3 text-sm text-foreground/70;
+  }
 }
