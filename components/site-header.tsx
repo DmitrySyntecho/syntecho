@@ -80,13 +80,14 @@ interface DesktopDropdownProps {
   openDropdown: DropdownKey | null
   setOpenDropdown: (key: DropdownKey | null) => void
   wide?: boolean
+  lightMode?: boolean
 }
 
 /* ────────────────────────────────────────────
    DESKTOP DROPDOWN
    ──────────────────────────────────────────── */
 
-function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, setOpenDropdown, wide }: DesktopDropdownProps) {
+function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, setOpenDropdown, wide, lightMode }: DesktopDropdownProps) {
   return (
     <div
       className="relative"
@@ -96,17 +97,23 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
       {hubHref ? (
         <Link
           href={hubHref}
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          className={cn(
+            'flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors',
+            lightMode ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
+          )}
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.72 0.19 290)' }} />
+          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.52 0.22 290)' }} />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </Link>
       ) : (
         <button
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          className={cn(
+            'flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors',
+            lightMode ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
+          )}
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.72 0.19 290)' }} />
+          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.52 0.22 290)' }} />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </button>
@@ -117,12 +124,23 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
           openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
         )}
       >
-        <div className={cn('glass glow-border rounded-xl p-2 shadow-xl shadow-background/50', wide ? 'w-80' : 'w-72')}>
+        <div className={cn(
+          'rounded-xl p-2 shadow-xl',
+          lightMode
+            ? 'border border-gray-200 bg-white shadow-black/10'
+            : 'glass glow-border shadow-background/50',
+          wide ? 'w-80' : 'w-72'
+        )}>
           {items.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
+              className={cn(
+                'flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors',
+                lightMode
+                  ? 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
+                  : 'text-foreground/70 hover:bg-secondary hover:text-foreground'
+              )}
             >
               <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
               {item.name}
@@ -131,7 +149,10 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
           {hubHref && (
             <Link
               href={hubHref}
-              className="mt-1 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+              className={cn(
+                'mt-1 flex items-center gap-2 rounded-lg border-t px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80',
+                lightMode ? 'border-gray-100' : 'border-border/30'
+              )}
             >
               View All <ArrowRight className="h-3.5 w-3.5" />
             </Link>
@@ -191,6 +212,9 @@ export function SiteHeader() {
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
+  // Detect if the page starts with a light background (e.g. resources, blog)
+  const isLightPage = ['/resources', '/contact'].some((p) => pathname.startsWith(p))
+
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
     window.addEventListener('scroll', handleScroll)
@@ -211,7 +235,13 @@ export function SiteHeader() {
     <header
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        scrolled ? 'glass border-b border-border/50 shadow-lg shadow-background/50' : 'bg-transparent'
+        scrolled
+          ? isLightPage
+            ? 'border-b border-gray-200 bg-white/95 shadow-lg shadow-black/5 backdrop-blur-md'
+            : 'glass border-b border-border/50 shadow-lg shadow-background/50'
+          : isLightPage
+            ? 'bg-white/80 backdrop-blur-sm'
+            : 'bg-transparent'
       )}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
@@ -229,18 +259,21 @@ export function SiteHeader() {
 
         {/* Desktop Nav — 5 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="AI Automation" id="ai" icon={Brain} items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="AI Automation" id="ai" icon={Brain} items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
 
         {/* CTA + Mobile Toggle */}
         <div className="flex items-center gap-4">
           <Link
             href="/contact"
-            className="hidden text-sm font-medium text-foreground/60 transition-colors hover:text-foreground lg:block"
+            className={cn(
+              'hidden text-sm font-medium transition-colors lg:block',
+              isLightPage ? 'text-gray-500 hover:text-gray-900' : 'text-foreground/60 hover:text-foreground'
+            )}
           >
             Book a Call
           </Link>
@@ -251,7 +284,10 @@ export function SiteHeader() {
             Get an Assessment
           </Link>
           <button
-            className="rounded-lg p-2 text-foreground/80 transition-colors hover:text-foreground lg:hidden"
+            className={cn(
+              'rounded-lg p-2 transition-colors lg:hidden',
+              isLightPage ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
+            )}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
           >

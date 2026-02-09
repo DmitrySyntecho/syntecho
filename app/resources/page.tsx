@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { ArrowRight, Clock, ChevronLeft, ChevronRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { StickyCTA } from '@/components/sticky-cta'
 import { cn } from '@/lib/utils'
 import { categories, posts, getFeaturedPosts, getPostsByCategory, type BlogPost } from '@/lib/blog-data'
 
@@ -180,6 +181,9 @@ export default function ResourcesPage() {
           </FadeIn>
         </div>
       </section>
+
+      {/* Sticky CTA bar */}
+      <StickyCTA />
     </>
   )
 }
