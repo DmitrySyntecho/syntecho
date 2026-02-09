@@ -98,7 +98,7 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
           href={hubHref}
           className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
         >
-          <Icon className="h-4 w-4 text-primary/70" />
+          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.72 0.19 290)' }} />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </Link>
@@ -106,7 +106,7 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
         <button
           className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
         >
-          <Icon className="h-4 w-4 text-primary/70" />
+          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.72 0.19 290)' }} />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </button>
