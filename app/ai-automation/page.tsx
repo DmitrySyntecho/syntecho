@@ -4,7 +4,7 @@ import { Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck, ArrowRight, Sparkl
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'AI Automation - Vectris',
+  title: 'AI Automation - Syntheco',
   description: 'Practical AI automation for business operations. AI integration, workflow automation, intelligent agents, reporting, and governance.',
 }
 

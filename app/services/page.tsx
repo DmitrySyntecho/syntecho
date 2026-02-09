@@ -4,7 +4,7 @@ import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight } from 'lu
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Services - Vectris',
+  title: 'Services - Syntheco',
   description: 'Full-cycle software engineering services: business systems design, custom development, automation, portals, and ongoing support.',
 }
 

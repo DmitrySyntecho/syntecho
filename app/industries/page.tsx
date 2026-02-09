@@ -4,7 +4,7 @@ import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, 
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Industries - Vectris',
+  title: 'Industries - Syntheco',
   description: 'Software development and AI automation solutions for professional services, marketing agencies, healthcare, finance, construction, and events.',
 }
 

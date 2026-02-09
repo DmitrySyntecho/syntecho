@@ -4,7 +4,7 @@ import { FadeIn } from '@/components/fade-in'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Assessment Received | Vectris',
+  title: 'Assessment Received | Syntheco',
   description: 'Your systems assessment has been submitted. Book a call or we\'ll be in touch within one business day.',
 }
 

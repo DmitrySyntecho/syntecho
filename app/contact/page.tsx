@@ -203,8 +203,8 @@ export default function ContactPage() {
                         <Mail className="mt-0.5 h-5 w-5 text-primary" />
                         <div>
                           <p className="text-sm font-medium text-foreground">Email</p>
-                          <a href="mailto:contact@vectris.dev" className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                            contact@vectris.dev
+                          <a href="mailto:contact@syntheco.dev" className="text-sm text-muted-foreground transition-colors hover:text-primary">
+                            contact@syntheco.dev
                           </a>
                         </div>
                       </div>

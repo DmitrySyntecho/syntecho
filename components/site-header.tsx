@@ -2,9 +2,10 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import {
-  Menu, X, ChevronDown, Code2, ArrowRight,
+  Menu, X, ChevronDown, ArrowRight,
   Cog, Code, Workflow, LayoutDashboard, Headphones,
   Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck,
   Briefcase, Factory, Building2, Hammer, Calendar, BookOpen,
@@ -61,11 +62,15 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/20 ring-1 ring-primary/30">
-            <Code2 className="h-5 w-5 text-primary" />
-          </div>
-          <span className="text-xl font-bold tracking-tight text-foreground">Vectris</span>
+        <Link href="/" className="flex items-center">
+          <Image
+            src="/images/syntheco-logo.png"
+            alt="Syntheco"
+            width={160}
+            height={44}
+            className="h-9 w-auto"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}

@@ -227,7 +227,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = aiServicesData[slug]
   if (!service) return {}
   return {
-    title: `${service.title} - AI Automation - Vectris`,
+    title: `${service.title} - AI Automation - Syntheco`,
     description: service.description,
   }
 }

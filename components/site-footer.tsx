@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { Code2, ArrowRight } from 'lucide-react'
+import Image from 'next/image'
+import { ArrowRight } from 'lucide-react'
 
 const footerLinks = {
   Services: [
@@ -70,11 +71,14 @@ export function SiteFooter() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
           {/* Company Info */}
           <div className="space-y-5">
-            <Link href="/" className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/20 ring-1 ring-primary/30">
-                <Code2 className="h-5 w-5 text-primary" />
-              </div>
-              <span className="text-xl font-bold tracking-tight text-foreground">Vectris</span>
+            <Link href="/" className="flex items-center">
+              <Image
+                src="/images/syntheco-logo.png"
+                alt="Syntheco"
+                width={160}
+                height={44}
+                className="h-9 w-auto"
+              />
             </Link>
             <p className="text-sm leading-relaxed text-foreground/50">
               Full-cycle software and AI automation company. We engineer business systems,
@@ -116,7 +120,7 @@ export function SiteFooter() {
 
         {/* Contact Info */}
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <span>contact@vectris.dev</span>
+          <span>contact@syntheco.dev</span>
           <span>+1 (555) 000-0000</span>
           <span>United States</span>
         </div>
@@ -124,7 +128,7 @@ export function SiteFooter() {
         {/* Bottom Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row">
           <p className="text-xs text-foreground/40">
-            &copy; {new Date().getFullYear()} Vectris. All rights reserved.
+            &copy; {new Date().getFullYear()} Syntheco. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link href="/privacy" className="text-xs text-foreground/40 transition-colors hover:text-primary">
