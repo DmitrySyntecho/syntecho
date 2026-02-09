@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, ArrowLeft, CalendarDays, Check } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
+import { DecorativeBg } from "@/components/decorative-bg";
 
 const TOTAL_STEPS = 7;
 
@@ -105,6 +106,7 @@ export function CTASection() {
 
   return (
     <section className="section-light relative py-24" id="qualify">
+      <DecorativeBg variant="chat" opacity={0.35} />
       <div className="relative mx-auto max-w-2xl px-6">
         <FadeIn>
           <div className="text-center">

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBg } from '@/components/decorative-bg'
 
 const aiCapabilities = [
   {
@@ -101,7 +102,8 @@ function AICard({ item }: { item: typeof aiCapabilities[number] }) {
 export function AITeaserSection() {
   return (
     <section className="section-light relative py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <DecorativeBg variant="code" opacity={0.35} />
+      <div className="relative mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="text-center">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5">

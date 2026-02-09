@@ -1,5 +1,6 @@
 import { Database, GitMerge, Zap, BarChart3 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBg } from '@/components/decorative-bg'
 
 const systems = [
   {
@@ -31,7 +32,8 @@ const systems = [
 export function ProblemSection() {
   return (
     <section className="section-light relative py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <DecorativeBg variant="integrations" opacity={0.35} />
+      <div className="relative mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="mx-auto max-w-3xl text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">

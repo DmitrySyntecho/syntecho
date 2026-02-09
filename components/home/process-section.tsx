@@ -1,4 +1,5 @@
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBg } from '@/components/decorative-bg'
 import { Search, PenTool, Code, Rocket, Headphones } from 'lucide-react'
 
 const steps = [
@@ -47,6 +48,7 @@ const steps = [
 export function ProcessSection() {
   return (
     <section className="section-light relative py-24">
+      <DecorativeBg variant="tasks" opacity={0.35} />
       <div className="relative mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="text-center">
