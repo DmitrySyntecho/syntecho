@@ -198,8 +198,8 @@ export default function AssessmentPage() {
             </div>
           </div>
 
-          {/* Card -- white background */}
-          <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xl shadow-black/10 sm:p-8">
+          {/* Card -- dark neon theme */}
+          <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 shadow-2xl backdrop-blur-sm sm:p-8">
             <div
               className={cn(
                 'transition-all duration-200',
@@ -211,9 +211,9 @@ export default function AssessmentPage() {
               {/* ── Step 0: Industry ── */}
               {step === 0 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-gray-900">What industry are you in?</h2>
-                  <p className="mt-1 text-sm text-gray-500">Select the option that best describes your business.</p>
-                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <h2 className="text-2xl font-bold text-white">What industry are you in?</h2>
+                  <p className="mt-1 text-sm text-white/50">Select the option that best describes your business.</p>
+                  <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {INDUSTRIES.map((ind) => (
                       <button
                         key={ind}
@@ -223,20 +223,12 @@ export default function AssessmentPage() {
                           setTimeout(() => goTo(1), 350)
                         }}
                         className={cn(
-                          'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
+                          'rounded-xl border px-5 py-3.5 text-center text-sm font-medium transition-all',
                           data.industry === ind
-                            ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
-                            : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
+                            ? 'border-cyan-400/60 bg-cyan-400/10 text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.15)]'
+                            : 'border-white/15 bg-white/[0.03] text-white/70 hover:border-white/30 hover:bg-white/[0.06]'
                         )}
                       >
-                        <div className={cn(
-                          'flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 transition-all',
-                          data.industry === ind ? 'border-primary bg-primary' : 'border-gray-300'
-                        )}>
-                          {data.industry === ind && (
-                            <div className="h-1.5 w-1.5 rounded-full bg-white" />
-                          )}
-                        </div>
                         {ind}
                       </button>
                     ))}
@@ -247,9 +239,9 @@ export default function AssessmentPage() {
               {/* ── Step 1: Company Size ── */}
               {step === 1 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-gray-900">How many people work at your company?</h2>
-                  <p className="mt-1 text-sm text-gray-500">Approximate headcount is fine.</p>
-                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <h2 className="text-2xl font-bold text-white">How many people work at your company?</h2>
+                  <p className="mt-1 text-sm text-white/50">Approximate headcount is fine.</p>
+                  <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {COMPANY_SIZES.map((size) => (
                       <button
                         key={size}
@@ -259,20 +251,12 @@ export default function AssessmentPage() {
                           setTimeout(() => goTo(2), 350)
                         }}
                         className={cn(
-                          'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
+                          'rounded-xl border px-5 py-3.5 text-center text-sm font-medium transition-all',
                           data.companySize === size
-                            ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
-                            : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
+                            ? 'border-cyan-400/60 bg-cyan-400/10 text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.15)]'
+                            : 'border-white/15 bg-white/[0.03] text-white/70 hover:border-white/30 hover:bg-white/[0.06]'
                         )}
                       >
-                        <div className={cn(
-                          'flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 transition-all',
-                          data.companySize === size ? 'border-primary bg-primary' : 'border-gray-300'
-                        )}>
-                          {data.companySize === size && (
-                            <div className="h-1.5 w-1.5 rounded-full bg-white" />
-                          )}
-                        </div>
                         {size} employees
                       </button>
                     ))}
@@ -283,12 +267,12 @@ export default function AssessmentPage() {
               {/* ── Step 2: Business Info ── */}
               {step === 2 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-gray-900">Tell us about your company</h2>
-                  <p className="mt-1 text-sm text-gray-500">We use this to tailor our recommendations.</p>
-                  <div className="mt-6 space-y-5">
+                  <h2 className="text-2xl font-bold text-white">Tell us about your company</h2>
+                  <p className="mt-1 text-sm text-white/50">We use this to tailor our recommendations.</p>
+                  <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
-                      <label htmlFor="co-name" className="mb-2 block text-sm font-medium text-gray-700">
-                        Company Name <span className="text-red-500">*</span>
+                      <label htmlFor="co-name" className="mb-2 block text-sm font-medium text-white/70">
+                        Company Name <span className="text-cyan-400">*</span>
                       </label>
                       <input
                         id="co-name"
@@ -296,13 +280,13 @@ export default function AssessmentPage() {
                         value={data.companyName}
                         onChange={(e) => setData({ ...data, companyName: e.target.value })}
                         placeholder="Acme Inc."
-                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-cyan-400/50 focus:outline-none focus:ring-1 focus:ring-cyan-400/30"
                         autoFocus
                       />
                     </div>
                     <div>
-                      <label htmlFor="co-url" className="mb-2 block text-sm font-medium text-gray-700">
-                        Website URL <span className="text-gray-400">(optional)</span>
+                      <label htmlFor="co-url" className="mb-2 block text-sm font-medium text-white/70">
+                        Website URL <span className="text-white/30">(optional)</span>
                       </label>
                       <input
                         id="co-url"
@@ -310,7 +294,7 @@ export default function AssessmentPage() {
                         value={data.websiteUrl}
                         onChange={(e) => setData({ ...data, websiteUrl: e.target.value })}
                         placeholder="https://example.com"
-                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-cyan-400/50 focus:outline-none focus:ring-1 focus:ring-cyan-400/30"
                       />
                     </div>
                   </div>
@@ -320,9 +304,9 @@ export default function AssessmentPage() {
               {/* ── Step 3: What do you want to build? ── */}
               {step === 3 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-gray-900">What do you want to build?</h2>
-                  <p className="mt-1 text-sm text-gray-500">Select all that apply.</p>
-                  <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <h2 className="text-2xl font-bold text-white">What do you want to build?</h2>
+                  <p className="mt-1 text-sm text-white/50">Select all that apply.</p>
+                  <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {BUILD_OPTIONS.map((option) => {
                       const selected = data.buildGoals.includes(option)
                       return (
@@ -331,22 +315,12 @@ export default function AssessmentPage() {
                           type="button"
                           onClick={() => toggleBuildGoal(option)}
                           className={cn(
-                            'flex items-center gap-2.5 rounded-lg border px-4 py-2.5 text-left text-sm font-medium transition-all',
+                            'rounded-xl border px-5 py-3.5 text-center text-sm font-medium transition-all',
                             selected
-                              ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
-                              : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
+                              ? 'border-cyan-400/60 bg-cyan-400/10 text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.15)]'
+                              : 'border-white/15 bg-white/[0.03] text-white/70 hover:border-white/30 hover:bg-white/[0.06]'
                           )}
                         >
-                          <div className={cn(
-                            'flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all',
-                            selected ? 'border-primary bg-primary' : 'border-gray-300'
-                          )}>
-                            {selected && (
-                              <svg className="h-3 w-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                              </svg>
-                            )}
-                          </div>
                           {option}
                         </button>
                       )
@@ -358,12 +332,12 @@ export default function AssessmentPage() {
               {/* ── Step 4: Contact Info ── */}
               {step === 4 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-gray-900">How should we reach you?</h2>
-                  <p className="mt-1 text-sm text-gray-500">We&apos;ll send your assessment to this email.</p>
-                  <div className="mt-6 space-y-5">
+                  <h2 className="text-2xl font-bold text-white">How should we reach you?</h2>
+                  <p className="mt-1 text-sm text-white/50">We&apos;ll send your assessment to this email.</p>
+                  <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
-                      <label htmlFor="full-name" className="mb-2 block text-sm font-medium text-gray-700">
-                        Full Name <span className="text-red-500">*</span>
+                      <label htmlFor="full-name" className="mb-2 block text-sm font-medium text-white/70">
+                        Full Name <span className="text-cyan-400">*</span>
                       </label>
                       <input
                         id="full-name"
@@ -371,13 +345,13 @@ export default function AssessmentPage() {
                         value={data.fullName}
                         onChange={(e) => setData({ ...data, fullName: e.target.value })}
                         placeholder="Jane Smith"
-                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-cyan-400/50 focus:outline-none focus:ring-1 focus:ring-cyan-400/30"
                         autoFocus
                       />
                     </div>
                     <div>
-                      <label htmlFor="email" className="mb-2 block text-sm font-medium text-gray-700">
-                        Email <span className="text-red-500">*</span>
+                      <label htmlFor="email" className="mb-2 block text-sm font-medium text-white/70">
+                        Email <span className="text-cyan-400">*</span>
                       </label>
                       <input
                         id="email"
@@ -385,12 +359,12 @@ export default function AssessmentPage() {
                         value={data.email}
                         onChange={(e) => setData({ ...data, email: e.target.value })}
                         placeholder="jane@company.com"
-                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-cyan-400/50 focus:outline-none focus:ring-1 focus:ring-cyan-400/30"
                       />
                     </div>
-                    <div>
-                      <label htmlFor="phone" className="mb-2 block text-sm font-medium text-gray-700">
-                        Phone <span className="text-gray-400">(optional)</span>
+                    <div className="sm:col-span-2">
+                      <label htmlFor="phone" className="mb-2 block text-sm font-medium text-white/70">
+                        Phone <span className="text-white/30">(optional)</span>
                       </label>
                       <input
                         id="phone"
@@ -398,7 +372,7 @@ export default function AssessmentPage() {
                         value={data.phone}
                         onChange={(e) => setData({ ...data, phone: e.target.value })}
                         placeholder="(555) 123-4567"
-                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-cyan-400/50 focus:outline-none focus:ring-1 focus:ring-cyan-400/30"
                       />
                     </div>
                   </div>
@@ -407,7 +381,7 @@ export default function AssessmentPage() {
             </div>
 
             {/* Navigation */}
-            <div className="mt-8 flex items-center justify-between border-t border-gray-100 pt-6">
+            <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-6">
               <button
                 type="button"
                 onClick={() => goTo(step - 1)}
@@ -415,8 +389,8 @@ export default function AssessmentPage() {
                 className={cn(
                   'inline-flex items-center gap-1.5 rounded-xl px-5 py-2.5 text-sm font-medium transition-all',
                   step === 0
-                    ? 'cursor-not-allowed text-gray-300'
-                    : 'text-gray-500 hover:text-gray-900'
+                    ? 'cursor-not-allowed text-white/20'
+                    : 'text-white/50 hover:text-white'
                 )}
               >
                 <ArrowLeft className="h-4 w-4" /> Back
@@ -431,7 +405,7 @@ export default function AssessmentPage() {
                     'inline-flex items-center gap-1.5 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
                     canProceed()
                       ? 'bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary/90'
-                      : 'cursor-not-allowed bg-gray-200 text-gray-400'
+                      : 'cursor-not-allowed bg-white/10 text-white/30'
                   )}
                 >
                   Continue <ArrowRight className="h-4 w-4" />
@@ -445,7 +419,7 @@ export default function AssessmentPage() {
                     'inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
                     canProceed()
                       ? 'bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary/90'
-                      : 'cursor-not-allowed bg-gray-200 text-gray-400'
+                      : 'cursor-not-allowed bg-white/10 text-white/30'
                   )}
                 >
                   Submit <Send className="h-4 w-4" />
