@@ -136,7 +136,7 @@ export default function AssessmentPage() {
         </div>
       </section>
 
-      {/* Progress + Form */}
+      {/* Progress + Form -- forced light theme */}
       <section className="relative pb-20">
         <div className="mx-auto max-w-xl px-6">
           {/* Step indicators */}
@@ -155,8 +155,8 @@ export default function AssessmentPage() {
                       className={cn(
                         'relative flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all duration-300',
                         isActive && 'border-primary bg-primary/15 text-primary scale-110',
-                        isDone && 'border-primary bg-primary text-primary-foreground cursor-pointer',
-                        !isActive && !isDone && 'border-border/50 bg-secondary text-foreground/30'
+                        isDone && 'border-primary bg-primary text-white cursor-pointer',
+                        !isActive && !isDone && 'border-white/20 bg-white/5 text-white/30'
                       )}
                       aria-label={`Step ${i + 1}: ${s.label}`}
                     >
@@ -164,7 +164,7 @@ export default function AssessmentPage() {
                     </button>
                     <span className={cn(
                       'mt-2 hidden text-[11px] font-medium sm:block',
-                      isActive ? 'text-primary' : isDone ? 'text-foreground/60' : 'text-foreground/30'
+                      isActive ? 'text-primary' : isDone ? 'text-white/60' : 'text-white/30'
                     )}>
                       {s.label}
                     </span>
@@ -173,7 +173,7 @@ export default function AssessmentPage() {
                       <div
                         className={cn(
                           'absolute top-5 h-0.5 transition-all duration-500',
-                          isDone ? 'bg-primary' : 'bg-border/40'
+                          isDone ? 'bg-primary' : 'bg-white/10'
                         )}
                         style={{
                           left: `${(100 / totalSteps) * (i + 0.5)}%`,
@@ -186,20 +186,20 @@ export default function AssessmentPage() {
               })}
             </div>
             {/* Progress bar */}
-            <div className="mt-4 h-1 overflow-hidden rounded-full bg-secondary">
+            <div className="mt-4 h-1 overflow-hidden rounded-full bg-white/10">
               <div
                 className="h-full rounded-full bg-primary transition-all duration-500 ease-out"
                 style={{ width: `${((step + 1) / totalSteps) * 100}%` }}
               />
             </div>
-            <div className="mt-2 flex justify-between text-xs text-foreground/40">
+            <div className="mt-2 flex justify-between text-xs text-white/40">
               <span>Step {step + 1} of {totalSteps}</span>
               <span>{Math.round(((step + 1) / totalSteps) * 100)}%</span>
             </div>
           </div>
 
-          {/* Card */}
-          <div className="rounded-2xl border border-border/50 bg-card p-6 sm:p-8">
+          {/* Card -- white background */}
+          <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xl shadow-black/10 sm:p-8">
             <div
               className={cn(
                 'transition-all duration-200',
@@ -211,8 +211,8 @@ export default function AssessmentPage() {
               {/* ── Step 0: Industry ── */}
               {step === 0 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">What industry are you in?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">Select the option that best describes your business.</p>
+                  <h2 className="text-xl font-semibold text-gray-900">What industry are you in?</h2>
+                  <p className="mt-1 text-sm text-gray-500">Select the option that best describes your business.</p>
                   <div className="mt-6 grid gap-2.5">
                     {INDUSTRIES.map((ind) => (
                       <button
@@ -220,22 +220,21 @@ export default function AssessmentPage() {
                         type="button"
                         onClick={() => {
                           setData({ ...data, industry: ind })
-                          // Auto-advance after a brief delay
                           setTimeout(() => goTo(1), 350)
                         }}
                         className={cn(
                           'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
                           data.industry === ind
-                            ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
-                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
+                            ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
+                            : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                         )}
                       >
                         <div className={cn(
                           'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
-                          data.industry === ind ? 'border-primary bg-primary' : 'border-foreground/20'
+                          data.industry === ind ? 'border-primary bg-primary' : 'border-gray-300'
                         )}>
                           {data.industry === ind && (
-                            <div className="h-2 w-2 rounded-full bg-primary-foreground" />
+                            <div className="h-2 w-2 rounded-full bg-white" />
                           )}
                         </div>
                         {ind}
@@ -248,8 +247,8 @@ export default function AssessmentPage() {
               {/* ── Step 1: Company Size ── */}
               {step === 1 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">How many people work at your company?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">Approximate headcount is fine.</p>
+                  <h2 className="text-xl font-semibold text-gray-900">How many people work at your company?</h2>
+                  <p className="mt-1 text-sm text-gray-500">Approximate headcount is fine.</p>
                   <div className="mt-6 grid gap-2.5">
                     {COMPANY_SIZES.map((size) => (
                       <button
@@ -262,16 +261,16 @@ export default function AssessmentPage() {
                         className={cn(
                           'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
                           data.companySize === size
-                            ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
-                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
+                            ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
+                            : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                         )}
                       >
                         <div className={cn(
                           'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
-                          data.companySize === size ? 'border-primary bg-primary' : 'border-foreground/20'
+                          data.companySize === size ? 'border-primary bg-primary' : 'border-gray-300'
                         )}>
                           {data.companySize === size && (
-                            <div className="h-2 w-2 rounded-full bg-primary-foreground" />
+                            <div className="h-2 w-2 rounded-full bg-white" />
                           )}
                         </div>
                         {size} employees
@@ -284,12 +283,12 @@ export default function AssessmentPage() {
               {/* ── Step 2: Business Info ── */}
               {step === 2 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">Tell us about your company</h2>
-                  <p className="mt-1 text-sm text-foreground/50">We use this to tailor our recommendations.</p>
+                  <h2 className="text-xl font-semibold text-gray-900">Tell us about your company</h2>
+                  <p className="mt-1 text-sm text-gray-500">We use this to tailor our recommendations.</p>
                   <div className="mt-6 space-y-5">
                     <div>
-                      <label htmlFor="co-name" className="mb-2 block text-sm font-medium text-foreground">
-                        Company Name <span className="text-destructive">*</span>
+                      <label htmlFor="co-name" className="mb-2 block text-sm font-medium text-gray-700">
+                        Company Name <span className="text-red-500">*</span>
                       </label>
                       <input
                         id="co-name"
@@ -297,13 +296,13 @@ export default function AssessmentPage() {
                         value={data.companyName}
                         onChange={(e) => setData({ ...data, companyName: e.target.value })}
                         placeholder="Acme Inc."
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                         autoFocus
                       />
                     </div>
                     <div>
-                      <label htmlFor="co-url" className="mb-2 block text-sm font-medium text-foreground">
-                        Website URL <span className="text-foreground/30">(optional)</span>
+                      <label htmlFor="co-url" className="mb-2 block text-sm font-medium text-gray-700">
+                        Website URL <span className="text-gray-400">(optional)</span>
                       </label>
                       <input
                         id="co-url"
@@ -311,7 +310,7 @@ export default function AssessmentPage() {
                         value={data.websiteUrl}
                         onChange={(e) => setData({ ...data, websiteUrl: e.target.value })}
                         placeholder="https://example.com"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                       />
                     </div>
                   </div>
@@ -321,8 +320,8 @@ export default function AssessmentPage() {
               {/* ── Step 3: What do you want to build? ── */}
               {step === 3 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">What do you want to build?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">Select all that apply.</p>
+                  <h2 className="text-xl font-semibold text-gray-900">What do you want to build?</h2>
+                  <p className="mt-1 text-sm text-gray-500">Select all that apply.</p>
                   <div className="mt-6 grid gap-2.5">
                     {BUILD_OPTIONS.map((option) => {
                       const selected = data.buildGoals.includes(option)
@@ -334,16 +333,16 @@ export default function AssessmentPage() {
                           className={cn(
                             'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
                             selected
-                              ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
+                              ? 'border-primary bg-primary/10 text-primary ring-1 ring-primary/30'
+                              : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-primary/40 hover:bg-primary/5'
                           )}
                         >
                           <div className={cn(
                             'flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-all',
-                            selected ? 'border-primary bg-primary' : 'border-foreground/20'
+                            selected ? 'border-primary bg-primary' : 'border-gray-300'
                           )}>
                             {selected && (
-                              <svg className="h-3 w-3 text-primary-foreground" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                              <svg className="h-3 w-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                               </svg>
                             )}
@@ -359,12 +358,12 @@ export default function AssessmentPage() {
               {/* ── Step 4: Contact Info ── */}
               {step === 4 && (
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">How should we reach you?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">We&apos;ll send your assessment to this email.</p>
+                  <h2 className="text-xl font-semibold text-gray-900">How should we reach you?</h2>
+                  <p className="mt-1 text-sm text-gray-500">We&apos;ll send your assessment to this email.</p>
                   <div className="mt-6 space-y-5">
                     <div>
-                      <label htmlFor="full-name" className="mb-2 block text-sm font-medium text-foreground">
-                        Full Name <span className="text-destructive">*</span>
+                      <label htmlFor="full-name" className="mb-2 block text-sm font-medium text-gray-700">
+                        Full Name <span className="text-red-500">*</span>
                       </label>
                       <input
                         id="full-name"
@@ -372,13 +371,13 @@ export default function AssessmentPage() {
                         value={data.fullName}
                         onChange={(e) => setData({ ...data, fullName: e.target.value })}
                         placeholder="Jane Smith"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                         autoFocus
                       />
                     </div>
                     <div>
-                      <label htmlFor="email" className="mb-2 block text-sm font-medium text-foreground">
-                        Email <span className="text-destructive">*</span>
+                      <label htmlFor="email" className="mb-2 block text-sm font-medium text-gray-700">
+                        Email <span className="text-red-500">*</span>
                       </label>
                       <input
                         id="email"
@@ -386,12 +385,12 @@ export default function AssessmentPage() {
                         value={data.email}
                         onChange={(e) => setData({ ...data, email: e.target.value })}
                         placeholder="jane@company.com"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                       />
                     </div>
                     <div>
-                      <label htmlFor="phone" className="mb-2 block text-sm font-medium text-foreground">
-                        Phone <span className="text-foreground/30">(optional)</span>
+                      <label htmlFor="phone" className="mb-2 block text-sm font-medium text-gray-700">
+                        Phone <span className="text-gray-400">(optional)</span>
                       </label>
                       <input
                         id="phone"
@@ -399,7 +398,7 @@ export default function AssessmentPage() {
                         value={data.phone}
                         onChange={(e) => setData({ ...data, phone: e.target.value })}
                         placeholder="(555) 123-4567"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                       />
                     </div>
                   </div>
@@ -408,7 +407,7 @@ export default function AssessmentPage() {
             </div>
 
             {/* Navigation */}
-            <div className="mt-8 flex items-center justify-between border-t border-border/30 pt-6">
+            <div className="mt-8 flex items-center justify-between border-t border-gray-100 pt-6">
               <button
                 type="button"
                 onClick={() => goTo(step - 1)}
@@ -416,8 +415,8 @@ export default function AssessmentPage() {
                 className={cn(
                   'inline-flex items-center gap-1.5 rounded-xl px-5 py-2.5 text-sm font-medium transition-all',
                   step === 0
-                    ? 'cursor-not-allowed text-foreground/20'
-                    : 'text-foreground/60 hover:text-foreground'
+                    ? 'cursor-not-allowed text-gray-300'
+                    : 'text-gray-500 hover:text-gray-900'
                 )}
               >
                 <ArrowLeft className="h-4 w-4" /> Back
@@ -431,8 +430,8 @@ export default function AssessmentPage() {
                   className={cn(
                     'inline-flex items-center gap-1.5 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
                     canProceed()
-                      ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
-                      : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
+                      ? 'bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary/90'
+                      : 'cursor-not-allowed bg-gray-200 text-gray-400'
                   )}
                 >
                   Continue <ArrowRight className="h-4 w-4" />
@@ -445,8 +444,8 @@ export default function AssessmentPage() {
                   className={cn(
                     'inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
                     canProceed()
-                      ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
-                      : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
+                      ? 'bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary/90'
+                      : 'cursor-not-allowed bg-gray-200 text-gray-400'
                   )}
                 >
                   Submit <Send className="h-4 w-4" />
