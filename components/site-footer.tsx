@@ -26,11 +26,13 @@ const footerLinks = {
     { name: 'Construction & Trades', href: '/industries/construction-trades-software' },
     { name: 'Events & Operations', href: '/industries/events-operations-software' },
   ],
-  Explore: [
-    { name: 'Work', href: '/work' },
+  Company: [
+    { name: 'About Us', href: '/about' },
     { name: 'How We Work', href: '/how-we-work' },
-    { name: 'Resources', href: '/resources' },
+    { name: 'Security & Compliance', href: '/security' },
     { name: 'Contact', href: '/contact' },
+    { name: 'Resources', href: '/resources' },
+    { name: 'Work', href: '/work' },
   ],
 }
 

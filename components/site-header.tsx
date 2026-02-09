@@ -8,12 +8,17 @@ import {
   Menu, X, ChevronDown, ArrowRight,
   Cog, Code, Workflow, LayoutDashboard, Headphones,
   Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck,
-  Briefcase, Factory, Building2, Hammer, Calendar, BookOpen,
-  Layers, Sparkles, FolderOpen, Route, FileText
+  Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck,
+  BookOpen, FileText, CheckSquare, HelpCircle,
+  Users, Route, Lock, Mail
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-const services = [
+/* ────────────────────────────────────────────
+   DROPDOWN DATA
+   ──────────────────────────────────────────── */
+
+const servicesItems = [
   { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Custom Software Development', href: '/services/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Automation & Integrations', href: '/services/automation-integrations', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
@@ -21,19 +26,165 @@ const services = [
   { name: 'Support & Scale', href: '/services/support-scale', icon: Headphones, color: 'oklch(0.7 0.19 340)' },
 ]
 
-const aiAutomation = [
-  { name: 'AI Overview', href: '/ai-automation/overview', icon: Brain, color: 'oklch(0.72 0.15 195)' },
+const industriesItems = [
+  { name: 'Professional Services', href: '/industries/professional-services-software-development', icon: Briefcase, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Marketing Agencies', href: '/industries/marketing-agencies-software-development', icon: Megaphone, color: 'oklch(0.7 0.19 340)' },
+  { name: 'Healthcare', href: '/industries/healthcare-software-development', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Finance & Lending', href: '/industries/finance-lending-operations-software', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Construction & Trades', href: '/industries/construction-trades-software', icon: HardHat, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Events & Operations', href: '/industries/events-operations-software', icon: CalendarCheck, color: 'oklch(0.58 0.23 290)' },
+]
+
+const aiItems = [
+  { name: 'Overview', href: '/ai-automation/overview', icon: Brain, color: 'oklch(0.72 0.15 195)' },
   { name: 'AI Integration', href: '/ai-automation/integration', icon: Plug, color: 'oklch(0.58 0.23 290)' },
   { name: 'AI Workflow Automation', href: '/ai-automation/workflows', icon: GitBranch, color: 'oklch(0.72 0.19 145)' },
-  { name: 'AI Agents for Operations', href: '/ai-automation/ai-agents', icon: Bot, color: 'oklch(0.75 0.18 60)' },
+  { name: 'AI Agents', href: '/ai-automation/ai-agents', icon: Bot, color: 'oklch(0.75 0.18 60)' },
   { name: 'AI Reporting & Insights', href: '/ai-automation/reporting-insights', icon: BarChart3, color: 'oklch(0.7 0.19 340)' },
   { name: 'AI Security & Governance', href: '/ai-automation/security-governance', icon: ShieldCheck, color: 'oklch(0.7 0.18 250)' },
 ]
 
+const resourcesItems = [
+  { name: 'Blog / Insights', href: '/resources?tab=blog', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Use Cases', href: '/resources?tab=use-cases', icon: FileText, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Guides & Checklists', href: '/resources?tab=guides', icon: CheckSquare, color: 'oklch(0.72 0.19 145)' },
+  { name: 'FAQs', href: '/resources?tab=faq', icon: HelpCircle, color: 'oklch(0.75 0.18 60)' },
+]
+
+const companyItems = [
+  { name: 'About Us', href: '/about', icon: Users, color: 'oklch(0.72 0.15 195)' },
+  { name: 'How We Work', href: '/how-we-work', icon: Route, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Security & Compliance', href: '/security', icon: Lock, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Contact', href: '/contact', icon: Mail, color: 'oklch(0.75 0.18 60)' },
+]
+
+/* ────────────────────────────────────────────
+   TYPES
+   ──────────────────────────────────────────── */
+
+type DropdownKey = 'services' | 'industries' | 'ai' | 'resources' | 'company'
+
+interface NavDropdownItem {
+  name: string
+  href: string
+  icon: React.ComponentType<{ className?: string; style?: React.CSSProperties }>
+  color: string
+}
+
+interface DesktopDropdownProps {
+  label: string
+  id: DropdownKey
+  items: NavDropdownItem[]
+  hubHref?: string
+  openDropdown: DropdownKey | null
+  setOpenDropdown: (key: DropdownKey | null) => void
+  wide?: boolean
+}
+
+/* ────────────────────────────────────────────
+   DESKTOP DROPDOWN
+   ──────────────────────────────────────────── */
+
+function DesktopDropdown({ label, id, items, hubHref, openDropdown, setOpenDropdown, wide }: DesktopDropdownProps) {
+  return (
+    <div
+      className="relative"
+      onMouseEnter={() => setOpenDropdown(id)}
+      onMouseLeave={() => setOpenDropdown(null)}
+    >
+      {hubHref ? (
+        <Link
+          href={hubHref}
+          className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+        >
+          {label}
+          <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+        </Link>
+      ) : (
+        <button
+          className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+        >
+          {label}
+          <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+        </button>
+      )}
+      <div
+        className={cn(
+          'absolute top-full left-0 pt-2 transition-all duration-200',
+          openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
+        )}
+      >
+        <div className={cn('glass glow-border rounded-xl p-2 shadow-xl shadow-background/50', wide ? 'w-80' : 'w-72')}>
+          {items.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
+            >
+              <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+              {item.name}
+            </Link>
+          ))}
+          {hubHref && (
+            <Link
+              href={hubHref}
+              className="mt-1 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+            >
+              View All <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+/* ────────────────────────────────────────────
+   MOBILE ACCORDION
+   ──────────────────────────────────────────── */
+
+interface MobileAccordionProps {
+  label: string
+  id: string
+  items: NavDropdownItem[]
+  openKey: string | null
+  toggle: (key: string) => void
+}
+
+function MobileAccordion({ label, id, items, openKey, toggle }: MobileAccordionProps) {
+  return (
+    <div className="space-y-1">
+      <button
+        onClick={() => toggle(id)}
+        className="flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-foreground/90"
+      >
+        {label}
+        <ChevronDown className={cn('h-4 w-4 transition-transform', openKey === id && 'rotate-180')} />
+      </button>
+      <div className={cn('space-y-0.5 overflow-hidden transition-all duration-300', openKey === id ? 'max-h-[500px]' : 'max-h-0')}>
+        {items.map((item) => (
+          <Link
+            key={item.href}
+            href={item.href}
+            className="flex items-center gap-3 rounded-lg py-2 pl-6 pr-3 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
+          >
+            <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+            {item.name}
+          </Link>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+/* ────────────────────────────────────────────
+   HEADER
+   ──────────────────────────────────────────── */
+
 export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const [openDropdown, setOpenDropdown] = useState<string | null>(null)
+  const [openDropdown, setOpenDropdown] = useState<DropdownKey | null>(null)
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
@@ -73,121 +224,20 @@ export function SiteHeader() {
           />
         </Link>
 
-        {/* Desktop Nav */}
+        {/* Desktop Nav — 5 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          {/* Services Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown('services')}
-            onMouseLeave={() => setOpenDropdown(null)}
-          >
-            <Link
-              href="/services"
-              className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-            >
-              <Layers className="h-4 w-4 text-primary" />
-              Services <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'services' && 'rotate-180')} />
-            </Link>
-            <div
-              className={cn(
-                'absolute top-full left-0 pt-2 transition-all duration-200',
-                openDropdown === 'services' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
-              )}
-            >
-              <div className="glass glow-border w-72 rounded-xl p-2 shadow-xl shadow-background/50">
-                {services.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
-                  >
-                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* AI Automation Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown('ai')}
-            onMouseLeave={() => setOpenDropdown(null)}
-          >
-            <Link
-              href="/ai-automation"
-              className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-            >
-              <Sparkles className="h-4 w-4 text-accent" />
-              AI Automation <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'ai' && 'rotate-180')} />
-            </Link>
-            <div
-              className={cn(
-                'absolute top-full left-0 pt-2 transition-all duration-200',
-                openDropdown === 'ai' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
-              )}
-            >
-              <div className="glass glow-border w-72 rounded-xl p-2 shadow-xl shadow-background/50">
-                {aiAutomation.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
-                  >
-                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <Link
-            href="/industries"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-          >
-            <Factory className="h-4 w-4 text-primary" />
-            Industries
-          </Link>
-
-          <Link
-            href="/work"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-          >
-            <FolderOpen className="h-4 w-4 text-primary" />
-            Work
-          </Link>
-
-          <Link
-            href="/how-we-work"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-          >
-            <Route className="h-4 w-4 text-primary" />
-            How We Work
-          </Link>
-
-          <Link
-            href="/resources"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-          >
-            <FileText className="h-4 w-4 text-primary" />
-            Resources
-          </Link>
-
-          <Link
-            href="/contact"
-            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
-          >
-            Contact
-          </Link>
+          <DesktopDropdown label="Services" id="services" items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Industries" id="industries" items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="AI Automation" id="ai" items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Resources" id="resources" items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Company" id="company" items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
         </nav>
 
-        {/* CTAs + Mobile Toggle */}
+        {/* CTA + Mobile Toggle */}
         <div className="flex items-center gap-4">
           <Link
             href="/contact"
-            className="hidden text-sm font-medium text-foreground/70 transition-colors hover:text-foreground lg:block"
+            className="hidden text-sm font-medium text-foreground/60 transition-colors hover:text-foreground lg:block"
           >
             Book a Call
           </Link>
@@ -216,76 +266,11 @@ export function SiteHeader() {
       >
         <div className="glass border-t border-border/50">
           <div className="mx-auto max-w-7xl space-y-1 overflow-y-auto px-6 py-4" style={{ maxHeight: '75vh' }}>
-            {/* Services Accordion */}
-            <div className="space-y-1">
-              <button
-                onClick={() => toggleMobileAccordion('services')}
-                className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90"
-              >
-                <span className="flex items-center gap-2">
-                  <Layers className="h-4 w-4 text-primary" />
-                  Services
-                </span>
-                <ChevronDown className={cn('h-4 w-4 transition-transform', mobileAccordion === 'services' && 'rotate-180')} />
-              </button>
-              <div className={cn('space-y-1 overflow-hidden transition-all', mobileAccordion === 'services' ? 'max-h-96' : 'max-h-0')}>
-                {services.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-6 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
-                  >
-                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* AI Automation Accordion */}
-            <div className="space-y-1">
-              <button
-                onClick={() => toggleMobileAccordion('ai')}
-                className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90"
-              >
-                <span className="flex items-center gap-2">
-                  <Sparkles className="h-4 w-4 text-accent" />
-                  AI Automation
-                </span>
-                <ChevronDown className={cn('h-4 w-4 transition-transform', mobileAccordion === 'ai' && 'rotate-180')} />
-              </button>
-              <div className={cn('space-y-1 overflow-hidden transition-all', mobileAccordion === 'ai' ? 'max-h-96' : 'max-h-0')}>
-                {aiAutomation.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-6 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
-                  >
-                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* Direct Links */}
-            <div className="space-y-1 pt-2">
-              <Link href="/industries" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <Factory className="h-4 w-4 shrink-0 text-primary" />Industries
-              </Link>
-              <Link href="/work" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <FolderOpen className="h-4 w-4 shrink-0 text-primary" />Work
-              </Link>
-              <Link href="/how-we-work" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <Route className="h-4 w-4 shrink-0 text-primary" />How We Work
-              </Link>
-              <Link href="/resources" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <FileText className="h-4 w-4 shrink-0 text-primary" />Resources
-              </Link>
-              <Link href="/contact" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
-                Contact
-              </Link>
-            </div>
+            <MobileAccordion label="Services" id="services" items={servicesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Industries" id="industries" items={industriesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="AI Automation" id="ai" items={aiItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
 
             {/* Mobile CTA */}
             <div className="pt-4">
