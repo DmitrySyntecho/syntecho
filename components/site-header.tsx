@@ -3,29 +3,34 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Menu, X, ChevronDown, Code2, ArrowRight } from 'lucide-react'
+import {
+  Menu, X, ChevronDown, Code2, ArrowRight,
+  Globe, Users, Phone, CreditCard, Workflow, Shield,
+  Zap, Layout, Wrench, BarChart3, MonitorSmartphone,
+  Briefcase, BookOpen, Building2, Layers, Cpu
+} from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const services = [
-  { name: 'Custom Software Development', href: '/services/custom-software-development' },
-  { name: 'CRM Integration', href: '/services/crm-integration' },
-  { name: 'Call Tracking & Attribution', href: '/services/call-tracking-attribution' },
-  { name: 'Payments & Accounting', href: '/services/payments-accounting' },
-  { name: 'API Integrations & Automation', href: '/services/api-integrations' },
-  { name: 'Cloud, Performance & Security', href: '/services/cloud-performance-security' },
+  { name: 'Custom Software Development', href: '/services/custom-software-development', icon: Globe, color: 'oklch(0.58 0.23 290)' },
+  { name: 'CRM Integration', href: '/services/crm-integration', icon: Users, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Call Tracking & Attribution', href: '/services/call-tracking-attribution', icon: Phone, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Payments & Accounting', href: '/services/payments-accounting', icon: CreditCard, color: 'oklch(0.7 0.19 340)' },
+  { name: 'API Integrations & Automation', href: '/services/api-integrations', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Cloud, Performance & Security', href: '/services/cloud-performance-security', icon: Shield, color: 'oklch(0.7 0.18 250)' },
 ]
 
 const solutions = [
-  { name: 'Lead-to-Cash Systems', href: '/solutions#lead-to-cash' },
-  { name: 'Customer Portals', href: '/solutions#customer-portals' },
-  { name: 'Internal Tools', href: '/solutions#internal-tools' },
-  { name: 'Data Sync', href: '/solutions#data-sync' },
-  { name: 'High-Traffic Websites', href: '/solutions#high-traffic' },
+  { name: 'Lead-to-Cash Systems', href: '/solutions#lead-to-cash', icon: Zap, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Customer Portals', href: '/solutions#customer-portals', icon: Layout, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Internal Tools', href: '/solutions#internal-tools', icon: Wrench, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Data Sync', href: '/solutions#data-sync', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
+  { name: 'High-Traffic Websites', href: '/solutions#high-traffic', icon: MonitorSmartphone, color: 'oklch(0.7 0.19 340)' },
 ]
 
 const company = [
-  { name: 'About Us', href: '/about' },
-  { name: 'Case Studies', href: '/case-studies' },
+  { name: 'About Us', href: '/about', icon: Building2, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Case Studies', href: '/case-studies', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
 ]
 
 export function SiteHeader() {
@@ -71,8 +76,9 @@ export function SiteHeader() {
           >
             <Link
               href="/services"
-              className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
             >
+              <Layers className="h-4 w-4 text-primary" />
               Services <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'services' && 'rotate-180')} />
             </Link>
             <div
@@ -86,8 +92,9 @@ export function SiteHeader() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="flex items-center rounded-lg px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
                   >
+                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
                     {item.name}
                   </Link>
                 ))}
@@ -103,8 +110,9 @@ export function SiteHeader() {
           >
             <Link
               href="/solutions"
-              className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
             >
+              <Briefcase className="h-4 w-4 text-primary" />
               Solutions <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'solutions' && 'rotate-180')} />
             </Link>
             <div
@@ -113,13 +121,14 @@ export function SiteHeader() {
                 openDropdown === 'solutions' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
               )}
             >
-              <div className="glass glow-border w-60 rounded-xl p-2 shadow-xl shadow-background/50">
+              <div className="glass glow-border w-64 rounded-xl p-2 shadow-xl shadow-background/50">
                 {solutions.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="flex items-center rounded-lg px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
                   >
+                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
                     {item.name}
                   </Link>
                 ))}
@@ -129,15 +138,17 @@ export function SiteHeader() {
 
           <Link
             href="/technologies"
-            className="rounded-lg px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
           >
+            <Cpu className="h-4 w-4 text-primary" />
             Technologies
           </Link>
 
           <Link
             href="/case-studies"
-            className="rounded-lg px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
           >
+            <BookOpen className="h-4 w-4 text-primary" />
             Case Studies
           </Link>
 
@@ -147,7 +158,8 @@ export function SiteHeader() {
             onMouseEnter={() => setOpenDropdown('company')}
             onMouseLeave={() => setOpenDropdown(null)}
           >
-            <button className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
+            <button className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
+              <Building2 className="h-4 w-4 text-primary" />
               Company <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'company' && 'rotate-180')} />
             </button>
             <div
@@ -156,13 +168,14 @@ export function SiteHeader() {
                 openDropdown === 'company' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
               )}
             >
-              <div className="glass glow-border w-48 rounded-xl p-2 shadow-xl shadow-background/50">
+              <div className="glass glow-border w-52 rounded-xl p-2 shadow-xl shadow-background/50">
                 {company.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="flex items-center rounded-lg px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
                   >
+                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
                     {item.name}
                   </Link>
                 ))}
@@ -180,7 +193,7 @@ export function SiteHeader() {
             Talk to an Engineer
           </Link>
           <button
-            className="rounded-lg p-2 text-muted-foreground transition-colors hover:text-foreground lg:hidden"
+            className="rounded-lg p-2 text-foreground/80 transition-colors hover:text-foreground lg:hidden"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
@@ -199,33 +212,41 @@ export function SiteHeader() {
         <div className="glass border-t border-border/50">
           <div className="mx-auto max-w-7xl space-y-1 px-6 py-4">
             <div className="space-y-1">
-              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Services</p>
+              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-foreground/40">Services</p>
               {services.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="block rounded-lg px-3 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
+                  className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 transition-colors hover:bg-secondary hover:text-foreground"
                 >
+                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
                   {item.name}
                 </Link>
               ))}
             </div>
             <div className="space-y-1 pt-3">
-              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Solutions</p>
+              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-foreground/40">Solutions</p>
               {solutions.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="block rounded-lg px-3 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
+                  className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 transition-colors hover:bg-secondary hover:text-foreground"
                 >
+                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
                   {item.name}
                 </Link>
               ))}
             </div>
             <div className="space-y-1 pt-3">
-              <Link href="/technologies" className="block rounded-lg px-3 py-2 text-sm text-foreground/80 hover:bg-secondary hover:text-foreground">Technologies</Link>
-              <Link href="/case-studies" className="block rounded-lg px-3 py-2 text-sm text-foreground/80 hover:bg-secondary hover:text-foreground">Case Studies</Link>
-              <Link href="/about" className="block rounded-lg px-3 py-2 text-sm text-foreground/80 hover:bg-secondary hover:text-foreground">About</Link>
+              <Link href="/technologies" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <Cpu className="h-4 w-4 shrink-0 text-primary" />Technologies
+              </Link>
+              <Link href="/case-studies" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <BookOpen className="h-4 w-4 shrink-0 text-primary" />Case Studies
+              </Link>
+              <Link href="/about" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <Building2 className="h-4 w-4 shrink-0 text-primary" />About
+              </Link>
             </div>
             <div className="pt-4">
               <Link
