@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { FadeIn } from '@/components/fade-in'
 
 const platforms = [
@@ -7,6 +8,7 @@ const platforms = [
     initial: 'Od',
     color: 'oklch(0.58 0.23 290)',
     bgColor: 'oklch(0.58 0.23 290 / 0.12)',
+    image: '/images/platforms/odoo.jpg',
   },
   {
     name: 'Salesforce',
@@ -14,6 +16,7 @@ const platforms = [
     initial: 'Sf',
     color: 'oklch(0.7 0.18 250)',
     bgColor: 'oklch(0.7 0.18 250 / 0.12)',
+    image: '/images/platforms/salesforce.jpg',
   },
   {
     name: 'Stripe',
@@ -21,6 +24,7 @@ const platforms = [
     initial: 'St',
     color: 'oklch(0.58 0.23 290)',
     bgColor: 'oklch(0.58 0.23 290 / 0.12)',
+    image: '/images/platforms/stripe.jpg',
   },
   {
     name: 'QuickBooks',
@@ -28,6 +32,7 @@ const platforms = [
     initial: 'QB',
     color: 'oklch(0.72 0.19 145)',
     bgColor: 'oklch(0.72 0.19 145 / 0.12)',
+    image: '/images/platforms/quickbooks.jpg',
   },
   {
     name: 'HubSpot',
@@ -35,6 +40,7 @@ const platforms = [
     initial: 'Hs',
     color: 'oklch(0.75 0.18 60)',
     bgColor: 'oklch(0.75 0.18 60 / 0.12)',
+    image: '/images/platforms/hubspot.jpg',
   },
   {
     name: 'GoHighLevel',
@@ -42,6 +48,7 @@ const platforms = [
     initial: 'GH',
     color: 'oklch(0.72 0.15 195)',
     bgColor: 'oklch(0.72 0.15 195 / 0.12)',
+    image: '/images/platforms/gohighlevel.jpg',
   },
 ]
 
@@ -69,16 +76,40 @@ export function TechSection() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {platforms.map((platform, index) => (
             <FadeIn key={platform.name} delay={index * 80}>
-              <div className="card-light card-light-glow flex items-center gap-4 rounded-2xl border p-5" style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}>
-                <div
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-sm font-bold"
-                  style={{ backgroundColor: platform.bgColor, color: platform.color }}
-                >
-                  {platform.initial}
+              <div
+                className="group relative overflow-hidden rounded-2xl border transition-shadow duration-300 hover:shadow-lg"
+                style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}
+              >
+                {/* Background screenshot - fades from visible at top to transparent at bottom */}
+                <div className="relative h-28 w-full overflow-hidden">
+                  <Image
+                    src={platform.image}
+                    alt={`${platform.name} dashboard`}
+                    fill
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  />
+                  {/* Gradient fade to card background */}
+                  <div
+                    className="absolute inset-0"
+                    style={{
+                      background: 'linear-gradient(to bottom, transparent 0%, oklch(1 0 0 / 0.3) 50%, oklch(1 0 0) 100%)',
+                    }}
+                  />
                 </div>
-                <div>
-                  <h3 className="text-base font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>{platform.name}</h3>
-                  <p className="text-sm" style={{ color: 'oklch(0.45 0.02 285)' }}>{platform.description}</p>
+
+                {/* Card content overlapping the image bottom */}
+                <div className="relative -mt-4 flex items-center gap-4 px-5 pb-5">
+                  <div
+                    className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-sm font-bold shadow-sm ring-2 ring-white"
+                    style={{ backgroundColor: platform.bgColor, color: platform.color }}
+                  >
+                    {platform.initial}
+                  </div>
+                  <div>
+                    <h3 className="text-base font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>{platform.name}</h3>
+                    <p className="text-sm" style={{ color: 'oklch(0.45 0.02 285)' }}>{platform.description}</p>
+                  </div>
                 </div>
               </div>
             </FadeIn>
