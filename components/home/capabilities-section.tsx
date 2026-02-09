@@ -1,3 +1,6 @@
+'use client'
+
+import { useState } from 'react'
 import Link from 'next/link'
 import { Globe, Users, Phone, CreditCard, Workflow, Shield, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
@@ -11,6 +14,9 @@ const capabilities = [
     color: 'oklch(0.58 0.23 290)', // purple
     bgColor: 'oklch(0.58 0.23 290 / 0.15)',
     ringColor: 'oklch(0.58 0.23 290 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.58 0.23 290 / 0.18), oklch(0.58 0.23 290 / 0.06))',
+    hoverBorder: 'oklch(0.58 0.23 290 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.58 0.23 290 / 0.2), 0 0 64px oklch(0.58 0.23 290 / 0.08)',
   },
   {
     icon: Users,
@@ -20,6 +26,9 @@ const capabilities = [
     color: 'oklch(0.72 0.15 195)', // teal
     bgColor: 'oklch(0.72 0.15 195 / 0.15)',
     ringColor: 'oklch(0.72 0.15 195 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.72 0.15 195 / 0.18), oklch(0.72 0.15 195 / 0.06))',
+    hoverBorder: 'oklch(0.72 0.15 195 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.72 0.15 195 / 0.2), 0 0 64px oklch(0.72 0.15 195 / 0.08)',
   },
   {
     icon: Phone,
@@ -29,6 +38,9 @@ const capabilities = [
     color: 'oklch(0.75 0.18 60)', // amber/orange
     bgColor: 'oklch(0.75 0.18 60 / 0.15)',
     ringColor: 'oklch(0.75 0.18 60 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.75 0.18 60 / 0.18), oklch(0.75 0.18 60 / 0.06))',
+    hoverBorder: 'oklch(0.75 0.18 60 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.75 0.18 60 / 0.2), 0 0 64px oklch(0.75 0.18 60 / 0.08)',
   },
   {
     icon: CreditCard,
@@ -38,6 +50,9 @@ const capabilities = [
     color: 'oklch(0.7 0.19 340)', // pink
     bgColor: 'oklch(0.7 0.19 340 / 0.15)',
     ringColor: 'oklch(0.7 0.19 340 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.7 0.19 340 / 0.18), oklch(0.7 0.19 340 / 0.06))',
+    hoverBorder: 'oklch(0.7 0.19 340 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.7 0.19 340 / 0.2), 0 0 64px oklch(0.7 0.19 340 / 0.08)',
   },
   {
     icon: Workflow,
@@ -47,6 +62,9 @@ const capabilities = [
     color: 'oklch(0.72 0.19 145)', // green
     bgColor: 'oklch(0.72 0.19 145 / 0.15)',
     ringColor: 'oklch(0.72 0.19 145 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.72 0.19 145 / 0.18), oklch(0.72 0.19 145 / 0.06))',
+    hoverBorder: 'oklch(0.72 0.19 145 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.72 0.19 145 / 0.2), 0 0 64px oklch(0.72 0.19 145 / 0.08)',
   },
   {
     icon: Shield,
@@ -56,8 +74,50 @@ const capabilities = [
     color: 'oklch(0.7 0.18 250)', // blue
     bgColor: 'oklch(0.7 0.18 250 / 0.15)',
     ringColor: 'oklch(0.7 0.18 250 / 0.25)',
+    hoverBg: 'linear-gradient(135deg, oklch(0.7 0.18 250 / 0.18), oklch(0.7 0.18 250 / 0.06))',
+    hoverBorder: 'oklch(0.7 0.18 250 / 0.5)',
+    hoverShadow: '0 0 32px oklch(0.7 0.18 250 / 0.2), 0 0 64px oklch(0.7 0.18 250 / 0.08)',
   },
 ]
+
+function CapabilityCard({ cap }: { cap: typeof capabilities[number] }) {
+  const [hovered, setHovered] = useState(false)
+
+  return (
+    <Link
+      href={cap.href}
+      className="group flex h-full flex-col rounded-2xl border border-border/50 bg-card p-6 transition-all duration-300"
+      style={
+        hovered
+          ? {
+              background: cap.hoverBg,
+              borderColor: cap.hoverBorder,
+              boxShadow: cap.hoverShadow,
+            }
+          : undefined
+      }
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+    >
+      <div
+        className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl ring-1"
+        style={{ backgroundColor: cap.bgColor, boxShadow: `0 0 0 1px ${cap.ringColor}` }}
+      >
+        <cap.icon className="h-6 w-6" style={{ color: cap.color }} />
+      </div>
+      <h3 className="text-lg font-semibold text-foreground">{cap.title}</h3>
+      <p className="mt-2 flex-1 text-sm leading-relaxed text-foreground/60">
+        {cap.description}
+      </p>
+      <div
+        className="mt-4 flex items-center gap-1 text-sm font-medium opacity-0 transition-opacity group-hover:opacity-100"
+        style={{ color: cap.color }}
+      >
+        Learn more <ArrowRight className="h-3.5 w-3.5" />
+      </div>
+    </Link>
+  )
+}
 
 export function CapabilitiesSection() {
   return (
@@ -79,24 +139,7 @@ export function CapabilitiesSection() {
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {capabilities.map((cap, index) => (
             <FadeIn key={cap.title} delay={index * 80}>
-              <Link
-                href={cap.href}
-                className="card-glow group flex h-full flex-col rounded-2xl border border-border/50 bg-card p-6"
-              >
-                <div
-                  className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl ring-1"
-                  style={{ backgroundColor: cap.bgColor, boxShadow: `0 0 0 1px ${cap.ringColor}` }}
-                >
-                  <cap.icon className="h-6 w-6" style={{ color: cap.color }} />
-                </div>
-                <h3 className="text-lg font-semibold text-foreground">{cap.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-foreground/60">
-                  {cap.description}
-                </p>
-                <div className="mt-4 flex items-center gap-1 text-sm font-medium opacity-0 transition-opacity group-hover:opacity-100" style={{ color: cap.color }}>
-                  Learn more <ArrowRight className="h-3.5 w-3.5" />
-                </div>
-              </Link>
+              <CapabilityCard cap={cap} />
             </FadeIn>
           ))}
         </div>
