@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
+import { DecorativeBgDark } from "@/components/decorative-bg-dark";
 
 /* Two rows of integration icons - center prominent, edges fading */
 const row1 = [
@@ -78,6 +79,7 @@ function IconRow({ icons }: { icons: typeof row1 }) {
 export function IntegrationsSection() {
   return (
     <section className="relative overflow-hidden py-20">
+      <DecorativeBgDark variant="automation" opacity={0.4} />
       {/* Radial spotlight background */}
       <div className="pointer-events-none absolute inset-0">
         <div

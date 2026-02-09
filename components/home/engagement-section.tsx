@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, Check } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 
 const models = [
   {
@@ -46,6 +47,7 @@ const models = [
 export function EngagementSection() {
   return (
     <section className="relative py-24">
+      <DecorativeBgDark variant="integrations" opacity={0.5} />
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute bottom-0 left-1/4 h-[400px] w-[400px] rounded-full bg-primary/5 blur-[160px]" />
         <div className="absolute top-0 right-1/4 h-[400px] w-[400px] rounded-full bg-accent/5 blur-[160px]" />

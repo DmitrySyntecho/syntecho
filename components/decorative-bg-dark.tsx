@@ -1,15 +1,13 @@
 'use client'
 
-import Image from 'next/image'
-
 /**
  * n8n-inspired decorative background for dark sections.
- * Layers: dot grid + faded workflow screenshots + SVG circuit lines + radial glow.
+ * Renders:
+ * 1. CSS dot-grid overlay
+ * 2. SVG circuit-board trace lines with visible glowing node points
+ * 3. Subtle radial purple/teal haze
  *
- * Variants:
- * - "workflows"  – workflow diagrams (Error→Mattermost/Twilio, If→Loop→Code)
- * - "automation" – AI agent pipeline + meeting availability workflow
- * - "integrations" – trigger nodes + code editor
+ * All purely decorative, hidden on mobile, pointer-events-none.
  */
 
 interface DecorativeBgDarkProps {
@@ -17,154 +15,264 @@ interface DecorativeBgDarkProps {
   opacity?: number
 }
 
-const configs = {
-  workflows: {
-    images: [
-      { src: '/images/decor/workflow-error.png', alt: '', className: 'absolute -left-20 top-10 w-[520px]', rotate: -2 },
-      { src: '/images/decor/workflow-loop.png', alt: '', className: 'absolute -right-16 bottom-8 w-[480px]', rotate: 2 },
-    ],
-    // SVG circuit traces: horizontal + vertical lines with nodes
-    lines: (
-      <>
-        {/* Horizontal trace top */}
-        <line x1="5%" y1="18%" x2="95%" y2="18%" stroke="oklch(0.58 0.23 290 / 0.12)" strokeWidth="1" strokeDasharray="8 6" />
-        <circle cx="5%" cy="18%" r="3" fill="oklch(0.58 0.23 290 / 0.25)" />
-        <circle cx="30%" cy="18%" r="4" fill="oklch(0.72 0.15 195 / 0.2)" />
-        <circle cx="60%" cy="18%" r="3" fill="oklch(0.58 0.23 290 / 0.15)" />
-        <circle cx="95%" cy="18%" r="3" fill="oklch(0.65 0.2 310 / 0.25)" />
+/* ------------------------------------------------------------------ */
+/*  Each variant defines a set of SVG trace lines + glowing nodes     */
+/* ------------------------------------------------------------------ */
 
-        {/* Horizontal trace bottom */}
-        <line x1="8%" y1="82%" x2="92%" y2="82%" stroke="oklch(0.72 0.15 195 / 0.1)" strokeWidth="1" strokeDasharray="6 8" />
-        <circle cx="8%" cy="82%" r="3" fill="oklch(0.72 0.15 195 / 0.2)" />
-        <circle cx="50%" cy="82%" r="4" fill="oklch(0.58 0.23 290 / 0.15)" />
-        <circle cx="92%" cy="82%" r="3" fill="oklch(0.72 0.15 195 / 0.2)" />
+function WorkflowLines() {
+  return (
+    <>
+      {/* === Main horizontal bus lines === */}
+      {/* Top bus */}
+      <line x1="0%" y1="15%" x2="100%" y2="15%" stroke="oklch(0.58 0.23 290 / 0.18)" strokeWidth="1" strokeDasharray="8 6" />
+      {/* Bottom bus */}
+      <line x1="0%" y1="85%" x2="100%" y2="85%" stroke="oklch(0.72 0.15 195 / 0.14)" strokeWidth="1" strokeDasharray="8 6" />
+      {/* Middle bus */}
+      <line x1="5%" y1="50%" x2="95%" y2="50%" stroke="oklch(0.58 0.23 290 / 0.1)" strokeWidth="1" strokeDasharray="12 8" />
 
-        {/* Vertical trace left */}
-        <line x1="12%" y1="5%" x2="12%" y2="95%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" strokeDasharray="4 8" />
-        <circle cx="12%" cy="5%" r="2.5" fill="oklch(0.58 0.23 290 / 0.15)" />
-        <circle cx="12%" cy="50%" r="3" fill="oklch(0.72 0.19 145 / 0.2)" />
-        <circle cx="12%" cy="95%" r="2.5" fill="oklch(0.58 0.23 290 / 0.15)" />
+      {/* === Vertical traces === */}
+      <line x1="15%" y1="8%" x2="15%" y2="92%" stroke="oklch(0.72 0.15 195 / 0.12)" strokeWidth="1" strokeDasharray="6 8" />
+      <line x1="40%" y1="5%" x2="40%" y2="95%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" strokeDasharray="4 10" />
+      <line x1="65%" y1="5%" x2="65%" y2="95%" stroke="oklch(0.65 0.2 310 / 0.08)" strokeWidth="1" strokeDasharray="4 10" />
+      <line x1="85%" y1="8%" x2="85%" y2="92%" stroke="oklch(0.72 0.15 195 / 0.12)" strokeWidth="1" strokeDasharray="6 8" />
 
-        {/* Vertical trace right */}
-        <line x1="88%" y1="10%" x2="88%" y2="90%" stroke="oklch(0.65 0.2 310 / 0.08)" strokeWidth="1" strokeDasharray="4 8" />
-        <circle cx="88%" cy="10%" r="2.5" fill="oklch(0.65 0.2 310 / 0.15)" />
-        <circle cx="88%" cy="55%" r="3" fill="oklch(0.58 0.23 290 / 0.15)" />
-        <circle cx="88%" cy="90%" r="2.5" fill="oklch(0.65 0.2 310 / 0.15)" />
+      {/* === Diagonal cross connections === */}
+      <line x1="15%" y1="15%" x2="40%" y2="50%" stroke="oklch(0.58 0.23 290 / 0.1)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="65%" y1="15%" x2="85%" y2="50%" stroke="oklch(0.72 0.15 195 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="40%" y1="50%" x2="65%" y2="85%" stroke="oklch(0.65 0.2 310 / 0.1)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="15%" y1="50%" x2="40%" y2="85%" stroke="oklch(0.72 0.19 145 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
 
-        {/* Diagonal connector */}
-        <line x1="30%" y1="18%" x2="50%" y2="82%" stroke="oklch(0.72 0.19 145 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
-        <line x1="60%" y1="18%" x2="88%" y2="55%" stroke="oklch(0.58 0.23 290 / 0.06)" strokeWidth="1" strokeDasharray="4 8" />
-      </>
-    ),
-  },
-  automation: {
-    images: [
-      { src: '/images/decor/workflow-ai-agent.png', alt: '', className: 'absolute -left-24 top-6 w-[560px]', rotate: -1 },
-      { src: '/images/decor/workflow-meeting.png', alt: '', className: 'absolute -right-20 bottom-12 w-[440px]', rotate: 3 },
-    ],
-    lines: (
-      <>
-        {/* Central horizontal bus */}
-        <line x1="0%" y1="50%" x2="100%" y2="50%" stroke="oklch(0.72 0.15 195 / 0.08)" strokeWidth="1" strokeDasharray="12 8" />
-        <circle cx="15%" cy="50%" r="4" fill="oklch(0.72 0.15 195 / 0.15)" />
-        <circle cx="40%" cy="50%" r="5" fill="oklch(0.58 0.23 290 / 0.12)" />
-        <circle cx="65%" cy="50%" r="4" fill="oklch(0.72 0.19 145 / 0.15)" />
-        <circle cx="85%" cy="50%" r="4" fill="oklch(0.65 0.2 310 / 0.12)" />
+      {/* === Glowing junction nodes === */}
+      {/* Top row */}
+      <circle cx="15%" cy="15%" r="4" fill="oklch(0.72 0.15 195 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="15%" cy="15%" r="8" fill="none" stroke="oklch(0.72 0.15 195 / 0.15)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite" />
+      </circle>
 
-        {/* Branch up from 40% */}
-        <line x1="40%" y1="50%" x2="40%" y2="15%" stroke="oklch(0.58 0.23 290 / 0.1)" strokeWidth="1" strokeDasharray="6 6" />
-        <line x1="40%" y1="15%" x2="65%" y2="15%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
-        <circle cx="40%" cy="15%" r="3" fill="oklch(0.58 0.23 290 / 0.15)" />
-        <circle cx="65%" cy="15%" r="3" fill="oklch(0.58 0.23 290 / 0.12)" />
+      <circle cx="40%" cy="15%" r="3" fill="oklch(0.58 0.23 290 / 0.3)" />
+      <circle cx="65%" cy="15%" r="4" fill="oklch(0.65 0.2 310 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="65%" cy="15%" r="8" fill="none" stroke="oklch(0.65 0.2 310 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="85%" cy="15%" r="3" fill="oklch(0.72 0.15 195 / 0.25)" />
 
-        {/* Branch down from 65% */}
-        <line x1="65%" y1="50%" x2="65%" y2="85%" stroke="oklch(0.72 0.19 145 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
-        <line x1="65%" y1="85%" x2="88%" y2="85%" stroke="oklch(0.72 0.19 145 / 0.06)" strokeWidth="1" strokeDasharray="6 6" />
-        <circle cx="65%" cy="85%" r="3" fill="oklch(0.72 0.19 145 / 0.12)" />
-        <circle cx="88%" cy="85%" r="3" fill="oklch(0.72 0.19 145 / 0.1)" />
+      {/* Middle row */}
+      <circle cx="15%" cy="50%" r="3" fill="oklch(0.58 0.23 290 / 0.25)" />
+      <circle cx="40%" cy="50%" r="5" fill="oklch(0.58 0.23 290 / 0.4)">
+        <animate attributeName="r" values="4;6;4" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="40%" cy="50%" r="10" fill="none" stroke="oklch(0.58 0.23 290 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="8;14;8" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="65%" cy="50%" r="3" fill="oklch(0.72 0.19 145 / 0.3)" />
+      <circle cx="85%" cy="50%" r="4" fill="oklch(0.72 0.15 195 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="4.5s" repeatCount="indefinite" />
+      </circle>
 
-        {/* Extra branch from 15% */}
-        <line x1="15%" y1="50%" x2="15%" y2="25%" stroke="oklch(0.72 0.15 195 / 0.08)" strokeWidth="1" strokeDasharray="4 8" />
-        <circle cx="15%" cy="25%" r="3" fill="oklch(0.72 0.15 195 / 0.12)" />
-      </>
-    ),
-  },
-  integrations: {
-    images: [
-      { src: '/images/decor/workflow-triggers.png', alt: '', className: 'absolute -left-16 bottom-8 w-[420px]', rotate: 1 },
-      { src: '/images/decor/code-editor.png', alt: '', className: 'absolute -right-12 top-10 w-[380px]', rotate: -2 },
-    ],
-    lines: (
-      <>
-        {/* Crisscross web pattern */}
-        <line x1="10%" y1="20%" x2="90%" y2="80%" stroke="oklch(0.58 0.23 290 / 0.06)" strokeWidth="1" strokeDasharray="8 8" />
-        <line x1="90%" y1="20%" x2="10%" y2="80%" stroke="oklch(0.72 0.15 195 / 0.06)" strokeWidth="1" strokeDasharray="8 8" />
-
-        {/* Horizontal rows */}
-        <line x1="5%" y1="30%" x2="95%" y2="30%" stroke="oklch(0.58 0.23 290 / 0.06)" strokeWidth="1" strokeDasharray="6 10" />
-        <line x1="5%" y1="70%" x2="95%" y2="70%" stroke="oklch(0.72 0.15 195 / 0.06)" strokeWidth="1" strokeDasharray="6 10" />
-
-        {/* Vertical columns */}
-        <line x1="25%" y1="5%" x2="25%" y2="95%" stroke="oklch(0.65 0.2 310 / 0.05)" strokeWidth="1" strokeDasharray="4 10" />
-        <line x1="75%" y1="5%" x2="75%" y2="95%" stroke="oklch(0.65 0.2 310 / 0.05)" strokeWidth="1" strokeDasharray="4 10" />
-
-        {/* Intersection nodes */}
-        <circle cx="25%" cy="30%" r="4" fill="oklch(0.58 0.23 290 / 0.12)" />
-        <circle cx="75%" cy="30%" r="4" fill="oklch(0.72 0.15 195 / 0.12)" />
-        <circle cx="25%" cy="70%" r="4" fill="oklch(0.72 0.19 145 / 0.12)" />
-        <circle cx="75%" cy="70%" r="4" fill="oklch(0.65 0.2 310 / 0.12)" />
-        <circle cx="50%" cy="50%" r="5" fill="oklch(0.58 0.23 290 / 0.15)" />
-
-        {/* Connecting arcs from center */}
-        <line x1="50%" y1="50%" x2="25%" y2="30%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" />
-        <line x1="50%" y1="50%" x2="75%" y2="30%" stroke="oklch(0.72 0.15 195 / 0.08)" strokeWidth="1" />
-        <line x1="50%" y1="50%" x2="25%" y2="70%" stroke="oklch(0.72 0.19 145 / 0.08)" strokeWidth="1" />
-        <line x1="50%" y1="50%" x2="75%" y2="70%" stroke="oklch(0.65 0.2 310 / 0.08)" strokeWidth="1" />
-      </>
-    ),
-  },
+      {/* Bottom row */}
+      <circle cx="15%" cy="85%" r="3" fill="oklch(0.72 0.19 145 / 0.25)" />
+      <circle cx="40%" cy="85%" r="4" fill="oklch(0.72 0.19 145 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="65%" cy="85%" r="5" fill="oklch(0.58 0.23 290 / 0.4)">
+        <animate attributeName="r" values="4;6;4" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="65%" cy="85%" r="10" fill="none" stroke="oklch(0.58 0.23 290 / 0.1)" strokeWidth="1">
+        <animate attributeName="r" values="8;14;8" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="85%" cy="85%" r="3" fill="oklch(0.65 0.2 310 / 0.25)" />
+    </>
+  )
 }
 
-export function DecorativeBgDark({ variant, opacity = 0.3 }: DecorativeBgDarkProps) {
-  const config = configs[variant]
+function AutomationLines() {
+  return (
+    <>
+      {/* === Central horizontal pipeline === */}
+      <line x1="0%" y1="50%" x2="100%" y2="50%" stroke="oklch(0.72 0.15 195 / 0.2)" strokeWidth="1.5" strokeDasharray="12 6" />
+
+      {/* === Branch lines upward === */}
+      <line x1="20%" y1="50%" x2="20%" y2="18%" stroke="oklch(0.58 0.23 290 / 0.16)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="20%" y1="18%" x2="50%" y2="18%" stroke="oklch(0.58 0.23 290 / 0.14)" strokeWidth="1" strokeDasharray="8 6" />
+      <line x1="50%" y1="18%" x2="80%" y2="18%" stroke="oklch(0.65 0.2 310 / 0.12)" strokeWidth="1" strokeDasharray="8 6" />
+
+      {/* === Branch lines downward === */}
+      <line x1="50%" y1="50%" x2="50%" y2="82%" stroke="oklch(0.72 0.19 145 / 0.16)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="50%" y1="82%" x2="80%" y2="82%" stroke="oklch(0.72 0.19 145 / 0.12)" strokeWidth="1" strokeDasharray="8 6" />
+      <line x1="80%" y1="50%" x2="80%" y2="82%" stroke="oklch(0.75 0.18 60 / 0.12)" strokeWidth="1" strokeDasharray="6 6" />
+
+      {/* === Extra vertical traces === */}
+      <line x1="8%" y1="10%" x2="8%" y2="90%" stroke="oklch(0.58 0.23 290 / 0.06)" strokeWidth="1" strokeDasharray="4 12" />
+      <line x1="92%" y1="10%" x2="92%" y2="90%" stroke="oklch(0.72 0.15 195 / 0.06)" strokeWidth="1" strokeDasharray="4 12" />
+
+      {/* === Curved connector (bezier-like with polyline) === */}
+      <path d="M 35%,50% Q 35%,30% 50%,18%" fill="none" stroke="oklch(0.65 0.2 310 / 0.1)" strokeWidth="1" strokeDasharray="6 6" />
+
+      {/* === Glowing junction nodes === */}
+      {/* Pipeline main nodes */}
+      <circle cx="20%" cy="50%" r="5" fill="oklch(0.58 0.23 290 / 0.4)">
+        <animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="20%" cy="50%" r="10" fill="none" stroke="oklch(0.58 0.23 290 / 0.15)" strokeWidth="1">
+        <animate attributeName="r" values="8;14;8" dur="3s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="50%" cy="50%" r="6" fill="oklch(0.72 0.15 195 / 0.45)">
+        <animate attributeName="r" values="5;7;5" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="50%" cy="50%" r="12" fill="none" stroke="oklch(0.72 0.15 195 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="10;16;10" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="80%" cy="50%" r="5" fill="oklch(0.65 0.2 310 / 0.4)">
+        <animate attributeName="r" values="4;6;4" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="80%" cy="50%" r="10" fill="none" stroke="oklch(0.65 0.2 310 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="8;14;8" dur="4s" repeatCount="indefinite" />
+      </circle>
+
+      {/* Branch junction nodes */}
+      <circle cx="20%" cy="18%" r="4" fill="oklch(0.58 0.23 290 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="50%" cy="18%" r="4" fill="oklch(0.65 0.2 310 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="3.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="80%" cy="18%" r="3" fill="oklch(0.65 0.2 310 / 0.25)" />
+
+      <circle cx="50%" cy="82%" r="4" fill="oklch(0.72 0.19 145 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="80%" cy="82%" r="4" fill="oklch(0.75 0.18 60 / 0.35)">
+        <animate attributeName="r" values="3;5;3" dur="5s" repeatCount="indefinite" />
+      </circle>
+
+      {/* Small edge accents */}
+      <circle cx="8%" cy="30%" r="2" fill="oklch(0.58 0.23 290 / 0.15)" />
+      <circle cx="8%" cy="70%" r="2" fill="oklch(0.58 0.23 290 / 0.15)" />
+      <circle cx="92%" cy="35%" r="2" fill="oklch(0.72 0.15 195 / 0.15)" />
+      <circle cx="92%" cy="65%" r="2" fill="oklch(0.72 0.15 195 / 0.15)" />
+    </>
+  )
+}
+
+function IntegrationLines() {
+  return (
+    <>
+      {/* === Web / mesh network pattern === */}
+      {/* Horizontal grid lines */}
+      <line x1="0%" y1="25%" x2="100%" y2="25%" stroke="oklch(0.58 0.23 290 / 0.12)" strokeWidth="1" strokeDasharray="8 8" />
+      <line x1="0%" y1="50%" x2="100%" y2="50%" stroke="oklch(0.72 0.15 195 / 0.1)" strokeWidth="1" strokeDasharray="12 8" />
+      <line x1="0%" y1="75%" x2="100%" y2="75%" stroke="oklch(0.58 0.23 290 / 0.12)" strokeWidth="1" strokeDasharray="8 8" />
+
+      {/* Vertical grid lines */}
+      <line x1="20%" y1="0%" x2="20%" y2="100%" stroke="oklch(0.65 0.2 310 / 0.08)" strokeWidth="1" strokeDasharray="6 10" />
+      <line x1="50%" y1="0%" x2="50%" y2="100%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" strokeDasharray="6 10" />
+      <line x1="80%" y1="0%" x2="80%" y2="100%" stroke="oklch(0.65 0.2 310 / 0.08)" strokeWidth="1" strokeDasharray="6 10" />
+
+      {/* Diagonal cross connections from center node */}
+      <line x1="50%" y1="50%" x2="20%" y2="25%" stroke="oklch(0.58 0.23 290 / 0.14)" strokeWidth="1" />
+      <line x1="50%" y1="50%" x2="80%" y2="25%" stroke="oklch(0.72 0.15 195 / 0.14)" strokeWidth="1" />
+      <line x1="50%" y1="50%" x2="20%" y2="75%" stroke="oklch(0.72 0.19 145 / 0.14)" strokeWidth="1" />
+      <line x1="50%" y1="50%" x2="80%" y2="75%" stroke="oklch(0.65 0.2 310 / 0.14)" strokeWidth="1" />
+
+      {/* Outer corner connectors */}
+      <line x1="20%" y1="25%" x2="80%" y2="25%" stroke="oklch(0.58 0.23 290 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="20%" y1="75%" x2="80%" y2="75%" stroke="oklch(0.72 0.19 145 / 0.08)" strokeWidth="1" strokeDasharray="6 6" />
+      <line x1="20%" y1="25%" x2="20%" y2="75%" stroke="oklch(0.65 0.2 310 / 0.06)" strokeWidth="1" strokeDasharray="4 8" />
+      <line x1="80%" y1="25%" x2="80%" y2="75%" stroke="oklch(0.72 0.15 195 / 0.06)" strokeWidth="1" strokeDasharray="4 8" />
+
+      {/* === Center hub node (biggest glow) === */}
+      <circle cx="50%" cy="50%" r="6" fill="oklch(0.58 0.23 290 / 0.5)">
+        <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="50%" cy="50%" r="14" fill="none" stroke="oklch(0.58 0.23 290 / 0.15)" strokeWidth="1">
+        <animate attributeName="r" values="12;18;12" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="3s" repeatCount="indefinite" />
+      </circle>
+
+      {/* Corner nodes */}
+      <circle cx="20%" cy="25%" r="4" fill="oklch(0.72 0.15 195 / 0.4)">
+        <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="20%" cy="25%" r="8" fill="none" stroke="oklch(0.72 0.15 195 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="4s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="80%" cy="25%" r="4" fill="oklch(0.65 0.2 310 / 0.4)">
+        <animate attributeName="r" values="3;5;3" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="80%" cy="25%" r="8" fill="none" stroke="oklch(0.65 0.2 310 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="20%" cy="75%" r="4" fill="oklch(0.72 0.19 145 / 0.4)">
+        <animate attributeName="r" values="3;5;3" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="20%" cy="75%" r="8" fill="none" stroke="oklch(0.72 0.19 145 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="80%" cy="75%" r="4" fill="oklch(0.75 0.18 60 / 0.4)">
+        <animate attributeName="r" values="3;5;3" dur="5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="80%" cy="75%" r="8" fill="none" stroke="oklch(0.75 0.18 60 / 0.12)" strokeWidth="1">
+        <animate attributeName="r" values="6;10;6" dur="5s" repeatCount="indefinite" />
+      </circle>
+
+      {/* Edge midpoint accents */}
+      <circle cx="50%" cy="25%" r="3" fill="oklch(0.58 0.23 290 / 0.25)" />
+      <circle cx="50%" cy="75%" r="3" fill="oklch(0.72 0.15 195 / 0.25)" />
+      <circle cx="20%" cy="50%" r="3" fill="oklch(0.65 0.2 310 / 0.2)" />
+      <circle cx="80%" cy="50%" r="3" fill="oklch(0.72 0.19 145 / 0.2)" />
+    </>
+  )
+}
+
+/* ------------------------------------------------------------------ */
+
+const variantMap = {
+  workflows: WorkflowLines,
+  automation: AutomationLines,
+  integrations: IntegrationLines,
+} as const
+
+export function DecorativeBgDark({ variant, opacity = 0.5 }: DecorativeBgDarkProps) {
+  const Lines = variantMap[variant]
 
   return (
     <div className="pointer-events-none absolute inset-0 hidden overflow-hidden lg:block" aria-hidden="true">
-      {/* Dot grid */}
-      <div className="dot-grid absolute inset-0" style={{ opacity: opacity * 1.2 }} />
+      {/* 1. Dot grid pattern */}
+      <div className="dot-grid absolute inset-0" style={{ opacity: 0.5 }} />
 
-      {/* SVG circuit lines */}
+      {/* 2. SVG circuit-board lines + glowing nodes */}
       <svg className="absolute inset-0 h-full w-full" style={{ opacity }}>
-        {config.lines}
+        <Lines />
       </svg>
 
-      {/* Faded workflow screenshots */}
-      {config.images.map((img, i) => (
-        <div
-          key={i}
-          className={img.className}
-          style={{
-            opacity: opacity * 0.6,
-            transform: `rotate(${img.rotate}deg)`,
-            WebkitMaskImage: 'radial-gradient(ellipse 60% 55% at 50% 50%, black 20%, transparent 70%)',
-            maskImage: 'radial-gradient(ellipse 60% 55% at 50% 50%, black 20%, transparent 70%)',
-          }}
-        >
-          <Image
-            src={img.src}
-            alt={img.alt}
-            width={560}
-            height={320}
-            className="h-auto w-full rounded-xl"
-          />
-        </div>
-      ))}
-
-      {/* Center radial glow */}
+      {/* 3. Radial purple/teal haze in the center */}
       <div
         className="absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse 50% 40% at 50% 50%, oklch(0.58 0.23 290 / 0.06) 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse 60% 50% at 50% 50%, oklch(0.58 0.23 290 / 0.07) 0%, transparent 70%)',
+        }}
+      />
+
+      {/* 4. Secondary accent glow offset */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background: 'radial-gradient(ellipse 40% 35% at 30% 40%, oklch(0.72 0.15 195 / 0.04) 0%, transparent 60%)',
         }}
       />
     </div>
