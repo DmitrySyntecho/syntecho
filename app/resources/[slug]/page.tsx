@@ -1,9 +1,9 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, ArrowLeft, Clock, Calendar } from 'lucide-react'
+import { ArrowRight, ArrowLeft, Clock, Calendar, User } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { posts, getPostBySlug, getRelatedPosts, type BlogPost } from '@/lib/blog-data'
+import { posts, getPostBySlug, getRelatedPosts } from '@/lib/blog-data'
 
 export function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }))
@@ -26,7 +26,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const related = getRelatedPosts(post)
 
-  // Parse markdown-like content into sections for mid-article CTA insertion
   const contentSections = post.content.trim().split('\n\n')
   const midPoint = Math.floor(contentSections.length / 2)
   const firstHalf = contentSections.slice(0, midPoint).join('\n\n')
@@ -34,78 +33,140 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
-      {/* Hero Image Banner */}
-      <section className="relative h-[320px] overflow-hidden md:h-[420px]">
-        <Image
-          src={post.image}
-          alt={post.title}
-          fill
-          className="object-cover"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />
-        <div className="absolute inset-0 flex items-end">
-          <div className="mx-auto w-full max-w-7xl px-6 pb-8">
-            <FadeIn>
-              <Link
-                href="/resources"
-                className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-foreground/70 transition-colors hover:text-foreground"
-              >
-                <ArrowLeft className="h-3.5 w-3.5" />
-                Back to Resources
-              </Link>
-              <div className="flex items-center gap-3">
-                <span className="rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
-                  {post.category}
+      {/* Top Header: Back + Category + Title + Meta */}
+      <section className="section-light relative pt-28 pb-8 lg:pt-32">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            {/* Breadcrumb */}
+            <Link
+              href="/resources"
+              className="mb-6 inline-flex items-center gap-1.5 text-sm font-medium transition-colors"
+              style={{ color: 'oklch(0.5 0.02 285)' }}
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              Back to Resources
+            </Link>
+
+            {/* Category + Industry */}
+            <div className="flex items-center gap-3">
+              <span className="rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
+                {post.category}
+              </span>
+              {post.industry && (
+                <span className="text-sm" style={{ color: 'oklch(0.5 0.02 285)' }}>
+                  {post.industry}
                 </span>
-                {post.industry && (
-                  <span className="text-sm text-foreground/60">{post.industry}</span>
-                )}
+              )}
+            </div>
+
+            {/* Title */}
+            <h1
+              className="mt-5 text-3xl font-bold leading-tight tracking-tight md:text-4xl lg:text-5xl text-balance"
+              style={{ color: 'oklch(0.12 0.02 285)' }}
+            >
+              {post.title}
+            </h1>
+
+            {/* Description */}
+            <p
+              className="mt-4 max-w-2xl text-lg leading-relaxed"
+              style={{ color: 'oklch(0.4 0.02 285)' }}
+            >
+              {post.description}
+            </p>
+
+            {/* Author + Date + Read Time */}
+            <div
+              className="mt-6 flex flex-wrap items-center gap-5 border-t pt-5"
+              style={{ borderColor: 'oklch(0.92 0.01 285)' }}
+            >
+              <div className="flex items-center gap-2">
+                <div
+                  className="flex h-9 w-9 items-center justify-center rounded-full"
+                  style={{ backgroundColor: 'oklch(0.93 0.01 285)' }}
+                >
+                  <User className="h-4 w-4" style={{ color: 'oklch(0.45 0.02 285)' }} />
+                </div>
+                <div>
+                  <p className="text-sm font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
+                    {post.author}
+                  </p>
+                </div>
               </div>
-              <h1 className="mt-3 max-w-3xl text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
-                {post.title}
-              </h1>
-            </FadeIn>
-          </div>
+              <div className="flex items-center gap-1.5 text-sm" style={{ color: 'oklch(0.5 0.02 285)' }}>
+                <Calendar className="h-4 w-4" />
+                {post.publishedAt}
+              </div>
+              {post.updatedAt !== post.publishedAt && (
+                <span className="text-xs" style={{ color: 'oklch(0.6 0.01 285)' }}>
+                  Updated {post.updatedAt}
+                </span>
+              )}
+              <div className="flex items-center gap-1.5 text-sm" style={{ color: 'oklch(0.5 0.02 285)' }}>
+                <Clock className="h-4 w-4" />
+                {post.readTime}
+              </div>
+            </div>
+
+            {/* Inline CTA */}
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <Link
+                href="/assessment"
+                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+              >
+                Get a Free Assessment
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+              <Link
+                href="/contact"
+                className="text-sm font-medium underline decoration-foreground/30 underline-offset-4 transition-colors hover:decoration-foreground/60"
+                style={{ color: 'oklch(0.4 0.02 285)' }}
+              >
+                Book a Call
+              </Link>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* Hero Image */}
+      <section className="section-light relative pb-8">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn delay={100}>
+            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
+              <Image
+                src={post.image}
+                alt={post.title}
+                fill
+                className="object-cover"
+                priority
+                sizes="(max-width: 768px) 100vw, 900px"
+              />
+            </div>
+          </FadeIn>
         </div>
       </section>
 
       {/* Content + Sidebar */}
-      <section className="relative py-12">
+      <section className="section-light relative py-8 pb-16">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col gap-12 lg:flex-row">
             {/* Left Sidebar */}
             <aside className="order-2 w-full shrink-0 lg:order-1 lg:w-64 xl:w-72">
               <div className="lg:sticky lg:top-24">
-                {/* Article Meta */}
-                <div className="mb-6 rounded-xl border border-border/50 bg-card p-5">
-                  <div className="flex items-center gap-2 text-sm text-foreground/60">
-                    <Calendar className="h-4 w-4" />
-                    {post.publishedAt}
-                  </div>
-                  {post.updatedAt !== post.publishedAt && (
-                    <div className="mt-1 text-xs text-foreground/40">
-                      Updated {post.updatedAt}
-                    </div>
-                  )}
-                  <div className="mt-2 flex items-center gap-2 text-sm text-foreground/60">
-                    <Clock className="h-4 w-4" />
-                    {post.readTime}
-                  </div>
-                  <div className="mt-3 border-t border-border/50 pt-3 text-sm font-medium text-foreground/80">
-                    {post.author}
-                  </div>
-                </div>
-
                 {/* Sidebar CTA */}
-                <div className="mb-6 rounded-xl bg-primary p-5 text-primary-foreground">
+                <div
+                  className="mb-6 rounded-xl p-5"
+                  style={{ backgroundColor: 'oklch(0.52 0.22 290)', color: 'oklch(0.98 0.005 285)' }}
+                >
                   <h3 className="text-base font-bold">Get a Free Assessment</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-primary-foreground/80">
+                  <p className="mt-2 text-sm leading-relaxed" style={{ opacity: 0.85 }}>
                     See how your systems stack up and where to improve.
                   </p>
                   <Link
                     href="/assessment"
-                    className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-primary-foreground px-4 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary-foreground/90"
+                    className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors"
+                    style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
                   >
                     Start Now <ArrowRight className="h-4 w-4" />
                   </Link>
@@ -114,7 +175,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 {/* Related Posts */}
                 {related.length > 0 && (
                   <div>
-                    <h3 className="mb-3 text-sm font-semibold uppercase tracking-wider text-foreground/50">
+                    <h3
+                      className="mb-3 text-sm font-semibold uppercase tracking-wider"
+                      style={{ color: 'oklch(0.5 0.02 285)' }}
+                    >
                       Related Articles
                     </h3>
                     <div className="space-y-3">
@@ -122,13 +186,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                         <Link
                           key={rel.slug}
                           href={`/resources/${rel.slug}`}
-                          className="group block rounded-lg border border-border/50 bg-card p-3 transition-colors hover:border-primary/30"
+                          className="group block rounded-lg border p-3 transition-colors hover:border-primary/30"
+                          style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
                         >
                           <span className="text-xs font-medium text-primary">{rel.category}</span>
-                          <h4 className="mt-1 text-sm font-medium leading-snug text-foreground/80 group-hover:text-foreground">
+                          <h4
+                            className="mt-1 text-sm font-medium leading-snug group-hover:text-foreground"
+                            style={{ color: 'oklch(0.25 0.02 285)' }}
+                          >
                             {rel.title}
                           </h4>
-                          <div className="mt-1 flex items-center gap-1 text-xs text-foreground/40">
+                          <div className="mt-1 flex items-center gap-1 text-xs" style={{ color: 'oklch(0.55 0.02 285)' }}>
                             <Clock className="h-3 w-3" />
                             {rel.readTime}
                           </div>
@@ -143,16 +211,22 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Main Content */}
             <article className="order-1 min-w-0 flex-1 lg:order-2">
               {/* First half of content */}
-              <div className="prose-custom">
+              <div className="prose-light">
                 <ContentRenderer content={firstHalf} />
               </div>
 
               {/* Mid-Article CTA */}
-              <div className="my-10 rounded-2xl border border-primary/30 bg-primary/5 p-6 md:p-8">
-                <h3 className="text-xl font-bold text-foreground">
+              <div
+                className="my-10 rounded-2xl border p-6 md:p-8"
+                style={{ borderColor: 'oklch(0.78 0.1 290)', backgroundColor: 'oklch(0.97 0.01 290)' }}
+              >
+                <h3 className="text-xl font-bold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   Ready to fix your systems?
                 </h3>
-                <p className="mt-2 max-w-lg leading-relaxed text-foreground/60">
+                <p
+                  className="mt-2 max-w-lg leading-relaxed"
+                  style={{ color: 'oklch(0.4 0.02 285)' }}
+                >
                   Get a free assessment of your current stack and a roadmap for where to go next.
                 </p>
                 <div className="mt-5 flex flex-wrap items-center gap-4">
@@ -160,11 +234,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     href="/assessment"
                     className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
                   >
-                    Get a Free Assessment <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    Get a Free Assessment
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </Link>
                   <Link
                     href="/contact"
-                    className="text-sm font-medium text-foreground/60 underline decoration-foreground/20 underline-offset-4 transition-colors hover:text-foreground"
+                    className="text-sm font-medium underline underline-offset-4 transition-colors"
+                    style={{ color: 'oklch(0.4 0.02 285)', textDecorationColor: 'oklch(0.75 0.02 285)' }}
                   >
                     Or book a call
                   </Link>
@@ -172,7 +248,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               </div>
 
               {/* Second half of content */}
-              <div className="prose-custom">
+              <div className="prose-light">
                 <ContentRenderer content={secondHalf} />
               </div>
             </article>
@@ -180,33 +256,39 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </section>
 
-      {/* Bottom CTA Banner */}
-      <section className="relative py-16">
+      {/* Bottom CTA Banner (like blue sticky bar) */}
+      <section
+        className="relative py-10 md:py-14"
+        style={{ backgroundColor: 'oklch(0.52 0.22 290)' }}
+      >
         <div className="mx-auto max-w-7xl px-6">
-          <div className="rounded-2xl bg-primary p-8 md:p-12">
-            <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
-              <div>
-                <h2 className="text-2xl font-bold text-primary-foreground md:text-3xl text-balance">
-                  Looking to upgrade your systems?
-                </h2>
-                <p className="mt-2 max-w-lg text-primary-foreground/80">
-                  It starts with a conversation. Get a free assessment and a clear plan.
-                </p>
-              </div>
-              <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
-                <Link
-                  href="/assessment"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary-foreground px-6 py-3.5 text-sm font-semibold text-primary transition-colors hover:bg-primary-foreground/90"
-                >
-                  Get an Assessment <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary-foreground/30 px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
-                >
-                  Book a Call
-                </Link>
-              </div>
+          <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
+            <div>
+              <h2
+                className="text-2xl font-bold md:text-3xl text-balance"
+                style={{ color: 'oklch(0.98 0.005 285)' }}
+              >
+                Looking to upgrade your systems?
+              </h2>
+              <p className="mt-2 max-w-lg" style={{ color: 'oklch(0.88 0.02 290)' }}>
+                It starts with a conversation. Get a free assessment and a clear plan.
+              </p>
+            </div>
+            <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+              <Link
+                href="/assessment"
+                className="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold transition-colors"
+                style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
+              >
+                Get an Assessment <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3.5 text-sm font-semibold transition-colors"
+                style={{ borderColor: 'oklch(0.75 0.1 290)', color: 'oklch(0.98 0.005 285)' }}
+              >
+                Book a Call
+              </Link>
             </div>
           </div>
         </div>
@@ -214,15 +296,18 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       {/* Related Articles Grid */}
       {related.length > 0 && (
-        <section className="relative pb-24">
+        <section className="section-light relative py-16">
           <div className="mx-auto max-w-7xl px-6">
-            <h2 className="mb-8 text-2xl font-bold text-foreground">Related Articles</h2>
+            <h2 className="mb-8 text-2xl font-bold" style={{ color: 'oklch(0.15 0.02 285)' }}>
+              Related Articles
+            </h2>
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {related.map((rel) => (
                 <Link
                   key={rel.slug}
                   href={`/resources/${rel.slug}`}
-                  className="card-glow group flex flex-col overflow-hidden rounded-2xl border border-border/50 bg-card"
+                  className="group flex flex-col overflow-hidden rounded-2xl border transition-shadow hover:shadow-lg"
+                  style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <Image
@@ -234,10 +319,25 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <span className="mb-1 text-xs font-semibold uppercase tracking-wider text-primary">{rel.category}</span>
-                    <h3 className="text-base font-semibold leading-snug text-foreground">{rel.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-foreground/60">{rel.description}</p>
-                    <div className="mt-3 flex items-center gap-1 text-xs text-foreground/40">
+                    <span className="mb-1 text-xs font-semibold uppercase tracking-wider text-primary">
+                      {rel.category}
+                    </span>
+                    <h3
+                      className="text-base font-semibold leading-snug"
+                      style={{ color: 'oklch(0.15 0.02 285)' }}
+                    >
+                      {rel.title}
+                    </h3>
+                    <p
+                      className="mt-2 flex-1 text-sm leading-relaxed"
+                      style={{ color: 'oklch(0.45 0.02 285)' }}
+                    >
+                      {rel.description}
+                    </p>
+                    <div
+                      className="mt-3 flex items-center gap-1 text-xs"
+                      style={{ color: 'oklch(0.55 0.02 285)' }}
+                    >
                       <Clock className="h-3 w-3" />
                       {rel.readTime}
                     </div>
@@ -248,10 +348,51 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         </section>
       )}
+
+      {/* Sticky Bottom Bar (mobile-friendly) */}
+      <StickyBottomBar />
     </>
   )
 }
 
+/* ─── Sticky bottom CTA bar ─── */
+function StickyBottomBar() {
+  return (
+    <div
+      className="fixed right-0 bottom-0 left-0 z-40 border-t py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.1)]"
+      style={{ backgroundColor: 'oklch(0.52 0.22 290)', borderColor: 'oklch(0.45 0.22 290)' }}
+    >
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6">
+        <div className="hidden sm:block">
+          <p className="text-sm font-semibold" style={{ color: 'oklch(0.98 0.005 285)' }}>
+            Need help with your systems?
+          </p>
+          <p className="text-xs" style={{ color: 'oklch(0.82 0.04 290)' }}>
+            Free assessment -- no commitment required
+          </p>
+        </div>
+        <div className="flex w-full items-center gap-3 sm:w-auto">
+          <Link
+            href="/assessment"
+            className="flex flex-1 items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-colors sm:flex-none"
+            style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
+          >
+            Get an Assessment <ArrowRight className="h-4 w-4" />
+          </Link>
+          <Link
+            href="/contact"
+            className="hidden items-center justify-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-semibold transition-colors sm:flex"
+            style={{ borderColor: 'oklch(0.7 0.1 290)', color: 'oklch(0.98 0.005 285)' }}
+          >
+            Book a Call
+          </Link>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+/* ─── Prose styles for light background ─── */
 function ContentRenderer({ content }: { content: string }) {
   const lines = content.split('\n')
   const elements: React.ReactNode[] = []
@@ -260,12 +401,18 @@ function ContentRenderer({ content }: { content: string }) {
   while (i < lines.length) {
     const line = lines[i]
 
-    // Headings
     if (line.startsWith('## ')) {
       const text = line.replace('## ', '')
       const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
       elements.push(
-        <h2 key={`h2-${i}`} id={id}>{text}</h2>
+        <h2
+          key={`h2-${i}`}
+          id={id}
+          className="mt-10 mb-4 text-2xl font-bold tracking-tight"
+          style={{ color: 'oklch(0.12 0.02 285)' }}
+        >
+          {text}
+        </h2>
       )
       i++
       continue
@@ -273,12 +420,19 @@ function ContentRenderer({ content }: { content: string }) {
 
     if (line.startsWith('### ')) {
       const text = line.replace('### ', '')
-      elements.push(<h3 key={`h3-${i}`}>{text}</h3>)
+      elements.push(
+        <h3
+          key={`h3-${i}`}
+          className="mt-8 mb-3 text-xl font-semibold"
+          style={{ color: 'oklch(0.18 0.02 285)' }}
+        >
+          {text}
+        </h3>
+      )
       i++
       continue
     }
 
-    // Unordered list
     if (line.startsWith('- ')) {
       const listItems: string[] = []
       while (i < lines.length && lines[i].startsWith('- ')) {
@@ -286,16 +440,20 @@ function ContentRenderer({ content }: { content: string }) {
         i++
       }
       elements.push(
-        <ul key={`ul-${i}`}>
+        <ul key={`ul-${i}`} className="my-4 ml-6 list-disc space-y-2">
           {listItems.map((item, idx) => (
-            <li key={idx} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(item) }} />
+            <li
+              key={idx}
+              className="text-base leading-relaxed"
+              style={{ color: 'oklch(0.35 0.02 285)' }}
+              dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(item) }}
+            />
           ))}
         </ul>
       )
       continue
     }
 
-    // Ordered list
     if (/^\d+\.\s/.test(line)) {
       const listItems: string[] = []
       while (i < lines.length && /^\d+\.\s/.test(lines[i])) {
@@ -303,24 +461,32 @@ function ContentRenderer({ content }: { content: string }) {
         i++
       }
       elements.push(
-        <ol key={`ol-${i}`}>
+        <ol key={`ol-${i}`} className="my-4 ml-6 list-decimal space-y-2">
           {listItems.map((item, idx) => (
-            <li key={idx} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(item) }} />
+            <li
+              key={idx}
+              className="text-base leading-relaxed"
+              style={{ color: 'oklch(0.35 0.02 285)' }}
+              dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(item) }}
+            />
           ))}
         </ol>
       )
       continue
     }
 
-    // Empty lines (skip)
     if (line.trim() === '') {
       i++
       continue
     }
 
-    // Paragraph
     elements.push(
-      <p key={`p-${i}`} dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(line) }} />
+      <p
+        key={`p-${i}`}
+        className="my-4 text-base leading-relaxed"
+        style={{ color: 'oklch(0.3 0.02 285)' }}
+        dangerouslySetInnerHTML={{ __html: formatInlineMarkdown(line) }}
+      />
     )
     i++
   }
@@ -329,11 +495,8 @@ function ContentRenderer({ content }: { content: string }) {
 }
 
 function formatInlineMarkdown(text: string): string {
-  // Bold
-  let result = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-  // Italic
+  let result = text.replace(/\*\*(.*?)\*\*/g, '<strong style="color:oklch(0.15 0.02 285)">$1</strong>')
   result = result.replace(/\*(.*?)\*/g, '<em>$1</em>')
-  // Inline code
-  result = result.replace(/`(.*?)`/g, '<code>$1</code>')
+  result = result.replace(/`(.*?)`/g, '<code style="background:oklch(0.95 0.01 285);padding:0.15em 0.4em;border-radius:4px;font-size:0.9em">$1</code>')
   return result
 }
