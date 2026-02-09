@@ -1,26 +1,35 @@
 import Link from 'next/link'
-import { Code2 } from 'lucide-react'
+import { Code2, ArrowRight } from 'lucide-react'
 
-const quickLinks = {
+const footerLinks = {
   Services: [
-    { name: 'Custom Software', href: '/services/custom-software-development' },
-    { name: 'CRM Integration', href: '/services/crm-integration' },
-    { name: 'Call Tracking', href: '/services/call-tracking-attribution' },
-    { name: 'Payments & Accounting', href: '/services/payments-accounting' },
-    { name: 'API Integrations', href: '/services/api-integrations' },
-    { name: 'Performance & Security', href: '/services/cloud-performance-security' },
+    { name: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
+    { name: 'Custom Software Development', href: '/services/custom-software-development' },
+    { name: 'Automation & Integrations', href: '/services/automation-integrations' },
+    { name: 'Portals & Dashboards', href: '/services/portals-dashboards' },
+    { name: 'Support & Scale', href: '/services/support-scale' },
   ],
-  Solutions: [
-    { name: 'Lead-to-Cash Systems', href: '/solutions#lead-to-cash' },
-    { name: 'Customer Portals', href: '/solutions#customer-portals' },
-    { name: 'Internal Tools', href: '/solutions#internal-tools' },
-    { name: 'Data Sync', href: '/solutions#data-sync' },
-    { name: 'High-Traffic Websites', href: '/solutions#high-traffic' },
+  'AI Automation': [
+    { name: 'AI Overview', href: '/ai-automation/overview' },
+    { name: 'AI Integration', href: '/ai-automation/integration' },
+    { name: 'AI Workflow Automation', href: '/ai-automation/workflows' },
+    { name: 'AI Agents for Operations', href: '/ai-automation/ai-agents' },
+    { name: 'AI Reporting & Insights', href: '/ai-automation/reporting-insights' },
+    { name: 'AI Security & Governance', href: '/ai-automation/security-governance' },
+  ],
+  Industries: [
+    { name: 'Home Services', href: '/industries/home-services' },
+    { name: 'Legal', href: '/industries/legal' },
+    { name: 'Healthcare', href: '/industries/healthcare' },
+    { name: 'Real Estate', href: '/industries/real-estate' },
+    { name: 'eCommerce & Retail', href: '/industries/ecommerce-retail' },
+    { name: 'Professional Services', href: '/industries/professional-services' },
   ],
   Company: [
-    { name: 'About Us', href: '/about' },
-    { name: 'Case Studies', href: '/case-studies' },
-    { name: 'Technologies', href: '/technologies' },
+    { name: 'Our Work', href: '/work' },
+    { name: 'How We Work', href: '/how-we-work' },
+    { name: 'Resources', href: '/resources' },
+    { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
     { name: 'Privacy Policy', href: '/privacy' },
   ],
@@ -35,8 +44,32 @@ const socialLinks = [
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/50" style={{ backgroundColor: 'oklch(0.11 0.025 285)' }}>
+      {/* CTA Banner */}
+      <div className="border-b border-border/50">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-12 md:flex-row">
+          <div>
+            <h3 className="text-xl font-bold text-foreground">Ready to streamline your business?</h3>
+            <p className="mt-1 text-sm text-foreground/60">Get a free assessment or book a call with our team.</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              href="/assessment"
+              className="rounded-xl border border-primary/50 px-5 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10"
+            >
+              Get an Assessment
+            </Link>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
+            >
+              Book a Call <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </div>
+
       <div className="mx-auto max-w-7xl px-6 py-16">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
           {/* Company Info */}
           <div className="space-y-5">
             <Link href="/" className="flex items-center gap-2.5">
@@ -45,16 +78,16 @@ export function SiteFooter() {
               </div>
               <span className="text-xl font-bold tracking-tight text-foreground">Vectris</span>
             </Link>
-            <p className="text-sm leading-relaxed text-muted-foreground">
-              Full-cycle software development company specializing in custom web apps,
-              CRM integrations, API automation, and high-performance systems.
+            <p className="text-sm leading-relaxed text-foreground/50">
+              Full-cycle software and AI automation company. We engineer business systems,
+              build custom software, and deploy AI to help companies scale.
             </p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <a
                   key={social.name}
                   href={social.href}
-                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-border/50 text-xs font-semibold text-muted-foreground transition-all hover:border-primary/50 hover:text-primary"
+                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-border/50 text-xs font-semibold text-foreground/50 transition-all hover:border-primary/50 hover:text-primary"
                   aria-label={social.name}
                 >
                   {social.initial}
@@ -63,8 +96,8 @@ export function SiteFooter() {
             </div>
           </div>
 
-          {/* Quick Links */}
-          {Object.entries(quickLinks).map(([category, links]) => (
+          {/* Link Columns */}
+          {Object.entries(footerLinks).map(([category, links]) => (
             <div key={category}>
               <h3 className="mb-4 text-sm font-semibold text-foreground">{category}</h3>
               <ul className="space-y-2.5">
@@ -72,7 +105,7 @@ export function SiteFooter() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-sm text-muted-foreground transition-colors hover:text-primary"
+                      className="text-sm text-foreground/50 transition-colors hover:text-primary"
                     >
                       {link.name}
                     </Link>
@@ -84,7 +117,7 @@ export function SiteFooter() {
         </div>
 
         {/* Contact Info */}
-        <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-muted-foreground">
+        <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
           <span>contact@vectris.dev</span>
           <span>+1 (555) 000-0000</span>
           <span>United States</span>
@@ -92,10 +125,10 @@ export function SiteFooter() {
 
         {/* Bottom Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row">
-          <p className="text-xs text-muted-foreground">
+          <p className="text-xs text-foreground/40">
             &copy; {new Date().getFullYear()} Vectris. All rights reserved.
           </p>
-          <Link href="/privacy" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+          <Link href="/privacy" className="text-xs text-foreground/40 transition-colors hover:text-primary">
             Privacy Policy
           </Link>
         </div>

@@ -109,14 +109,14 @@ export function CTASection() {
         <FadeIn>
           <div className="text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              Get Started
+              Free Assessment
             </span>
             <h2 className="mt-4 text-balance text-3xl font-bold md:text-4xl" style={{ color: 'oklch(0.15 0.02 285)' }}>
-              Get a Free System Review
+              Get a Free Systems Assessment
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-pretty leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-              Answer a few quick questions and we&apos;ll recommend next steps
-              for your business.
+              Tell us about your current setup and we&apos;ll identify what&apos;s broken,
+              what&apos;s costing you, and what to fix first.
             </p>
           </div>
         </FadeIn>

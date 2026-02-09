@@ -1,15 +1,15 @@
 import Link from "next/link";
-import { Search, ArrowRight } from "lucide-react";
+import { ArrowRight, Phone, FileSearch } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
 
-const platforms = [
-  "HubSpot",
-  "Salesforce",
-  "Stripe",
-  "QuickBooks",
-  "AWS",
-  "Cloudflare",
-  "WordPress",
+const trustLogos = [
+  "HubSpot", "Salesforce", "Stripe", "QuickBooks", "AWS", "Cloudflare", "OpenAI",
+];
+
+const stats = [
+  { value: "50+", label: "Projects Delivered" },
+  { value: "98%", label: "Client Retention" },
+  { value: "4.9/5", label: "Avg. Satisfaction" },
 ];
 
 export function HeroSection() {
@@ -28,7 +28,7 @@ export function HeroSection() {
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5">
             <div className="h-1.5 w-1.5 animate-pulse rounded-full bg-primary" />
             <span className="text-sm font-medium text-primary">
-              Full-Cycle Software Development
+              Software Engineering + AI Automation
             </span>
           </div>
         </FadeIn>
@@ -36,55 +36,67 @@ export function HeroSection() {
         <FadeIn delay={100}>
           <h1 className="mx-auto max-w-5xl text-balance text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl xl:text-7xl">
             <span className="text-foreground">
-              Software Development for Businesses That Need Their Systems to{" "}
+              We Engineer the Systems That{" "}
             </span>
-            <span className="gradient-text">Actually Work</span>
+            <span className="gradient-text">Power Your Business</span>
           </h1>
         </FadeIn>
 
         <FadeIn delay={200}>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-foreground/70 md:text-xl">
-            We design and build custom software, websites, and integrations that
-            connect your CRM, payments, accounting, and operations into one
-            reliable, secure system.
+            Vectris builds custom software, automates workflows with AI, and connects
+            your CRM, payments, and operations into one reliable system that scales with you.
           </p>
         </FadeIn>
 
         <FadeIn delay={250}>
           <p className="mx-auto mt-4 max-w-xl text-pretty text-sm leading-relaxed text-foreground/50">
-            Most growing businesses don&apos;t need more tools — they need their
-            existing systems to work together. We help companies eliminate manual
-            work, fix broken integrations, handle traffic spikes, and build
-            infrastructure that scales.
+            From business systems engineering to AI-powered automation, we help growth-stage
+            companies eliminate manual work, fix broken integrations, and build infrastructure
+            that actually works.
           </p>
         </FadeIn>
 
         <FadeIn delay={300}>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="#qualify"
-              className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-primary to-accent/80 px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30"
+              href="/contact"
+              className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
             >
-              <Search className="h-4 w-4" />
-              Get a Free System Review
+              <Phone className="h-4 w-4" />
+              Book a Call
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
             <Link
-              href="#process"
-              className="inline-flex items-center gap-2 rounded-xl border border-border px-7 py-3.5 text-sm font-semibold text-foreground transition-all hover:border-primary/50 hover:bg-secondary"
+              href="/assessment"
+              className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
             >
-              See How We Work
+              <FileSearch className="h-4 w-4" />
+              Get a Free Assessment
             </Link>
           </div>
         </FadeIn>
 
+        {/* Social Proof Stats */}
+        <FadeIn delay={350}>
+          <div className="mt-16 flex flex-wrap items-center justify-center gap-8 md:gap-12">
+            {stats.map((stat) => (
+              <div key={stat.label} className="text-center">
+                <div className="text-2xl font-bold text-foreground md:text-3xl">{stat.value}</div>
+                <div className="mt-1 text-xs font-medium uppercase tracking-wider text-foreground/40">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        </FadeIn>
+
+        {/* Trust Logos */}
         <FadeIn delay={400}>
-          <div className="mt-20">
+          <div className="mt-16">
             <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-foreground/40">
-              Trusted Platforms We Integrate
+              Trusted Platforms We Work With
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 md:gap-x-12">
-              {platforms.map((platform) => (
+              {trustLogos.map((platform) => (
                 <span
                   key={platform}
                   className="text-sm font-medium text-foreground/30 transition-colors hover:text-foreground/60"

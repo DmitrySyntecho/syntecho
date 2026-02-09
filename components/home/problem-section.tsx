@@ -2,12 +2,12 @@ import { AlertTriangle } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 const problems = [
-  'Leads not syncing to your CRM',
-  'Calls not properly attributed to campaigns',
-  'Stripe payments not matching QuickBooks',
-  'Broken APIs between core tools',
-  'Slow site performance under traffic spikes',
-  'Security vulnerabilities and compliance risks',
+  'CRM, billing, and ops data living in disconnected silos',
+  'Manual data entry eating hours every week',
+  'Leads slipping through the cracks between tools',
+  'Repetitive tasks your team shouldn\'t be doing manually',
+  'Broken integrations causing costly errors',
+  'No visibility into what\'s actually happening across systems',
 ]
 
 export function ProblemSection() {
