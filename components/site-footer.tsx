@@ -34,7 +34,7 @@ const socialLinks = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border/50 bg-card">
+    <footer className="border-t border-border/50" style={{ backgroundColor: 'oklch(0.11 0.025 285)' }}>
       <div className="mx-auto max-w-7xl px-6 py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Company Info */}

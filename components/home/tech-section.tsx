@@ -27,7 +27,7 @@ export function TechSection() {
           <div className="text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Technologies</span>
             <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-              We choose tech based on your business needs
+              We choose tech based on your business&nbsp;needs
             </h2>
           </div>
         </FadeIn>
@@ -43,7 +43,7 @@ export function TechSection() {
                   {category.techs.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-lg border border-border/50 bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground transition-colors hover:border-primary/30 hover:text-primary"
+                      className="rounded-lg border border-border/50 bg-secondary px-3 py-1.5 text-xs font-medium text-foreground/80 transition-colors hover:border-primary/30 hover:text-primary"
                     >
                       {tech}
                     </span>

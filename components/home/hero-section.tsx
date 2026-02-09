@@ -43,7 +43,7 @@ export function HeroSection() {
         </FadeIn>
 
         <FadeIn delay={200}>
-          <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
+          <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-foreground/70 md:text-xl">
             We design and build custom software, websites, and integrations that
             connect your CRM, payments, accounting, and operations into one
             reliable, secure system.
@@ -51,7 +51,7 @@ export function HeroSection() {
         </FadeIn>
 
         <FadeIn delay={250}>
-          <p className="mx-auto mt-4 max-w-xl text-pretty text-sm leading-relaxed text-muted-foreground/70">
+          <p className="mx-auto mt-4 max-w-xl text-pretty text-sm leading-relaxed text-foreground/50">
             Most growing businesses don&apos;t need more tools — they need their
             existing systems to work together. We help companies eliminate manual
             work, fix broken integrations, handle traffic spikes, and build
@@ -80,14 +80,14 @@ export function HeroSection() {
 
         <FadeIn delay={400}>
           <div className="mt-20">
-            <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
+            <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-foreground/40">
               Trusted Platforms We Integrate
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 md:gap-x-12">
               {platforms.map((platform) => (
                 <span
                   key={platform}
-                  className="text-sm font-medium text-muted-foreground/50 transition-colors hover:text-muted-foreground"
+                  className="text-sm font-medium text-foreground/30 transition-colors hover:text-foreground/60"
                 >
                   {platform}
                 </span>

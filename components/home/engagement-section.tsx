@@ -58,7 +58,7 @@ export function EngagementSection() {
             <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
               Flexible ways to work together
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-foreground/60">
               Choose the engagement model that fits your needs and budget.
             </p>
           </div>
@@ -68,7 +68,7 @@ export function EngagementSection() {
           {models.map((model, index) => (
             <FadeIn key={model.title} delay={index * 100}>
               <div
-                className={`relative flex h-full flex-col rounded-2xl border p-6 ${
+                className={`relative flex h-full flex-col rounded-2xl border p-6 transition-all duration-300 ${
                   model.highlighted
                     ? 'border-primary/50 bg-gradient-to-b from-primary/10 to-card glow-purple'
                     : 'card-glow border-border/50 bg-card'
@@ -80,7 +80,7 @@ export function EngagementSection() {
                   </span>
                 )}
                 <h3 className="text-xl font-bold text-foreground">{model.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{model.description}</p>
+                <p className="mt-2 text-sm text-foreground/60">{model.description}</p>
 
                 <ul className="mt-6 flex-1 space-y-3">
                   {model.features.map((feature) => (
@@ -92,7 +92,7 @@ export function EngagementSection() {
                 </ul>
 
                 <div className="mt-6 border-t border-border/50 pt-4">
-                  <p className="text-xs text-muted-foreground">
+                  <p className="text-xs text-foreground/50">
                     <span className="font-semibold text-foreground/70">Ideal for:</span> {model.idealFor}
                   </p>
                 </div>

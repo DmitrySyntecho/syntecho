@@ -12,7 +12,7 @@ const problems = [
 
 export function ProblemSection() {
   return (
-    <section className="relative py-24">
+    <section className="section-light relative py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <FadeIn>
@@ -20,10 +20,10 @@ export function ProblemSection() {
               <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
                 The Problem
               </span>
-              <h2 className="mt-4 text-3xl font-bold leading-tight text-foreground md:text-4xl text-balance">
+              <h2 className="mt-4 text-3xl font-bold leading-tight md:text-4xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
                 If your tools don&apos;t talk to each other, your business pays the price.
               </h2>
-              <p className="mt-4 leading-relaxed text-muted-foreground">
+              <p className="mt-4 leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
                 Disconnected systems create data silos, manual workarounds, and costly errors
                 that slow your growth and frustrate your team.
               </p>
@@ -35,10 +35,11 @@ export function ProblemSection() {
               {problems.map((problem, index) => (
                 <div
                   key={index}
-                  className="card-glow flex items-start gap-3 rounded-xl border border-border/50 bg-card p-4"
+                  className="card-light card-light-glow flex items-start gap-3 rounded-xl border p-4"
+                  style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}
                 >
                   <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
-                  <span className="text-sm text-foreground/90">{problem}</span>
+                  <span className="text-sm" style={{ color: 'oklch(0.25 0.02 285)' }}>{problem}</span>
                 </div>
               ))}
             </div>
