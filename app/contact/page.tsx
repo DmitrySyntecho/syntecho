@@ -58,14 +58,14 @@ export default function ContactPage() {
         </div>
         <div className="relative mx-auto max-w-7xl px-6 text-center">
           <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Contact Us</span>
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Book a Call</span>
             <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
               Let&apos;s talk about{' '}
-              <span className="gradient-text">your project</span>
+              <span className="gradient-text">your systems</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Tell us what you&apos;re working on and we&apos;ll come back with a clear plan, timeline, and budget.
-              No sales pitch, just a real conversation with an engineer.
+              Tell us what you&apos;re working with and we&apos;ll come back with a clear plan.
+              No sales pitch -- just a real conversation with an engineer.
             </p>
           </FadeIn>
         </div>
