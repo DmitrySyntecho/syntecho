@@ -97,24 +97,20 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
       {hubHref ? (
         <Link
           href={hubHref}
-          className={cn(
-            'flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors',
-            lightMode ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
-          )}
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors"
+          style={lightMode ? { color: '#374151' } : undefined}
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.52 0.22 290)' }} />
-          {label}
+          <Icon className="h-4 w-4 shrink-0" style={{ color: lightMode ? '#6d28d9' : 'oklch(0.72 0.19 290)' }} />
+          <span>{label}</span>
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </Link>
       ) : (
         <button
-          className={cn(
-            'flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors',
-            lightMode ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
-          )}
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors"
+          style={lightMode ? { color: '#374151' } : undefined}
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: 'oklch(0.52 0.22 290)' }} />
-          {label}
+          <Icon className="h-4 w-4 shrink-0" style={{ color: lightMode ? '#6d28d9' : 'oklch(0.72 0.19 290)' }} />
+          <span>{label}</span>
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </button>
       )}
@@ -237,12 +233,13 @@ export function SiteHeader() {
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         scrolled
           ? isLightPage
-            ? 'border-b border-gray-200 bg-white/95 shadow-lg shadow-black/5 backdrop-blur-md'
+            ? 'border-b border-gray-200 bg-white shadow-lg shadow-black/5'
             : 'glass border-b border-border/50 shadow-lg shadow-background/50'
           : isLightPage
-            ? 'bg-white/80 backdrop-blur-sm'
+            ? 'bg-white'
             : 'bg-transparent'
       )}
+      style={isLightPage ? { color: '#1f2937' } : undefined}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
@@ -270,10 +267,8 @@ export function SiteHeader() {
         <div className="flex items-center gap-4">
           <Link
             href="/contact"
-            className={cn(
-              'hidden text-sm font-medium transition-colors lg:block',
-              isLightPage ? 'text-gray-500 hover:text-gray-900' : 'text-foreground/60 hover:text-foreground'
-            )}
+            className="hidden text-sm font-medium transition-colors lg:block"
+            style={isLightPage ? { color: '#6b7280' } : undefined}
           >
             Book a Call
           </Link>
@@ -284,10 +279,8 @@ export function SiteHeader() {
             Get an Assessment
           </Link>
           <button
-            className={cn(
-              'rounded-lg p-2 transition-colors lg:hidden',
-              isLightPage ? 'text-gray-600 hover:text-gray-900' : 'text-foreground/80 hover:text-foreground'
-            )}
+            className="rounded-lg p-2 transition-colors lg:hidden"
+            style={isLightPage ? { color: '#374151' } : undefined}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
