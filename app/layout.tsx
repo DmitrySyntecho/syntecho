@@ -4,7 +4,6 @@ import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { StickyCTA } from '@/components/sticky-cta'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -47,7 +46,6 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <SiteHeader />
         <main>{children}</main>
-        <StickyCTA />
         <SiteFooter />
         <Analytics />
       </body>
