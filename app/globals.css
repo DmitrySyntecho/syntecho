@@ -137,6 +137,11 @@
     background-size: 4rem 4rem;
   }
 
+  .dot-grid {
+    background-image: radial-gradient(circle, oklch(0.3 0.04 285 / 0.5) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
   .vignette {
     background: radial-gradient(ellipse at center, transparent 0%, var(--background) 70%);
   }

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 
 const capabilities = [
   {
@@ -110,7 +111,8 @@ function CapabilityCard({ cap }: { cap: typeof capabilities[number] }) {
 export function CapabilitiesSection() {
   return (
     <section className="relative py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <DecorativeBgDark variant="workflows" opacity={0.3} />
+      <div className="relative mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Services</span>

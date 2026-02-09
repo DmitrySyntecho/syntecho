@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 
 const industries = [
   {
@@ -101,7 +102,8 @@ function IndustryCard({ item }: { item: typeof industries[number] }) {
 export function IndustriesSection() {
   return (
     <section className="relative py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <DecorativeBgDark variant="automation" opacity={0.3} />
+      <div className="relative mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Industries</span>
