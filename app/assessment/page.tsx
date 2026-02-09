@@ -1,117 +1,120 @@
 'use client'
 
-import { useState } from 'react'
-import Link from 'next/link'
-import { ArrowRight, ArrowLeft, Check, ClipboardCheck, Send } from 'lucide-react'
+import { useState, useCallback } from 'react'
+import { useRouter } from 'next/navigation'
+import { ArrowRight, ArrowLeft, Send, Building2, Users, Briefcase, Wrench, User } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { cn } from '@/lib/utils'
 
-const industries = [
+/* ─── Step data ─── */
+
+const INDUSTRIES = [
   'Professional Services',
-  'Marketing Agency',
-  'Healthcare',
-  'Finance & Lending',
-  'Construction & Trades',
-  'Events & Operations',
+  'Marketing / Agency',
+  'Healthcare (non-clinical)',
+  'Finance / Lending',
+  'Construction / Trades',
+  'Events / Operations',
   'Other',
 ]
 
-const companySizes = ['1-10', '11-50', '51-200', '200+']
+const COMPANY_SIZES = ['1\u20135', '6\u201320', '21\u201350', '51\u2013200', '200+']
 
-const currentSystems = [
-  'Odoo', 'Salesforce', 'HubSpot', 'GoHighLevel', 'QuickBooks',
-  'Stripe', 'Shopify', 'WordPress', 'Custom Software', 'Spreadsheets',
-  'No System / Manual', 'Other',
-]
-
-const painPoints = [
-  'Disconnected systems & data silos',
-  'Too much manual data entry',
-  'No real-time reporting or dashboards',
-  'Slow or broken client-facing portals',
-  'Invoice & billing bottlenecks',
-  'No automation for repetitive tasks',
-  'Outdated or legacy software',
-  'Compliance & security concerns',
-  'Scaling issues with current tools',
-  'AI & automation opportunities unexplored',
-]
-
-const budgetRanges = [
-  'Under $25k',
-  '$25k - $50k',
-  '$50k - $100k',
-  '$100k - $250k',
-  '$250k+',
+const BUILD_OPTIONS = [
+  'Custom software',
+  'ERP / CRM',
+  'AI automation',
+  'Workflow automation',
+  'Integrations',
+  'Client / Vendor portal',
+  'Dashboards & reporting',
   'Not sure yet',
 ]
 
-const timelines = [
-  'Immediately',
-  'Within 1-3 months',
-  '3-6 months',
-  '6+ months',
-  'Just exploring',
-]
+/* ─── Types ─── */
 
-type StepData = {
+type FormData = {
   industry: string
   companySize: string
-  systems: string[]
-  painPoints: string[]
-  budget: string
-  timeline: string
-  name: string
+  companyName: string
+  websiteUrl: string
+  buildGoals: string[]
+  fullName: string
   email: string
-  company: string
-  description: string
+  phone: string
 }
 
-const initialData: StepData = {
+const initialData: FormData = {
   industry: '',
   companySize: '',
-  systems: [],
-  painPoints: [],
-  budget: '',
-  timeline: '',
-  name: '',
+  companyName: '',
+  websiteUrl: '',
+  buildGoals: [],
+  fullName: '',
   email: '',
-  company: '',
-  description: '',
+  phone: '',
 }
 
+/* ─── Step config ─── */
+
+const STEPS = [
+  { label: 'Industry', icon: Building2 },
+  { label: 'Company Size', icon: Users },
+  { label: 'Business Info', icon: Briefcase },
+  { label: 'What to Build', icon: Wrench },
+  { label: 'Contact', icon: User },
+]
+
+/* ─── Component ─── */
+
 export default function AssessmentPage() {
+  const router = useRouter()
   const [step, setStep] = useState(0)
-  const [data, setData] = useState<StepData>(initialData)
-  const [submitted, setSubmitted] = useState(false)
+  const [data, setData] = useState<FormData>(initialData)
+  const [direction, setDirection] = useState<'forward' | 'back'>('forward')
+  const [isAnimating, setIsAnimating] = useState(false)
 
-  const totalSteps = 5
+  const totalSteps = STEPS.length
 
-  const toggleArrayItem = (key: 'systems' | 'painPoints', item: string) => {
+  const toggleBuildGoal = (goal: string) => {
     setData((prev) => ({
       ...prev,
-      [key]: prev[key].includes(item) ? prev[key].filter((i) => i !== item) : [...prev[key], item],
+      buildGoals: prev.buildGoals.includes(goal)
+        ? prev.buildGoals.filter((g) => g !== goal)
+        : [...prev.buildGoals, goal],
     }))
   }
 
-  const canProceed = () => {
+  const canProceed = useCallback(() => {
     switch (step) {
-      case 0: return data.industry && data.companySize
-      case 1: return data.systems.length > 0
-      case 2: return data.painPoints.length > 0
-      case 3: return data.budget && data.timeline
-      case 4: return data.name && data.email
+      case 0: return data.industry !== ''
+      case 1: return data.companySize !== ''
+      case 2: return data.companyName.trim() !== ''
+      case 3: return data.buildGoals.length > 0
+      case 4: return data.fullName.trim() !== '' && data.email.trim() !== ''
       default: return false
     }
+  }, [step, data])
+
+  const goTo = (nextStep: number) => {
+    if (isAnimating) return
+    setDirection(nextStep > step ? 'forward' : 'back')
+    setIsAnimating(true)
+    setTimeout(() => {
+      setStep(nextStep)
+      setIsAnimating(false)
+    }, 200)
   }
 
   const handleSubmit = () => {
-    setSubmitted(true)
+    // In production, post data to API here
+    router.push('/assessment/thank-you')
   }
 
-  if (submitted) {
-    return (
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
+  return (
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden pt-32 pb-8 lg:pt-40 lg:pb-10">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
           <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/15 blur-[160px]" />
@@ -119,362 +122,339 @@ export default function AssessmentPage() {
         </div>
         <div className="relative mx-auto max-w-2xl px-6 text-center">
           <FadeIn>
-            <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-primary/15 ring-1 ring-primary/30">
-              <Check className="h-10 w-10 text-primary" />
-            </div>
-            <h1 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Assessment received
+            <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
+              Free Systems Assessment
             </h1>
             <p className="mx-auto mt-4 max-w-lg leading-relaxed text-foreground/60">
-              Thank you, {data.name}. We&apos;ll review your submission and get back to you within
-              24 hours with a preliminary analysis and next steps.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Book a Call Now <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Back to Home
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-    )
-  }
-
-  return (
-    <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-12 lg:pt-44 lg:pb-16">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5">
-              <ClipboardCheck className="h-4 w-4 text-primary" />
-              <span className="text-sm font-medium text-primary">Free Assessment</span>
-            </div>
-            <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
-              Systems & AI Assessment
-            </h1>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-foreground/60">
-              Tell us about your business and current systems. We&apos;ll come back with a
-              clear analysis and recommendations.
+              Answer a few quick questions and we&apos;ll send you a clear analysis with recommendations.
             </p>
           </FadeIn>
         </div>
       </section>
 
-      {/* Assessment Form */}
+      {/* Progress + Form */}
       <section className="relative pb-24">
-        <div className="mx-auto max-w-2xl px-6">
-          <FadeIn>
-            {/* Progress */}
-            <div className="mb-8">
-              <div className="mb-2 flex items-center justify-between text-xs text-foreground/50">
-                <span>Step {step + 1} of {totalSteps}</span>
-                <span>{Math.round(((step + 1) / totalSteps) * 100)}%</span>
-              </div>
-              <div className="h-1.5 overflow-hidden rounded-full bg-secondary">
-                <div
-                  className="h-full rounded-full bg-primary transition-all duration-500"
-                  style={{ width: `${((step + 1) / totalSteps) * 100}%` }}
-                />
-              </div>
-            </div>
-
-            <div className="rounded-2xl border border-border/50 bg-card p-8">
-              {/* Step 0: Industry & Size */}
-              {step === 0 && (
-                <div className="space-y-6">
-                  <div>
-                    <h2 className="text-lg font-semibold text-foreground">What industry are you in?</h2>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {industries.map((ind) => (
-                        <button
-                          key={ind}
-                          type="button"
-                          onClick={() => setData({ ...data, industry: ind })}
-                          className={cn(
-                            'rounded-lg border px-4 py-2 text-sm font-medium transition-all',
-                            data.industry === ind
-                              ? 'border-primary bg-primary/20 text-primary'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
-                          )}
-                        >
-                          {ind}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                  <div>
-                    <h2 className="text-lg font-semibold text-foreground">Company size</h2>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {companySizes.map((size) => (
-                        <button
-                          key={size}
-                          type="button"
-                          onClick={() => setData({ ...data, companySize: size })}
-                          className={cn(
-                            'rounded-lg border px-4 py-2 text-sm font-medium transition-all',
-                            data.companySize === size
-                              ? 'border-primary bg-primary/20 text-primary'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
-                          )}
-                        >
-                          {size} employees
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              )}
-
-              {/* Step 1: Current Systems */}
-              {step === 1 && (
-                <div>
-                  <h2 className="text-lg font-semibold text-foreground">What systems do you currently use?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">Select all that apply</p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {currentSystems.map((system) => (
-                      <button
-                        key={system}
-                        type="button"
-                        onClick={() => toggleArrayItem('systems', system)}
+        <div className="mx-auto max-w-xl px-6">
+          {/* Step indicators */}
+          <div className="mb-8">
+            <div className="flex items-center justify-between">
+              {STEPS.map((s, i) => {
+                const Icon = s.icon
+                const isActive = i === step
+                const isDone = i < step
+                return (
+                  <div key={s.label} className="flex flex-1 flex-col items-center">
+                    <button
+                      type="button"
+                      onClick={() => i < step && goTo(i)}
+                      disabled={i > step}
+                      className={cn(
+                        'relative flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all duration-300',
+                        isActive && 'border-primary bg-primary/15 text-primary scale-110',
+                        isDone && 'border-primary bg-primary text-primary-foreground cursor-pointer',
+                        !isActive && !isDone && 'border-border/50 bg-secondary text-foreground/30'
+                      )}
+                      aria-label={`Step ${i + 1}: ${s.label}`}
+                    >
+                      <Icon className="h-4 w-4" />
+                    </button>
+                    <span className={cn(
+                      'mt-2 hidden text-[11px] font-medium sm:block',
+                      isActive ? 'text-primary' : isDone ? 'text-foreground/60' : 'text-foreground/30'
+                    )}>
+                      {s.label}
+                    </span>
+                    {/* Connector line */}
+                    {i < totalSteps - 1 && (
+                      <div
                         className={cn(
-                          'rounded-lg border px-4 py-2 text-sm font-medium transition-all',
-                          data.systems.includes(system)
-                            ? 'border-primary bg-primary/20 text-primary'
-                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
+                          'absolute top-5 h-0.5 transition-all duration-500',
+                          isDone ? 'bg-primary' : 'bg-border/40'
                         )}
-                      >
-                        {system}
-                      </button>
-                    ))}
+                        style={{
+                          left: `${(100 / totalSteps) * (i + 0.5)}%`,
+                          width: `${100 / totalSteps - 6}%`,
+                        }}
+                      />
+                    )}
                   </div>
-                </div>
-              )}
+                )
+              })}
+            </div>
+            {/* Progress bar */}
+            <div className="mt-6 h-1 overflow-hidden rounded-full bg-secondary">
+              <div
+                className="h-full rounded-full bg-primary transition-all duration-500 ease-out"
+                style={{ width: `${((step + 1) / totalSteps) * 100}%` }}
+              />
+            </div>
+            <div className="mt-2 flex justify-between text-xs text-foreground/40">
+              <span>Step {step + 1} of {totalSteps}</span>
+              <span>{Math.round(((step + 1) / totalSteps) * 100)}%</span>
+            </div>
+          </div>
 
-              {/* Step 2: Pain Points */}
-              {step === 2 && (
+          {/* Card */}
+          <div className="rounded-2xl border border-border/50 bg-card p-6 sm:p-8">
+            <div
+              className={cn(
+                'transition-all duration-200',
+                isAnimating && direction === 'forward' && 'translate-x-4 opacity-0',
+                isAnimating && direction === 'back' && '-translate-x-4 opacity-0',
+                !isAnimating && 'translate-x-0 opacity-100'
+              )}
+            >
+              {/* ── Step 0: Industry ── */}
+              {step === 0 && (
                 <div>
-                  <h2 className="text-lg font-semibold text-foreground">What are your biggest pain points?</h2>
-                  <p className="mt-1 text-sm text-foreground/50">Select all that apply</p>
-                  <div className="mt-4 space-y-2">
-                    {painPoints.map((point) => (
+                  <h2 className="text-xl font-semibold text-foreground">What industry are you in?</h2>
+                  <p className="mt-1 text-sm text-foreground/50">Select the option that best describes your business.</p>
+                  <div className="mt-6 grid gap-2.5">
+                    {INDUSTRIES.map((ind) => (
                       <button
-                        key={point}
+                        key={ind}
                         type="button"
-                        onClick={() => toggleArrayItem('painPoints', point)}
+                        onClick={() => {
+                          setData({ ...data, industry: ind })
+                          // Auto-advance after a brief delay
+                          setTimeout(() => goTo(1), 350)
+                        }}
                         className={cn(
-                          'flex w-full items-center gap-3 rounded-xl border p-3.5 text-left text-sm font-medium transition-all',
-                          data.painPoints.includes(point)
-                            ? 'border-primary bg-primary/10 text-primary'
-                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
+                          'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                          data.industry === ind
+                            ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
+                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
                         )}
                       >
                         <div className={cn(
-                          'flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-all',
-                          data.painPoints.includes(point)
-                            ? 'border-primary bg-primary'
-                            : 'border-border'
+                          'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
+                          data.industry === ind ? 'border-primary bg-primary' : 'border-foreground/20'
                         )}>
-                          {data.painPoints.includes(point) && <Check className="h-3 w-3 text-primary-foreground" />}
+                          {data.industry === ind && (
+                            <div className="h-2 w-2 rounded-full bg-primary-foreground" />
+                          )}
                         </div>
-                        {point}
+                        {ind}
                       </button>
                     ))}
                   </div>
                 </div>
               )}
 
-              {/* Step 3: Budget & Timeline */}
-              {step === 3 && (
-                <div className="space-y-6">
-                  <div>
-                    <h2 className="text-lg font-semibold text-foreground">What&apos;s your budget range?</h2>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {budgetRanges.map((range) => (
-                        <button
-                          key={range}
-                          type="button"
-                          onClick={() => setData({ ...data, budget: range })}
-                          className={cn(
-                            'rounded-lg border px-4 py-2 text-sm font-medium transition-all',
-                            data.budget === range
-                              ? 'border-primary bg-primary/20 text-primary'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
+              {/* ── Step 1: Company Size ── */}
+              {step === 1 && (
+                <div>
+                  <h2 className="text-xl font-semibold text-foreground">How many people work at your company?</h2>
+                  <p className="mt-1 text-sm text-foreground/50">Approximate headcount is fine.</p>
+                  <div className="mt-6 grid gap-2.5">
+                    {COMPANY_SIZES.map((size) => (
+                      <button
+                        key={size}
+                        type="button"
+                        onClick={() => {
+                          setData({ ...data, companySize: size })
+                          setTimeout(() => goTo(2), 350)
+                        }}
+                        className={cn(
+                          'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                          data.companySize === size
+                            ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
+                            : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
+                        )}
+                      >
+                        <div className={cn(
+                          'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-all',
+                          data.companySize === size ? 'border-primary bg-primary' : 'border-foreground/20'
+                        )}>
+                          {data.companySize === size && (
+                            <div className="h-2 w-2 rounded-full bg-primary-foreground" />
                           )}
-                        >
-                          {range}
-                        </button>
-                      ))}
-                    </div>
+                        </div>
+                        {size} employees
+                      </button>
+                    ))}
                   </div>
-                  <div>
-                    <h2 className="text-lg font-semibold text-foreground">When do you want to start?</h2>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {timelines.map((t) => (
-                        <button
-                          key={t}
-                          type="button"
-                          onClick={() => setData({ ...data, timeline: t })}
-                          className={cn(
-                            'rounded-lg border px-4 py-2 text-sm font-medium transition-all',
-                            data.timeline === t
-                              ? 'border-primary bg-primary/20 text-primary'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
-                          )}
-                        >
-                          {t}
-                        </button>
-                      ))}
+                </div>
+              )}
+
+              {/* ── Step 2: Business Info ── */}
+              {step === 2 && (
+                <div>
+                  <h2 className="text-xl font-semibold text-foreground">Tell us about your company</h2>
+                  <p className="mt-1 text-sm text-foreground/50">We use this to tailor our recommendations.</p>
+                  <div className="mt-6 space-y-5">
+                    <div>
+                      <label htmlFor="co-name" className="mb-2 block text-sm font-medium text-foreground">
+                        Company Name <span className="text-destructive">*</span>
+                      </label>
+                      <input
+                        id="co-name"
+                        type="text"
+                        value={data.companyName}
+                        onChange={(e) => setData({ ...data, companyName: e.target.value })}
+                        placeholder="Acme Inc."
+                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        autoFocus
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="co-url" className="mb-2 block text-sm font-medium text-foreground">
+                        Website URL <span className="text-foreground/30">(optional)</span>
+                      </label>
+                      <input
+                        id="co-url"
+                        type="url"
+                        value={data.websiteUrl}
+                        onChange={(e) => setData({ ...data, websiteUrl: e.target.value })}
+                        placeholder="https://example.com"
+                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      />
                     </div>
                   </div>
                 </div>
               )}
 
-              {/* Step 4: Contact Info */}
+              {/* ── Step 3: What do you want to build? ── */}
+              {step === 3 && (
+                <div>
+                  <h2 className="text-xl font-semibold text-foreground">What do you want to build?</h2>
+                  <p className="mt-1 text-sm text-foreground/50">Select all that apply.</p>
+                  <div className="mt-6 grid gap-2.5">
+                    {BUILD_OPTIONS.map((option) => {
+                      const selected = data.buildGoals.includes(option)
+                      return (
+                        <button
+                          key={option}
+                          type="button"
+                          onClick={() => toggleBuildGoal(option)}
+                          className={cn(
+                            'flex items-center gap-3 rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all',
+                            selected
+                              ? 'border-primary bg-primary/15 text-primary ring-1 ring-primary/30'
+                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/40 hover:bg-primary/5'
+                          )}
+                        >
+                          <div className={cn(
+                            'flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-all',
+                            selected ? 'border-primary bg-primary' : 'border-foreground/20'
+                          )}>
+                            {selected && (
+                              <svg className="h-3 w-3 text-primary-foreground" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                              </svg>
+                            )}
+                          </div>
+                          {option}
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {/* ── Step 4: Contact Info ── */}
               {step === 4 && (
-                <div className="space-y-4">
-                  <h2 className="text-lg font-semibold text-foreground">Your contact information</h2>
-                  <div className="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <h2 className="text-xl font-semibold text-foreground">How should we reach you?</h2>
+                  <p className="mt-1 text-sm text-foreground/50">We&apos;ll send your assessment to this email.</p>
+                  <div className="mt-6 space-y-5">
                     <div>
-                      <label htmlFor="assess-name" className="mb-2 block text-sm font-medium text-foreground">
-                        Name <span className="text-destructive">*</span>
+                      <label htmlFor="full-name" className="mb-2 block text-sm font-medium text-foreground">
+                        Full Name <span className="text-destructive">*</span>
                       </label>
                       <input
-                        id="assess-name"
+                        id="full-name"
                         type="text"
-                        value={data.name}
-                        onChange={(e) => setData({ ...data, name: e.target.value })}
-                        placeholder="John Doe"
+                        value={data.fullName}
+                        onChange={(e) => setData({ ...data, fullName: e.target.value })}
+                        placeholder="Jane Smith"
                         className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                        autoFocus
                       />
                     </div>
                     <div>
-                      <label htmlFor="assess-email" className="mb-2 block text-sm font-medium text-foreground">
+                      <label htmlFor="email" className="mb-2 block text-sm font-medium text-foreground">
                         Email <span className="text-destructive">*</span>
                       </label>
                       <input
-                        id="assess-email"
+                        id="email"
                         type="email"
                         value={data.email}
                         onChange={(e) => setData({ ...data, email: e.target.value })}
-                        placeholder="john@company.com"
+                        placeholder="jane@company.com"
+                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="phone" className="mb-2 block text-sm font-medium text-foreground">
+                        Phone <span className="text-foreground/30">(optional)</span>
+                      </label>
+                      <input
+                        id="phone"
+                        type="tel"
+                        value={data.phone}
+                        onChange={(e) => setData({ ...data, phone: e.target.value })}
+                        placeholder="(555) 123-4567"
                         className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                       />
                     </div>
                   </div>
-                  <div>
-                    <label htmlFor="assess-company" className="mb-2 block text-sm font-medium text-foreground">Company</label>
-                    <input
-                      id="assess-company"
-                      type="text"
-                      value={data.company}
-                      onChange={(e) => setData({ ...data, company: e.target.value })}
-                      placeholder="Acme Inc."
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="assess-desc" className="mb-2 block text-sm font-medium text-foreground">
-                      Anything else we should know?
-                    </label>
-                    <textarea
-                      id="assess-desc"
-                      rows={4}
-                      value={data.description}
-                      onChange={(e) => setData({ ...data, description: e.target.value })}
-                      placeholder="Tell us more about your situation, goals, or specific challenges..."
-                      className="w-full resize-none rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                    />
-                  </div>
                 </div>
               )}
+            </div>
 
-              {/* Navigation */}
-              <div className="mt-8 flex items-center justify-between">
+            {/* Navigation */}
+            <div className="mt-8 flex items-center justify-between border-t border-border/30 pt-6">
+              <button
+                type="button"
+                onClick={() => goTo(step - 1)}
+                disabled={step === 0}
+                className={cn(
+                  'inline-flex items-center gap-1.5 rounded-xl px-5 py-2.5 text-sm font-medium transition-all',
+                  step === 0
+                    ? 'cursor-not-allowed text-foreground/20'
+                    : 'text-foreground/60 hover:text-foreground'
+                )}
+              >
+                <ArrowLeft className="h-4 w-4" /> Back
+              </button>
+
+              {step < totalSteps - 1 ? (
                 <button
-                  onClick={() => setStep(Math.max(0, step - 1))}
-                  disabled={step === 0}
+                  type="button"
+                  onClick={() => goTo(step + 1)}
+                  disabled={!canProceed()}
                   className={cn(
-                    'inline-flex items-center gap-1.5 rounded-xl px-5 py-2.5 text-sm font-medium transition-all',
-                    step === 0
-                      ? 'cursor-not-allowed text-foreground/30'
-                      : 'text-foreground/60 hover:text-foreground'
+                    'inline-flex items-center gap-1.5 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
+                    canProceed()
+                      ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
+                      : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
                   )}
                 >
-                  <ArrowLeft className="h-4 w-4" /> Back
+                  Continue <ArrowRight className="h-4 w-4" />
                 </button>
-                {step < totalSteps - 1 ? (
-                  <button
-                    onClick={() => setStep(step + 1)}
-                    disabled={!canProceed()}
-                    className={cn(
-                      'inline-flex items-center gap-1.5 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
-                      canProceed()
-                        ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
-                        : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
-                    )}
-                  >
-                    Next <ArrowRight className="h-4 w-4" />
-                  </button>
-                ) : (
-                  <button
-                    onClick={handleSubmit}
-                    disabled={!canProceed()}
-                    className={cn(
-                      'inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
-                      canProceed()
-                        ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
-                        : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
-                    )}
-                  >
-                    Submit Assessment <Send className="h-4 w-4" />
-                  </button>
-                )}
-              </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleSubmit}
+                  disabled={!canProceed()}
+                  className={cn(
+                    'inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold transition-all',
+                    canProceed()
+                      ? 'bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90'
+                      : 'cursor-not-allowed bg-primary/30 text-primary-foreground/50'
+                  )}
+                >
+                  Submit <Send className="h-4 w-4" />
+                </button>
+              )}
             </div>
-          </FadeIn>
-        </div>
-      </section>
+          </div>
 
-      {/* Trust bar */}
-      <section className="relative pb-24">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn>
-            <div className="rounded-2xl border border-border/50 bg-card p-8 text-center">
-              <h3 className="text-lg font-semibold text-foreground">What happens next?</h3>
-              <div className="mt-6 grid gap-6 sm:grid-cols-3">
-                <div>
-                  <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-primary/15 text-sm font-bold text-primary">1</div>
-                  <p className="text-sm font-medium text-foreground">We review your assessment</p>
-                  <p className="mt-1 text-xs text-foreground/50">Within 24 hours</p>
-                </div>
-                <div>
-                  <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-primary/15 text-sm font-bold text-primary">2</div>
-                  <p className="text-sm font-medium text-foreground">We send an initial analysis</p>
-                  <p className="mt-1 text-xs text-foreground/50">With recommendations</p>
-                </div>
-                <div>
-                  <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-primary/15 text-sm font-bold text-primary">3</div>
-                  <p className="text-sm font-medium text-foreground">We schedule a discovery call</p>
-                  <p className="mt-1 text-xs text-foreground/50">To discuss next steps</p>
-                </div>
-              </div>
-            </div>
-          </FadeIn>
+          {/* Trust note */}
+          <p className="mt-6 text-center text-xs text-foreground/30">
+            No spam. No obligation. We&apos;ll review your info and respond within one business day.
+          </p>
         </div>
       </section>
     </>
