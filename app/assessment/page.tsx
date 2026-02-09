@@ -113,19 +113,23 @@ export default function AssessmentPage() {
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-8 lg:pt-40 lg:pb-10">
+      {/* Hero - compact to fit above fold */}
+      <section className="relative overflow-hidden pt-24 pb-4 lg:pt-28 lg:pb-6">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'radial-gradient(ellipse 60% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+            }}
+          />
         </div>
         <div className="relative mx-auto max-w-2xl px-6 text-center">
           <FadeIn>
-            <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
+            <h1 className="text-2xl font-bold leading-[1.15] tracking-tight text-foreground md:text-3xl lg:text-4xl text-balance">
               Free Systems Assessment
             </h1>
-            <p className="mx-auto mt-4 max-w-lg leading-relaxed text-foreground/60">
+            <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-foreground/60">
               Answer a few quick questions and we&apos;ll send you a clear analysis with recommendations.
             </p>
           </FadeIn>
@@ -133,10 +137,10 @@ export default function AssessmentPage() {
       </section>
 
       {/* Progress + Form */}
-      <section className="relative pb-24">
+      <section className="relative pb-20">
         <div className="mx-auto max-w-xl px-6">
           {/* Step indicators */}
-          <div className="mb-8">
+          <div className="mb-5">
             <div className="flex items-center justify-between">
               {STEPS.map((s, i) => {
                 const Icon = s.icon
@@ -182,7 +186,7 @@ export default function AssessmentPage() {
               })}
             </div>
             {/* Progress bar */}
-            <div className="mt-6 h-1 overflow-hidden rounded-full bg-secondary">
+            <div className="mt-4 h-1 overflow-hidden rounded-full bg-secondary">
               <div
                 className="h-full rounded-full bg-primary transition-all duration-500 ease-out"
                 style={{ width: `${((step + 1) / totalSteps) * 100}%` }}

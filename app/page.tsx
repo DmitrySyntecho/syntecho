@@ -1,4 +1,5 @@
 import { HeroSection } from '@/components/home/hero-section'
+import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
 import { TechSection } from '@/components/home/tech-section'
 import { CapabilitiesSection } from '@/components/home/capabilities-section'
@@ -13,21 +14,23 @@ export default function HomePage() {
     <>
       {/* 1. Hero */}
       <HeroSection />
-      {/* 2. What We Build (systems, not apps) */}
+      {/* 2. Integrations icon grid */}
+      <IntegrationsSection />
+      {/* 3. What We Build (systems, not apps) */}
       <ProblemSection />
-      {/* 3. Platforms We Work With */}
+      {/* 4. Platforms We Work With */}
       <TechSection />
-      {/* 4. Core Services Overview */}
+      {/* 5. Core Services Overview */}
       <CapabilitiesSection />
-      {/* 5. AI Automation Highlight */}
+      {/* 6. AI Automation Highlight */}
       <AITeaserSection />
-      {/* 6. Industries Snapshot */}
+      {/* 7. Industries Snapshot */}
       <IndustriesSection />
-      {/* 7. How We Work (short) */}
+      {/* 8. How We Work (short) */}
       <ProcessSection />
-      {/* 8. Case Studies Preview */}
+      {/* 9. Case Studies Preview */}
       <ProofSection />
-      {/* 9. Final CTA */}
+      {/* 10. Final CTA */}
       <CTASection />
     </>
   )
