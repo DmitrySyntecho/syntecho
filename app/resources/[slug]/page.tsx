@@ -33,15 +33,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
-      {/* Top Header: Back + Category + Title + Meta */}
-      <section className="section-light relative pt-28 pb-8 lg:pt-32">
-        <div className="mx-auto max-w-4xl px-6">
+      {/* Dark Hero Banner */}
+      <section
+        className="relative overflow-hidden pt-28 pb-12 lg:pt-36 lg:pb-16"
+        style={{ backgroundColor: 'oklch(0.42 0.22 290)' }}
+      >
+        {/* Subtle pattern overlay */}
+        <div className="pointer-events-none absolute inset-0 opacity-10">
+          <div className="dot-grid absolute inset-0" />
+        </div>
+        <div className="pointer-events-none absolute top-0 right-0 h-full w-1/2 bg-gradient-to-l from-black/15 to-transparent" />
+
+        <div className="relative mx-auto max-w-7xl px-6">
           <FadeIn>
             {/* Breadcrumb */}
             <Link
               href="/resources"
-              className="mb-6 inline-flex items-center gap-1.5 text-sm font-medium transition-colors"
-              style={{ color: 'oklch(0.5 0.02 285)' }}
+              className="mb-6 inline-flex items-center gap-1.5 text-sm font-medium text-white/70 transition-colors hover:text-white"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               Back to Resources
@@ -49,54 +57,62 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
             {/* Category + Industry */}
             <div className="flex items-center gap-3">
-              <span className="rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
+              <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
                 {post.category}
               </span>
               {post.industry && (
-                <span className="text-sm" style={{ color: 'oklch(0.5 0.02 285)' }}>
-                  {post.industry}
-                </span>
+                <span className="text-sm text-white/60">{post.industry}</span>
               )}
             </div>
 
             {/* Title */}
-            <h1
-              className="mt-5 text-3xl font-bold leading-tight tracking-tight md:text-4xl lg:text-5xl text-balance"
-              style={{ color: 'oklch(0.12 0.02 285)' }}
-            >
+            <h1 className="mt-5 max-w-3xl text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl lg:text-5xl text-balance">
               {post.title}
             </h1>
 
+            {/* Divider bar */}
+            <div className="mt-5 h-1 w-16 rounded-full bg-white/40" />
+
             {/* Description */}
-            <p
-              className="mt-4 max-w-2xl text-lg leading-relaxed"
-              style={{ color: 'oklch(0.4 0.02 285)' }}
-            >
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">
               {post.description}
             </p>
 
             {/* CTA */}
-            <div className="mt-6 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
                 href="/assessment"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                className="group inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-semibold shadow-lg transition-all hover:bg-white/90"
+                style={{ color: 'oklch(0.42 0.22 290)' }}
               >
                 Get a Free Assessment <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
                 href="/contact"
-                className="text-sm font-medium transition-colors"
-                style={{ color: 'oklch(0.4 0.02 285)' }}
+                className="text-sm font-medium text-white/70 transition-colors hover:text-white"
               >
                 Book a Call &rarr;
               </Link>
             </div>
+          </FadeIn>
+        </div>
+      </section>
 
-            {/* Author + Date + Read Time */}
-            <div
-              className="mt-6 flex flex-wrap items-center gap-5 border-t pt-5"
-              style={{ borderColor: 'oklch(0.92 0.01 285)' }}
-            >
+      {/* Author bar + Hero Image */}
+      <section className="section-light relative pb-8 pt-6">
+        <div className="mx-auto max-w-7xl px-6">
+          {/* Breadcrumb */}
+          <FadeIn>
+            <div className="mb-4 flex items-center gap-2 text-sm" style={{ color: 'oklch(0.42 0.15 290)' }}>
+              <Link href="/resources" className="hover:underline">Resources</Link>
+              <span>&rsaquo;</span>
+              <span style={{ color: 'oklch(0.3 0.02 285)' }}>{post.category}</span>
+            </div>
+          </FadeIn>
+
+          {/* Author + Date + Read Time */}
+          <FadeIn>
+            <div className="mb-8 flex flex-wrap items-center gap-5">
               <div className="flex items-center gap-2">
                 <div
                   className="flex h-9 w-9 items-center justify-center rounded-full"
@@ -105,6 +121,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <User className="h-4 w-4" style={{ color: 'oklch(0.45 0.02 285)' }} />
                 </div>
                 <div>
+                  <p className="text-xs" style={{ color: 'oklch(0.5 0.02 285)' }}>Written by</p>
                   <p className="text-sm font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                     {post.author}
                   </p>
@@ -124,42 +141,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 {post.readTime}
               </div>
             </div>
-
-            {/* Inline CTA */}
-            <div className="mt-6 flex flex-wrap items-center gap-4">
-              <Link
-                href="/assessment"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Get a Free Assessment
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="text-sm font-medium underline decoration-foreground/30 underline-offset-4 transition-colors hover:decoration-foreground/60"
-                style={{ color: 'oklch(0.4 0.02 285)' }}
-              >
-                Book a Call
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Hero Image */}
-      <section className="section-light relative pb-8">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn delay={100}>
-            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
-              <Image
-                src={post.image}
-                alt={post.title}
-                fill
-                className="object-cover"
-                priority
-                sizes="(max-width: 768px) 100vw, 900px"
-              />
-            </div>
           </FadeIn>
         </div>
       </section>
@@ -171,10 +152,36 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Left Sidebar */}
             <aside className="order-2 w-full shrink-0 lg:order-1 lg:w-64 xl:w-72">
               <div className="lg:sticky lg:top-24">
+                {/* Category Navigation */}
+                <div className="mb-6">
+                  <h3
+                    className="mb-3 text-sm font-bold uppercase tracking-wider"
+                    style={{ color: 'oklch(0.2 0.02 285)' }}
+                  >
+                    Resources
+                  </h3>
+                  <nav className="space-y-0.5">
+                    {['Business Systems', 'AI Automation', 'Use Cases', 'Guides', 'Platform Comparisons'].map((cat) => (
+                      <Link
+                        key={cat}
+                        href={`/resources?category=${encodeURIComponent(cat)}`}
+                        className="block rounded-md px-3 py-2 text-sm font-medium transition-colors"
+                        style={
+                          post.category === cat
+                            ? { color: 'oklch(0.42 0.22 290)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '4px', textDecorationStyle: 'dotted' as const }
+                            : { color: 'oklch(0.42 0.15 290)' }
+                        }
+                      >
+                        {cat}
+                      </Link>
+                    ))}
+                  </nav>
+                </div>
+
                 {/* Sidebar CTA */}
                 <div
                   className="mb-6 rounded-xl p-5"
-                  style={{ backgroundColor: 'oklch(0.52 0.22 290)', color: 'oklch(0.98 0.005 285)' }}
+                  style={{ backgroundColor: 'oklch(0.42 0.22 290)', color: 'oklch(0.98 0.005 285)' }}
                 >
                   <h3 className="text-base font-bold">Get a Free Assessment</h3>
                   <p className="mt-2 text-sm leading-relaxed" style={{ opacity: 0.85 }}>
@@ -183,7 +190,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <Link
                     href="/assessment"
                     className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors"
-                    style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
+                    style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.42 0.22 290)' }}
                   >
                     Start Now <ArrowRight className="h-4 w-4" />
                   </Link>
