@@ -74,6 +74,7 @@ interface NavDropdownItem {
 interface DesktopDropdownProps {
   label: string
   id: DropdownKey
+  icon: React.ComponentType<{ className?: string }>
   items: NavDropdownItem[]
   hubHref?: string
   openDropdown: DropdownKey | null
@@ -85,7 +86,7 @@ interface DesktopDropdownProps {
    DESKTOP DROPDOWN
    ──────────────────────────────────────────── */
 
-function DesktopDropdown({ label, id, items, hubHref, openDropdown, setOpenDropdown, wide }: DesktopDropdownProps) {
+function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, setOpenDropdown, wide }: DesktopDropdownProps) {
   return (
     <div
       className="relative"
@@ -95,15 +96,17 @@ function DesktopDropdown({ label, id, items, hubHref, openDropdown, setOpenDropd
       {hubHref ? (
         <Link
           href={hubHref}
-          className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
         >
+          <Icon className="h-4 w-4 text-primary/70" />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </Link>
       ) : (
         <button
-          className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
         >
+          <Icon className="h-4 w-4 text-primary/70" />
           {label}
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </button>
@@ -226,11 +229,11 @@ export function SiteHeader() {
 
         {/* Desktop Nav — 5 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          <DesktopDropdown label="Services" id="services" items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Industries" id="industries" items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="AI Automation" id="ai" items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Resources" id="resources" items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
-          <DesktopDropdown label="Company" id="company" items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="AI Automation" id="ai" icon={Brain} items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
+          <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} />
         </nav>
 
         {/* CTA + Mobile Toggle */}
