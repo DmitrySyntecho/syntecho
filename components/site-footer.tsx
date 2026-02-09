@@ -77,9 +77,9 @@ export function SiteFooter() {
               <Image
                 src="/images/syntheco-logo.png"
                 alt="Syntheco"
-                width={240}
-                height={120}
-                className="h-14 w-auto -my-2"
+                width={320}
+                height={160}
+                className="h-20 w-auto -my-4"
               />
             </Link>
             <p className="text-sm leading-relaxed text-foreground/50">
