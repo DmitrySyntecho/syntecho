@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { ArrowRight, Clock, ChevronLeft, ChevronRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { BlogHeroAnimation } from '@/components/blog-hero-animation'
 import { StickyCTA } from '@/components/sticky-cta'
 import { cn } from '@/lib/utils'
 import { categories, posts, getFeaturedPosts, getPostsByCategory, type BlogPost } from '@/lib/blog-data'
@@ -30,39 +31,64 @@ export default function ResourcesPage() {
 
   return (
     <>
-      {/* Hero */}
-      <section className="section-light relative pt-32 pb-16 lg:pt-44 lg:pb-20">
+      {/* Hero -- two-column with CTA + animated visual */}
+      <section className="section-light relative pt-32 pb-12 lg:pt-40 lg:pb-16">
         <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <h1 className="text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
-              Resources from Syntheco
-            </h1>
-            <p className="mt-4 max-w-2xl text-lg leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-              Practical insights on business systems, AI automation, and software development.
-              Written by the engineers who build this every day.
-            </p>
-          </FadeIn>
+          <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-start lg:gap-16">
+            {/* Left column: text + CTA */}
+            <div className="flex-1">
+              <FadeIn>
+                <h1 className="text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
+                  Resources from Syntheco
+                </h1>
+                <p className="mt-4 max-w-xl text-lg leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
+                  Practical insights on business systems, AI automation, and software development.
+                  Written by the engineers who build this every day.
+                </p>
+                <div className="mt-8 flex flex-wrap items-center gap-4">
+                  <Link
+                    href="/assessment"
+                    className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Get a Free Assessment <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                  <Link
+                    href="/contact"
+                    className="text-sm font-medium transition-colors"
+                    style={{ color: 'oklch(0.4 0.02 285)' }}
+                  >
+                    Book a Call &rarr;
+                  </Link>
+                </div>
+              </FadeIn>
 
-          {/* Topic Filters */}
-          <FadeIn delay={100}>
-            <div className="mt-10 flex flex-wrap gap-2">
-              {categories.map((cat) => (
-                <button
-                  key={cat}
-                  onClick={() => handleCategoryChange(cat)}
-                  className={cn(
-                    'rounded-full border px-5 py-2 text-sm font-medium transition-all',
-                    activeCategory === cat
-                      ? 'border-primary bg-primary text-primary-foreground'
-                      : 'border-border bg-card text-foreground/70 hover:border-primary/50 hover:text-foreground'
-                  )}
-                  style={activeCategory !== cat ? { borderColor: 'oklch(0.85 0.01 285)', backgroundColor: 'oklch(1 0 0)', color: 'oklch(0.35 0.02 285)' } : {}}
-                >
-                  {cat}
-                </button>
-              ))}
+              {/* Topic Filters */}
+              <FadeIn delay={100}>
+                <div className="mt-10 flex flex-wrap gap-2">
+                  {categories.map((cat) => (
+                    <button
+                      key={cat}
+                      onClick={() => handleCategoryChange(cat)}
+                      className={cn(
+                        'rounded-full border px-5 py-2 text-sm font-medium transition-all',
+                        activeCategory === cat
+                          ? 'border-primary bg-primary text-primary-foreground'
+                          : 'border-border bg-card text-foreground/70 hover:border-primary/50 hover:text-foreground'
+                      )}
+                      style={activeCategory !== cat ? { borderColor: 'oklch(0.85 0.01 285)', backgroundColor: 'oklch(1 0 0)', color: 'oklch(0.35 0.02 285)' } : {}}
+                    >
+                      {cat}
+                    </button>
+                  ))}
+                </div>
+              </FadeIn>
             </div>
-          </FadeIn>
+
+            {/* Right column: animated visual */}
+            <FadeIn delay={200} className="hidden shrink-0 lg:block">
+              <BlogHeroAnimation />
+            </FadeIn>
+          </div>
         </div>
       </section>
 

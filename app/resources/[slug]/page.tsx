@@ -75,6 +75,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {post.description}
             </p>
 
+            {/* CTA */}
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <Link
+                href="/assessment"
+                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+              >
+                Get a Free Assessment <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+              <Link
+                href="/contact"
+                className="text-sm font-medium transition-colors"
+                style={{ color: 'oklch(0.4 0.02 285)' }}
+              >
+                Book a Call &rarr;
+              </Link>
+            </div>
+
             {/* Author + Date + Read Time */}
             <div
               className="mt-6 flex flex-wrap items-center gap-5 border-t pt-5"
