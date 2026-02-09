@@ -5,38 +5,35 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import {
   Menu, X, ChevronDown, Code2, ArrowRight,
-  Globe, Users, Phone, CreditCard, Workflow, Shield,
-  Zap, Layout, Wrench, BarChart3, MonitorSmartphone,
-  Briefcase, BookOpen, Building2, Layers, Cpu
+  Cog, Code, Workflow, LayoutDashboard, Headphones,
+  Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck,
+  Briefcase, Factory, Building2, Hammer, Calendar, BookOpen,
+  Layers, Sparkles, FolderOpen, Route, FileText
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const services = [
-  { name: 'Custom Software Development', href: '/services/custom-software-development', icon: Globe, color: 'oklch(0.58 0.23 290)' },
-  { name: 'CRM Integration', href: '/services/crm-integration', icon: Users, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Call Tracking & Attribution', href: '/services/call-tracking-attribution', icon: Phone, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Payments & Accounting', href: '/services/payments-accounting', icon: CreditCard, color: 'oklch(0.7 0.19 340)' },
-  { name: 'API Integrations & Automation', href: '/services/api-integrations', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Cloud, Performance & Security', href: '/services/cloud-performance-security', icon: Shield, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Custom Software Development', href: '/services/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Automation & Integrations', href: '/services/automation-integrations', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Portals & Dashboards', href: '/services/portals-dashboards', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Support & Scale', href: '/services/support-scale', icon: Headphones, color: 'oklch(0.7 0.19 340)' },
 ]
 
-const solutions = [
-  { name: 'Lead-to-Cash Systems', href: '/solutions#lead-to-cash', icon: Zap, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Customer Portals', href: '/solutions#customer-portals', icon: Layout, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Internal Tools', href: '/solutions#internal-tools', icon: Wrench, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Data Sync', href: '/solutions#data-sync', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
-  { name: 'High-Traffic Websites', href: '/solutions#high-traffic', icon: MonitorSmartphone, color: 'oklch(0.7 0.19 340)' },
-]
-
-const company = [
-  { name: 'About Us', href: '/about', icon: Building2, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Case Studies', href: '/case-studies', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
+const aiAutomation = [
+  { name: 'AI Overview', href: '/ai-automation/overview', icon: Brain, color: 'oklch(0.72 0.15 195)' },
+  { name: 'AI Integration', href: '/ai-automation/integration', icon: Plug, color: 'oklch(0.58 0.23 290)' },
+  { name: 'AI Workflow Automation', href: '/ai-automation/workflows', icon: GitBranch, color: 'oklch(0.72 0.19 145)' },
+  { name: 'AI Agents for Operations', href: '/ai-automation/ai-agents', icon: Bot, color: 'oklch(0.75 0.18 60)' },
+  { name: 'AI Reporting & Insights', href: '/ai-automation/reporting-insights', icon: BarChart3, color: 'oklch(0.7 0.19 340)' },
+  { name: 'AI Security & Governance', href: '/ai-automation/security-governance', icon: ShieldCheck, color: 'oklch(0.7 0.18 250)' },
 ]
 
 export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
+  const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
   useEffect(() => {
@@ -48,7 +45,12 @@ export function SiteHeader() {
   useEffect(() => {
     setMobileMenuOpen(false)
     setOpenDropdown(null)
+    setMobileAccordion(null)
   }, [pathname])
+
+  const toggleMobileAccordion = (key: string) => {
+    setMobileAccordion((prev) => (prev === key ? null : key))
+  }
 
   return (
     <header
@@ -67,7 +69,7 @@ export function SiteHeader() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-0.5 lg:flex">
           {/* Services Dropdown */}
           <div
             className="relative"
@@ -102,27 +104,27 @@ export function SiteHeader() {
             </div>
           </div>
 
-          {/* Solutions Dropdown */}
+          {/* AI Automation Dropdown */}
           <div
             className="relative"
-            onMouseEnter={() => setOpenDropdown('solutions')}
+            onMouseEnter={() => setOpenDropdown('ai')}
             onMouseLeave={() => setOpenDropdown(null)}
           >
             <Link
-              href="/solutions"
+              href="/ai-automation"
               className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
             >
-              <Briefcase className="h-4 w-4 text-primary" />
-              Solutions <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'solutions' && 'rotate-180')} />
+              <Sparkles className="h-4 w-4 text-accent" />
+              AI Automation <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'ai' && 'rotate-180')} />
             </Link>
             <div
               className={cn(
                 'absolute top-full left-0 pt-2 transition-all duration-200',
-                openDropdown === 'solutions' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
+                openDropdown === 'ai' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
               )}
             >
-              <div className="glass glow-border w-64 rounded-xl p-2 shadow-xl shadow-background/50">
-                {solutions.map((item) => (
+              <div className="glass glow-border w-72 rounded-xl p-2 shadow-xl shadow-background/50">
+                {aiAutomation.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
@@ -137,60 +139,51 @@ export function SiteHeader() {
           </div>
 
           <Link
-            href="/technologies"
+            href="/industries"
             className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
           >
-            <Cpu className="h-4 w-4 text-primary" />
-            Technologies
+            <Factory className="h-4 w-4 text-primary" />
+            Industries
           </Link>
 
           <Link
-            href="/case-studies"
+            href="/work"
             className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
           >
-            <BookOpen className="h-4 w-4 text-primary" />
-            Case Studies
+            <FolderOpen className="h-4 w-4 text-primary" />
+            Work
           </Link>
 
-          {/* Company Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown('company')}
-            onMouseLeave={() => setOpenDropdown(null)}
+          <Link
+            href="/how-we-work"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
           >
-            <button className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground">
-              <Building2 className="h-4 w-4 text-primary" />
-              Company <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === 'company' && 'rotate-180')} />
-            </button>
-            <div
-              className={cn(
-                'absolute top-full right-0 pt-2 transition-all duration-200',
-                openDropdown === 'company' ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
-              )}
-            >
-              <div className="glass glow-border w-52 rounded-xl p-2 shadow-xl shadow-background/50">
-                {company.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
-                  >
-                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
+            <Route className="h-4 w-4 text-primary" />
+            How We Work
+          </Link>
+
+          <Link
+            href="/resources"
+            className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          >
+            <FileText className="h-4 w-4 text-primary" />
+            Resources
+          </Link>
         </nav>
 
-        {/* CTA + Mobile Toggle */}
+        {/* Dual CTAs + Mobile Toggle */}
         <div className="flex items-center gap-3">
+          <Link
+            href="/assessment"
+            className="hidden rounded-xl border border-primary/50 px-4 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10 lg:block"
+          >
+            Get an Assessment
+          </Link>
           <Link
             href="/contact"
             className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
           >
-            Talk to an Engineer
+            Book a Call
           </Link>
           <button
             className="rounded-lg p-2 text-foreground/80 transition-colors hover:text-foreground lg:hidden"
@@ -206,54 +199,92 @@ export function SiteHeader() {
       <div
         className={cn(
           'overflow-hidden transition-all duration-300 lg:hidden',
-          mobileMenuOpen ? 'max-h-[80vh] opacity-100' : 'max-h-0 opacity-0'
+          mobileMenuOpen ? 'max-h-[85vh] opacity-100' : 'max-h-0 opacity-0'
         )}
       >
         <div className="glass border-t border-border/50">
-          <div className="mx-auto max-w-7xl space-y-1 px-6 py-4">
+          <div className="mx-auto max-w-7xl space-y-1 overflow-y-auto px-6 py-4" style={{ maxHeight: '75vh' }}>
+            {/* Services Accordion */}
             <div className="space-y-1">
-              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-foreground/40">Services</p>
-              {services.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 transition-colors hover:bg-secondary hover:text-foreground"
-                >
-                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                  {item.name}
-                </Link>
-              ))}
+              <button
+                onClick={() => toggleMobileAccordion('services')}
+                className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90"
+              >
+                <span className="flex items-center gap-2">
+                  <Layers className="h-4 w-4 text-primary" />
+                  Services
+                </span>
+                <ChevronDown className={cn('h-4 w-4 transition-transform', mobileAccordion === 'services' && 'rotate-180')} />
+              </button>
+              <div className={cn('space-y-1 overflow-hidden transition-all', mobileAccordion === 'services' ? 'max-h-96' : 'max-h-0')}>
+                {services.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="flex items-center gap-3 rounded-lg px-6 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
+                  >
+                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
             </div>
-            <div className="space-y-1 pt-3">
-              <p className="px-3 py-1 text-xs font-semibold uppercase tracking-wider text-foreground/40">Solutions</p>
-              {solutions.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 transition-colors hover:bg-secondary hover:text-foreground"
-                >
-                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                  {item.name}
-                </Link>
-              ))}
+
+            {/* AI Automation Accordion */}
+            <div className="space-y-1">
+              <button
+                onClick={() => toggleMobileAccordion('ai')}
+                className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90"
+              >
+                <span className="flex items-center gap-2">
+                  <Sparkles className="h-4 w-4 text-accent" />
+                  AI Automation
+                </span>
+                <ChevronDown className={cn('h-4 w-4 transition-transform', mobileAccordion === 'ai' && 'rotate-180')} />
+              </button>
+              <div className={cn('space-y-1 overflow-hidden transition-all', mobileAccordion === 'ai' ? 'max-h-96' : 'max-h-0')}>
+                {aiAutomation.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="flex items-center gap-3 rounded-lg px-6 py-2 text-sm text-foreground/80 transition-colors hover:bg-secondary hover:text-foreground"
+                  >
+                    <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
             </div>
-            <div className="space-y-1 pt-3">
-              <Link href="/technologies" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <Cpu className="h-4 w-4 shrink-0 text-primary" />Technologies
+
+            {/* Direct Links */}
+            <div className="space-y-1 pt-2">
+              <Link href="/industries" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <Factory className="h-4 w-4 shrink-0 text-primary" />Industries
               </Link>
-              <Link href="/case-studies" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <BookOpen className="h-4 w-4 shrink-0 text-primary" />Case Studies
+              <Link href="/work" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <FolderOpen className="h-4 w-4 shrink-0 text-primary" />Work
               </Link>
-              <Link href="/about" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-foreground/90 hover:bg-secondary hover:text-foreground">
-                <Building2 className="h-4 w-4 shrink-0 text-primary" />About
+              <Link href="/how-we-work" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <Route className="h-4 w-4 shrink-0 text-primary" />How We Work
+              </Link>
+              <Link href="/resources" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold text-foreground/90 hover:bg-secondary hover:text-foreground">
+                <FileText className="h-4 w-4 shrink-0 text-primary" />Resources
               </Link>
             </div>
-            <div className="pt-4">
+
+            {/* Mobile Dual CTAs */}
+            <div className="space-y-3 pt-4">
+              <Link
+                href="/assessment"
+                className="flex w-full items-center justify-center gap-2 rounded-xl border border-primary/50 px-5 py-3 text-sm font-medium text-primary"
+              >
+                Get an Assessment
+              </Link>
               <Link
                 href="/contact"
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
               >
-                Talk to an Engineer <ArrowRight className="h-4 w-4" />
+                Book a Call <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
