@@ -251,7 +251,6 @@ export function SiteHeader() {
             height={160}
             className="h-20 w-auto -my-4"
             priority
-            loading="eager"
           />
         </Link>
 
