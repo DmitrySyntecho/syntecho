@@ -1,12 +1,12 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronDown, Globe, Users, Phone, CreditCard, Workflow, Shield } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ServiceFAQ } from '@/components/service-faq'
 
 type ServiceData = {
-  icon: typeof Globe
+  icon: typeof Cog
   title: string
   subtitle: string
   description: string
@@ -18,8 +18,41 @@ type ServiceData = {
 }
 
 const servicesData: Record<string, ServiceData> = {
+  'business-systems-engineering': {
+    icon: Cog,
+    title: 'Business Systems Engineering',
+    subtitle: 'Architect and connect your entire business stack',
+    description: 'We audit your existing systems, design the ideal architecture, and connect your CRM, billing, operations, and communications into a unified platform. No more duct-tape integrations or data silos.',
+    benefits: [
+      'Full systems audit and gap analysis',
+      'CRM + billing + ops architecture design',
+      'Data pipeline design and implementation',
+      'Tool consolidation and migration planning',
+      'Ongoing system health monitoring',
+    ],
+    useCases: [
+      { title: 'CRM Architecture', description: 'Design and implement HubSpot or Salesforce setups that actually match how your team sells.' },
+      { title: 'Lead-to-Cash Pipeline', description: 'Connect marketing, sales, billing, and fulfillment into one continuous data flow.' },
+      { title: 'Tool Consolidation', description: 'Replace 10 disconnected tools with 3 that work together and share data automatically.' },
+      { title: 'Data Infrastructure', description: 'Build data pipelines that keep all your systems in sync in real time.' },
+    ],
+    integrations: ['HubSpot', 'Salesforce', 'Stripe', 'QuickBooks', 'Zapier', 'Segment', 'AWS', 'PostgreSQL'],
+    process: [
+      { step: 'Systems Audit', description: 'We map every tool, integration, and data flow in your current stack.' },
+      { step: 'Architecture Design', description: 'Design the target state with proper data models and integration patterns.' },
+      { step: 'Prioritized Roadmap', description: 'Identify quick wins and long-term improvements with clear sequencing.' },
+      { step: 'Implementation', description: 'Build integrations, migrate data, and configure systems in phases.' },
+      { step: 'Monitoring & Iteration', description: 'Set up health dashboards and iterate based on real usage data.' },
+    ],
+    faqs: [
+      { question: 'How is this different from CRM consulting?', answer: 'We go beyond CRM setup. We engineer the entire system connecting your CRM, billing, operations, and customer communications into a unified platform.' },
+      { question: 'Do you replace our existing tools?', answer: 'Not necessarily. We often optimize and connect existing tools rather than replacing them. We only recommend changes when they provide clear ROI.' },
+      { question: 'How long does a systems audit take?', answer: 'A typical audit takes 1-2 weeks depending on the complexity of your stack. You get a detailed report with prioritized recommendations.' },
+      { question: 'Can you work with our internal team?', answer: 'Absolutely. We can lead the project end-to-end or work alongside your developers and ops team.' },
+    ],
+  },
   'custom-software-development': {
-    icon: Globe,
+    icon: Code,
     title: 'Custom Software Development',
     subtitle: 'Web apps and platforms built for your business',
     description: 'We build custom web applications from the ground up using modern frameworks and best practices. Whether you need an MVP, a SaaS platform, or a complex enterprise system, we deliver software that scales.',
@@ -51,127 +84,28 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Can you work with our existing team?', answer: 'Absolutely. We can augment your team or work independently, integrating with your existing workflows and tools.' },
     ],
   },
-  'crm-integration': {
-    icon: Users,
-    title: 'CRM Integration',
-    subtitle: 'HubSpot & Salesforce integrations that actually work',
-    description: 'We connect your CRM to every system in your stack so leads flow automatically, data stays clean, and your sales team can focus on closing deals instead of data entry.',
-    benefits: [
-      'Automated lead capture from all sources',
-      'Bi-directional data sync',
-      'Custom objects and workflows',
-      'Clean, deduplicated data',
-      'Full funnel attribution',
-    ],
-    useCases: [
-      { title: 'Multi-Channel Lead Capture', description: 'Automatically route leads from forms, calls, chat, and ads into your CRM with proper attribution.' },
-      { title: 'Sales Pipeline Automation', description: 'Automate deal creation, task assignment, and follow-up sequences based on lead behavior.' },
-      { title: 'Data Enrichment', description: 'Pull company and contact data from third-party sources to enrich your CRM records.' },
-      { title: 'Reporting & Analytics', description: 'Custom dashboards that show real pipeline metrics, not vanity numbers.' },
-    ],
-    integrations: ['HubSpot', 'Salesforce', 'Marketo', 'Pardot', 'Zapier', 'Segment', 'Google Ads', 'Meta Ads'],
-    process: [
-      { step: 'CRM Audit', description: 'We review your current CRM setup, data quality, and integration gaps.' },
-      { step: 'Integration Design', description: 'Map data flows, field mappings, and automation rules across all systems.' },
-      { step: 'Build & Configure', description: 'Implement integrations, custom objects, workflows, and automation.' },
-      { step: 'Data Migration', description: 'Clean and migrate existing data without losing history or breaking references.' },
-      { step: 'Training & Support', description: 'Train your team and provide ongoing support to ensure adoption.' },
-    ],
-    faqs: [
-      { question: 'Do you work with both HubSpot and Salesforce?', answer: 'Yes, we are experienced with both platforms and can help you choose the right one or integrate them together.' },
-      { question: 'Can you migrate data between CRMs?', answer: 'Yes, we handle full data migrations including contacts, companies, deals, activities, and custom objects.' },
-      { question: 'How do you handle data quality?', answer: 'We implement deduplication, validation rules, and automated cleanup processes to keep your data clean.' },
-      { question: 'What about custom integrations?', answer: 'We build custom API integrations for any system that needs to connect to your CRM, including proprietary tools.' },
-    ],
-  },
-  'call-tracking-attribution': {
-    icon: Phone,
-    title: 'Call Tracking & Attribution',
-    subtitle: 'Connect every call to the campaign that drove it',
-    description: 'Stop guessing which marketing efforts drive phone calls. We implement call tracking solutions that give you full visibility into call attribution, quality, and ROI.',
-    benefits: [
-      'Dynamic number insertion',
-      'Campaign-level attribution',
-      'CRM integration for calls',
-      'Call recording and scoring',
-      'ROI reporting by channel',
-    ],
-    useCases: [
-      { title: 'Marketing Attribution', description: 'Track which ads, keywords, and campaigns generate phone calls and revenue.' },
-      { title: 'Lead Routing', description: 'Route calls to the right team based on campaign source, location, or IVR selections.' },
-      { title: 'Sales Analytics', description: 'Measure call quality, conversion rates, and rep performance.' },
-      { title: 'Multi-Location Tracking', description: 'Track calls across multiple business locations with unique numbers.' },
-    ],
-    integrations: ['CallRail', 'Google Ads', 'Google Analytics', 'HubSpot', 'Salesforce', 'Meta Ads', 'Bing Ads'],
-    process: [
-      { step: 'Audit & Planning', description: 'Review current tracking, identify gaps, and plan the implementation.' },
-      { step: 'Number Setup', description: 'Configure tracking numbers, pools, and dynamic number insertion.' },
-      { step: 'Integration', description: 'Connect call data to your CRM, analytics, and ad platforms.' },
-      { step: 'Testing', description: 'Verify attribution accuracy across all channels and devices.' },
-      { step: 'Reporting Setup', description: 'Build custom dashboards and automated reports for your team.' },
-    ],
-    faqs: [
-      { question: 'Will call tracking affect our SEO?', answer: 'No. Dynamic number insertion (DNI) is implemented client-side and does not affect your Google Business Profile or NAP consistency.' },
-      { question: 'Can we keep our existing phone numbers?', answer: 'Yes, we can port your existing numbers or use them alongside tracking numbers.' },
-      { question: 'How accurate is the attribution?', answer: 'With proper setup, attribution accuracy is 95%+ for digital campaigns. We also handle offline and cross-device scenarios.' },
-      { question: 'What call tracking platform do you recommend?', answer: 'We typically recommend CallRail for most businesses, but we also work with other platforms depending on your needs.' },
-    ],
-  },
-  'payments-accounting': {
-    icon: CreditCard,
-    title: 'Payments & Accounting',
-    subtitle: 'Stripe + QuickBooks automation that saves hours daily',
-    description: 'We build the bridge between your payment processor and accounting software. No more manual reconciliation, missed invoices, or data entry errors.',
-    benefits: [
-      'Automated Stripe-to-QuickBooks sync',
-      'Invoice generation and delivery',
-      'Revenue recognition automation',
-      'Subscription billing management',
-      'Real-time financial reporting',
-    ],
-    useCases: [
-      { title: 'Payment Processing', description: 'Custom Stripe integrations for one-time payments, subscriptions, and marketplace payouts.' },
-      { title: 'Invoice Automation', description: 'Auto-generate and send invoices based on orders, subscriptions, or milestones.' },
-      { title: 'Financial Reconciliation', description: 'Automatically match Stripe transactions with QuickBooks entries.' },
-      { title: 'Subscription Management', description: 'Handle upgrades, downgrades, proration, and dunning automatically.' },
-    ],
-    integrations: ['Stripe', 'QuickBooks Online', 'QuickBooks Desktop', 'Xero', 'PayPal', 'Square', 'Plaid'],
-    process: [
-      { step: 'Financial Audit', description: 'Map your current payment and accounting workflows and pain points.' },
-      { step: 'Integration Architecture', description: 'Design the data flow between payment and accounting systems.' },
-      { step: 'Implementation', description: 'Build and configure all integrations with proper error handling.' },
-      { step: 'Reconciliation Testing', description: 'Verify every transaction type flows correctly with accurate amounts.' },
-      { step: 'Go Live & Monitor', description: 'Deploy with real-time monitoring and alerting for any sync issues.' },
-    ],
-    faqs: [
-      { question: 'Can you handle complex pricing models?', answer: 'Yes, we build integrations for usage-based pricing, tiered subscriptions, marketplace splits, and custom billing logic.' },
-      { question: 'What if a sync fails?', answer: 'We build retry logic, error queues, and alerting so nothing falls through the cracks. Failed syncs are automatically retried.' },
-      { question: 'Do you work with international payments?', answer: 'Yes, we handle multi-currency payments, tax calculations, and international compliance requirements.' },
-      { question: 'Can you migrate from another payment processor?', answer: 'Yes, we handle migrations from PayPal, Square, Authorize.net, and other processors to Stripe.' },
-    ],
-  },
-  'api-integrations': {
+  'automation-integrations': {
     icon: Workflow,
-    title: 'API Integrations & Automation',
+    title: 'Automation & Integrations',
     subtitle: 'Connect any system, automate any workflow',
-    description: 'We build custom API integrations and automated workflows that eliminate manual data entry, reduce errors, and keep your entire tech stack in sync.',
+    description: 'We build custom API integrations, workflow automation, and AI-powered processes that eliminate manual data entry, reduce errors, and keep your entire tech stack in sync.',
     benefits: [
       'Custom REST and GraphQL APIs',
+      'AI-powered workflow automation',
       'Webhook-based event processing',
       'ETL pipelines for data migration',
-      'Workflow automation with error handling',
       'Real-time data synchronization',
     ],
     useCases: [
       { title: 'System Integration', description: 'Connect CRM, ERP, accounting, and custom tools into a unified data ecosystem.' },
-      { title: 'Data Migration', description: 'Move data between systems with transformation, validation, and deduplication.' },
+      { title: 'AI Process Automation', description: 'Deploy AI to handle data classification, document processing, and intelligent routing.' },
       { title: 'Workflow Automation', description: 'Automate repetitive tasks like data entry, notifications, and report generation.' },
       { title: 'Third-Party APIs', description: 'Integrate with any third-party service using their API, from shipping to social media.' },
     ],
-    integrations: ['REST APIs', 'GraphQL', 'Webhooks', 'Zapier', 'Make', 'n8n', 'AWS Lambda', 'Message Queues'],
+    integrations: ['REST APIs', 'GraphQL', 'Webhooks', 'OpenAI', 'Zapier', 'Make', 'AWS Lambda', 'Message Queues'],
     process: [
       { step: 'Integration Mapping', description: 'Document all systems, data flows, and transformation requirements.' },
-      { step: 'API Design', description: 'Design scalable API architecture with proper authentication and rate limiting.' },
+      { step: 'API & Workflow Design', description: 'Design scalable architecture with proper authentication and error handling.' },
       { step: 'Development', description: 'Build integrations with comprehensive error handling and logging.' },
       { step: 'Testing', description: 'End-to-end testing of all data flows, edge cases, and failure scenarios.' },
       { step: 'Monitoring', description: 'Set up real-time monitoring, alerting, and dashboards for all integrations.' },
@@ -179,41 +113,74 @@ const servicesData: Record<string, ServiceData> = {
     faqs: [
       { question: 'Can you integrate with legacy systems?', answer: 'Yes, we work with legacy APIs, SOAP services, FTP transfers, and even screen scraping when necessary.' },
       { question: 'How do you handle API rate limits?', answer: 'We implement queuing, backoff strategies, and caching to work within rate limits while maximizing throughput.' },
-      { question: 'What about data security?', answer: 'All integrations use encrypted connections, proper authentication, and follow data protection best practices.' },
       { question: 'Can you replace our Zapier workflows?', answer: 'Yes, we often replace fragile Zapier/Make workflows with robust, custom-built integrations that are faster and more reliable.' },
+      { question: 'Do you build AI-powered automations?', answer: 'Yes, we integrate AI models for document processing, data extraction, classification, and intelligent routing into your workflows.' },
     ],
   },
-  'cloud-performance-security': {
-    icon: Shield,
-    title: 'Cloud, Performance & Security',
-    subtitle: 'Keep your systems fast, secure, and always available',
-    description: 'We harden your infrastructure with Cloudflare protection, cloud optimization, and performance tuning so your systems handle any traffic load while staying secure.',
+  'portals-dashboards': {
+    icon: LayoutDashboard,
+    title: 'Portals & Dashboards',
+    subtitle: 'Real-time visibility for your team and customers',
+    description: 'We build client portals, admin dashboards, and reporting interfaces that give your team and customers self-service access to the data and actions they need.',
     benefits: [
-      'Cloudflare DDoS protection',
-      'CDN and edge caching',
-      'Auto-scaling infrastructure',
-      'Security audits and hardening',
-      'Performance monitoring and optimization',
+      'Custom client-facing portals',
+      'Role-based admin dashboards',
+      'Real-time analytics and reporting',
+      'Self-service tools that reduce support load',
+      'Mobile-responsive interfaces',
     ],
     useCases: [
-      { title: 'High-Traffic Events', description: 'Prepare your site for product launches, campaigns, and viral traffic spikes.' },
-      { title: 'Security Hardening', description: 'Protect against DDoS attacks, SQL injection, XSS, and other common threats.' },
-      { title: 'Performance Optimization', description: 'Reduce page load times, optimize Core Web Vitals, and improve user experience.' },
-      { title: 'Cloud Migration', description: 'Migrate to AWS, Azure, or GCP with proper architecture and cost optimization.' },
+      { title: 'Client Portals', description: 'Self-service portals where customers can manage accounts, view invoices, and track orders.' },
+      { title: 'Admin Dashboards', description: 'Internal tools for managing users, content, orders, and business operations.' },
+      { title: 'Reporting Interfaces', description: 'Custom dashboards that pull data from multiple sources into actionable views.' },
+      { title: 'Partner Portals', description: 'Vendor and partner management interfaces with role-based access control.' },
     ],
-    integrations: ['Cloudflare', 'AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'Terraform', 'DataDog'],
+    integrations: ['React', 'Next.js', 'Chart.js', 'D3.js', 'PostgreSQL', 'Supabase', 'Stripe', 'REST APIs'],
     process: [
-      { step: 'Security Audit', description: 'Comprehensive review of your infrastructure, code, and configurations.' },
-      { step: 'Architecture Review', description: 'Identify bottlenecks, single points of failure, and optimization opportunities.' },
-      { step: 'Implementation', description: 'Deploy CDN, WAF, auto-scaling, and security hardening measures.' },
-      { step: 'Load Testing', description: 'Simulate traffic spikes and attack scenarios to verify resilience.' },
-      { step: 'Ongoing Monitoring', description: 'Set up 24/7 monitoring with automated alerting and incident response.' },
+      { step: 'Requirements & Wireframes', description: 'Define user roles, data sources, and key workflows with wireframes.' },
+      { step: 'UI/UX Design', description: 'Design intuitive interfaces with proper information hierarchy and navigation.' },
+      { step: 'Development', description: 'Build with real-time data, role-based access, and responsive design.' },
+      { step: 'Integration', description: 'Connect to your existing systems and data sources.' },
+      { step: 'Launch & Iterate', description: 'Deploy with analytics tracking and iterate based on user behavior.' },
     ],
     faqs: [
-      { question: 'How quickly can you respond to an incident?', answer: 'With our monitoring setup, most issues are detected and auto-remediated. For manual issues, our response time is under 30 minutes.' },
-      { question: 'Do you offer 24/7 support?', answer: 'Yes, our monitoring runs 24/7 with automated alerts. We offer on-call support for critical systems.' },
+      { question: 'Can customers log in and see their own data?', answer: 'Yes, we build secure, role-based portals where each customer sees only their own data, invoices, and interactions.' },
+      { question: 'Can it pull data from multiple systems?', answer: 'Absolutely. We build unified dashboards that aggregate data from your CRM, billing, support, and custom databases.' },
+      { question: 'Is it mobile-friendly?', answer: 'Yes, all our portals and dashboards are fully responsive and work on tablets and phones.' },
+      { question: 'How do you handle permissions?', answer: 'We implement role-based access control (RBAC) so different users see different data and actions based on their role.' },
+    ],
+  },
+  'support-scale': {
+    icon: Headphones,
+    title: 'Support & Scale',
+    subtitle: 'Keep your systems running at peak performance',
+    description: 'Ongoing monitoring, performance optimization, security hardening, and dedicated engineering support. We keep the systems we build -- and the ones you already have -- running smoothly.',
+    benefits: [
+      '24/7 system monitoring and alerting',
+      'Performance optimization and tuning',
+      'Security audits and hardening',
+      'Auto-scaling infrastructure management',
+      'Dedicated engineering support hours',
+    ],
+    useCases: [
+      { title: 'Ongoing Maintenance', description: 'Bug fixes, updates, and improvements on a retainer basis so you always have engineering capacity.' },
+      { title: 'Performance Optimization', description: 'Speed up page loads, optimize databases, and improve Core Web Vitals scores.' },
+      { title: 'Security Hardening', description: 'Protect against DDoS, SQL injection, XSS, and other threats with proper infrastructure setup.' },
+      { title: 'Scaling Support', description: 'Prepare for traffic spikes, optimize cloud costs, and scale infrastructure as you grow.' },
+    ],
+    integrations: ['Cloudflare', 'AWS', 'Vercel', 'DataDog', 'Sentry', 'Docker', 'Kubernetes', 'Terraform'],
+    process: [
+      { step: 'Infrastructure Audit', description: 'Comprehensive review of your current setup, performance, and security posture.' },
+      { step: 'Monitoring Setup', description: 'Deploy 24/7 monitoring with automated alerting and incident response.' },
+      { step: 'Optimization Sprint', description: 'Address immediate performance and security issues in a focused sprint.' },
+      { step: 'Ongoing Retainer', description: 'Dedicated engineering hours for maintenance, improvements, and scaling.' },
+      { step: 'Quarterly Reviews', description: 'Regular health checks with recommendations for continued improvement.' },
+    ],
+    faqs: [
+      { question: 'What does 24/7 monitoring include?', answer: 'Uptime monitoring, error tracking, performance metrics, and automated alerts for any anomalies. Most issues are auto-remediated.' },
+      { question: 'Can you support systems you did not build?', answer: 'Yes, we regularly take over maintenance and support for existing systems built by other teams.' },
+      { question: 'How does the retainer work?', answer: 'You get a fixed number of engineering hours per month for maintenance, improvements, and support. Unused hours roll over.' },
       { question: 'Can you optimize our cloud costs?', answer: 'Absolutely. We typically reduce cloud costs by 30-50% through right-sizing, reserved instances, and architecture optimization.' },
-      { question: 'What compliance standards do you support?', answer: 'We help with SOC 2, HIPAA, PCI-DSS, and GDPR compliance requirements at the infrastructure level.' },
     ],
   },
 }
@@ -227,7 +194,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = servicesData[slug]
   if (!service) return {}
   return {
-    title: `${service.title} - Vectris`,
+    title: `${service.title} - Syntheco`,
     description: service.description,
   }
 }
@@ -394,9 +361,15 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-primary to-accent/80 px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30"
+                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
               >
-                Talk to an Engineer <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+              <Link
+                href="/assessment"
+                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+              >
+                Get a Free Assessment
               </Link>
             </div>
           </FadeIn>

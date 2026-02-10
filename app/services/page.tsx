@@ -1,55 +1,48 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Globe, Users, Phone, CreditCard, Workflow, Shield, ArrowRight } from 'lucide-react'
+import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Services - Vectris',
-  description: 'Full-cycle software development services: custom web apps, CRM integrations, API automation, payments, and high-performance systems.',
+  title: 'Services - Syntheco',
+  description: 'Full-cycle software engineering services: business systems design, custom development, automation, portals, and ongoing support.',
 }
 
 const services = [
   {
-    icon: Globe,
+    icon: Cog,
+    title: 'Business Systems Engineering',
+    description: 'We audit, architect, and connect your CRM, billing, and operations into a unified system. Stop managing disconnected tools and start running a real business engine.',
+    highlights: ['Systems Audit', 'CRM Architecture', 'Data Pipeline Design', 'Tool Consolidation'],
+    href: '/services/business-systems-engineering',
+  },
+  {
+    icon: Code,
     title: 'Custom Software Development',
-    description: 'From MVPs to enterprise platforms, we build custom web applications that scale with your business. Modern frameworks, clean code, and user-first design.',
-    highlights: ['Web Applications', 'SaaS Platforms', 'Progressive Web Apps', 'E-Commerce'],
+    description: 'Web apps, SaaS platforms, and internal tools built with modern frameworks. From MVP to enterprise scale, we write clean code that ships fast.',
+    highlights: ['Web Applications', 'SaaS Platforms', 'Internal Tools', 'E-Commerce'],
     href: '/services/custom-software-development',
   },
   {
-    icon: Users,
-    title: 'CRM Integration',
-    description: 'Connect HubSpot, Salesforce, and other CRMs to your entire tech stack. Automate lead routing, data enrichment, and pipeline management.',
-    highlights: ['HubSpot', 'Salesforce', 'Lead Routing', 'Data Enrichment'],
-    href: '/services/crm-integration',
-  },
-  {
-    icon: Phone,
-    title: 'Call Tracking & Attribution',
-    description: 'Know exactly which campaigns drive phone calls and revenue. We integrate call tracking with your CRM and analytics for full attribution.',
-    highlights: ['CallRail', 'Dynamic Number Insertion', 'Campaign Attribution', 'ROI Tracking'],
-    href: '/services/call-tracking-attribution',
-  },
-  {
-    icon: CreditCard,
-    title: 'Payments & Accounting',
-    description: 'Automate the flow between Stripe, QuickBooks, and your systems. No more manual reconciliation or missed invoices.',
-    highlights: ['Stripe', 'QuickBooks', 'Invoicing Automation', 'Reconciliation'],
-    href: '/services/payments-accounting',
-  },
-  {
     icon: Workflow,
-    title: 'API Integrations & Automation',
-    description: 'Connect any system with custom APIs and automated workflows. Eliminate manual data entry and keep your tools in sync.',
-    highlights: ['Custom APIs', 'Webhooks', 'ETL Pipelines', 'Workflow Automation'],
-    href: '/services/api-integrations',
+    title: 'Automation & Integrations',
+    description: 'API integrations, workflow automation, and AI-powered processes that eliminate manual data entry and keep your entire stack in sync.',
+    highlights: ['API Integrations', 'Workflow Automation', 'AI Processes', 'Data Sync'],
+    href: '/services/automation-integrations',
   },
   {
-    icon: Shield,
-    title: 'Cloud, Performance & Security',
-    description: 'Cloudflare, AWS infrastructure, DDoS protection, and performance optimization to keep your systems fast, secure, and always available.',
-    highlights: ['Cloudflare', 'AWS/Azure/GCP', 'DDoS Protection', 'Performance Tuning'],
-    href: '/services/cloud-performance-security',
+    icon: LayoutDashboard,
+    title: 'Portals & Dashboards',
+    description: 'Client portals, admin dashboards, and reporting interfaces that give your team and customers real-time visibility into what matters.',
+    highlights: ['Client Portals', 'Admin Dashboards', 'Reporting', 'Self-Service Tools'],
+    href: '/services/portals-dashboards',
+  },
+  {
+    icon: Headphones,
+    title: 'Support & Scale',
+    description: 'Ongoing monitoring, performance optimization, security hardening, and dedicated engineering support to keep your systems running at peak.',
+    highlights: ['24/7 Monitoring', 'Performance Tuning', 'Security', 'Scaling'],
+    href: '/services/support-scale',
   },
 ]
 
@@ -71,8 +64,8 @@ export default function ServicesPage() {
               <span className="gradient-text">build, connect, and scale</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              From custom applications to complex integrations, we deliver the full spectrum of
-              software development services.
+              From systems architecture to AI automation, we deliver the full spectrum of
+              software engineering services for growing businesses.
             </p>
           </FadeIn>
         </div>

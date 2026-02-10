@@ -1,22 +1,36 @@
 import { HeroSection } from '@/components/home/hero-section'
+import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
-import { CapabilitiesSection } from '@/components/home/capabilities-section'
-import { ProcessSection } from '@/components/home/process-section'
 import { TechSection } from '@/components/home/tech-section'
+import { CapabilitiesSection } from '@/components/home/capabilities-section'
+import { AITeaserSection } from '@/components/home/ai-teaser-section'
+import { IndustriesSection } from '@/components/home/industries-section'
+import { ProcessSection } from '@/components/home/process-section'
 import { ProofSection } from '@/components/home/proof-section'
-import { EngagementSection } from '@/components/home/engagement-section'
 import { CTASection } from '@/components/home/cta-section'
 
 export default function HomePage() {
   return (
     <>
+      {/* 1. Hero */}
       <HeroSection />
+      {/* 2. Integrations icon grid */}
+      <IntegrationsSection />
+      {/* 3. What We Build (systems, not apps) */}
       <ProblemSection />
-      <CapabilitiesSection />
-      <ProcessSection />
+      {/* 4. Platforms We Work With */}
       <TechSection />
+      {/* 5. Core Services Overview */}
+      <CapabilitiesSection />
+      {/* 6. AI Automation Highlight */}
+      <AITeaserSection />
+      {/* 7. Industries Snapshot */}
+      <IndustriesSection />
+      {/* 8. How We Work (short) */}
+      <ProcessSection />
+      {/* 9. Case Studies Preview */}
       <ProofSection />
-      <EngagementSection />
+      {/* 10. Final CTA */}
       <CTASection />
     </>
   )

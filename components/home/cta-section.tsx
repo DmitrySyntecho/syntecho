@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, ArrowLeft, CalendarDays, Check } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
+import { DecorativeBg } from "@/components/decorative-bg";
 
 const TOTAL_STEPS = 7;
 
@@ -104,33 +105,30 @@ export function CTASection() {
   };
 
   return (
-    <section className="relative py-24" id="qualify">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-      </div>
-
+    <section className="section-light relative py-24" id="qualify">
+      <DecorativeBg variant="chat" opacity={0.35} />
       <div className="relative mx-auto max-w-2xl px-6">
         <FadeIn>
           <div className="text-center">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              Get Started
+              Free Assessment
             </span>
-            <h2 className="mt-4 text-balance text-3xl font-bold text-foreground md:text-4xl">
-              Get a Free System Review
+            <h2 className="mt-4 text-balance text-3xl font-bold md:text-4xl" style={{ color: 'oklch(0.15 0.02 285)' }}>
+              Get a Free Systems Assessment
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-              Answer a few quick questions and we&apos;ll recommend next steps
-              for your business.
+            <p className="mx-auto mt-4 max-w-xl text-pretty leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
+              Tell us about your current setup and we&apos;ll identify what&apos;s broken,
+              what&apos;s costing you, and what to fix first.
             </p>
           </div>
         </FadeIn>
 
         <FadeIn delay={150}>
-          <div className="mt-12 rounded-2xl border border-border/50 bg-card p-8">
+          <div className="mt-12 rounded-2xl border p-8" style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}>
             {/* Progress */}
             {step < 7 && (
               <div className="mb-8">
-                <div className="mb-2 flex items-center justify-between text-xs text-muted-foreground">
+                <div className="mb-2 flex items-center justify-between text-xs" style={{ color: 'oklch(0.5 0.02 285)' }}>
                   <span>
                     Step {step} of {TOTAL_STEPS - 1}
                   </span>
@@ -138,7 +136,7 @@ export function CTASection() {
                     {Math.round(((step) / (TOTAL_STEPS - 1)) * 100)}%
                   </span>
                 </div>
-                <div className="h-1.5 w-full rounded-full bg-secondary">
+                <div className="h-1.5 w-full rounded-full" style={{ backgroundColor: 'oklch(0.93 0.01 285)' }}>
                   <div
                     className="h-1.5 rounded-full bg-gradient-to-r from-primary to-accent/80 transition-all duration-500 ease-out"
                     style={{
@@ -152,7 +150,7 @@ export function CTASection() {
             {/* Step 1 - Intent */}
             {step === 1 && (
               <div>
-                <h3 className="mb-6 text-lg font-semibold text-foreground">
+                <h3 className="mb-6 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   What do you need help with right now?
                 </h3>
                 <div className="flex flex-col gap-3">
@@ -163,9 +161,10 @@ export function CTASection() {
                       onClick={() => setIntent(option)}
                       className={`rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all ${
                         intent === option
-                          ? "border-primary bg-primary/15 text-primary"
-                          : "border-border bg-secondary text-secondary-foreground hover:border-primary/40"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "hover:border-primary/40"
                       }`}
+                      style={intent === option ? undefined : { borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.25 0.02 285)', backgroundColor: 'oklch(0.97 0.005 285)' }}
                     >
                       {option}
                     </button>
@@ -177,10 +176,10 @@ export function CTASection() {
             {/* Step 2 - Current Stack (multi-select) */}
             {step === 2 && (
               <div>
-                <h3 className="mb-2 text-lg font-semibold text-foreground">
+                <h3 className="mb-2 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   Which systems are part of your setup today?
                 </h3>
-                <p className="mb-6 text-sm text-muted-foreground">
+                <p className="mb-6 text-sm" style={{ color: 'oklch(0.45 0.02 285)' }}>
                   Select all that apply.
                 </p>
                 <div className="flex flex-wrap gap-3">
@@ -191,9 +190,10 @@ export function CTASection() {
                       onClick={() => toggleStack(option)}
                       className={`inline-flex items-center gap-2 rounded-xl border px-5 py-3 text-sm font-medium transition-all ${
                         stack.includes(option)
-                          ? "border-primary bg-primary/15 text-primary"
-                          : "border-border bg-secondary text-secondary-foreground hover:border-primary/40"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "hover:border-primary/40"
                       }`}
+                      style={stack.includes(option) ? undefined : { borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.25 0.02 285)', backgroundColor: 'oklch(0.97 0.005 285)' }}
                     >
                       {stack.includes(option) && (
                         <Check className="h-3.5 w-3.5" />
@@ -208,7 +208,7 @@ export function CTASection() {
             {/* Step 3 - Core Problem */}
             {step === 3 && (
               <div>
-                <h3 className="mb-6 text-lg font-semibold text-foreground">
+                <h3 className="mb-6 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   What&apos;s the biggest issue you&apos;re facing?
                 </h3>
                 <div className="flex flex-col gap-3">
@@ -219,9 +219,10 @@ export function CTASection() {
                       onClick={() => setProblem(option)}
                       className={`rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all ${
                         problem === option
-                          ? "border-primary bg-primary/15 text-primary"
-                          : "border-border bg-secondary text-secondary-foreground hover:border-primary/40"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "hover:border-primary/40"
                       }`}
+                      style={problem === option ? undefined : { borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.25 0.02 285)', backgroundColor: 'oklch(0.97 0.005 285)' }}
                     >
                       {option}
                     </button>
@@ -233,7 +234,7 @@ export function CTASection() {
             {/* Step 4 - Company Stage */}
             {step === 4 && (
               <div>
-                <h3 className="mb-6 text-lg font-semibold text-foreground">
+                <h3 className="mb-6 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   Which best describes your company?
                 </h3>
                 <div className="flex flex-col gap-3">
@@ -244,9 +245,10 @@ export function CTASection() {
                       onClick={() => setStage(option)}
                       className={`rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all ${
                         stage === option
-                          ? "border-primary bg-primary/15 text-primary"
-                          : "border-border bg-secondary text-secondary-foreground hover:border-primary/40"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "hover:border-primary/40"
                       }`}
+                      style={stage === option ? undefined : { borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.25 0.02 285)', backgroundColor: 'oklch(0.97 0.005 285)' }}
                     >
                       {option}
                     </button>
@@ -258,7 +260,7 @@ export function CTASection() {
             {/* Step 5 - Timeline */}
             {step === 5 && (
               <div>
-                <h3 className="mb-6 text-lg font-semibold text-foreground">
+                <h3 className="mb-6 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   When are you looking to move forward?
                 </h3>
                 <div className="flex flex-col gap-3">
@@ -269,9 +271,10 @@ export function CTASection() {
                       onClick={() => setTimeline(option)}
                       className={`rounded-xl border px-5 py-3.5 text-left text-sm font-medium transition-all ${
                         timeline === option
-                          ? "border-primary bg-primary/15 text-primary"
-                          : "border-border bg-secondary text-secondary-foreground hover:border-primary/40"
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "hover:border-primary/40"
                       }`}
+                      style={timeline === option ? undefined : { borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.25 0.02 285)', backgroundColor: 'oklch(0.97 0.005 285)' }}
                     >
                       {option}
                     </button>
@@ -283,17 +286,18 @@ export function CTASection() {
             {/* Step 6 - Contact Info */}
             {step === 6 && (
               <div>
-                <h3 className="mb-2 text-lg font-semibold text-foreground">
+                <h3 className="mb-2 text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   Let&apos;s review your setup and recommend next steps
                 </h3>
-                <p className="mb-6 text-sm text-muted-foreground">
+                <p className="mb-6 text-sm" style={{ color: 'oklch(0.45 0.02 285)' }}>
                   Fill in your details and we&apos;ll follow up with a plan.
                 </p>
                 <div className="flex flex-col gap-4">
                   <div>
                     <label
                       htmlFor="q-name"
-                      className="mb-2 block text-sm font-medium text-foreground"
+                      className="mb-2 block text-sm font-medium"
+                      style={{ color: 'oklch(0.2 0.02 285)' }}
                     >
                       Full Name *
                     </label>
@@ -305,13 +309,15 @@ export function CTASection() {
                         setContact({ ...contact, name: e.target.value })
                       }
                       placeholder="Jane Smith"
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      className="w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      style={{ backgroundColor: 'oklch(0.97 0.005 285)', borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.15 0.02 285)' }}
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="q-email"
-                      className="mb-2 block text-sm font-medium text-foreground"
+                      className="mb-2 block text-sm font-medium"
+                      style={{ color: 'oklch(0.2 0.02 285)' }}
                     >
                       Email *
                     </label>
@@ -323,13 +329,15 @@ export function CTASection() {
                         setContact({ ...contact, email: e.target.value })
                       }
                       placeholder="jane@company.com"
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      className="w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      style={{ backgroundColor: 'oklch(0.97 0.005 285)', borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.15 0.02 285)' }}
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="q-phone"
-                      className="mb-2 block text-sm font-medium text-foreground"
+                      className="mb-2 block text-sm font-medium"
+                      style={{ color: 'oklch(0.2 0.02 285)' }}
                     >
                       Phone
                     </label>
@@ -341,13 +349,15 @@ export function CTASection() {
                         setContact({ ...contact, phone: e.target.value })
                       }
                       placeholder="+1 (555) 000-0000"
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      className="w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      style={{ backgroundColor: 'oklch(0.97 0.005 285)', borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.15 0.02 285)' }}
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="q-company"
-                      className="mb-2 block text-sm font-medium text-foreground"
+                      className="mb-2 block text-sm font-medium"
+                      style={{ color: 'oklch(0.2 0.02 285)' }}
                     >
                       Company Name *
                     </label>
@@ -359,7 +369,8 @@ export function CTASection() {
                         setContact({ ...contact, company: e.target.value })
                       }
                       placeholder="Acme Inc."
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      className="w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      style={{ backgroundColor: 'oklch(0.97 0.005 285)', borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.15 0.02 285)' }}
                     />
                   </div>
                 </div>
@@ -372,10 +383,10 @@ export function CTASection() {
                 <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-primary/20">
                   <CalendarDays className="h-8 w-8 text-primary" />
                 </div>
-                <h3 className="mb-3 text-xl font-semibold text-foreground">
+                <h3 className="mb-3 text-xl font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>
                   Thanks — your information is saved.
                 </h3>
-                <p className="mx-auto mb-8 max-w-md text-pretty leading-relaxed text-muted-foreground">
+                <p className="mx-auto mb-8 max-w-md text-pretty leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
                   Choose a time below and we&apos;ll review your systems before
                   the call.
                 </p>
@@ -399,7 +410,8 @@ export function CTASection() {
                   <button
                     type="button"
                     onClick={back}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-all hover:border-primary/50 hover:bg-secondary"
+                    className="inline-flex items-center gap-1.5 rounded-xl border px-5 py-2.5 text-sm font-medium transition-all hover:border-primary/50"
+                    style={{ borderColor: 'oklch(0.88 0.01 285)', color: 'oklch(0.2 0.02 285)' }}
                   >
                     <ArrowLeft className="h-3.5 w-3.5" />
                     Back

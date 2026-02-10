@@ -28,18 +28,18 @@ const caseStudies = [
 
 export function ProofSection() {
   return (
-    <section className="relative py-24">
+    <section className="section-light relative py-24">
       <div className="mx-auto max-w-7xl px-6">
         <FadeIn>
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
             <div>
               <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Case Studies</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
+              <h2 className="mt-4 text-3xl font-bold md:text-4xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
                 Real results for real businesses
               </h2>
             </div>
             <Link
-              href="/case-studies"
+              href="/work"
               className="group inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
               View all case studies <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -50,23 +50,23 @@ export function ProofSection() {
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {caseStudies.map((study, index) => (
             <FadeIn key={study.title} delay={index * 100}>
-              <div className="card-glow flex h-full flex-col rounded-2xl border border-border/50 bg-card p-6">
+              <div className="card-light-glow flex h-full flex-col rounded-2xl border p-6" style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}>
                 <span className="mb-3 inline-flex w-fit rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
                   {study.tag}
                 </span>
-                <h3 className="text-lg font-semibold text-foreground">{study.title}</h3>
+                <h3 className="text-lg font-semibold" style={{ color: 'oklch(0.15 0.02 285)' }}>{study.title}</h3>
 
                 <div className="mt-4 flex-1 space-y-4">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Problem</p>
-                    <p className="mt-1 text-sm leading-relaxed text-foreground/80">{study.problem}</p>
+                    <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: 'oklch(0.5 0.02 285)' }}>Problem</p>
+                    <p className="mt-1 text-sm leading-relaxed" style={{ color: 'oklch(0.3 0.02 285)' }}>{study.problem}</p>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Solution</p>
-                    <p className="mt-1 text-sm leading-relaxed text-foreground/80">{study.solution}</p>
+                    <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: 'oklch(0.5 0.02 285)' }}>Solution</p>
+                    <p className="mt-1 text-sm leading-relaxed" style={{ color: 'oklch(0.3 0.02 285)' }}>{study.solution}</p>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Outcome</p>
+                    <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: 'oklch(0.5 0.02 285)' }}>Outcome</p>
                     <p className="mt-1 text-sm font-medium leading-relaxed text-primary">{study.outcome}</p>
                   </div>
                 </div>
