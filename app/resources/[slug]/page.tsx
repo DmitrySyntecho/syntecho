@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -13,6 +15,9 @@ import {
   type BlogPost,
 } from '@/lib/blog-data'
 import type { SanityPost } from '../queries'
+
+/* Allow slugs not returned by generateStaticParams to be rendered on-demand */
+export const dynamicParams = true
 
 /* ─── Static params for build ─── */
 export async function generateStaticParams() {
@@ -311,6 +316,8 @@ function formatInlineMarkdown(text: string): string {
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
 
+  console.log("[v0] BlogPostPage slug:", slug)
+
   // Try Sanity first, fallback to mock
   let post: {
     slug: string
@@ -331,6 +338,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   try {
     const sanityPost = await getPostBySlug(slug)
+    console.log("[v0] Sanity post result:", sanityPost ? `found: ${sanityPost.title}` : "null")
     if (sanityPost) {
       const meta = sanityPostToMeta(sanityPost)
       const mockPost = mockPosts.find((p) => p.slug === slug)
@@ -343,13 +351,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         related = getMockRelatedPosts(mockPost)
       }
     } else {
+      console.log("[v0] Sanity returned null, trying mock for slug:", slug)
       const mockPost = getMockPostBySlug(slug)
+      console.log("[v0] Mock post result:", mockPost ? `found: ${mockPost.title}` : "not found")
       if (!mockPost) notFound()
       post = { ...mockPost, body: null }
       related = getMockRelatedPosts(mockPost)
     }
-  } catch {
+  } catch (err) {
+    console.log("[v0] Sanity fetch error:", err)
     const mockPost = getMockPostBySlug(slug)
+    console.log("[v0] Mock fallback result:", mockPost ? `found: ${mockPost.title}` : "not found")
     if (!mockPost) notFound()
     post = { ...mockPost, body: null }
     related = getMockRelatedPosts(mockPost)

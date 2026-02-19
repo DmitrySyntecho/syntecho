@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { getAllPosts, type SanityPost } from './queries'
 import { urlFor } from '@/lib/sanity/image'
 import { ResourcesContent } from './resources-content'
