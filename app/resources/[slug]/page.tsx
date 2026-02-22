@@ -1,5 +1,3 @@
-export const dynamic = 'force-dynamic'
-
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -14,7 +12,7 @@ import {
   getRelatedPosts as getMockRelatedPosts,
   type BlogPost,
 } from '@/lib/blog-data'
-import type { SanityPost } from '../queries'
+import type { SanityPost, SanityRelatedPost } from '../queries'
 
 /* Allow slugs not returned by generateStaticParams to be rendered on-demand */
 export const dynamicParams = true
@@ -69,18 +67,52 @@ function sanityPostToMeta(sanityPost: SanityPost) {
   }
 }
 
-/* ─── Metadata ─── */
+/* ─── Metadata (SEO from Sanity) ─── */
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
 
   try {
     const sanityPost = await getPostBySlug(slug)
     if (sanityPost) {
+      const seo = sanityPost.seo
       const meta = sanityPostToMeta(sanityPost)
-      return {
-        title: `${meta.title} | Syntheco Resources`,
-        description: meta.description,
+      const title = seo?.metaTitle || `${meta.title} | Syntheco Resources`
+      const description = seo?.metaDescription || meta.description
+
+      const ogImage = seo?.openGraphImage
+        ? urlFor(seo.openGraphImage).width(1200).height(630).url()
+        : meta.image
+
+      const metadata: Record<string, unknown> = {
+        title,
+        description,
+        openGraph: {
+          title: seo?.openGraphTitle || title,
+          description: seo?.openGraphDescription || description,
+          images: ogImage ? [{ url: ogImage, width: 1200, height: 630 }] : undefined,
+          type: 'article',
+        },
+        twitter: {
+          card: 'summary_large_image',
+          title: seo?.openGraphTitle || title,
+          description: seo?.openGraphDescription || description,
+          images: ogImage ? [ogImage] : undefined,
+        },
       }
+
+      if (seo?.canonicalUrl) {
+        metadata.alternates = { canonical: seo.canonicalUrl }
+      }
+
+      if (seo?.robotsDirective) {
+        const [index, follow] = seo.robotsDirective.split(',').map((s: string) => s.trim())
+        metadata.robots = {
+          index: index !== 'noindex',
+          follow: follow !== 'nofollow',
+        }
+      }
+
+      return metadata
     }
   } catch {
     // fall through to mock
@@ -316,8 +348,6 @@ function formatInlineMarkdown(text: string): string {
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
 
-  console.log("[v0] BlogPostPage slug:", slug)
-
   // Try Sanity first, fallback to mock
   let post: {
     slug: string
@@ -334,11 +364,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     content: string
   }
 
-  let related: BlogPost[] = []
+  let relatedMock: BlogPost[] = []
+  let relatedSanity: SanityRelatedPost[] = []
 
   try {
     const sanityPost = await getPostBySlug(slug)
-    console.log("[v0] Sanity post result:", sanityPost ? `found: ${sanityPost.title}` : "null")
     if (sanityPost) {
       const meta = sanityPostToMeta(sanityPost)
       const mockPost = mockPosts.find((p) => p.slug === slug)
@@ -347,25 +377,26 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         body: meta.body,
         content: mockPost?.content ?? '',
       }
-      if (mockPost) {
-        related = getMockRelatedPosts(mockPost)
+      // Use Sanity relatedPosts if available, else fall back to mock
+      if (sanityPost.relatedPosts && sanityPost.relatedPosts.length > 0) {
+        relatedSanity = sanityPost.relatedPosts
+      } else if (mockPost) {
+        relatedMock = getMockRelatedPosts(mockPost)
       }
     } else {
-      console.log("[v0] Sanity returned null, trying mock for slug:", slug)
       const mockPost = getMockPostBySlug(slug)
-      console.log("[v0] Mock post result:", mockPost ? `found: ${mockPost.title}` : "not found")
       if (!mockPost) notFound()
       post = { ...mockPost, body: null }
-      related = getMockRelatedPosts(mockPost)
+      relatedMock = getMockRelatedPosts(mockPost)
     }
-  } catch (err) {
-    console.log("[v0] Sanity fetch error:", err)
+  } catch {
     const mockPost = getMockPostBySlug(slug)
-    console.log("[v0] Mock fallback result:", mockPost ? `found: ${mockPost.title}` : "not found")
     if (!mockPost) notFound()
     post = { ...mockPost, body: null }
-    related = getMockRelatedPosts(mockPost)
+    relatedMock = getMockRelatedPosts(mockPost)
   }
+
+  const hasRelated = relatedSanity.length > 0 || relatedMock.length > 0
 
   // Determine if we should use Portable Text or Markdown
   const hasPortableTextBody = post.body && Array.isArray(post.body) && post.body.length > 0
@@ -547,7 +578,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 </div>
 
                 {/* Related Posts */}
-                {related.length > 0 && (
+                {hasRelated && (
                   <div>
                     <h3
                       className="mb-3 text-sm font-semibold uppercase tracking-wider"
@@ -556,26 +587,48 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Related Articles
                     </h3>
                     <div className="flex flex-col gap-3">
-                      {related.map((rel) => (
-                        <Link
-                          key={rel.slug}
-                          href={`/resources/${rel.slug}`}
-                          className="group block rounded-lg border p-3 transition-colors hover:border-primary/30"
-                          style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
-                        >
-                          <span className="text-xs font-medium text-primary">{rel.category}</span>
-                          <h4
-                            className="mt-1 text-sm font-medium leading-snug group-hover:text-foreground"
-                            style={{ color: 'oklch(0.25 0.02 285)' }}
-                          >
-                            {rel.title}
-                          </h4>
-                          <div className="mt-1 flex items-center gap-1 text-xs" style={{ color: 'oklch(0.55 0.02 285)' }}>
-                            <Clock className="h-3 w-3" />
-                            {rel.readTime}
-                          </div>
-                        </Link>
-                      ))}
+                      {relatedSanity.length > 0
+                        ? relatedSanity.map((rel) => (
+                            <Link
+                              key={rel._id}
+                              href={`/resources/${rel.slug.current}`}
+                              className="group block rounded-lg border p-3 transition-colors hover:border-primary/30"
+                              style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
+                            >
+                              <h4
+                                className="text-sm font-medium leading-snug group-hover:text-foreground"
+                                style={{ color: 'oklch(0.25 0.02 285)' }}
+                              >
+                                {rel.title}
+                              </h4>
+                              {rel.publishedAt && (
+                                <div className="mt-1 flex items-center gap-1 text-xs" style={{ color: 'oklch(0.55 0.02 285)' }}>
+                                  <Calendar className="h-3 w-3" />
+                                  {formatDate(rel.publishedAt)}
+                                </div>
+                              )}
+                            </Link>
+                          ))
+                        : relatedMock.map((rel) => (
+                            <Link
+                              key={rel.slug}
+                              href={`/resources/${rel.slug}`}
+                              className="group block rounded-lg border p-3 transition-colors hover:border-primary/30"
+                              style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
+                            >
+                              <span className="text-xs font-medium text-primary">{rel.category}</span>
+                              <h4
+                                className="mt-1 text-sm font-medium leading-snug group-hover:text-foreground"
+                                style={{ color: 'oklch(0.25 0.02 285)' }}
+                              >
+                                {rel.title}
+                              </h4>
+                              <div className="mt-1 flex items-center gap-1 text-xs" style={{ color: 'oklch(0.55 0.02 285)' }}>
+                                <Clock className="h-3 w-3" />
+                                {rel.readTime}
+                              </div>
+                            </Link>
+                          ))}
                     </div>
                   </div>
                 )}
@@ -681,57 +734,100 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* Related Articles Grid */}
-      {related.length > 0 && (
+      {hasRelated && (
         <section className="section-light relative py-16">
           <div className="mx-auto max-w-7xl px-6">
             <h2 className="mb-8 text-2xl font-bold" style={{ color: 'oklch(0.15 0.02 285)' }}>
               Related Articles
             </h2>
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {related.map((rel) => (
-                <Link
-                  key={rel.slug}
-                  href={`/resources/${rel.slug}`}
-                  className="group flex flex-col overflow-hidden rounded-2xl border transition-shadow hover:shadow-lg"
-                  style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
-                >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
-                    {rel.image && (
-                      <Image
-                        src={rel.image}
-                        alt={rel.title}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      />
-                    )}
-                  </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <span className="mb-1 text-xs font-semibold uppercase tracking-wider text-primary">
-                      {rel.category}
-                    </span>
-                    <h3
-                      className="text-base font-semibold leading-snug"
-                      style={{ color: 'oklch(0.15 0.02 285)' }}
+              {relatedSanity.length > 0
+                ? relatedSanity.map((rel) => {
+                    const relImage = rel.image
+                      ? urlFor(rel.image).width(800).height(500).url()
+                      : null
+                    return (
+                      <Link
+                        key={rel._id}
+                        href={`/resources/${rel.slug.current}`}
+                        className="group flex flex-col overflow-hidden rounded-2xl border transition-shadow hover:shadow-lg"
+                        style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
+                      >
+                        <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+                          {relImage && (
+                            <Image
+                              src={relImage}
+                              alt={rel.title}
+                              fill
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            />
+                          )}
+                        </div>
+                        <div className="flex flex-1 flex-col p-5">
+                          <h3
+                            className="text-base font-semibold leading-snug"
+                            style={{ color: 'oklch(0.15 0.02 285)' }}
+                          >
+                            {rel.title}
+                          </h3>
+                          {rel.publishedAt && (
+                            <div
+                              className="mt-2 flex items-center gap-1 text-xs"
+                              style={{ color: 'oklch(0.55 0.02 285)' }}
+                            >
+                              <Calendar className="h-3 w-3" />
+                              {formatDate(rel.publishedAt)}
+                            </div>
+                          )}
+                        </div>
+                      </Link>
+                    )
+                  })
+                : relatedMock.map((rel) => (
+                    <Link
+                      key={rel.slug}
+                      href={`/resources/${rel.slug}`}
+                      className="group flex flex-col overflow-hidden rounded-2xl border transition-shadow hover:shadow-lg"
+                      style={{ borderColor: 'oklch(0.9 0.01 285)', backgroundColor: 'oklch(1 0 0)' }}
                     >
-                      {rel.title}
-                    </h3>
-                    <p
-                      className="mt-2 flex-1 text-sm leading-relaxed"
-                      style={{ color: 'oklch(0.45 0.02 285)' }}
-                    >
-                      {rel.description}
-                    </p>
-                    <div
-                      className="mt-3 flex items-center gap-1 text-xs"
-                      style={{ color: 'oklch(0.55 0.02 285)' }}
-                    >
-                      <Clock className="h-3 w-3" />
-                      {rel.readTime}
-                    </div>
-                  </div>
-                </Link>
-              ))}
+                      <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+                        {rel.image && (
+                          <Image
+                            src={rel.image}
+                            alt={rel.title}
+                            fill
+                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                          />
+                        )}
+                      </div>
+                      <div className="flex flex-1 flex-col p-5">
+                        <span className="mb-1 text-xs font-semibold uppercase tracking-wider text-primary">
+                          {rel.category}
+                        </span>
+                        <h3
+                          className="text-base font-semibold leading-snug"
+                          style={{ color: 'oklch(0.15 0.02 285)' }}
+                        >
+                          {rel.title}
+                        </h3>
+                        <p
+                          className="mt-2 flex-1 text-sm leading-relaxed"
+                          style={{ color: 'oklch(0.45 0.02 285)' }}
+                        >
+                          {rel.description}
+                        </p>
+                        <div
+                          className="mt-3 flex items-center gap-1 text-xs"
+                          style={{ color: 'oklch(0.55 0.02 285)' }}
+                        >
+                          <Clock className="h-3 w-3" />
+                          {rel.readTime}
+                        </div>
+                      </div>
+                    </Link>
+                  ))}
             </div>
           </div>
         </section>
