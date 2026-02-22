@@ -348,8 +348,6 @@ function formatInlineMarkdown(text: string): string {
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
 
-  console.log("[v0] BlogPostPage slug:", slug)
-
   // Try Sanity first, fallback to mock
   let post: {
     slug: string
