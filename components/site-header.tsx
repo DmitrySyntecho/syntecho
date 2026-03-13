@@ -244,14 +244,10 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
         <Link href="/" className="flex items-center">
-          <Image
-            src="/images/syntheco-logo.png"
-            alt="Syntheco"
-            width={320}
-            height={160}
-            className="h-20 w-auto -my-4"
-            priority
-            loading="eager"
+          <img
+            src="/images/syntecho-logo.svg"
+            alt="Syntecho"
+            className="h-12 w-auto"
           />
         </Link>
 
