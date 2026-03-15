@@ -147,64 +147,72 @@ const servicesData: Record<string, ServiceData> = {
   },
   'custom-software-development-services': {
     icon: Code,
-    title: 'Custom Software Development Services',
-    subtitle: 'Custom Software Development Services Built Around Your Business',
+    title: 'Custom Software Development Services Built Around Your Business',
+    subtitle: 'We design and build custom software systems tailored to your workflows, team structure, reporting needs, and operational goals',
     description: 'Syntecho designs and builds custom software for companies that need better workflows, cleaner operations, stronger visibility, and systems that fit how the business actually runs. We specialize in internal business systems, client and vendor portals, workflow automation, dashboards and reporting, ERP/CRM integrations, and API-connected systems.',
-    metaTitle: 'Custom Software Development Services | Syntecho',
-    metaDescription: 'Syntecho provides custom software development services for businesses that need tailored systems, portals, workflows, dashboards, and integrations built around real operations.',
-    keywords: ['custom software development services', 'custom software development', 'custom software development company', 'custom software solutions', 'custom software engineering services', 'custom business software development'],
+    metaTitle: 'Custom Software Development Services for Growing Businesses | Syntecho',
+    metaDescription: 'Syntecho provides custom software development services for businesses that need tailored systems, portals, dashboards, workflow tools, integrations, and scalable operational software.',
+    keywords: ['custom software development services', 'custom software development', 'custom software development company', 'custom software development solutions', 'custom software developers', 'custom software consulting', 'bespoke software development services', 'custom software development services usa'],
     benefits: [
-      'Internal business systems built around your real operations and workflows',
-      'Client and vendor portals that extend your capabilities',
-      'Workflow automation that eliminates manual work and reduces errors',
-      'Custom dashboards and reporting for operational visibility',
-      'Seamless integration with your existing CRM, ERP, and business tools',
-      'Software that scales with your business without expensive redesigns',
+      'Software designed around your actual workflows, not forcing your processes into generic boxes',
+      'Internal systems, portals, dashboards, and automation built for operational fit',
+      'Full integration across your tech stack - CRM, ERP, accounting, payment processing, and custom systems',
+      'Stronger visibility and control through custom dashboards and reporting',
+      'Faster operations through automated workflows and reduced manual work',
+      'Long-term flexibility and scalability without expensive migrations',
     ],
     useCases: [
       { 
-        title: 'Internal Business Systems', 
+        title: 'Operations Management Systems', 
         description: 'Custom systems purpose-built for your operations: inventory management, project tracking, resource scheduling, financial forecasting, and operational dashboards.' 
       },
       { 
-        title: 'Client and Vendor Portals', 
-        description: 'Self-service portals that let clients track orders, manage accounts, and collaborate with your team. Vendor portals for supply chain visibility and integration.' 
+        title: 'Vendor and Partner Portals', 
+        description: 'Self-service portals that let vendors manage accounts, track orders, and collaborate with your team. Partner portals for supply chain visibility and integration.' 
       },
       { 
-        title: 'Workflow Automation Tools', 
-        description: 'Eliminate manual processes: form submission → approval → execution → reporting, all automated with smart routing and notifications.' 
+        title: 'Customer Self-Service Portals', 
+        description: 'Client portals for order tracking, account management, support requests, and collaboration. Improves customer satisfaction and reduces support volume.' 
       },
       { 
-        title: 'Custom Dashboards and Reporting', 
-        description: 'Real-time operational dashboards for leadership, management, and teams. Business intelligence built into your operations instead of external reports.' 
+        title: 'Internal Workflow Tools', 
+        description: 'Custom tools that automate internal processes: form submission → approval → execution → reporting, all with smart routing and notifications.' 
       },
       { 
-        title: 'CRM, ERP, and API Integrations', 
-        description: 'Connect your entire tech stack: Salesforce, NetSuite, Odoo, QuickBooks, Stripe, and custom integrations that keep data synchronized across systems.' 
+        title: 'Quote, Order, and Request Systems', 
+        description: 'Purpose-built systems for managing quotes, orders, or requests with configurable approval workflows, pricing rules, and customer communication.' 
       },
       { 
-        title: 'Customer-Facing and Partner Applications', 
-        description: 'Applications that extend your business: marketplaces, collaboration platforms, customer communities, and partner-facing software.' 
+        title: 'Reporting and KPI Dashboards', 
+        description: 'Real-time operational dashboards for leadership and teams. Business intelligence built into your operations instead of external reports and exports.' 
+      },
+      { 
+        title: 'Approval and Compliance Workflows', 
+        description: 'Automated workflows for approvals, compliance checks, and audit trails. Ensures consistency, reduces errors, and maintains full compliance history.' 
+      },
+      { 
+        title: 'ERP and CRM-Connected Applications', 
+        description: 'Software that connects seamlessly with Salesforce, NetSuite, Odoo, QuickBooks, and custom systems. Data flows cleanly with no manual entry.' 
       },
     ],
     integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Stripe', 'Salesforce', 'NetSuite', 'Odoo', 'AWS', 'Vercel', 'GraphQL'],
     process: [
       { step: 'Discovery and Workflow Analysis', description: 'We interview stakeholders, map current processes, identify pain points, and understand your operational challenges. This discovery informs everything that follows.' },
-      { step: 'System Planning and Architecture', description: 'We design scalable systems with clear data models, service boundaries, and integration points. You review and approve the architecture before development starts.' },
-      { step: 'Design and Development', description: 'Our team builds your system in 2-week sprints with regular demos and feedback incorporation. You control priorities and see working software continuously.' },
-      { step: 'Integration and Implementation', description: 'We integrate with your existing systems, migrate data carefully, and prepare your team for go-live with training and documentation.' },
-      { step: 'Launch and Support', description: 'We manage controlled production rollout with monitoring and on-call support. You have peace of mind that your systems are reliable.' },
-      { step: 'Iteration and Improvement', description: 'Post-launch, we work with you on optimization, new features, and scaling. Your software evolves with your business needs.' },
+      { step: 'Solution Architecture and Planning', description: 'We design scalable systems with clear data models, service boundaries, and integration points. You review and approve the architecture before development starts.' },
+      { step: 'Phased Implementation', description: 'Our team builds your system in 2-week sprints with regular demos and feedback incorporation. You control priorities and see working software continuously.' },
+      { step: 'Integration-Aware Development', description: 'We integrate with your existing systems, migrate data carefully, and prepare your team for go-live with training and documentation.' },
+      { step: 'Practical Business Focus', description: 'We manage controlled production rollout with monitoring and on-call support. You have peace of mind that your systems are reliable and support operations.' },
+      { step: 'Ongoing Support and Optimization', description: 'Post-launch, we work with you on optimization, new features, and scaling. Your software evolves with your business needs.' },
     ],
     faqs: [
-      { question: 'What are custom software development services?', answer: 'Custom software development services involve designing and building software systems specifically for your business needs. Unlike off-the-shelf platforms, custom software is engineered around your exact workflows, operations, and integrations. This means better fit, higher efficiency, and less workaround.' },
-      { question: 'When should a business invest in custom software?', answer: 'Invest in custom software when: (1) your competitive advantage depends on unique workflows, (2) off-the-shelf tools require painful workarounds, (3) you need tight integrations across your tech stack, (4) you want to avoid per-user licensing fees, or (5) your scaling plans require custom solutions. If your needs are standard industry processes, platforms are usually better.' },
-      { question: 'What types of software can Syntecho build?', answer: 'We build internal business systems, client and vendor portals, workflow automation tools, custom dashboards and reporting, integrations between systems, SaaS applications, and customer-facing platforms. Basically, any software that gives you operational advantage or extends your capabilities.' },
-      { question: 'Can custom software integrate with our existing systems?', answer: 'Yes, integration is a core part of our approach. We build software that connects seamlessly with your CRM, ERP, accounting software, payment processing, and custom systems. This ensures data flows cleanly across your entire tech stack without manual entry.' },
-      { question: 'Is custom software better than off-the-shelf software?', answer: 'It depends. Custom software is better when flexibility, integration, and workflow fit matter most. Off-the-shelf is better when you have standard needs, limited budget, or prefer vendor support. Most mature companies use both: custom for competitive advantages, off-the-shelf for commodity functions.' },
-      { question: 'How long does a custom software project take?', answer: 'Typical projects range from 3-6 months, depending on complexity and scope. Simple internal tools might take 6-8 weeks. Complex enterprise systems with heavy integrations might take 6-12 months. We provide detailed timelines after discovery and planning phases.' },
+      { question: 'What are custom software development services?', answer: 'Custom software development services involve designing and building software systems specifically for your business needs. Unlike off-the-shelf platforms, custom software is engineered around your exact workflows, operations, integrations, and reporting needs. This means better fit, higher efficiency, and less workaround.' },
+      { question: 'How is custom software different from off-the-shelf software?', answer: 'Off-the-shelf software forces your business to adapt to the tool. Custom software is built around how your business actually operates. Custom software integrates seamlessly with your entire tech stack. Off-the-shelf often requires painful workarounds or expensive plugins. Most mature companies use both: custom for competitive advantages and specific workflows, off-the-shelf for standard processes.' },
+      { question: 'What kinds of custom software can Syntecho build?', answer: 'We build internal business systems, customer and vendor portals, workflow automation tools, custom dashboards and reporting, integrations between systems, SaaS applications, and customer-facing platforms. Essentially any software that gives you operational advantage, improves efficiency, extends your capabilities, or supports growth.' },
+      { question: 'Can custom software integrate with our current tools?', answer: 'Yes, integration is core to our approach. We build software that connects seamlessly with CRM (Salesforce), ERP (NetSuite, Odoo), accounting software (QuickBooks), payment processing (Stripe), and custom systems. This ensures data flows cleanly across your entire tech stack without manual entry or data silos.' },
+      { question: 'Do all custom software projects need to start with a full rebuild?', answer: 'Not necessarily. Sometimes we modernize existing systems, migrate off legacy platforms, or enhance current applications. Often projects combine new custom development with system integrations - connecting new software to your existing stack. We assess your situation and recommend the most cost-effective path.' },
+      { question: 'How do we know if we need custom software?', answer: 'You likely need custom software if: workflows are too specific for standard tools, teams use too many disconnected systems, manual work is slowing execution, you need stronger visibility and control, growth is exposing system limitations, or off-the-shelf tools require painful workarounds. If your processes are standard industry practice, platforms are usually better.' },
     ],
-    relatedServices: ['software-development-services', 'custom-application-development', 'automation-integrations', 'odoo-integration-services'],
+    relatedServices: ['software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
   },
   'automation-integrations': {
     icon: Workflow,
@@ -370,64 +378,72 @@ const servicesData: Record<string, ServiceData> = {
   },
   'custom-application-development': {
     icon: Code,
-    title: 'Custom Application Development',
-    subtitle: 'When off-the-shelf software is not enough',
-    description: 'Custom application development for companies whose workflows are too unique for generic software. We build applications around how you actually work - not force your processes into pre-built templates. Whether web, mobile, or multi-platform - we engineer the exact system you need.',
-    metaTitle: 'Custom Application Development | Bespoke Software Solutions | Syntheco',
-    metaDescription: 'Custom application development for unique business workflows. Bespoke web apps, mobile applications, and enterprise software tailored exactly to how your business operates.',
-    keywords: ['custom application development', 'bespoke software', 'custom web application', 'enterprise application development', 'tailored software'],
+    title: 'Custom Application Development for Real Business Workflows',
+    subtitle: 'We build custom applications that help businesses manage workflows, users, approvals, reporting, and operations with more structure and less friction',
+    description: 'Syntecho builds custom applications for businesses that need internal apps, portals, workflow systems, dashboards, and integrated software built around real operations. We specialize in custom business applications, customer and vendor portals, workflow automation tools, reporting dashboards, and ERP/CRM-connected applications.',
+    metaTitle: 'Custom Application Development Services for Business Workflows | Syntecho',
+    metaDescription: 'Syntecho provides custom application development services for businesses that need internal apps, portals, workflow systems, dashboards, and integrated software built around real operations.',
+    keywords: ['custom application development', 'custom application development company', 'custom application development services', 'custom app development company', 'custom application software', 'custom application development solutions', 'application development company', 'custom application development usa'],
     benefits: [
-      'Application designed around your workflows, not generic templates forcing you to change processes',
-      'No licensing per-user fees or platform lock-in - you own the code and infrastructure',
-      'Competitive advantage through proprietary systems competitors cannot replicate',
-      'Scalable from day one - architecture built for 10x growth without redesign',
-      'Integration with your entire ecosystem - CRM, ERP, analytics, custom tools',
-      'True workflow automation that works how your team actually works',
+      'Applications built around your workflows, not forcing processes into generic templates',
+      'Better user experience designed specifically for your team and business logic',
+      'Cleaner process control with structured workflows, approvals, and automation',
+      'Seamless integration with your existing CRM, ERP, and business systems',
+      'Easier to expand with new features and workflows as your business grows',
+      'Full code and data ownership with no licensing fees or platform lock-in',
     ],
     useCases: [
       { 
-        title: 'Operations Management Platforms', 
-        description: 'Purpose-built for your specific workflows: inventory visibility, scheduling, resource allocation, work order management - exactly as you operate.' 
+        title: 'Internal Business Applications', 
+        description: 'Custom applications for operations management, inventory tracking, project management, resource scheduling, and process control - built around your exact workflows.' 
       },
       { 
-        title: 'Client/Project Management', 
-        description: 'CRM alternative built around how you actually manage relationships, projects, and delivery. Not a generic system with customizations, but architecture built for your business model.' 
+        title: 'Customer-Facing Portals', 
+        description: 'Self-service applications for clients to track orders, manage accounts, submit requests, or access data. Improves customer satisfaction and reduces your support burden.' 
       },
       { 
-        title: 'Industry-Specific Software', 
-        description: 'Healthcare practices, financial services, construction, logistics, manufacturing - we build systems specific to your industry requirements and compliance needs.' 
+        title: 'Vendor and Partner Portals', 
+        description: 'Applications for vendors and partners to collaborate with your team. Supply chain visibility, order management, and real-time communication.' 
       },
       { 
-        title: 'Workflow Automation Platforms', 
-        description: 'Eliminate manual processes end-to-end: form submission → approval → execution → reporting with AI-powered routing and smart task assignment.' 
+        title: 'Workflow and Approval Applications', 
+        description: 'Eliminate spreadsheets and email for process management. Form submission → intelligent routing → approval workflows → execution with full audit trails.' 
       },
       { 
-        title: 'Data & Analytics Systems', 
-        description: 'Complex data management that generic databases cannot handle. Real-time ETL, predictive analytics, and reporting for operational intelligence.' 
+        title: 'Reporting and Dashboard Applications', 
+        description: 'Real-time dashboards and reporting tools built into your operations. KPI tracking, business intelligence, and operational visibility in one place.' 
       },
       { 
-        title: 'Multi-Platform Applications', 
-        description: 'Consistent experience across web, tablet, and mobile with one backend and data store. Your team collaborates on any device.' 
+        title: 'ERP, CRM, and API-Connected Applications', 
+        description: 'Custom applications that integrate seamlessly with Salesforce, NetSuite, Odoo, QuickBooks, and other systems. Data flows cleanly without manual entry.' 
+      },
+      { 
+        title: 'Quote, Order, and Request Systems', 
+        description: 'Purpose-built applications for managing quotes, orders, or requests with configurable workflows, pricing rules, approval chains, and customer communication.' 
+      },
+      { 
+        title: 'Task, Field Service, and Coordination Tools', 
+        description: 'Applications for field teams, coordinators, or project managers. Real-time task tracking, location services, photo capture, and reporting.' 
       },
     ],
-    integrations: ['React', 'React Native', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'GraphQL', 'AWS', 'Azure', 'Stripe'],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Salesforce', 'NetSuite', 'Odoo', 'QuickBooks', 'Stripe', 'AWS', 'Vercel'],
     process: [
-      { step: 'Deep Business Analysis', description: 'We work like consultants first - mapping your workflows, identifying automation opportunities, documenting requirements from every stakeholder.' },
-      { step: 'Solution Architecture', description: 'Comprehensive design with data models, service architecture, security, and scalability. You review and approve before we write code.' },
-      { step: 'Interactive Prototyping', description: 'Build working prototypes of critical workflows so you can test and validate before we commit to full development.' },
-      { step: 'Phased Development', description: 'Build in phases with delivered features every sprint. Early feedback from real users shapes later features.' },
-      { step: 'User Training & Rollout', description: 'Comprehensive documentation, video training, and hands-on sessions. We phase rollout with power users first, then full team.' },
-      { step: 'Continuous Improvement', description: 'Monitor usage, gather feedback, optimize workflows. Your application evolves based on real-world usage patterns.' },
+      { step: 'Workflow and Requirements Discovery', description: 'We interview stakeholders, map existing workflows, identify pain points, and document requirements. We understand not just what you need, but why.' },
+      { step: 'Application Architecture and Design', description: 'We design the application with clear data models, user flows, and integration points. You review and approve the design before development begins.' },
+      { step: 'Phased Development and Iteration', description: 'Build in 2-week sprints with working features delivered each sprint. Your feedback shapes priorities and direction throughout development.' },
+      { step: 'Integration and System Connection', description: 'We integrate with your existing systems, handle data migration, and prepare your team for go-live with training and documentation.' },
+      { step: 'Production Launch and Rollout', description: 'Controlled rollout with monitoring and support. We manage the launch and ensure your team transitions smoothly to the new application.' },
+      { step: 'Ongoing Support and Feature Evolution', description: 'Post-launch support for optimization, bug fixes, and new features. Your application evolves with your business needs.' },
     ],
     faqs: [
-      { question: 'How is custom development different from choosing a platform and customizing it?', answer: 'Platforms bolt customizations on top of fixed architecture - slow, expensive, fragile. Custom apps have your workflows as the foundation - everything fits naturally.' },
-      { question: 'When does custom development make financial sense?', answer: 'When the pain of forcing your workflow into generic software (workarounds, manual steps, lost efficiency) exceeds the cost of custom development. Usually true for competitive processes.' },
-      { question: 'How long does custom application development take?', answer: 'Simple applications: 8-12 weeks. Medium complexity: 4-6 months. Complex enterprise systems: 6-12 months. Speed depends on scope clarity and your feedback responsiveness.' },
-      { question: 'What if we need to integrate with existing systems?', answer: 'That is a core requirement we plan for in architecture. APIs, database connections, real-time sync - we ensure your new app works seamlessly with your existing stack.' },
-      { question: 'Can we expand the application after launch?', answer: 'Yes - the entire point of custom development is flexibility. New features, new users, new workflows integrate naturally without expensive migrations.' },
-      { question: 'What about training your team to use the new app?', answer: 'We handle comprehensive training: documentation, video guides, hands-on sessions, and ongoing support during transition. Your team is confident and productive from day one.' },
+      { question: 'What is custom application development?', answer: 'Custom application development involves designing and building software applications specifically for your business needs and workflows. Unlike off-the-shelf software, custom applications are built around how your business actually operates - your processes, your team structure, your integrations, and your reporting needs. This results in better user experience, higher efficiency, and stronger alignment with operations.' },
+      { question: 'What kinds of applications can Syntecho build?', answer: 'We build internal business applications, customer-facing portals, vendor and partner portals, workflow automation tools, reporting and dashboard applications, quote and order systems, field service apps, and applications that integrate with your existing CRM, ERP, or other systems. Essentially any application that gives you operational advantage or improves how your team works.' },
+      { question: 'How is custom application development different from custom software development?', answer: 'Custom application development typically focuses on a specific application for a specific workflow or user group. Custom software development is broader - it might include multiple connected systems, complex integrations, or comprehensive business system redesigns. Applications are often more focused and phased. We can help with both - sometimes starting with a focused application, then expanding into broader software systems.' },
+      { question: 'Can a custom application integrate with our ERP or CRM?', answer: 'Yes, integration is a core part of our approach. We build applications that connect seamlessly with Salesforce, NetSuite, Odoo, QuickBooks, and other systems. This ensures data flows cleanly across your entire tech stack without manual entry or data silos.' },
+      { question: 'Do we need to replace everything to build a custom application?', answer: 'No. Custom applications often work alongside your existing systems. You might build a custom portal on top of Salesforce, or a custom workflow tool that connects to your ERP. We assess your situation and recommend the most practical path - sometimes a focused application makes more sense than a full rebuild.' },
+      { question: 'How do I know if we need a custom app?', answer: 'You likely need a custom application if: a specific workflow needs a better system, teams use spreadsheets and email for process management, existing platforms do not provide the right user experience, you need an app connected to your existing systems, or a phased approach makes more sense than a full rebuild. If your needs align with standard industry processes, platforms are usually better. We help you figure out what your business actually needs.' },
     ],
-    relatedServices: ['software-development-services', 'business-systems-engineering', 'portals-dashboards'],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
   },
   'software-development-consulting': {
     icon: Users,
