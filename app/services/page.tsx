@@ -1,14 +1,20 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight } from 'lucide-react'
+import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Plug } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Services - Syntheco',
-  description: 'Full-cycle software engineering services: business systems design, custom development, automation, portals, and ongoing support.',
+  title: 'Software Development Services | Custom Development & Consulting | Syntheco',
+  description: 'Professional software development services including custom web applications, SaaS platforms, business systems engineering, automation, and consulting. Get a free assessment.',
+  keywords: 'software development services, custom software development, software consulting, web application development, SaaS development',
+  openGraph: {
+    title: 'Software Development Services | Syntheco',
+    description: 'Full-cycle software engineering services for growing businesses',
+    type: 'website',
+  },
 }
 
-const services = [
+const coreServices = [
   {
     icon: Cog,
     title: 'Business Systems Engineering',
@@ -46,6 +52,37 @@ const services = [
   },
 ]
 
+const specializedServices = [
+  {
+    icon: Code,
+    title: 'Software Development Services',
+    description: 'End-to-end software engineering from discovery to deployment. We handle the full development lifecycle for web apps, SaaS platforms, and enterprise systems.',
+    highlights: ['Full-Cycle Development', 'Agile Methodology', 'Modern Tech Stack'],
+    href: '/services/software-development-services',
+  },
+  {
+    icon: Code,
+    title: 'Custom Application Development',
+    description: 'Bespoke software built exactly for your unique business processes. When off-the-shelf solutions do not fit, we build what you need.',
+    highlights: ['Bespoke Software', 'Industry-Specific', 'Full Ownership'],
+    href: '/services/custom-application-development',
+  },
+  {
+    icon: Users,
+    title: 'Software Development Consulting',
+    description: 'Strategic technology guidance including architecture consulting, vendor selection, team building, and fractional CTO services.',
+    highlights: ['Tech Strategy', 'Architecture Review', 'Fractional CTO'],
+    href: '/services/software-development-consulting',
+  },
+  {
+    icon: Plug,
+    title: 'Odoo Integration Services',
+    description: 'Expert Odoo ERP/CRM implementation, customization, and third-party integrations for businesses standardizing on the Odoo platform.',
+    highlights: ['Odoo Implementation', 'Custom Modules', 'Third-Party Integration'],
+    href: '/services/odoo-integration-services',
+  },
+]
+
 export default function ServicesPage() {
   return (
     <>
@@ -71,11 +108,14 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Services Grid */}
-      <section className="relative pb-24">
+      {/* Core Services Grid */}
+      <section className="relative pb-16">
         <div className="mx-auto max-w-7xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Core Services</h2>
+          </FadeIn>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((service, index) => (
+            {coreServices.map((service, index) => (
               <FadeIn key={service.title} delay={index * 80}>
                 <Link
                   href={service.href}
@@ -84,7 +124,7 @@ export default function ServicesPage() {
                   <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
                     <service.icon className="h-7 w-7 text-primary" />
                   </div>
-                  <h2 className="text-xl font-bold text-foreground">{service.title}</h2>
+                  <h3 className="text-xl font-bold text-foreground">{service.title}</h3>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                     {service.description}
                   </p>
@@ -99,6 +139,46 @@ export default function ServicesPage() {
                     ))}
                   </div>
                   <div className="mt-5 flex items-center gap-1.5 text-sm font-semibold text-primary opacity-0 transition-opacity group-hover:opacity-100">
+                    Learn more <ArrowRight className="h-4 w-4" />
+                  </div>
+                </Link>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Specialized Services Grid */}
+      <section className="relative pb-24">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Specialized Services</h2>
+          </FadeIn>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {specializedServices.map((service, index) => (
+              <FadeIn key={service.title} delay={index * 80}>
+                <Link
+                  href={service.href}
+                  className="card-glow group flex h-full flex-col rounded-2xl border border-border/50 bg-card p-6"
+                >
+                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                    <service.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="text-lg font-bold text-foreground">{service.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
+                    {service.description}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {service.highlights.map((highlight) => (
+                      <span
+                        key={highlight}
+                        className="rounded-md border border-border/50 bg-secondary px-2 py-0.5 text-xs font-medium text-secondary-foreground"
+                      >
+                        {highlight}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="mt-4 flex items-center gap-1.5 text-sm font-semibold text-primary opacity-0 transition-opacity group-hover:opacity-100">
                     Learn more <ArrowRight className="h-4 w-4" />
                   </div>
                 </Link>

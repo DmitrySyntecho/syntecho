@@ -7,9 +7,12 @@ const footerLinks = {
     { name: 'Services Menu', href: '/services-menu' },
     { name: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
     { name: 'Custom Software Development', href: '/services/custom-software-development' },
+    { name: 'Custom Application Development', href: '/services/custom-application-development' },
     { name: 'Automation & Integrations', href: '/services/automation-integrations' },
     { name: 'Portals & Dashboards', href: '/services/portals-dashboards' },
     { name: 'Support & Scale', href: '/services/support-scale' },
+    { name: 'Software Development Consulting', href: '/services/software-development-consulting' },
+    { name: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
   ],
   'AI Automation': [
     { name: 'AI Overview', href: '/ai-automation/overview' },

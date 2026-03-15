@@ -1,20 +1,52 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ServiceFAQ } from '@/components/service-faq'
+
+// Breadcrumb component for SEO
+function Breadcrumb({ service }: { service: string }) {
+  return (
+    <nav aria-label="Breadcrumb" className="mb-6">
+      <ol className="flex items-center gap-2 text-sm text-muted-foreground" itemScope itemType="https://schema.org/BreadcrumbList">
+        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
+          <Link href="/" itemProp="item" className="hover:text-primary transition-colors">
+            <span itemProp="name">Home</span>
+          </Link>
+          <meta itemProp="position" content="1" />
+        </li>
+        <ChevronRight className="h-3.5 w-3.5" />
+        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
+          <Link href="/services" itemProp="item" className="hover:text-primary transition-colors">
+            <span itemProp="name">Services</span>
+          </Link>
+          <meta itemProp="position" content="2" />
+        </li>
+        <ChevronRight className="h-3.5 w-3.5" />
+        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
+          <span itemProp="name" className="text-foreground/80">{service}</span>
+          <meta itemProp="position" content="3" />
+        </li>
+      </ol>
+    </nav>
+  )
+}
 
 type ServiceData = {
   icon: typeof Cog
   title: string
   subtitle: string
   description: string
+  metaTitle?: string
+  metaDescription?: string
+  keywords?: string[]
   benefits: string[]
   useCases: { title: string; description: string }[]
   integrations: string[]
   process: { step: string; description: string }[]
   faqs: { question: string; answer: string }[]
+  relatedServices?: string[]
 }
 
 const servicesData: Record<string, ServiceData> = {
@@ -50,6 +82,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How long does a systems audit take?', answer: 'A typical audit takes 1-2 weeks depending on the complexity of your stack. You get a detailed report with prioritized recommendations.' },
       { question: 'Can you work with our internal team?', answer: 'Absolutely. We can lead the project end-to-end or work alongside your developers and ops team.' },
     ],
+    relatedServices: ['automation-integrations', 'custom-software-development', 'odoo-integration-services'],
   },
   'custom-software-development': {
     icon: Code,
@@ -83,6 +116,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'What technologies do you use?', answer: 'We primarily work with React/Next.js for frontend, Node.js for backend, and PostgreSQL for databases. We choose the best tools for each project.' },
       { question: 'Can you work with our existing team?', answer: 'Absolutely. We can augment your team or work independently, integrating with your existing workflows and tools.' },
     ],
+    relatedServices: ['software-development-services', 'custom-application-development', 'portals-dashboards'],
   },
   'automation-integrations': {
     icon: Workflow,
@@ -116,6 +150,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Can you replace our Zapier workflows?', answer: 'Yes, we often replace fragile Zapier/Make workflows with robust, custom-built integrations that are faster and more reliable.' },
       { question: 'Do you build AI-powered automations?', answer: 'Yes, we integrate AI models for document processing, data extraction, classification, and intelligent routing into your workflows.' },
     ],
+    relatedServices: ['business-systems-engineering', 'odoo-integration-services', 'custom-software-development'],
   },
   'portals-dashboards': {
     icon: LayoutDashboard,
@@ -149,6 +184,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Is it mobile-friendly?', answer: 'Yes, all our portals and dashboards are fully responsive and work on tablets and phones.' },
       { question: 'How do you handle permissions?', answer: 'We implement role-based access control (RBAC) so different users see different data and actions based on their role.' },
     ],
+    relatedServices: ['custom-software-development', 'custom-application-development', 'support-scale'],
   },
   'support-scale': {
     icon: Headphones,
@@ -182,6 +218,176 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How does the retainer work?', answer: 'You get a fixed number of engineering hours per month for maintenance, improvements, and support. Unused hours roll over.' },
       { question: 'Can you optimize our cloud costs?', answer: 'Absolutely. We typically reduce cloud costs by 30-50% through right-sizing, reserved instances, and architecture optimization.' },
     ],
+    relatedServices: ['business-systems-engineering', 'automation-integrations'],
+  },
+  'software-development-services': {
+    icon: Code,
+    title: 'Software Development Services',
+    subtitle: 'End-to-end software engineering for growing businesses',
+    description: 'Comprehensive software development services including custom web applications, SaaS platforms, mobile apps, and enterprise systems. We handle the full development lifecycle from discovery to deployment and ongoing support.',
+    metaTitle: 'Software Development Services | Custom Web & App Development | Syntheco',
+    metaDescription: 'Professional software development services for businesses. Custom web apps, SaaS platforms, mobile development, and enterprise solutions. Get a free assessment today.',
+    keywords: ['software development services', 'custom software development', 'web application development', 'software engineering', 'SaaS development', 'enterprise software'],
+    benefits: [
+      'Full-cycle development from concept to launch',
+      'Modern tech stack (React, Next.js, Node.js, Python)',
+      'Agile methodology with bi-weekly demos',
+      'Dedicated project manager and QA team',
+      'Post-launch support and maintenance included',
+      'Transparent pricing with fixed-scope options',
+    ],
+    useCases: [
+      { title: 'Custom Web Applications', description: 'Bespoke web apps built to your exact specifications, from internal tools to customer-facing platforms.' },
+      { title: 'SaaS Platform Development', description: 'Multi-tenant SaaS applications with subscriptions, user management, and analytics built in.' },
+      { title: 'Enterprise Software', description: 'Large-scale systems for operations, logistics, HR, and cross-departmental workflows.' },
+      { title: 'MVP Development', description: 'Rapid prototyping and MVP builds to validate your product idea before scaling.' },
+      { title: 'Legacy Modernization', description: 'Upgrade outdated systems to modern architectures while preserving business logic.' },
+      { title: 'API Development', description: 'RESTful and GraphQL APIs for internal systems or third-party integrations.' },
+    ],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'AWS', 'Vercel', 'Docker'],
+    process: [
+      { step: 'Discovery & Planning', description: 'Requirements gathering, user research, and technical architecture design.' },
+      { step: 'UI/UX Design', description: 'Wireframes, prototypes, and user interface design with your approval.' },
+      { step: 'Development Sprints', description: 'Bi-weekly sprints with demos and continuous integration/deployment.' },
+      { step: 'Quality Assurance', description: 'Automated testing, manual QA, and performance optimization.' },
+      { step: 'Deployment & Launch', description: 'Production deployment with monitoring, alerting, and documentation.' },
+      { step: 'Ongoing Support', description: 'Post-launch maintenance, bug fixes, and feature iterations.' },
+    ],
+    faqs: [
+      { question: 'How long does a typical software project take?', answer: 'Most projects range from 8-20 weeks depending on complexity. MVPs can be delivered in 6-8 weeks, while enterprise systems may take 4-6 months.' },
+      { question: 'What technologies do you specialize in?', answer: 'Our core stack is React/Next.js for frontend, Node.js/Python for backend, and PostgreSQL/MongoDB for databases. We select the best tools for each project.' },
+      { question: 'Do you provide ongoing support after launch?', answer: 'Yes, all projects include 30 days of post-launch support. We also offer retainer agreements for ongoing maintenance and feature development.' },
+      { question: 'How do you handle project management?', answer: 'Each project has a dedicated project manager. We use agile methodology with Jira/Linear for tracking, Slack for communication, and bi-weekly demo calls.' },
+      { question: 'Can you work with our existing development team?', answer: 'Absolutely. We can augment your team, lead specific initiatives, or work independently while integrating with your workflows.' },
+      { question: 'What is your pricing model?', answer: 'We offer both fixed-scope projects and time-and-materials engagements. Fixed-scope provides budget certainty, while T&M offers flexibility for evolving requirements.' },
+    ],
+    relatedServices: ['custom-software-development', 'custom-application-development', 'software-development-consulting'],
+  },
+  'custom-application-development': {
+    icon: Code,
+    title: 'Custom Application Development',
+    subtitle: 'Bespoke software built exactly for your business',
+    description: 'Custom application development services for businesses that need software tailored to their unique processes. We build web applications, mobile apps, and enterprise systems that off-the-shelf software cannot provide.',
+    metaTitle: 'Custom Application Development | Bespoke Software Solutions | Syntheco',
+    metaDescription: 'Custom application development services for unique business needs. We build bespoke web apps, mobile applications, and enterprise software tailored to your workflows.',
+    keywords: ['custom application development', 'bespoke software', 'custom web application', 'enterprise application development', 'tailored software solutions'],
+    benefits: [
+      'Software designed around your exact workflows',
+      'No licensing fees or per-user costs',
+      'Full ownership of code and intellectual property',
+      'Scalable architecture that grows with you',
+      'Integration with your existing tech stack',
+      'Competitive advantage through unique capabilities',
+    ],
+    useCases: [
+      { title: 'Operations Management', description: 'Custom systems for inventory, logistics, scheduling, and resource management unique to your business.' },
+      { title: 'Client Management Platforms', description: 'CRM alternatives built around how you actually manage client relationships and projects.' },
+      { title: 'Industry-Specific Software', description: 'Applications for healthcare, finance, construction, or other verticals with specialized requirements.' },
+      { title: 'Data Management Systems', description: 'Custom databases and interfaces for complex data that generic tools cannot handle.' },
+      { title: 'Workflow Automation Platforms', description: 'Systems that automate your specific business processes end-to-end.' },
+      { title: 'Multi-Platform Applications', description: 'Web and mobile apps with shared backend for consistent experience across devices.' },
+    ],
+    integrations: ['React', 'React Native', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'GraphQL', 'AWS', 'Azure'],
+    process: [
+      { step: 'Business Analysis', description: 'Deep dive into your processes, pain points, and requirements with stakeholder interviews.' },
+      { step: 'Solution Architecture', description: 'Technical design with data models, system architecture, and integration plans.' },
+      { step: 'Prototype & Validation', description: 'Interactive prototypes to validate the solution before full development.' },
+      { step: 'Iterative Development', description: 'Phased delivery with regular demos and feedback incorporation.' },
+      { step: 'Testing & Deployment', description: 'Comprehensive testing, training, and monitored production rollout.' },
+      { step: 'Evolution & Support', description: 'Ongoing improvements based on real usage and changing business needs.' },
+    ],
+    faqs: [
+      { question: 'When should I choose custom development over off-the-shelf?', answer: 'When your processes are unique enough that generic software requires significant workarounds, or when you need a competitive advantage through proprietary technology.' },
+      { question: 'How much does custom application development cost?', answer: 'Projects typically range from $50K-$300K+ depending on complexity. We provide detailed estimates after discovery and can structure payments across milestones.' },
+      { question: 'How do you ensure the application meets our needs?', answer: 'We use iterative development with frequent demos, user testing, and feedback loops. You see working software early and often.' },
+      { question: 'What happens if our requirements change during development?', answer: 'Agile methodology accommodates change. We prioritize features in sprints and can adjust scope as you learn more about what you need.' },
+      { question: 'Do you provide training for our team?', answer: 'Yes, we provide documentation, training sessions, and video guides for all users and administrators of the system.' },
+    ],
+    relatedServices: ['software-development-services', 'business-systems-engineering', 'portals-dashboards'],
+  },
+  'software-development-consulting': {
+    icon: Users,
+    title: 'Software Development Consulting',
+    subtitle: 'Strategic guidance for your technology initiatives',
+    description: 'Software development consulting services to help you make the right technology decisions. We provide architecture consulting, technology assessments, team augmentation, and strategic planning for businesses at any stage.',
+    metaTitle: 'Software Development Consulting | Tech Strategy & Architecture | Syntheco',
+    metaDescription: 'Expert software development consulting services. Technology strategy, architecture design, team augmentation, and technical due diligence for growing businesses.',
+    keywords: ['software development consulting', 'technology consulting', 'software architecture consulting', 'tech strategy', 'CTO consulting', 'technical advisory'],
+    benefits: [
+      'Unbiased technology recommendations',
+      'Architecture design and review',
+      'Vendor evaluation and selection',
+      'Technical due diligence for investments',
+      'Team assessment and hiring guidance',
+      'Roadmap planning and prioritization',
+    ],
+    useCases: [
+      { title: 'Technology Strategy', description: 'Define your technology roadmap aligned with business goals and budget constraints.' },
+      { title: 'Architecture Consulting', description: 'Design scalable, maintainable system architectures or review existing ones for improvement.' },
+      { title: 'Technical Due Diligence', description: 'Assess technology assets for M&A, investments, or internal audits.' },
+      { title: 'Vendor Selection', description: 'Evaluate and select the right platforms, tools, and development partners.' },
+      { title: 'Team Building', description: 'Help hiring, structuring, and managing internal development teams.' },
+      { title: 'Fractional CTO Services', description: 'Part-time technology leadership for companies without a full-time CTO.' },
+    ],
+    integrations: ['Strategy Frameworks', 'Architecture Patterns', 'Cloud Platforms', 'Development Methodologies', 'Security Standards', 'Compliance Frameworks'],
+    process: [
+      { step: 'Discovery Session', description: 'Understand your business, current technology, and strategic objectives.' },
+      { step: 'Assessment', description: 'Evaluate existing systems, processes, and team capabilities.' },
+      { step: 'Analysis & Recommendations', description: 'Identify gaps, risks, and opportunities with prioritized recommendations.' },
+      { step: 'Roadmap Development', description: 'Create actionable plans with timelines, budgets, and success metrics.' },
+      { step: 'Implementation Support', description: 'Guide execution, review work, and ensure quality throughout delivery.' },
+      { step: 'Ongoing Advisory', description: 'Continued strategic guidance as your technology evolves.' },
+    ],
+    faqs: [
+      { question: 'Do I need consulting if I already have a development team?', answer: 'Yes, external perspective often identifies blind spots, validates decisions, and brings best practices from across industries.' },
+      { question: 'What deliverables do I get from a consulting engagement?', answer: 'Typically: written assessments, architecture diagrams, roadmaps, vendor recommendations, and recorded strategy sessions.' },
+      { question: 'How is consulting different from development services?', answer: 'Consulting is advisory -- we help you make decisions and plans. Development is execution -- we build the software. Many clients use both.' },
+      { question: 'Can you help us hire developers?', answer: 'Yes, we can help define roles, screen candidates, conduct technical interviews, and structure your engineering organization.' },
+      { question: 'How long is a typical consulting engagement?', answer: 'Engagements range from one-time assessments (2-4 weeks) to ongoing advisory relationships (monthly retainer).' },
+    ],
+    relatedServices: ['software-development-services', 'business-systems-engineering', 'support-scale'],
+  },
+  'odoo-integration-services': {
+    icon: Plug,
+    title: 'Odoo Integration Services',
+    subtitle: 'Expert Odoo implementation, customization, and integration',
+    description: 'Specialized Odoo ERP/CRM integration services for businesses looking to implement or optimize their Odoo systems. We handle implementation, customization, third-party integrations, and ongoing support.',
+    metaTitle: 'Odoo Integration Services | Odoo Implementation & Customization | Syntheco',
+    metaDescription: 'Professional Odoo integration and implementation services. Custom Odoo development, third-party integrations, migration, and ongoing support for businesses.',
+    keywords: ['odoo integration', 'odoo implementation', 'odoo customization', 'odoo development', 'odoo consulting', 'odoo erp integration'],
+    benefits: [
+      'Certified Odoo implementation expertise',
+      'Custom module development',
+      'Third-party system integrations',
+      'Data migration from legacy systems',
+      'User training and documentation',
+      'Ongoing support and optimization',
+    ],
+    useCases: [
+      { title: 'Odoo Implementation', description: 'Full Odoo deployment including configuration, customization, and go-live support.' },
+      { title: 'Odoo Customization', description: 'Custom modules, workflows, and reports tailored to your business processes.' },
+      { title: 'E-Commerce Integration', description: 'Connect Odoo with Shopify, WooCommerce, or custom e-commerce platforms.' },
+      { title: 'Payment Gateway Integration', description: 'Integrate Stripe, PayPal, or other payment systems with Odoo.' },
+      { title: 'Third-Party Integrations', description: 'Connect Odoo to your CRM, marketing tools, shipping providers, and more.' },
+      { title: 'Migration to Odoo', description: 'Migrate from legacy ERP systems or spreadsheets to Odoo with data integrity.' },
+    ],
+    integrations: ['Odoo ERP', 'Odoo CRM', 'Odoo Inventory', 'Odoo Accounting', 'Shopify', 'Stripe', 'QuickBooks', 'HubSpot', 'REST APIs'],
+    process: [
+      { step: 'Requirements Analysis', description: 'Map your business processes and Odoo configuration requirements.' },
+      { step: 'Solution Design', description: 'Design the Odoo architecture, customizations, and integration points.' },
+      { step: 'Configuration & Development', description: 'Configure Odoo modules and develop custom functionality.' },
+      { step: 'Data Migration', description: 'Migrate data from existing systems with validation and cleanup.' },
+      { step: 'Testing & Training', description: 'User acceptance testing and comprehensive staff training.' },
+      { step: 'Go-Live & Support', description: 'Production deployment with monitoring and ongoing support.' },
+    ],
+    faqs: [
+      { question: 'Why choose Odoo over other ERP systems?', answer: 'Odoo offers exceptional value with a modular approach, open-source flexibility, and lower total cost of ownership compared to SAP or NetSuite.' },
+      { question: 'Can you customize Odoo for our specific industry?', answer: 'Yes, we build custom modules and workflows for manufacturing, retail, services, and other industries with unique requirements.' },
+      { question: 'How long does an Odoo implementation take?', answer: 'Basic implementations take 4-8 weeks. Complex implementations with multiple modules and integrations typically take 3-6 months.' },
+      { question: 'Can you integrate Odoo with our existing systems?', answer: 'Yes, we specialize in connecting Odoo to CRMs, e-commerce platforms, payment systems, shipping providers, and custom applications.' },
+      { question: 'Do you provide Odoo support after implementation?', answer: 'Yes, we offer ongoing support packages including bug fixes, upgrades, user support, and continuous improvement.' },
+    ],
+    relatedServices: ['automation-integrations', 'business-systems-engineering', 'custom-software-development'],
   },
 }
 
@@ -193,9 +399,29 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const service = servicesData[slug]
   if (!service) return {}
+  
+  const title = service.metaTitle || `${service.title} | Professional Services | Syntheco`
+  const description = service.metaDescription || service.description
+  
   return {
-    title: `${service.title} - Syntheco`,
-    description: service.description,
+    title,
+    description,
+    keywords: service.keywords?.join(', '),
+    openGraph: {
+      title,
+      description,
+      type: 'website',
+      siteName: 'Syntheco',
+      url: `https://syntheco.dev/services/${slug}`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+    },
+    alternates: {
+      canonical: `https://syntheco.dev/services/${slug}`,
+    },
   }
 }
 
@@ -217,9 +443,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         </div>
         <div className="relative mx-auto max-w-7xl px-6">
           <FadeIn>
-            <Link href="/services" className="mb-6 inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary">
-              <ArrowRight className="h-3.5 w-3.5 rotate-180" /> Back to Services
-            </Link>
+            <Breadcrumb service={service.title} />
             <div className="flex items-start gap-5">
               <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-primary/10 ring-1 ring-primary/20">
                 <Icon className="h-8 w-8 text-primary" />
@@ -344,6 +568,41 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
           </FadeIn>
         </div>
       </section>
+
+      {/* Related Services - Internal Linking for SEO */}
+      {service.relatedServices && service.relatedServices.length > 0 && (
+        <section className="py-20 border-t border-border/30">
+          <div className="mx-auto max-w-7xl px-6">
+            <FadeIn>
+              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Related Services</span>
+              <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Explore more services</h2>
+            </FadeIn>
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {service.relatedServices.map((relatedSlug, index) => {
+                const related = servicesData[relatedSlug]
+                if (!related) return null
+                const RelatedIcon = related.icon
+                return (
+                  <FadeIn key={relatedSlug} delay={index * 80}>
+                    <Link
+                      href={`/services/${relatedSlug}`}
+                      className="group card-glow flex items-start gap-4 rounded-2xl border border-border/50 bg-card p-5 transition-all hover:border-primary/30"
+                    >
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                        <RelatedIcon className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">{related.title}</h3>
+                        <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{related.subtitle}</p>
+                      </div>
+                    </Link>
+                  </FadeIn>
+                )
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* CTA */}
       <section className="relative py-24">
