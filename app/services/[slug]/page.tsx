@@ -650,7 +650,76 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How do we know what should be integrated first?', answer: 'We prioritize based on business impact - start with connections that eliminate the most manual work or create the biggest operational friction. Usually this is CRM-to-ERP, ERP-to-accounting, or order-to-fulfillment workflows.' },
       { question: 'Can Syntecho help with both integration strategy and implementation?', answer: 'Yes. We can assess your situation and recommend integration strategy, then implement the integrations we design. We can also provide consulting on integration roadmaps or handle implementation if you define the strategy.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portal-development-services', 'business-systems-engineering'],
+  },
+  'portal-development-services': {
+    icon: LayoutDashboard,
+    title: 'Portal Development Services for Connected Business Workflows',
+    subtitle: 'We build custom portals that help businesses manage customer, vendor, partner, and internal workflows with better visibility, cleaner coordination, and stronger system integration',
+    description: 'Syntecho provides portal development services for businesses that need customer portals, vendor portals, partner portals, internal workflow portals, and portals connected to ERP, CRM, finance, and reporting systems. We help you centralize requests, documents, approvals, status tracking, communication, and workflows in connected portal experiences.',
+    metaTitle: 'Portal Development Services for Client, Vendor & Partner Workflows | Syntecho',
+    metaDescription: 'Syntecho provides portal development services for businesses that need customer portals, vendor portals, partner portals, internal workflow portals, and integrated operational systems.',
+    keywords: ['portal development services', 'portal development company', 'custom portal development', 'portal development solutions', 'portal software development', 'customer portal development', 'vendor portal development', 'partner portal development', 'web portal development services'],
+    benefits: [
+      'Better workflow structure - centralize requests, documents, approvals, and communication in one place',
+      'Less manual coordination - reduce email, spreadsheets, and fragmented workflows',
+      'Better visibility for users and admins - track status, approvals, and progress in real-time',
+      'Cleaner document and request management - organized storage and searchability',
+      'Stronger integration across the business - portals connected to ERP, CRM, finance, and reporting',
+      'Better user adoption - portals designed around how teams actually work',
+    ],
+    useCases: [
+      { 
+        title: 'Customer and Client Portals', 
+        description: 'Self-service portals for clients to manage accounts, track orders, access invoices, submit requests, and communicate with your team.' 
+      },
+      { 
+        title: 'Client Service Portals', 
+        description: 'Support portals for ticket tracking, knowledge base access, status updates, and customer self-service.' 
+      },
+      { 
+        title: 'Vendor Portals', 
+        description: 'Portals for vendors to manage orders, track shipments, update catalogs, and coordinate with your team.' 
+      },
+      { 
+        title: 'Partner Portals', 
+        description: 'Partner-facing portals for collaboration, resource sharing, performance tracking, and integrated workflows.' 
+      },
+      { 
+        title: 'Supplier Onboarding Portals', 
+        description: 'Structured onboarding workflows for vendors with document collection, compliance verification, and approval workflows.' 
+      },
+      { 
+        title: 'Internal Operations Portals', 
+        description: 'Internal portals for team workflows, approval routing, document management, and operational visibility.' 
+      },
+      { 
+        title: 'Approval and Request Portals', 
+        description: 'Workflow portals for request submission, approval routing, status tracking, and audit trails.' 
+      },
+      { 
+        title: 'ERP-Connected Portals', 
+        description: 'Portals that connect to Odoo, NetSuite, or other systems so customer data stays synchronized and up-to-date.' 
+      },
+    ],
+    integrations: ['React', 'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Odoo API', 'Salesforce API', 'NetSuite API', 'REST APIs', 'Webhooks'],
+    process: [
+      { step: 'User Role and Workflow Analysis', description: 'Map portal user roles, workflows, approval processes, and information needs. Understand what each user sees and does.' },
+      { step: 'Portal Architecture and Design', description: 'Design portal structure with user flows, data models, and integration points. You review and approve before development.' },
+      { step: 'Portal Development and Iteration', description: 'Build portal features in 2-week sprints with regular demos. Your feedback guides priorities and direction.' },
+      { step: 'System Integration', description: 'Integrate portal with backend systems - ERP, CRM, finance, reporting. Ensure data stays synchronized.' },
+      { step: 'User Testing and Training', description: 'Test with real users, refine based on feedback, and prepare team for launch with documentation and training.' },
+      { step: 'Production Launch and Support', description: 'Controlled rollout with monitoring and on-call support. We manage launch so your team transitions smoothly.' },
+    ],
+    faqs: [
+      { question: 'What are portal development services?', answer: 'Portal development services involve designing and building custom portals - web applications where specific users access data and workflows relevant to them. Portals centralize customer interactions, vendor coordination, partner collaboration, or internal workflows in structured, connected experiences instead of email and spreadsheets.' },
+      { question: 'What types of portals can Syntecho build?', answer: 'We build customer portals, client service portals, vendor portals, partner portals, supplier onboarding portals, internal operations portals, approval and request portals, and ERP-connected portals. Essentially any portal that gives users self-service access and improves how workflows are managed.' },
+      { question: 'Can a portal integrate with our ERP or CRM?', answer: 'Yes, integration is core to our portal approach. We build portals that connect seamlessly with Odoo, NetSuite, Salesforce, and other systems. Customer data stays synchronized; portal information feeds back into your operational systems.' },
+      { question: 'What is the difference between a portal and a standard web application?', answer: 'A portal is a web application with role-based access control focused on specific workflows and information. Users see only what is relevant to them. A web application can be more general. Portals emphasize structured workflows, approvals, document management, and status tracking for specific user groups.' },
+      { question: 'Do portal projects require custom development?', answer: 'Many portals require custom development to fit your specific workflows, integrations, and data structures. Some use portal platforms with configuration, but custom development usually provides better workflow fit and tighter system integration.' },
+      { question: 'How do we know if a portal is the right solution?', answer: 'You likely need a portal if: customers or vendors need self-service access to data and status, workflows require approvals and tracking, document management is important, you want to reduce manual email coordination, or you need to connect users to operational systems like ERP or CRM. If your needs are simpler, a dashboard or standard web app might be better.' },
+    ],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'automation-integrations'],
   },
 }
 
