@@ -1,8 +1,5 @@
 import Link from 'next/link'
-import {
-  Cog, Code, Workflow, LayoutDashboard, Headphones,
-  ArrowRight, FileText, Zap, Users, Shield
-} from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 import { ServiceMenuCard } from './service-menu-card'
@@ -20,7 +17,7 @@ export const metadata = {
 const servicesMenuData = [
   {
     id: 'business-systems',
-    icon: Cog,
+    iconName: 'Cog',
     title: 'Business Systems Engineering',
     tagline: 'Unify Your Tech Stack',
     color: 'oklch(0.72 0.15 195)',
@@ -54,7 +51,7 @@ const servicesMenuData = [
   },
   {
     id: 'custom-software',
-    icon: Code,
+    iconName: 'Code',
     title: 'Custom Software Development',
     tagline: 'Build Your Competitive Edge',
     color: 'oklch(0.58 0.23 290)',
@@ -88,7 +85,7 @@ const servicesMenuData = [
   },
   {
     id: 'automation',
-    icon: Workflow,
+    iconName: 'Workflow',
     title: 'Automation & Integrations',
     tagline: 'Eliminate Manual Work',
     color: 'oklch(0.72 0.19 145)',
@@ -122,7 +119,7 @@ const servicesMenuData = [
   },
   {
     id: 'portals-dashboards',
-    icon: LayoutDashboard,
+    iconName: 'LayoutDashboard',
     title: 'Portals & Dashboards',
     tagline: 'Empower Your Users',
     color: 'oklch(0.75 0.18 60)',
@@ -156,7 +153,7 @@ const servicesMenuData = [
   },
   {
     id: 'support-scale',
-    icon: Headphones,
+    iconName: 'Headphones',
     title: 'Support & Scale',
     tagline: 'Keep Systems Running Strong',
     color: 'oklch(0.7 0.19 340)',

@@ -3,12 +3,26 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import {
-  Clock, DollarSign, CheckCircle2, ArrowRight, ChevronRight, Zap, LucideIcon
+  Clock, DollarSign, CheckCircle2, ArrowRight, ChevronRight, Zap,
+  Cog, Code, Workflow, LayoutDashboard, Headphones, FileText, Users, Shield, LucideIcon
 } from 'lucide-react'
+
+// Icon mapping to avoid passing React components from Server to Client
+const iconMap: Record<string, LucideIcon> = {
+  Cog,
+  Code,
+  Workflow,
+  LayoutDashboard,
+  Headphones,
+  FileText,
+  Zap,
+  Users,
+  Shield,
+}
 
 interface ServiceData {
   id: string
-  icon: LucideIcon
+  iconName: string
   title: string
   tagline: string
   color: string
@@ -25,6 +39,7 @@ interface ServiceData {
 
 export function ServiceMenuCard({ service }: { service: ServiceData }) {
   const [expanded, setExpanded] = useState(false)
+  const Icon = iconMap[service.iconName] || Cog
 
   return (
     <div
@@ -46,7 +61,7 @@ export function ServiceMenuCard({ service }: { service: ServiceData }) {
               className="flex h-12 w-12 items-center justify-center rounded-xl mb-3 ring-1"
               style={{ backgroundColor: service.bgColor, boxShadow: `0 0 0 1px ${service.color}20` }}
             >
-              <service.icon className="h-6 w-6" style={{ color: service.color }} />
+              <Icon className="h-6 w-6" style={{ color: service.color }} />
             </div>
             <h3 className="text-xl font-bold text-foreground">{service.title}</h3>
             <p className="text-sm font-medium mt-1" style={{ color: service.color }}>
