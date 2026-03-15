@@ -10,8 +10,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Software Development Company | Business Systems & AI Automation | Syntheco',
-  description: 'Software development company specializing in business systems engineering and AI automation for growing companies. CRM integrations, custom software, workflow automation, and more.',
+  title: 'Syntheco - Business Systems Engineering & AI Automation',
+  description: 'Full-cycle software development and AI automation for growing businesses. Business systems engineering, custom software, workflow automation, and more.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 
 const footerLinks = {
   Services: [
+    { name: 'Services Menu', href: '/services-menu' },
     { name: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
     { name: 'Custom Software Development', href: '/services/custom-software-development' },
     { name: 'Automation & Integrations', href: '/services/automation-integrations' },
@@ -27,6 +28,7 @@ const footerLinks = {
     { name: 'Events & Operations', href: '/industries/events-operations-software' },
   ],
   Company: [
+    { name: 'For Consulting Firms', href: '/for-consulting-firms' },
     { name: 'About Us', href: '/about' },
     { name: 'How We Work', href: '/how-we-work' },
     { name: 'Security & Compliance', href: '/security' },

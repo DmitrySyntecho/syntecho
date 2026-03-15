@@ -19,6 +19,7 @@ import { cn } from '@/lib/utils'
    ──────────────────────────────────────────── */
 
 const servicesItems = [
+  { name: 'Services Menu', href: '/services-menu', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Custom Software Development', href: '/services/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Automation & Integrations', href: '/services/automation-integrations', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
@@ -52,6 +53,7 @@ const resourcesItems = [
 ]
 
 const companyItems = [
+  { name: 'For Consulting Firms', href: '/for-consulting-firms', icon: Briefcase, color: 'oklch(0.72 0.15 195)' },
   { name: 'About Us', href: '/about', icon: Users, color: 'oklch(0.72 0.15 195)' },
   { name: 'How We Work', href: '/how-we-work', icon: Route, color: 'oklch(0.58 0.23 290)' },
   { name: 'Security & Compliance', href: '/security', icon: Lock, color: 'oklch(0.72 0.19 145)' },
