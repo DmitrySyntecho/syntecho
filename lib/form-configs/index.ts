@@ -289,3 +289,74 @@ export const apiIntegrationFormConfig: FormConfig = {
     'Implementation strategy and timeline',
   ],
 }
+
+export const softwareConsultingFormConfig: FormConfig = {
+  id: 'software-consulting',
+  title: 'Let\'s Assess Your Software Needs',
+  description: 'Understanding your situation helps us guide the right technical direction',
+  questions: [
+    {
+      id: 'project_stage',
+      question: 'Are you planning a new project or fixing an existing one?',
+      type: 'multiple-choice',
+      options: [
+        'Planning something new',
+        'Have an existing project that needs direction',
+        'Evaluating a vendor proposal',
+        'Assessing technology options',
+        'Project is off track and needs recovery',
+      ],
+    },
+    {
+      id: 'solution_type',
+      question: 'What kind of solution are you evaluating?',
+      type: 'multiple-choice',
+      options: [
+        'Custom software development',
+        'ERP implementation (Odoo, NetSuite, SAP)',
+        'System integrations and APIs',
+        'Automation and AI workflow improvement',
+        'Portal or dashboard project',
+        'Not sure yet',
+      ],
+    },
+    {
+      id: 'team_involvement',
+      question: 'Do you already have a vendor or internal team involved?',
+      type: 'multiple-choice',
+      options: [
+        'Already have vendor proposal to review',
+        'Have an internal team but want outside perspective',
+        'Early stage, no team yet',
+        'Multiple options to evaluate',
+      ],
+    },
+    {
+      id: 'company_size',
+      question: 'How many people are on your team?',
+      type: 'multiple-choice',
+      options: ['1-10', '11-50', '51-200', '200+'],
+    },
+    {
+      id: 'name',
+      question: 'What\'s your name?',
+      type: 'text',
+      placeholder: 'Your full name',
+    },
+    {
+      id: 'email',
+      question: 'Best email to reach you?',
+      type: 'email',
+      placeholder: 'you@company.com',
+    },
+  ],
+  successHeadline: 'Let\'s Get You Clarity on the Right Technical Path',
+  successMessage: 'On our strategy call, we\'ll help you evaluate your options and define the right direction:',
+  successBullets: [
+    'Review your current systems and workflows',
+    'Evaluate your specific solution options',
+    'Assess vendor proposals or internal approaches',
+    'Recommend the practical path forward',
+    'Outline rough scope, timeline, and investment',
+  ],
+}

@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation'
 import { FormModal } from '@/components/forms/form-modal'
-import { homeFormConfig, customSoftwareFormConfig, odooFormConfig, aiAutomationFormConfig, apiIntegrationFormConfig } from '@/lib/form-configs'
+import { homeFormConfig, customSoftwareFormConfig, odooFormConfig, aiAutomationFormConfig, apiIntegrationFormConfig, softwareConsultingFormConfig } from '@/lib/form-configs'
 
 export default function QualifyPage() {
   const router = useRouter()
@@ -86,6 +86,17 @@ export default function QualifyPage() {
               config={apiIntegrationFormConfig}
               onComplete={handleFormComplete}
               triggerLabel="Start API Integration Qualification"
+            />
+          </div>
+
+          {/* Software Development Consulting Form */}
+          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
+            <h2 className="text-xl font-semibold text-foreground mb-2">{softwareConsultingFormConfig.title}</h2>
+            <p className="text-sm text-foreground/60 mb-4">{softwareConsultingFormConfig.description}</p>
+            <FormModal
+              config={softwareConsultingFormConfig}
+              onComplete={handleFormComplete}
+              triggerLabel="Start Consulting Qualification"
             />
           </div>
         </div>
