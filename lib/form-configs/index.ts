@@ -441,3 +441,86 @@ export const customApplicationFormConfig: FormConfig = {
     'Review investment and resource requirements',
   ],
 }
+
+export const portalDevelopmentFormConfig: FormConfig = {
+  id: 'portal-development',
+  title: 'Let\'s Understand Your Portal Requirements',
+  description: 'Understanding your user types and workflows helps us design the right portal',
+  questions: [
+    {
+      id: 'portal_type',
+      question: 'What type of portal do you need?',
+      type: 'multiple-choice',
+      options: [
+        'Client portal for customer self-service',
+        'Vendor or partner portal for collaboration',
+        'Employee portal for internal workflows',
+        'Operational management portal',
+        'Multi-user portal (internal + external)',
+        'Not sure yet',
+      ],
+    },
+    {
+      id: 'portal_users',
+      question: 'Who will primarily use this portal?',
+      type: 'multiple-choice',
+      options: [
+        'External users (clients, vendors, partners)',
+        'Internal employees only',
+        'Mix of internal and external users',
+      ],
+    },
+    {
+      id: 'main_purpose',
+      question: 'What\'s the main purpose of the portal?',
+      type: 'text',
+      placeholder: 'E.g., "Track orders", "Manage approvals", "Document submission"',
+    },
+    {
+      id: 'portal_features',
+      question: 'Which features are most important?',
+      type: 'checkbox',
+      options: [
+        'Dashboards and status tracking',
+        'Document upload and storage',
+        'Approval workflows',
+        'Forms and data collection',
+        'System integrations (ERP, CRM)',
+        'Real-time reporting',
+      ],
+    },
+    {
+      id: 'user_count',
+      question: 'How many people will use this portal?',
+      type: 'multiple-choice',
+      options: ['1-50', '51-200', '201-1,000', '1,000+'],
+    },
+    {
+      id: 'timeline',
+      question: 'What\'s your timeline for this project?',
+      type: 'multiple-choice',
+      options: ['ASAP (1-3 months)', 'Next quarter', 'Next 6 months', 'Planning phase'],
+    },
+    {
+      id: 'name',
+      question: 'What\'s your name?',
+      type: 'text',
+      placeholder: 'Your full name',
+    },
+    {
+      id: 'email',
+      question: 'Best email to reach you?',
+      type: 'email',
+      placeholder: 'you@company.com',
+    },
+  ],
+  successHeadline: 'Let\'s Design Your Custom Portal',
+  successMessage: 'On our strategy call, we\'ll help you plan a portal that works around your workflows and user needs:',
+  successBullets: [
+    'Map your user types, workflows, and requirements',
+    'Design portal features and integrations',
+    'Plan implementation phases and timeline',
+    'Discuss security, scalability, and user management',
+    'Review investment and resource requirements',
+  ],
+}

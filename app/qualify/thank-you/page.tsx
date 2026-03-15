@@ -72,6 +72,18 @@ const formConfigs: { [key: string]: any } = {
     ],
     urgency: 'Your application strategy session is available now. Booking today keeps momentum while your needs are fresh.',
   },
+  'portal-development': {
+    headline: 'Thanks — Let's Design Your Custom Portal',
+    message: 'Based on your user types and workflows, our team is ready to design a portal that centralizes communication, approvals, document management, and self-service access. We'll discuss your specific needs and implementation approach.',
+    bullets: [
+      'Map your user types and portal workflows',
+      'Define portal features and integrations',
+      'Plan role-based access and permissions',
+      'Outline implementation phases and timeline',
+      'Discuss security, scalability, and user adoption',
+    ],
+    urgency: 'Your portal strategy call is available now. Booking today ensures we capture all requirements while they're top of mind.',
+  },
 }
 
 export default function FormThankYou() {

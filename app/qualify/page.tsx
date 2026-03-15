@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation'
 import { FormModal } from '@/components/forms/form-modal'
-import { homeFormConfig, customSoftwareFormConfig, odooFormConfig, aiAutomationFormConfig, apiIntegrationFormConfig, softwareConsultingFormConfig } from '@/lib/form-configs'
+import { homeFormConfig, customSoftwareFormConfig, odooFormConfig, aiAutomationFormConfig, apiIntegrationFormConfig, softwareConsultingFormConfig, customApplicationFormConfig, portalDevelopmentFormConfig } from '@/lib/form-configs'
 
 export default function QualifyPage() {
   const router = useRouter()
@@ -97,6 +97,28 @@ export default function QualifyPage() {
               config={softwareConsultingFormConfig}
               onComplete={handleFormComplete}
               triggerLabel="Start Consulting Qualification"
+            />
+          </div>
+
+          {/* Custom Application Form */}
+          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
+            <h2 className="text-xl font-semibold text-foreground mb-2">{customApplicationFormConfig.title}</h2>
+            <p className="text-sm text-foreground/60 mb-4">{customApplicationFormConfig.description}</p>
+            <FormModal
+              config={customApplicationFormConfig}
+              onComplete={handleFormComplete}
+              triggerLabel="Start Application Qualification"
+            />
+          </div>
+
+          {/* Portal Development Form */}
+          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
+            <h2 className="text-xl font-semibold text-foreground mb-2">{portalDevelopmentFormConfig.title}</h2>
+            <p className="text-sm text-foreground/60 mb-4">{portalDevelopmentFormConfig.description}</p>
+            <FormModal
+              config={portalDevelopmentFormConfig}
+              onComplete={handleFormComplete}
+              triggerLabel="Start Portal Qualification"
             />
           </div>
         </div>
