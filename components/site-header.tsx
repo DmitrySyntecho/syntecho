@@ -37,6 +37,9 @@ const industriesItems = [
   { name: 'Finance & Lending', href: '/industries/finance-lending-operations-software', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
   { name: 'Construction & Trades', href: '/industries/construction-trades-software', icon: HardHat, color: 'oklch(0.75 0.18 60)' },
   { name: 'Events & Operations', href: '/industries/events-operations-software', icon: CalendarCheck, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Logistics & Supply Chain', href: '/industries/logistics-software-development', icon: Route, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Real Estate', href: '/industries/real-estate-software-development', icon: Briefcase, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Insurance', href: '/industries/insurance-software-development', icon: ShieldCheck, color: 'oklch(0.7 0.19 340)' },
 ]
 
 const aiItems = [
