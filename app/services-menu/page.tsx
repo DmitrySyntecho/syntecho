@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Zap, FileText, Users, Shield, Workflow } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 import { ServiceMenuCard } from './service-menu-card'
