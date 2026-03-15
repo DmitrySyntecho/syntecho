@@ -447,64 +447,72 @@ const servicesData: Record<string, ServiceData> = {
   },
   'software-development-consulting': {
     icon: Users,
-    title: 'Software Development Consulting',
-    subtitle: 'Strategic technology guidance for competitive advantage',
-    description: 'Software development consulting for companies making critical technology decisions. We provide unbiased guidance on architecture, platform selection, team structure, and technology strategy - helping you build the right foundation for scaling.',
-    metaTitle: 'Software Development Consulting | Tech Strategy & Architecture | Syntheco',
-    metaDescription: 'Expert software development consulting. Technology strategy, system architecture, team building, and technical advisory for growing companies.',
-    keywords: ['software development consulting', 'technology consulting', 'software architecture consulting', 'tech strategy', 'CTO services', 'technical advisory'],
+    title: 'Software Development Consulting for Smarter System Decisions',
+    subtitle: 'We help businesses define software priorities, evaluate existing systems, plan architecture, reduce implementation risk, and move toward the right solution with more clarity',
+    description: 'Syntecho provides software development consulting services to help businesses plan systems, evaluate architecture, improve workflows, assess platforms, and define the right path for implementation. Consulting helps you understand your current environment, identify bottlenecks, evaluate options, define requirements, assess integrations, and plan phased implementation.',
+    metaTitle: 'Software Development Consulting Services for Business Systems | Syntecho',
+    metaDescription: 'Syntecho provides software development consulting services to help businesses plan systems, evaluate architecture, improve workflows, assess platforms, and define the right path for implementation.',
+    keywords: ['software development consulting', 'software development consulting services', 'software development consultant', 'software development consulting company', 'software development consultants', 'software development consulting firm', 'software development consultation', 'software development advisory services'],
     benefits: [
-      'Unbiased guidance (no vendor relationships to hide)',
-      'Experience across industries and technology choices - best practices from thousands of implementations',
-      'Identify hidden risks before expensive mistakes',
-      'Architecture that supports 10x growth without redesign',
-      'Team structure recommendations aligned with your strategy',
-      'Vendor evaluation and negotiation on your behalf',
+      'Better decisions before development - clarity before major investment',
+      'Clear priorities and requirements defined upfront',
+      'Reduced implementation risk through structured discovery and planning',
+      'Stronger alignment across teams on strategy and direction',
+      'A more practical roadmap for execution and scaling',
+      'Business-first analysis that guides technical decisions',
     ],
     useCases: [
       { 
-        title: 'Technology Roadmap Planning', 
-        description: 'Define your 2-3 year technology strategy aligned with business goals. Prioritize platform migrations, modernization efforts, and build-vs-buy decisions.' 
+        title: 'Evaluating Whether to Build or Buy', 
+        description: 'Determine if custom development, platform implementation, or SaaS solutions make sense for your specific situation. Understand costs, timelines, and trade-offs.' 
       },
       { 
-        title: 'Architecture & System Design', 
-        description: 'Design scalable systems for growth or review existing architecture for bottlenecks. We produce documented designs, data models, and migration plans.' 
+        title: 'Defining a Custom Software Roadmap', 
+        description: 'Plan phased custom development with clear priorities, milestones, and success metrics. Understand what to build first, what to integrate, what to defer.' 
       },
       { 
-        title: 'Technical Due Diligence', 
-        description: 'Pre-acquisition assessment of target company technology. M&A teams need to understand tech debt, scalability issues, and hidden costs before closing deals.' 
+        title: 'Planning ERP or CRM Integrations', 
+        description: 'Assess platform fit, plan integration strategy with existing systems, define custom development needs, and prepare for implementation.' 
       },
       { 
-        title: 'Platform & Vendor Selection', 
-        description: 'Evaluate enterprise platforms (ERPs, CRMs, data warehouses). We compare options objectively, negotiate terms, and plan implementation.' 
+        title: 'Reviewing Portal or Internal Tool Concepts', 
+        description: 'Evaluate proposed applications for workflow fit, architecture feasibility, integration points, and implementation approach before committing resources.' 
       },
       { 
-        title: 'Engineering Team Building', 
-        description: 'Structure your engineering org, define roles, hire the right people. We interview candidates, assess culture fit, and mentor early leads.' 
+        title: 'Assessing Legacy System Modernization', 
+        description: 'Understand current state, identify technical debt, evaluate migration approaches, and plan phased modernization strategy.' 
       },
       { 
-        title: 'Fractional CTO Services', 
-        description: 'Part-time technology leadership for companies without a full-time CTO. Set strategy, evaluate decisions, hire leadership, and guide execution.' 
+        title: 'Structuring Workflow Automation Opportunities', 
+        description: 'Identify automation potential, prioritize high-impact opportunities, plan implementation, and reduce manual process friction.' 
+      },
+      { 
+        title: 'Preparing for Phased Digital Transformation', 
+        description: 'Define multi-phase technology strategy, align business and technical priorities, and establish clear execution roadmap.' 
+      },
+      { 
+        title: 'Clarifying Requirements Before Development Starts', 
+        description: 'Conduct structured discovery to document clear requirements, define scope, assess risks, and avoid costly development direction changes.' 
       },
     ],
-    integrations: ['Architecture Frameworks', 'Cloud Platforms', 'Development Methodologies', 'Security Practices', 'Compliance Standards', 'DevOps Patterns'],
+    integrations: ['Architecture Planning', 'System Analysis', 'Workflow Evaluation', 'Platform Assessment', 'Integration Strategy', 'Risk Reduction'],
     process: [
-      { step: 'Strategic Discovery', description: 'Understand your business model, growth plans, current technology, and constraints. We ask the hard questions.' },
-      { step: 'Assessment & Analysis', description: 'Evaluate existing systems, team capabilities, and competitive landscape. Identify opportunities and risks.' },
-      { step: 'Recommendations & Options', description: 'Present multiple options with pros/cons, costs, and timelines. No "one size fits all" - solutions tailored to your situation.' },
-      { step: 'Roadmap Development', description: 'Create phased implementation plans with clear milestones, budgets, and success metrics.' },
-      { step: 'Implementation Support', description: 'Guide execution, review decisions, manage vendor relationships, and ensure quality delivery.' },
-      { step: 'Ongoing Advisory', description: 'Monthly strategic reviews and decision support as your technology evolves.' },
+      { step: 'Business-First Discovery', description: 'Understand your business goals, current workflows, challenges, and vision. We learn how your business actually operates and what success looks like.' },
+      { step: 'Structured System Assessment', description: 'Analyze existing systems, processes, team structure, and technology landscape. Identify bottlenecks, inefficiencies, and opportunities.' },
+      { step: 'Options and Recommendations', description: 'Present multiple strategic paths with clear pros/cons, costs, risks, and timelines. Tailor guidance to your specific situation, not generic advice.' },
+      { step: 'Practical Implementation Roadmap', description: 'Develop phased roadmap with clear priorities, milestones, dependencies, and success metrics that guide actual execution.' },
+      { step: 'Advisory Support During Execution', description: 'Guide your team through implementation decisions, review vendor selections, manage timelines, and ensure quality delivery.' },
+      { step: 'Implementation-Aware Guidance', description: 'Provide ongoing strategic support as your technology evolves, helping you adapt and scale.' },
     ],
     faqs: [
-      { question: 'When should we hire a consulting firm vs an internal CTO?', answer: 'Consulting is best for specific strategic questions (platform selection, architecture review, team building). Long-term execution needs an internal CTO. Most companies benefit from both.' },
-      { question: 'What exactly do we get from consulting?', answer: 'Deliverables depend on engagement. Typically: written assessments, architecture diagrams, roadmaps, vendor comparisons, and recorded strategy sessions. All IP is yours.' },
-      { question: 'How is consulting different from hiring developers?', answer: 'Consulting = making the right decisions. Development = building software. Consulting guides the "what and why". Developers handle the "how". You often need both.' },
-      { question: 'Can you help us evaluate and negotiate with vendors?', answer: 'Yes, that is a core consulting service. We evaluate platforms objectively and negotiate pricing and terms on your behalf - usually saving more than our fees.' },
-      { question: 'How long is a typical consulting engagement?', answer: 'One-time strategic assessments: 4-6 weeks. Detailed roadmaps: 8-12 weeks. Ongoing advisory: Monthly retainers. It depends on your questions and pace.' },
-      { question: 'Can consulting help us interview and hire developers?', answer: 'Yes. We help define roles, screen resumes, conduct technical interviews, and assess culture fit. We build your team right from the start.' },
+      { question: 'What is software development consulting?', answer: 'Software development consulting helps businesses make strategic technology decisions. We analyze your situation, define requirements, evaluate options, and create roadmaps before development starts. Consulting is about reducing risk and ensuring you invest in the right solution.' },
+      { question: 'What does a software development consultant do?', answer: 'Consultants analyze your systems and workflows, identify opportunities and risks, evaluate platform and technology options, define clear requirements, and create phased implementation roadmaps. We guide strategy before development begins - helping you answer "what" and "why" before builders tackle "how".' },
+      { question: 'Is consulting only for companies planning custom software?', answer: 'No. Consulting helps with custom software planning, platform evaluation and implementation, system modernization, workflow automation opportunities, and general technology strategy. It applies whenever you need clarity before major technology investment.' },
+      { question: 'Can software development consulting help with existing systems?', answer: 'Yes. We assess existing systems for technical debt and modernization potential, plan integration strategies, evaluate whether to extend or replace, and help structure improvement roadmaps. Many engagements focus on improving what you already have.' },
+      { question: 'Does consulting lead into implementation?', answer: 'Often, yes. After consulting defines strategy and roadmap, implementation typically follows. However, consulting can be standalone - you might use our recommendations with another vendor. We are advisory partners first.' },
+      { question: 'How do we know if consulting is the right first step?', answer: 'Consulting makes sense when: you are unclear about what to build, you have disconnected systems causing friction, you face uncertainty about custom vs. platform, you want to reduce risk before major investment, or you need help defining requirements before development starts. If you are ready to build and know exactly what you need, development might be the first step.' },
     ],
-    relatedServices: ['software-development-services', 'business-systems-engineering', 'custom-software-development'],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'custom-application-development', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
   },
   'odoo-integration-services': {
     icon: Plug,
