@@ -82,68 +82,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How long does a systems audit take?', answer: 'A typical audit takes 1-2 weeks depending on the complexity of your stack. You get a detailed report with prioritized recommendations.' },
       { question: 'Can you work with our internal team?', answer: 'Absolutely. We can lead the project end-to-end or work alongside your developers and ops team.' },
     ],
-    relatedServices: ['automation-integrations', 'custom-software-development', 'odoo-integration-services'],
-  },
-  'custom-software-development': {
-    icon: Code,
-    title: 'Custom Software Development',
-    subtitle: 'Strategic software systems built for competitive advantage',
-    description: 'Custom software development for mid-market companies and enterprises that outgrow generic tools. We build the operational systems that give you competitive advantage: from real-time inventory management to AI-powered forecasting. Not outsourcing - strategic partnerships with businesses growing faster than their technology.',
-    metaTitle: 'Custom Software Development Services | Enterprise Solutions | Syntheco',
-    metaDescription: 'Strategic custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms that work exactly how your business works.',
-    keywords: ['custom software development', 'custom software development services', 'bespoke software', 'custom business software', 'enterprise software development'],
-    benefits: [
-      'Software engineered around your exact workflows, not forced into generic boxes',
-      'Full ownership of code and data - no licensing lockdown or per-user fees',
-      'Systems that scale with your growth without expensive migrations',
-      'Integration with your entire tech stack, not siloed solutions',
-      'Competitive moat through proprietary technology and processes',
-      'Clear cost structure with transparent timelines and fixed scopes when needed',
-    ],
-    useCases: [
-      { 
-        title: 'Operational Systems', 
-        description: 'Real-time inventory management, dynamic pricing, fulfillment automation, and resource scheduling built to your exact workflows - not Shopify plugins or generic WMS.' 
-      },
-      { 
-        title: 'SaaS Platforms', 
-        description: 'Multi-tenant platforms with subscriptions, usage tracking, and customer reporting. Whether you are monetizing a tool or serving your market, we engineer production-grade infrastructure.' 
-      },
-      { 
-        title: 'Data Integration Hubs', 
-        description: 'Connect CRM, billing, operations, and analytics into unified dashboards. Data flows consistently; reporting is real-time; no manual data entry between systems.' 
-      },
-      { 
-        title: 'Internal AI Systems', 
-        description: 'Custom ML models for demand forecasting, anomaly detection, customer churn prediction, and workflow optimization - built into your operations.' 
-      },
-      { 
-        title: 'Legacy Migration', 
-        description: 'Escape outdated mainframe systems or monolithic apps. We modernize your architecture while preserving data and business logic - zero business downtime.' 
-      },
-      { 
-        title: 'API and Integration Layer', 
-        description: 'Build the backbone that connects all your tools. GraphQL APIs, webhooks, and real-time event streams that enable your whole stack to communicate.' 
-      },
-    ],
-    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Redis', 'Stripe', 'AWS', 'Vercel', 'Docker', 'Kubernetes'],
-    process: [
-      { step: 'Strategic Discovery', description: 'Deep stakeholder interviews, workflow mapping, and competitive analysis. We understand not just what you need, but why you need it.' },
-      { step: 'Architecture Design', description: 'Scalable system design with clear data models, service boundaries, and integration points. You review and approve before a line of code is written.' },
-      { step: 'Sprint Development', description: 'Bi-weekly sprints with working software demos, your feedback, and continuous iteration. No surprises at launch - you guide the direction.' },
-      { step: 'Quality Assurance', description: 'Automated test coverage, load testing, and security scanning. Your systems are production-ready from day one.' },
-      { step: 'Staged Rollout', description: 'Controlled production deployment with monitoring, runbooks, and on-call support. We own reliability - not you.' },
-      { step: 'Growth Support', description: 'Post-launch retainers for optimization, feature expansion, and scaling as your business grows.' },
-    ],
-    faqs: [
-      { question: 'When should we build custom software vs use a platform?', answer: 'Custom when your competitive advantage depends on unique workflows, data, or capabilities. Platforms for standard processes. Many companies use both - custom for differentiators, platforms for commodity functions.' },
-      { question: 'How much does custom software development really cost?', answer: 'Complexity drives cost, not features. A well-scoped project that solves a real problem typically ranges $100K-$500K+. We provide fixed estimates after discovery and can structure payment across milestones.' },
-      { question: 'How do you handle scope creep?', answer: 'Clear requirements, written specifications, and milestone-based delivery. New requests go into future phases or are prioritized in sprint planning. You always see working software and control the direction.' },
-      { question: 'Can we expand the system later?', answer: 'That is the entire point of custom development - your architecture is designed for growth. Adding features in year two costs a fraction of rebuilding.' },
-      { question: 'What if we need developers fast?', answer: 'We can structure team augmentation where our developers embed with yours, or lead full projects independently. We integrate into your existing culture and processes.' },
-      { question: 'Who owns the code?', answer: 'You do. Full source code, documentation, and infrastructure access. If you part ways, you have everything to operate or hand off to another team.' },
-    ],
-    relatedServices: ['business-systems-engineering', 'software-development-services', 'automation-integrations'],
+    relatedServices: ['custom-software-development-services', 'odoo-integration-services', 'custom-application-development'],
   },
   'custom-software-development-services': {
     icon: Code,
@@ -212,169 +151,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Do all custom software projects need to start with a full rebuild?', answer: 'Not necessarily. Sometimes we modernize existing systems, migrate off legacy platforms, or enhance current applications. Often projects combine new custom development with system integrations - connecting new software to your existing stack. We assess your situation and recommend the most cost-effective path.' },
       { question: 'How do we know if we need custom software?', answer: 'You likely need custom software if: workflows are too specific for standard tools, teams use too many disconnected systems, manual work is slowing execution, you need stronger visibility and control, growth is exposing system limitations, or off-the-shelf tools require painful workarounds. If your processes are standard industry practice, platforms are usually better.' },
     ],
-    relatedServices: ['software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
-  },
-  'automation-integrations': {
-    icon: Workflow,
-    title: 'Automation & Integrations',
-    subtitle: 'Connect any system, automate any workflow',
-    description: 'We build custom API integrations, workflow automation, and AI-powered processes that eliminate manual data entry, reduce errors, and keep your entire tech stack in sync.',
-    benefits: [
-      'Custom REST and GraphQL APIs',
-      'AI-powered workflow automation',
-      'Webhook-based event processing',
-      'ETL pipelines for data migration',
-      'Real-time data synchronization',
-    ],
-    useCases: [
-      { title: 'System Integration', description: 'Connect CRM, ERP, accounting, and custom tools into a unified data ecosystem.' },
-      { title: 'AI Process Automation', description: 'Deploy AI to handle data classification, document processing, and intelligent routing.' },
-      { title: 'Workflow Automation', description: 'Automate repetitive tasks like data entry, notifications, and report generation.' },
-      { title: 'Third-Party APIs', description: 'Integrate with any third-party service using their API, from shipping to social media.' },
-    ],
-    integrations: ['REST APIs', 'GraphQL', 'Webhooks', 'OpenAI', 'Zapier', 'Make', 'AWS Lambda', 'Message Queues'],
-    process: [
-      { step: 'Integration Mapping', description: 'Document all systems, data flows, and transformation requirements.' },
-      { step: 'API & Workflow Design', description: 'Design scalable architecture with proper authentication and error handling.' },
-      { step: 'Development', description: 'Build integrations with comprehensive error handling and logging.' },
-      { step: 'Testing', description: 'End-to-end testing of all data flows, edge cases, and failure scenarios.' },
-      { step: 'Monitoring', description: 'Set up real-time monitoring, alerting, and dashboards for all integrations.' },
-    ],
-    faqs: [
-      { question: 'Can you integrate with legacy systems?', answer: 'Yes, we work with legacy APIs, SOAP services, FTP transfers, and even screen scraping when necessary.' },
-      { question: 'How do you handle API rate limits?', answer: 'We implement queuing, backoff strategies, and caching to work within rate limits while maximizing throughput.' },
-      { question: 'Can you replace our Zapier workflows?', answer: 'Yes, we often replace fragile Zapier/Make workflows with robust, custom-built integrations that are faster and more reliable.' },
-      { question: 'Do you build AI-powered automations?', answer: 'Yes, we integrate AI models for document processing, data extraction, classification, and intelligent routing into your workflows.' },
-    ],
-    relatedServices: ['business-systems-engineering', 'odoo-integration-services', 'custom-software-development'],
-  },
-  'portals-dashboards': {
-    icon: LayoutDashboard,
-    title: 'Portals & Dashboards',
-    subtitle: 'Real-time visibility for your team and customers',
-    description: 'We build client portals, admin dashboards, and reporting interfaces that give your team and customers self-service access to the data and actions they need.',
-    benefits: [
-      'Custom client-facing portals',
-      'Role-based admin dashboards',
-      'Real-time analytics and reporting',
-      'Self-service tools that reduce support load',
-      'Mobile-responsive interfaces',
-    ],
-    useCases: [
-      { title: 'Client Portals', description: 'Self-service portals where customers can manage accounts, view invoices, and track orders.' },
-      { title: 'Admin Dashboards', description: 'Internal tools for managing users, content, orders, and business operations.' },
-      { title: 'Reporting Interfaces', description: 'Custom dashboards that pull data from multiple sources into actionable views.' },
-      { title: 'Partner Portals', description: 'Vendor and partner management interfaces with role-based access control.' },
-    ],
-    integrations: ['React', 'Next.js', 'Chart.js', 'D3.js', 'PostgreSQL', 'Supabase', 'Stripe', 'REST APIs'],
-    process: [
-      { step: 'Requirements & Wireframes', description: 'Define user roles, data sources, and key workflows with wireframes.' },
-      { step: 'UI/UX Design', description: 'Design intuitive interfaces with proper information hierarchy and navigation.' },
-      { step: 'Development', description: 'Build with real-time data, role-based access, and responsive design.' },
-      { step: 'Integration', description: 'Connect to your existing systems and data sources.' },
-      { step: 'Launch & Iterate', description: 'Deploy with analytics tracking and iterate based on user behavior.' },
-    ],
-    faqs: [
-      { question: 'Can customers log in and see their own data?', answer: 'Yes, we build secure, role-based portals where each customer sees only their own data, invoices, and interactions.' },
-      { question: 'Can it pull data from multiple systems?', answer: 'Absolutely. We build unified dashboards that aggregate data from your CRM, billing, support, and custom databases.' },
-      { question: 'Is it mobile-friendly?', answer: 'Yes, all our portals and dashboards are fully responsive and work on tablets and phones.' },
-      { question: 'How do you handle permissions?', answer: 'We implement role-based access control (RBAC) so different users see different data and actions based on their role.' },
-    ],
-    relatedServices: ['custom-software-development', 'custom-application-development', 'support-scale'],
-  },
-  'support-scale': {
-    icon: Headphones,
-    title: 'Support & Scale',
-    subtitle: 'Keep your systems running at peak performance',
-    description: 'Ongoing monitoring, performance optimization, security hardening, and dedicated engineering support. We keep the systems we build -- and the ones you already have -- running smoothly.',
-    benefits: [
-      '24/7 system monitoring and alerting',
-      'Performance optimization and tuning',
-      'Security audits and hardening',
-      'Auto-scaling infrastructure management',
-      'Dedicated engineering support hours',
-    ],
-    useCases: [
-      { title: 'Ongoing Maintenance', description: 'Bug fixes, updates, and improvements on a retainer basis so you always have engineering capacity.' },
-      { title: 'Performance Optimization', description: 'Speed up page loads, optimize databases, and improve Core Web Vitals scores.' },
-      { title: 'Security Hardening', description: 'Protect against DDoS, SQL injection, XSS, and other threats with proper infrastructure setup.' },
-      { title: 'Scaling Support', description: 'Prepare for traffic spikes, optimize cloud costs, and scale infrastructure as you grow.' },
-    ],
-    integrations: ['Cloudflare', 'AWS', 'Vercel', 'DataDog', 'Sentry', 'Docker', 'Kubernetes', 'Terraform'],
-    process: [
-      { step: 'Infrastructure Audit', description: 'Comprehensive review of your current setup, performance, and security posture.' },
-      { step: 'Monitoring Setup', description: 'Deploy 24/7 monitoring with automated alerting and incident response.' },
-      { step: 'Optimization Sprint', description: 'Address immediate performance and security issues in a focused sprint.' },
-      { step: 'Ongoing Retainer', description: 'Dedicated engineering hours for maintenance, improvements, and scaling.' },
-      { step: 'Quarterly Reviews', description: 'Regular health checks with recommendations for continued improvement.' },
-    ],
-    faqs: [
-      { question: 'What does 24/7 monitoring include?', answer: 'Uptime monitoring, error tracking, performance metrics, and automated alerts for any anomalies. Most issues are auto-remediated.' },
-      { question: 'Can you support systems you did not build?', answer: 'Yes, we regularly take over maintenance and support for existing systems built by other teams.' },
-      { question: 'How does the retainer work?', answer: 'You get a fixed number of engineering hours per month for maintenance, improvements, and support. Unused hours roll over.' },
-      { question: 'Can you optimize our cloud costs?', answer: 'Absolutely. We typically reduce cloud costs by 30-50% through right-sizing, reserved instances, and architecture optimization.' },
-    ],
-    relatedServices: ['business-systems-engineering', 'automation-integrations'],
-  },
-  'software-development-services': {
-    icon: Code,
-    title: 'Software Development Services',
-    subtitle: 'Custom systems, portals, integrations, dashboards, and automation for business operations',
-    description: 'Syntecho provides software development services for growing businesses that outgrow standard tools and disconnected systems. We help you plan, build, integrate, and improve software systems around real operations - custom applications, internal tools, client portals, workflow automation, dashboards, and system modernization that support growth.',
-    metaTitle: 'Software Development Services for Business Systems & Custom Solutions | Syntecho',
-    metaDescription: 'Syntecho provides software development services for growing businesses, including custom systems, portals, integrations, dashboards, workflow tools, and AI automation.',
-    keywords: ['software development services', 'software development services company', 'software development service', 'software development consulting services', 'software development solutions', 'custom software development services'],
-    benefits: [
-      'Software systems designed around how your business actually operates, not forcing workflows into generic boxes',
-      'End-to-end ownership from planning through launch and support - no hand-offs or missing pieces',
-      'Full technical ownership of code, data, and infrastructure - no licensing lockdown or per-user fees',
-      'Integration across your entire tech stack - CRM, ERP, accounting, analytics, platforms',
-      'Operational visibility through dashboards and reporting built into your workflows',
-      'Systems that scale with your business growth without expensive migrations or redesigns',
-    ],
-    useCases: [
-      { 
-        title: 'Custom Business Systems', 
-        description: 'Operations management platforms, inventory systems, project tracking, resource scheduling, financial forecasting - built around your exact workflows and processes.' 
-      },
-      { 
-        title: 'Client and Vendor Portals', 
-        description: 'Self-service portals for clients to track orders and manage accounts. Vendor portals for supply chain visibility. Partner platforms extending your business.' 
-      },
-      { 
-        title: 'Workflow Automation', 
-        description: 'Eliminate manual processes: form submission → approval → execution → reporting. Smart routing, notifications, and AI-assisted workflow optimization.' 
-      },
-      { 
-        title: 'Dashboards and Reporting', 
-        description: 'Real-time operational dashboards for leadership and teams. Business intelligence built into your operations instead of external reports and exports.' 
-      },
-      { 
-        title: 'System Integration Services', 
-        description: 'Connect CRM, ERP, accounting, payment processing, and custom systems. Data flows cleanly; reporting is real-time; no manual data entry between tools.' 
-      },
-      { 
-        title: 'Internal Tools and Utilities', 
-        description: 'Custom applications that extend your team capability - data migration tools, analytics engines, client management systems, AI-powered assistants.' 
-      },
-    ],
-    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Salesforce', 'NetSuite', 'Odoo', 'QuickBooks', 'Stripe', 'AWS', 'Vercel'],
-    process: [
-      { step: 'Discovery and Operations Analysis', description: 'We interview stakeholders, map current workflows, identify pain points, and understand your operational challenges. We learn how your business really works.' },
-      { step: 'Requirements and Architecture', description: 'Document clear requirements and design scalable architecture with data models, service boundaries, and integration points. You review and approve before development.' },
-      { step: 'Build and Iterate', description: 'Development in 2-week sprints with working software demos each sprint. Your feedback shapes priorities. You guide direction throughout.' },
-      { step: 'Integration and Implementation', description: 'We integrate with existing systems, handle data migration carefully, and prepare your team for go-live with comprehensive training and documentation.' },
-      { step: 'Production Launch', description: 'Controlled rollout with monitoring, alerting, and on-call support. We own reliability during launch - your team transitions smoothly to operations.' },
-      { step: 'Ongoing Support and Evolution', description: 'Post-launch retainers for optimization, new features, and scaling. Your software evolves with your business needs and growth.' },
-    ],
-    faqs: [
-      { question: 'What are software development services?', answer: 'Software development services involve designing and building software systems specifically for business needs. Unlike off-the-shelf platforms, we engineer solutions around your actual operations, workflows, and integrations. This means better fit, higher efficiency, and less workaround.' },
-      { question: 'What types of software can Syntecho help build?', answer: 'We build internal business systems, client and vendor portals, workflow automation tools, custom dashboards and reporting, integrations between systems, SaaS applications, and customer-facing platforms. Basically any software that gives you operational advantage or extends your capabilities.' },
-      { question: 'Do software development services always mean building from scratch?', answer: 'Not necessarily. Sometimes we modernize existing systems, migrate off legacy platforms, or enhance current applications. Often projects combine custom development with system integrations - connecting new software to your existing stack.' },
-      { question: 'How do I know which software development service we need?', answer: 'It depends on your situation. Custom systems for unique workflows. Portals to extend to clients and partners. Integrations to connect disconnected tools. Dashboards for operational visibility. Consulting to determine the best approach. We help you figure out what your business actually needs.' },
-      { question: 'Can Syntecho work with the tools we already use?', answer: 'Yes, integration with existing systems is core to our approach. We build software that connects seamlessly with CRM, ERP, accounting software, payment processing, and custom systems. We ensure data flows cleanly across your entire tech stack.' },
-    ],
-    relatedServices: ['custom-software-development-services', 'custom-application-development', 'business-systems-engineering', 'automation-integrations', 'odoo-integration-services'],
+    relatedServices: ['custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'business-systems-engineering'],
   },
   'custom-application-development': {
     icon: Code,
@@ -443,7 +220,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Do we need to replace everything to build a custom application?', answer: 'No. Custom applications often work alongside your existing systems. You might build a custom portal on top of Salesforce, or a custom workflow tool that connects to your ERP. We assess your situation and recommend the most practical path - sometimes a focused application makes more sense than a full rebuild.' },
       { question: 'How do I know if we need a custom app?', answer: 'You likely need a custom application if: a specific workflow needs a better system, teams use spreadsheets and email for process management, existing platforms do not provide the right user experience, you need an app connected to your existing systems, or a phased approach makes more sense than a full rebuild. If your needs align with standard industry processes, platforms are usually better. We help you figure out what your business actually needs.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
+    relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'business-systems-engineering'],
   },
   'software-development-consulting': {
     icon: Users,
@@ -512,7 +289,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Does consulting lead into implementation?', answer: 'Often, yes. After consulting defines strategy and roadmap, implementation typically follows. However, consulting can be standalone - you might use our recommendations with another vendor. We are advisory partners first.' },
       { question: 'How do we know if consulting is the right first step?', answer: 'Consulting makes sense when: you are unclear about what to build, you have disconnected systems causing friction, you face uncertainty about custom vs. platform, you want to reduce risk before major investment, or you need help defining requirements before development starts. If you are ready to build and know exactly what you need, development might be the first step.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'custom-application-development', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
+    relatedServices: ['custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'portal-development-services', 'business-systems-engineering'],
   },
   'odoo-integration-services': {
     icon: Plug,
@@ -581,7 +358,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How do we know if Odoo should be the system of record?', answer: 'Odoo works as your operational system of record when it is connected to CRM, finance, inventory, and reporting. If your current setup is fragmented with data in multiple places, Odoo as a hub usually makes sense. We help you assess during discovery.' },
       { question: 'Can Odoo integration help reduce manual work?', answer: 'Yes, that is the primary benefit. Integration eliminates manual exports, data re-entry, and workarounds. Workflows automate across systems. Data stays synchronized without human intervention.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'automation-integrations', 'portals-dashboards', 'api-integration-services', 'business-systems-engineering'],
+    relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'api-integration-services', 'business-systems-engineering'],
   },
   'api-integration-services': {
     icon: Plug,
@@ -650,7 +427,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How do we know what should be integrated first?', answer: 'We prioritize based on business impact - start with connections that eliminate the most manual work or create the biggest operational friction. Usually this is CRM-to-ERP, ERP-to-accounting, or order-to-fulfillment workflows.' },
       { question: 'Can Syntecho help with both integration strategy and implementation?', answer: 'Yes. We can assess your situation and recommend integration strategy, then implement the integrations we design. We can also provide consulting on integration roadmaps or handle implementation if you define the strategy.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portal-development-services', 'business-systems-engineering'],
+    relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'portal-development-services', 'business-systems-engineering'],
   },
   'portal-development-services': {
     icon: LayoutDashboard,
@@ -719,7 +496,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Do portal projects require custom development?', answer: 'Many portals require custom development to fit your specific workflows, integrations, and data structures. Some use portal platforms with configuration, but custom development usually provides better workflow fit and tighter system integration.' },
       { question: 'How do we know if a portal is the right solution?', answer: 'You likely need a portal if: customers or vendors need self-service access to data and status, workflows require approvals and tracking, document management is important, you want to reduce manual email coordination, or you need to connect users to operational systems like ERP or CRM. If your needs are simpler, a dashboard or standard web app might be better.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'automation-integrations'],
+    relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'automation-integrations'],
   },
   'ai-automation-services': {
     icon: Zap,
@@ -780,7 +557,7 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'Is AI automation only for large enterprises?', answer: 'No. AI automation applies to any business that has repetitive manual work. Smaller companies often benefit most because they have limited staff and automation directly improves efficiency. The key is finding the right processes to automate first.' },
       { question: 'How do we know where to start with AI automation?', answer: 'Start with processes that are repetitive, cause delays, or require significant manual effort. Prioritize high-impact workflows - order processing, approval routing, data entry, or reporting. We help you assess and prioritize during the discovery process.' },
     ],
-    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'api-integration-services', 'portal-development-services', 'odoo-integration-services', 'custom-application-development'],
+    relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'api-integration-services', 'portal-development-services', 'odoo-integration-services', 'custom-application-development'],
   },
 }
 
