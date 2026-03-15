@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   description: 'Syntecho provides custom application development services for businesses that need tailored web and business applications, workflow systems, internal tools, portals, and scalable operational software.',
   keywords: 'custom application development, custom application development company, custom application development services, custom application development solutions, custom application development company usa, custom application software development, application development services, business application development services, custom app development company',
   openGraph: {
-    title: 'Custom Application Development Services | Syntecho',
-    description: 'Build custom applications tailored to your business workflows and operations',
+    title: 'Custom Application Development Services for Tailored Business Software | Syntecho',
+    description: 'Build custom applications tailored to your business workflows, processes, and operations. Replace spreadsheets and disconnected tools with connected business software.',
     type: 'website',
   },
 }
@@ -131,6 +131,7 @@ const relatedServices = [
   { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
   { title: 'Portal Development Services', href: '/services/portal-development-services' },
   { title: 'API Integration Services', href: '/services/api-integration-services' },
+  { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
   { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
   { title: 'AI Automation Services', href: '/services/ai-automation-services' },
 ]
