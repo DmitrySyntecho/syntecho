@@ -1,8 +1,9 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import { ChevronRight, DollarSign, TrendingUp, Zap } from 'lucide-react'
+import { ChevronRight, DollarSign, TrendingUp, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from './step-progress'
+import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate } from '@/lib/estimator-scoring'
 
 interface EstimatorData {
   projectType?: string
@@ -161,26 +162,60 @@ export function SoftwareProjectEstimator() {
 
   const handleSubmit = async () => {
     setSubmitting(true)
+    
+    // Calculate complexity score
+    const score = calculateEstimatorScore(formData)
+    const budgetEstimate = getBudgetEstimate(score.complexity)
+    const timelineEstimate = getTimelineEstimate(score.complexity)
+    
     try {
-      // Submit to API
+      // Submit to API with score data
       const response = await fetch('/api/estimator/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          complexityScore: score.total,
+          complexityLevel: score.complexity,
+          budgetMin: budgetEstimate.min,
+          budgetMax: budgetEstimate.max,
+          timelineWeeks: timelineEstimate.max,
+        }),
       })
 
       if (response.ok) {
         setCompleted(true)
-        // Redirect after 2 seconds
+        // Redirect with scoring data
+        const params = new URLSearchParams({
+          type: 'cost-estimator',
+          email: formData.email || '',
+          score: String(score.total),
+          complexity: score.complexity,
+          rangeMin: String(budgetEstimate.min),
+          rangeMax: String(budgetEstimate.max),
+          timeline: String(timelineEstimate.max),
+        })
         setTimeout(() => {
-          window.location.href = `/qualify/thank-you?type=cost-estimator&email=${formData.email}`
+          window.location.href = `/qualify/thank-you?${params.toString()}`
         }, 2000)
       }
     } catch (error) {
       console.error('[v0] Estimator submission error:', error)
+      const score = calculateEstimatorScore(formData)
+      const budgetEstimate = getBudgetEstimate(score.complexity)
+      const timelineEstimate = getTimelineEstimate(score.complexity)
       setCompleted(true)
+      const params = new URLSearchParams({
+        type: 'cost-estimator',
+        email: formData.email || '',
+        score: String(score.total),
+        complexity: score.complexity,
+        rangeMin: String(budgetEstimate.min),
+        rangeMax: String(budgetEstimate.max),
+        timeline: String(timelineEstimate.max),
+      })
       setTimeout(() => {
-        window.location.href = `/qualify/thank-you?type=cost-estimator&email=${formData.email}`
+        window.location.href = `/qualify/thank-you?${params.toString()}`
       }, 2000)
     }
   }
@@ -309,8 +344,61 @@ export function SoftwareProjectEstimator() {
         )}
       </div>
 
+      {/* Results Preview - Show on final step */}
+      {isLastStep && currentAnswer && (
+        <div className="mt-10 bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 border border-primary/20 rounded-xl p-6 md:p-8">
+          {(() => {
+            const score = calculateEstimatorScore(formData)
+            const budgetEstimate = getBudgetEstimate(score.complexity)
+            const timelineEstimate = getTimelineEstimate(score.complexity)
+            
+            return (
+              <div className="space-y-6">
+                <div className="text-center pb-6 border-b border-primary/20">
+                  <h3 className="text-sm font-semibold uppercase tracking-widest text-primary/70 mb-2">Your Project Estimate</h3>
+                  <p className="text-lg text-foreground/60">Based on your responses</p>
+                </div>
+                
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {/* Complexity */}
+                  <div className="text-center">
+                    <div className="flex items-center justify-center gap-2 mb-2">
+                      <BarChart3 size={16} className="text-primary/70" />
+                      <span className="text-xs font-semibold uppercase text-foreground/60">Complexity</span>
+                    </div>
+                    <div className="text-2xl font-bold text-foreground">{getComplexityLabel(score.complexity)}</div>
+                  </div>
+                  
+                  {/* Budget */}
+                  <div className="text-center">
+                    <div className="flex items-center justify-center gap-2 mb-2">
+                      <DollarSign size={16} className="text-primary/70" />
+                      <span className="text-xs font-semibold uppercase text-foreground/60">Investment</span>
+                    </div>
+                    <div className="text-2xl font-bold text-foreground">{budgetEstimate.label}</div>
+                  </div>
+                  
+                  {/* Timeline */}
+                  <div className="text-center">
+                    <div className="flex items-center justify-center gap-2 mb-2">
+                      <Clock size={16} className="text-primary/70" />
+                      <span className="text-xs font-semibold uppercase text-foreground/60">Timeline</span>
+                    </div>
+                    <div className="text-2xl font-bold text-foreground">{timelineEstimate.label}</div>
+                  </div>
+                </div>
+                
+                <div className="text-xs text-foreground/50 text-center pt-2">
+                  This is a preliminary estimate. We will refine details during your consultation.
+                </div>
+              </div>
+            )
+          })()}
+        </div>
+      )}
+
       {/* Footer with CTA */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between mt-8">
         {currentStep > 0 && (
           <button
             onClick={() => setCurrentStep(currentStep - 1)}
