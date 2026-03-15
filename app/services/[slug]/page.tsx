@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug, Zap } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ServiceFAQ } from '@/components/service-faq'
 
@@ -720,6 +720,67 @@ const servicesData: Record<string, ServiceData> = {
       { question: 'How do we know if a portal is the right solution?', answer: 'You likely need a portal if: customers or vendors need self-service access to data and status, workflows require approvals and tracking, document management is important, you want to reduce manual email coordination, or you need to connect users to operational systems like ERP or CRM. If your needs are simpler, a dashboard or standard web app might be better.' },
     ],
     relatedServices: ['software-development-services', 'custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'automation-integrations'],
+  },
+  'ai-automation-services': {
+    icon: Zap,
+    title: 'AI Automation Services for Business Workflows and Operations',
+    subtitle: 'We help businesses design and implement AI automation systems that reduce manual work, improve process flow, connect tools, and support faster, more structured execution across operations',
+    description: 'Syntecho provides AI automation services for businesses that want to improve workflows, reduce manual work, connect systems, and build practical AI-driven operational processes. We help businesses apply AI to workflows that matter: routing requests, organizing information, supporting approvals, handling repetitive actions, improving visibility, and helping teams move faster with less manual effort.',
+    metaTitle: 'AI Automation Services for Business Workflows & Operations | Syntecho',
+    metaDescription: 'Syntecho provides AI automation services for businesses that want to improve workflows, reduce manual work, connect systems, and build practical AI-driven operational processes.',
+    keywords: ['ai automation services', 'ai automation company', 'ai workflow automation services', 'business process automation with ai', 'ai automation solutions', 'ai business automation services', 'ai automation consulting', 'ai automation development services', 'custom ai automation'],
+    benefits: [
+      'Less repetitive manual work - AI handles routine tasks, data entry, and process steps',
+      'Faster workflow execution - automation reduces delays and speeds decision-making',
+      'Better consistency across teams - AI applies consistent rules and logic every time',
+      'Stronger use of system data - AI turns operational data into actionable automation',
+      'Better operational scalability - automate processes without hiring more staff',
+      'More practical AI - automation tied to real workflows and business value',
+    ],
+    useCases: [
+      { 
+        title: 'Workflow Automation with AI', 
+        description: 'Automate request routing, approval workflows, and task assignment. AI learns patterns and prioritizes intelligently.' 
+      },
+      { 
+        title: 'AI-Powered Data Handling', 
+        description: 'Extract information from documents, emails, and systems. AI categorizes, validates, and routes data automatically.' 
+      },
+      { 
+        title: 'Internal Process Automation', 
+        description: 'Automate operational processes: order processing, invoicing, compliance checks, and status updates.' 
+      },
+      { 
+        title: 'AI Agents and Task Support Systems', 
+        description: 'Build AI agents that handle repetitive tasks, respond to queries, and assist with operational work.' 
+      },
+      { 
+        title: 'ERP, CRM, and API-Connected Automation', 
+        description: 'AI automation connected to your operational systems - data flows between systems automatically with AI logic.' 
+      },
+      { 
+        title: 'Reporting and Visibility Automation', 
+        description: 'Automate report generation, alerts, and operational dashboards. Get visibility into processes without manual work.' 
+      },
+    ],
+    integrations: ['AI Models', 'LLMs', 'Machine Learning', 'ERP Systems', 'CRM Platforms', 'Workflow Engines', 'APIs', 'Data Pipelines'],
+    process: [
+      { step: 'Workflow and Opportunity Assessment', description: 'Understand current processes, identify manual work, and find where AI can add value. Not every process needs automation.' },
+      { step: 'AI Automation Architecture Design', description: 'Design automation workflows with AI logic, decision points, and integration with operational systems.' },
+      { step: 'AI Automation Development', description: 'Build automation using AI models, workflow engines, and system integrations. Test with real operational data.' },
+      { step: 'System Integration and Data Flow', description: 'Connect automation to ERP, CRM, and operational systems so AI automation is part of real workflows.' },
+      { step: 'Testing, Refinement, and Controls', description: 'Test automation thoroughly, refine AI logic based on results, and establish human controls for exceptions.' },
+      { step: 'Deployment and Ongoing Optimization', description: 'Deploy automation in phases, monitor performance, and continuously improve AI logic based on real-world results.' },
+    ],
+    faqs: [
+      { question: 'What are AI automation services?', answer: 'AI automation services help businesses apply artificial intelligence to repetitive workflows and operational processes. Instead of hiring more staff to handle manual work, AI automation handles routine tasks, data entry, approvals, routing, and decision-making. The goal is less manual work, faster execution, and more consistent operations.' },
+      { question: 'What is the difference between AI automation and traditional automation?', answer: 'Traditional automation follows fixed rules: "if this happens, do that." AI automation learns patterns and adapts. It can prioritize intelligently, handle variations, and improve over time. AI automation is better for complex processes with judgment involved. Traditional automation is better for highly predictable workflows.' },
+      { question: 'Can AI automation connect to our existing systems?', answer: 'Yes, AI automation should connect to your operational systems. We build automation that integrates with ERP, CRM, accounting, and custom systems so AI logic operates on real operational data and feeds results back into your workflows.' },
+      { question: 'Do AI automation projects require custom development?', answer: 'Most AI automation projects require custom development to fit your specific workflows, data, and systems. Some use AI automation platforms with configuration, but custom development usually provides better workflow fit and tighter system integration.' },
+      { question: 'Is AI automation only for large enterprises?', answer: 'No. AI automation applies to any business that has repetitive manual work. Smaller companies often benefit most because they have limited staff and automation directly improves efficiency. The key is finding the right processes to automate first.' },
+      { question: 'How do we know where to start with AI automation?', answer: 'Start with processes that are repetitive, cause delays, or require significant manual effort. Prioritize high-impact workflows - order processing, approval routing, data entry, or reporting. We help you assess and prioritize during the discovery process.' },
+    ],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'api-integration-services', 'portal-development-services', 'odoo-integration-services', 'custom-application-development'],
   },
 }
 

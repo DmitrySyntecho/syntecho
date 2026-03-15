@@ -10,7 +10,7 @@ import {
   Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck,
   Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck,
   BookOpen, FileText, CheckSquare, HelpCircle,
-  Users, Route, Lock, Mail
+  Users, Route, Lock, Mail, Zap
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
@@ -31,6 +31,7 @@ const servicesItems = [
   { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
   { name: 'Odoo Integration Services', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
   { name: 'API Integration Services', href: '/services/api-integration-services', icon: Plug, color: 'oklch(0.72 0.19 145)' },
+  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
 ]
 
 const industriesItems = [
