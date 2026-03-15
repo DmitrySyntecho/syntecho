@@ -311,63 +311,62 @@ const servicesData: Record<string, ServiceData> = {
   'software-development-services': {
     icon: Code,
     title: 'Software Development Services',
-    subtitle: 'Full-cycle engineering from concept to operations',
-    description: 'End-to-end software development services for companies building products or solving operational challenges. We own the full lifecycle: discovery, design, build, launch, and scale. Whether you need a new platform, system modernization, or team augmentation - we deliver production-grade software.',
-    metaTitle: 'Software Development Services | Full-Cycle Engineering | Syntheco',
-    metaDescription: 'End-to-end software development services. We handle discovery through deployment and ongoing support. Custom web apps, SaaS, internal tools, and system modernization.',
-    keywords: ['software development services', 'full-cycle software development', 'software engineering services', 'custom development', 'web application development'],
+    subtitle: 'Custom systems, portals, integrations, dashboards, and automation for business operations',
+    description: 'Syntecho provides software development services for growing businesses that outgrow standard tools and disconnected systems. We help you plan, build, integrate, and improve software systems around real operations - custom applications, internal tools, client portals, workflow automation, dashboards, and system modernization that support growth.',
+    metaTitle: 'Software Development Services for Business Systems & Custom Solutions | Syntecho',
+    metaDescription: 'Syntecho provides software development services for growing businesses, including custom systems, portals, integrations, dashboards, workflow tools, and AI automation.',
+    keywords: ['software development services', 'software development services company', 'software development service', 'software development consulting services', 'software development solutions', 'custom software development services'],
     benefits: [
-      'Full responsibility from discovery to production - no hand-offs or missing pieces',
-      'Dedicated team that becomes extension of your organization, not vendor commodity',
-      'Agile methodology with bi-weekly demos - you control direction and priorities',
-      'Modern technology stack (React, Next.js, Python, PostgreSQL) with cloud-native architecture',
-      'Built-in quality: automated testing, performance optimization, security hardening',
-      'Post-launch support and retainer options for continued growth and iteration',
+      'Software systems designed around how your business actually operates, not forcing workflows into generic boxes',
+      'End-to-end ownership from planning through launch and support - no hand-offs or missing pieces',
+      'Full technical ownership of code, data, and infrastructure - no licensing lockdown or per-user fees',
+      'Integration across your entire tech stack - CRM, ERP, accounting, analytics, platforms',
+      'Operational visibility through dashboards and reporting built into your workflows',
+      'Systems that scale with your business growth without expensive migrations or redesigns',
     ],
     useCases: [
       { 
-        title: 'Product Development', 
-        description: 'Launch your SaaS product or platform. We handle infrastructure, user auth, billing, analytics, and everything needed for a production-grade service.' 
+        title: 'Custom Business Systems', 
+        description: 'Operations management platforms, inventory systems, project tracking, resource scheduling, financial forecasting - built around your exact workflows and processes.' 
       },
       { 
-        title: 'MVP Acceleration', 
-        description: 'Validate your idea fast. We build lean MVPs in 6-8 weeks with core functionality and room to iterate based on market feedback.' 
+        title: 'Client and Vendor Portals', 
+        description: 'Self-service portals for clients to track orders and manage accounts. Vendor portals for supply chain visibility. Partner platforms extending your business.' 
       },
       { 
-        title: 'Enterprise Systems', 
-        description: 'Mission-critical software for large operations: 24/7 uptime, audit trails, compliance, scaling to millions of transactions.' 
+        title: 'Workflow Automation', 
+        description: 'Eliminate manual processes: form submission → approval → execution → reporting. Smart routing, notifications, and AI-assisted workflow optimization.' 
       },
       { 
-        title: 'Mobile + Web', 
-        description: 'Connected ecosystem with React/Next.js web apps and React Native mobile clients - same backend, consistent experience across devices.' 
+        title: 'Dashboards and Reporting', 
+        description: 'Real-time operational dashboards for leadership and teams. Business intelligence built into your operations instead of external reports and exports.' 
       },
       { 
-        title: 'API & Backend Services', 
-        description: 'Build the core backend powering your operations. GraphQL or REST APIs, real-time event systems, and worker infrastructure.' 
+        title: 'System Integration Services', 
+        description: 'Connect CRM, ERP, accounting, payment processing, and custom systems. Data flows cleanly; reporting is real-time; no manual data entry between tools.' 
       },
       { 
-        title: 'Dashboard & Analytics', 
-        description: 'Real-time operational dashboards and business intelligence interfaces. See your data work for you instead of getting lost in spreadsheets.' 
+        title: 'Internal Tools and Utilities', 
+        description: 'Custom applications that extend your team capability - data migration tools, analytics engines, client management systems, AI-powered assistants.' 
       },
     ],
-    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Redis', 'Stripe', 'AWS', 'Vercel', 'Docker', 'Sentry'],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Salesforce', 'NetSuite', 'Odoo', 'QuickBooks', 'Stripe', 'AWS', 'Vercel'],
     process: [
-      { step: 'Strategic Discovery', description: 'Understand your business model, competitive landscape, and technical requirements. We ask hard questions to get it right.' },
-      { step: 'Architecture & Design', description: 'Propose scalable system architecture, data models, and user experience flows for your approval before development.' },
-      { step: 'Incremental Development', description: 'Build in 2-week sprints with working software delivered each sprint. Demos with your team inform the next sprint.' },
-      { step: 'Quality & Testing', description: 'Automated test coverage, load testing under realistic conditions, and security scanning built into every deployment.' },
-      { step: 'Production Launch', description: 'Controlled rollout with monitoring, alerting, and runbooks. We own reliability for the first 30-90 days.' },
-      { step: 'Scaling & Evolution', description: 'Retainer-based support for new features, performance optimization, and scaling as your user base grows.' },
+      { step: 'Discovery and Operations Analysis', description: 'We interview stakeholders, map current workflows, identify pain points, and understand your operational challenges. We learn how your business really works.' },
+      { step: 'Requirements and Architecture', description: 'Document clear requirements and design scalable architecture with data models, service boundaries, and integration points. You review and approve before development.' },
+      { step: 'Build and Iterate', description: 'Development in 2-week sprints with working software demos each sprint. Your feedback shapes priorities. You guide direction throughout.' },
+      { step: 'Integration and Implementation', description: 'We integrate with existing systems, handle data migration carefully, and prepare your team for go-live with comprehensive training and documentation.' },
+      { step: 'Production Launch', description: 'Controlled rollout with monitoring, alerting, and on-call support. We own reliability during launch - your team transitions smoothly to operations.' },
+      { step: 'Ongoing Support and Evolution', description: 'Post-launch retainers for optimization, new features, and scaling. Your software evolves with your business needs and growth.' },
     ],
     faqs: [
-      { question: 'What technologies do you use and why?', answer: 'React/Next.js for frontend (fast, scalable, great DX), Node.js or Python for backend (both excellent for different use cases), PostgreSQL for data (proven, reliable, powerful). We choose tools based on your problem, not trends.' },
-      { question: 'How do you stay within budget and timeline?', answer: 'Clear scope agreements, fixed-price estimates for defined features, and milestone-based payments. If scope expands, we discuss and reprioritize rather than just add work.' },
-      { question: 'Can we see progress before launch?', answer: 'Absolutely - bi-weekly demos are core to our process. You see working software every two weeks and guide the direction. No launch surprises.' },
-      { question: 'What happens if we want to change direction?', answer: 'That is why we use agile. New requirements get prioritized with existing work. We adapt instead of fight requirements changes.' },
-      { question: 'Do you support systems you did not build?', answer: 'Yes, we regularly take over maintenance and support for systems built by other teams. We audit, document, and integrate quickly.' },
-      { question: 'What about team continuity after launch?', answer: 'Your core team stays through launch and post-launch. We offer retainers or dedicated support hours so there are no knowledge gaps when transitioning to operations.' },
+      { question: 'What are software development services?', answer: 'Software development services involve designing and building software systems specifically for business needs. Unlike off-the-shelf platforms, we engineer solutions around your actual operations, workflows, and integrations. This means better fit, higher efficiency, and less workaround.' },
+      { question: 'What types of software can Syntecho help build?', answer: 'We build internal business systems, client and vendor portals, workflow automation tools, custom dashboards and reporting, integrations between systems, SaaS applications, and customer-facing platforms. Basically any software that gives you operational advantage or extends your capabilities.' },
+      { question: 'Do software development services always mean building from scratch?', answer: 'Not necessarily. Sometimes we modernize existing systems, migrate off legacy platforms, or enhance current applications. Often projects combine custom development with system integrations - connecting new software to your existing stack.' },
+      { question: 'How do I know which software development service we need?', answer: 'It depends on your situation. Custom systems for unique workflows. Portals to extend to clients and partners. Integrations to connect disconnected tools. Dashboards for operational visibility. Consulting to determine the best approach. We help you figure out what your business actually needs.' },
+      { question: 'Can Syntecho work with the tools we already use?', answer: 'Yes, integration with existing systems is core to our approach. We build software that connects seamlessly with CRM, ERP, accounting software, payment processing, and custom systems. We ensure data flows cleanly across your entire tech stack.' },
     ],
-    relatedServices: ['custom-software-development', 'custom-application-development', 'business-systems-engineering'],
+    relatedServices: ['custom-software-development-services', 'custom-application-development', 'business-systems-engineering', 'automation-integrations', 'odoo-integration-services'],
   },
   'custom-application-development': {
     icon: Code,
