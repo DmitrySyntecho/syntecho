@@ -1,8 +1,9 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import { ChevronRight, DollarSign, TrendingUp, Zap, Clock, BarChart3 } from 'lucide-react'
+import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from './step-progress'
+import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
 
 interface EstimatorData {
@@ -13,6 +14,7 @@ interface EstimatorData {
   budgetRange?: string
   integrationsNeeded?: string[]
   email?: string
+  phone?: string
 }
 
 interface EstimatorStep {
@@ -101,56 +103,48 @@ export function SoftwareProjectEstimator() {
   const step = steps[currentStep]
   const currentAnswer = getAnswerForStep(currentStep, formData)
   const isLastStep = currentStep === steps.length - 1
-  const hasAnswer = currentAnswer !== undefined && currentAnswer !== '' && (Array.isArray(currentAnswer) ? currentAnswer.length > 0 : true)
+
+  // Contact step is valid when both email and phone pass validation
+  const contactValid =
+    isLastStep &&
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email || '') &&
+    (formData.phone || '').replace(/\D/g, '').length >= 10
+
+  const hasAnswer = isLastStep
+    ? contactValid
+    : currentAnswer !== undefined && currentAnswer !== '' &&
+      (Array.isArray(currentAnswer) ? currentAnswer.length > 0 : true)
 
   function getAnswerForStep(stepIndex: number, data: EstimatorData): any {
     switch (stepIndex) {
-      case 0:
-        return data.projectType
-      case 1:
-        return data.companySize
-      case 2:
-        return data.featuresRequired
-      case 3:
-        return data.timeline
-      case 4:
-        return data.budgetRange
-      case 5:
-        return data.integrationsNeeded
-      case 6:
-        return data.email
-      default:
-        return undefined
+      case 0: return data.projectType
+      case 1: return data.companySize
+      case 2: return data.featuresRequired
+      case 3: return data.timeline
+      case 4: return data.budgetRange
+      case 5: return data.integrationsNeeded
+      case 6: return data.email
+      default: return undefined
     }
   }
 
   const handleAnswer = useCallback((answer: string | string[]) => {
     const newData = { ...formData }
     switch (currentStep) {
-      case 0:
-        newData.projectType = answer as string
-        break
-      case 1:
-        newData.companySize = answer as string
-        break
-      case 2:
-        newData.featuresRequired = answer as string[]
-        break
-      case 3:
-        newData.timeline = answer as string
-        break
-      case 4:
-        newData.budgetRange = answer as string
-        break
-      case 5:
-        newData.integrationsNeeded = answer as string[]
-        break
-      case 6:
-        newData.email = answer as string
-        break
+      case 0: newData.projectType = answer as string; break
+      case 1: newData.companySize = answer as string; break
+      case 2: newData.featuresRequired = answer as string[]; break
+      case 3: newData.timeline = answer as string; break
+      case 4: newData.budgetRange = answer as string; break
+      case 5: newData.integrationsNeeded = answer as string[]; break
+      case 6: newData.email = answer as string; break
     }
     setFormData(newData)
   }, [currentStep, formData])
+
+  const handleContactChange = useCallback((data: { email: string; phone: string }) => {
+    setFormData(prev => ({ ...prev, email: data.email, phone: data.phone }))
+  }, [])
 
   const handleNext = useCallback(() => {
     if (currentStep < steps.length - 1) {
@@ -188,6 +182,7 @@ export function SoftwareProjectEstimator() {
         // Redirect to estimator results page
         const params = new URLSearchParams({
           email: formData.email || '',
+          phone: formData.phone || '',
           score: String(score.total),
           complexity: score.complexity,
           rangeMin: String(budgetEstimate.min),
@@ -326,18 +321,11 @@ export function SoftwareProjectEstimator() {
         )}
 
         {step.type === 'text' && (
-          <input
-            type="email"
-            placeholder="you@company.com"
-            value={currentAnswer || ''}
-            onChange={e => handleAnswer(e.target.value)}
-            onKeyDown={e => {
-              if (e.key === 'Enter' && hasAnswer) {
-                handleNext()
-              }
-            }}
-            autoFocus
-            className="w-full px-4 py-3 text-lg border-2 border-border rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 bg-background text-foreground placeholder:text-foreground/40 transition-all"
+          <ContactStep
+            value={{ email: formData.email || '', phone: formData.phone || '' }}
+            onChange={handleContactChange}
+            onSubmit={handleNext}
+            submitting={submitting}
           />
         )}
       </div>
