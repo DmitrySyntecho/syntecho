@@ -1,9 +1,10 @@
 export interface Question {
   id: string
   question: string
-  type: 'multiple-choice' | 'checkbox' | 'text' | 'email'
+  type: 'multiple-choice' | 'checkbox' | 'text' | 'email' | 'phone'
   options?: string[]
   placeholder?: string
+  helpText?: string
   required?: boolean
 }
 
@@ -22,3 +23,4 @@ export interface FormData {
   formType?: string
   submittedAt?: string
 }
+

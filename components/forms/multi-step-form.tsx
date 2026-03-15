@@ -20,6 +20,7 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
   const currentQuestion = config.questions[currentStep]
   const isLastStep = currentStep === config.questions.length - 1
   const progress = ((currentStep + 1) / config.questions.length) * 100
+  const hasAnswer = formData[currentQuestion.id]
 
   const handleAnswer = useCallback(async (answer: string | string[]) => {
     const newData = {
@@ -27,13 +28,15 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
       [currentQuestion.id]: answer,
     }
     setFormData(newData)
+  }, [currentQuestion.id, formData])
 
-    // Auto-advance after selection for better UX
+  const handleAutoAdvance = useCallback(async () => {
     if (isLastStep) {
       setSubmitting(true)
       try {
         await onComplete({
-          ...newData,
+          ...formData,
+          [currentQuestion.id]: formData[currentQuestion.id],
           formType: config.id,
           submittedAt: new Date().toISOString(),
         })
@@ -41,12 +44,15 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
         setSubmitting(false)
       }
     } else {
-      // Small delay for visual feedback
-      setTimeout(() => {
-        setCurrentStep(prev => prev + 1)
-      }, 300)
+      setCurrentStep(prev => prev + 1)
     }
-  }, [currentStep, currentQuestion, formData, isLastStep, config.id, onComplete])
+  }, [isLastStep, currentStep, currentQuestion, formData, config.id, onComplete])
+
+  const handleManualNext = useCallback(() => {
+    if (hasAnswer) {
+      handleAutoAdvance()
+    }
+  }, [hasAnswer, handleAutoAdvance])
 
   const handleBack = useCallback(() => {
     if (currentStep > 0) {
@@ -63,7 +69,7 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
       <div className="mt-8 min-h-96 flex flex-col justify-between">
         {/* Question */}
         <div>
-          <h2 className="text-2xl font-semibold text-foreground mb-8 text-balance">
+          <h2 className="text-3xl font-semibold text-foreground mb-8 text-balance leading-tight">
             {currentQuestion.question}
           </h2>
 
@@ -73,11 +79,12 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
             selectedAnswer={formData[currentQuestion.id]}
             onAnswer={handleAnswer}
             isLoading={submitting || isLoading}
+            onAutoAdvance={handleAutoAdvance}
           />
         </div>
 
         {/* Navigation */}
-        <div className="flex items-center justify-between mt-12 pt-6 border-t border-border">
+        <div className="flex items-center justify-between mt-12 pt-6 border-t border-border/30">
           <button
             onClick={handleBack}
             disabled={currentStep === 0 || submitting || isLoading}
@@ -86,19 +93,15 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
             Back
           </button>
 
-          <div className="text-xs text-foreground/50">
+          <div className="text-xs text-foreground/50 font-medium">
             {currentStep + 1} of {config.questions.length}
           </div>
 
           {!isLastStep && (
             <button
-              onClick={() => {
-                if (formData[currentQuestion.id]) {
-                  setCurrentStep(prev => prev + 1)
-                }
-              }}
-              disabled={!formData[currentQuestion.id] || submitting || isLoading}
-              className="flex items-center gap-2 px-4 py-2 text-sm font-medium bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              onClick={handleManualNext}
+              disabled={!hasAnswer || submitting || isLoading}
+              className="flex items-center gap-2 px-6 py-2 text-sm font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-200 active:scale-95"
             >
               Next <ChevronRight size={16} />
             </button>
@@ -106,15 +109,11 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
 
           {isLastStep && (
             <button
-              onClick={() => {
-                if (formData[currentQuestion.id] && !submitting) {
-                  handleAnswer(formData[currentQuestion.id])
-                }
-              }}
-              disabled={!formData[currentQuestion.id] || submitting || isLoading}
-              className="flex items-center gap-2 px-4 py-2 text-sm font-medium bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              onClick={handleAutoAdvance}
+              disabled={!hasAnswer || submitting || isLoading}
+              className="flex items-center gap-2 px-6 py-2 text-sm font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-200 active:scale-95"
             >
-              Complete <ChevronRight size={16} />
+              {submitting ? 'Processing...' : 'Schedule Call'} <ChevronRight size={16} />
             </button>
           )}
         </div>
