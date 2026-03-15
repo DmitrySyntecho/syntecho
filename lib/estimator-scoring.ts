@@ -134,10 +134,10 @@ export function getComplexityLabel(complexity: ComplexityLevel): string {
  */
 export function getBudgetEstimate(complexity: ComplexityLevel): { min: number; max: number; label: string } {
   const estimates: Record<ComplexityLevel, { min: number; max: number; label: string }> = {
-    low: { min: 15000, max: 50000, label: '$15K - $50K' },
-    medium: { min: 35000, max: 100000, label: '$35K - $100K' },
-    high: { min: 75000, max: 200000, label: '$75K - $200K' },
-    enterprise: { min: 150000, max: 500000, label: '$150K - $500K' },
+    low: { min: 15000, max: 40000, label: '$15K - $40K' },
+    medium: { min: 40000, max: 90000, label: '$40K - $90K' },
+    high: { min: 90000, max: 200000, label: '$90K - $200K' },
+    enterprise: { min: 200000, max: 500000, label: '$200K - $500K+' },
   }
   return estimates[complexity]
 }
@@ -153,4 +153,31 @@ export function getTimelineEstimate(complexity: ComplexityLevel): { min: number;
     enterprise: { min: 24, max: 52, label: '6-12 months' },
   }
   return estimates[complexity]
+}
+
+/**
+ * Get pricing factors breakdown that affects the estimate
+ */
+export function getPricingFactorsBreakdown(): Array<{
+  factor: string
+  description: string
+}> {
+  return [
+    {
+      factor: 'System Integrations',
+      description: 'Connects your software to existing tools (CRM, ERP, payment gateways, analytics)',
+    },
+    {
+      factor: 'Workflow Automation',
+      description: 'Automates business processes, reducing manual work and improving consistency',
+    },
+    {
+      factor: 'Scalability Requirements',
+      description: 'Architecture designed to handle future growth in users and data volume',
+    },
+    {
+      factor: 'Development Timeline',
+      description: 'Longer timelines allow for thorough planning, testing, and optimization',
+    },
+  ]
 }

@@ -3,7 +3,7 @@
 import { useState, useCallback } from 'react'
 import { ChevronRight, DollarSign, TrendingUp, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from './step-progress'
-import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate } from '@/lib/estimator-scoring'
+import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
 
 interface EstimatorData {
   projectType?: string
@@ -389,7 +389,20 @@ export function SoftwareProjectEstimator() {
                 </div>
                 
                 <div className="text-xs text-foreground/50 text-center pt-2">
-                  This is a preliminary estimate. We will refine details during your consultation.
+                  This estimate is based on common project ranges for software systems with similar complexity.
+                </div>
+                
+                {/* Pricing Factors Breakdown */}
+                <div className="pt-6 border-t border-primary/20">
+                  <h4 className="text-xs font-semibold uppercase tracking-widest text-foreground/70 mb-4">What affects pricing</h4>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {getPricingFactorsBreakdown().map((factor, idx) => (
+                      <div key={idx} className="bg-background/40 rounded-lg p-3 border border-primary/10">
+                        <div className="text-sm font-semibold text-foreground mb-1">{factor.factor}</div>
+                        <div className="text-xs text-foreground/60">{factor.description}</div>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             )
