@@ -1,8 +1,9 @@
 'use client'
 
 import { useSearchParams } from 'next/navigation'
-import { ArrowRight, Calendar, CheckCircle, Lock, Clock } from 'lucide-react'
+import { ArrowRight, Calendar, CheckCircle, Lock, Clock, DollarSign, TrendingUp } from 'lucide-react'
 import Link from 'next/link'
+import { formatCurrency, getCategoryLabel, LeadScoreCategory } from '@/lib/lead-scoring'
 
 const formConfigs: { [key: string]: any } = {
   'home-qualification': {
@@ -102,6 +103,14 @@ export default function FormThankYou() {
   const searchParams = useSearchParams()
   const formType = searchParams.get('type') || 'home-qualification'
   const email = searchParams.get('email') || ''
+  
+  // Lead scoring data
+  const score = searchParams.get('score')
+  const category = (searchParams.get('category') || 'medium') as LeadScoreCategory
+  const rangeMin = searchParams.get('rangeMin')
+  const rangeMax = searchParams.get('rangeMax')
+  
+  const hasScoreData = score && rangeMin && rangeMax
 
   const config = formConfigs[formType] || formConfigs['home-qualification']
 
@@ -131,6 +140,33 @@ export default function FormThankYou() {
           <p className="text-lg text-foreground/70 mb-10 text-balance leading-relaxed max-w-2xl mx-auto">
             {config.message}
           </p>
+          
+          {/* Estimated Project Range Card */}
+          {hasScoreData && (
+            <div className="bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 border border-primary/20 rounded-2xl p-6 md:p-8 mb-10">
+              <div className="flex items-center justify-center gap-2 mb-4">
+                <DollarSign size={20} className="text-primary" />
+                <h2 className="text-sm font-semibold uppercase tracking-wider text-foreground/70">
+                  Estimated Project Investment
+                </h2>
+              </div>
+              
+              <div className="text-3xl md:text-4xl font-bold text-foreground mb-3">
+                {formatCurrency(Number(rangeMin))} - {formatCurrency(Number(rangeMax))}
+              </div>
+              
+              <div className="flex items-center justify-center gap-2 mb-4">
+                <TrendingUp size={16} className="text-primary/70" />
+                <span className="text-sm font-medium text-primary/90">
+                  {getCategoryLabel(category)}
+                </span>
+              </div>
+              
+              <p className="text-xs text-foreground/50 max-w-md mx-auto">
+                This is a preliminary estimate based on your responses. Final scope and investment will be refined during your strategy call.
+              </p>
+            </div>
+          )}
 
           {/* What We'll Cover Section */}
           <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/50 p-8 md:p-10 mb-10">

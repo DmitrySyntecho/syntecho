@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import { ChevronRight } from 'lucide-react'
+import { ChevronRight, Shield, Lock, Clock } from 'lucide-react'
 import { FormStep } from './form-step'
 import { StepProgress } from './step-progress'
 import { FormConfig, FormData } from '@/lib/form-configs/types'
@@ -60,10 +60,27 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
     }
   }, [currentStep])
 
+  // Determine if current question is sensitive (email/phone)
+  const isSensitiveStep = currentQuestion.type === 'email' || currentQuestion.type === 'phone'
+
   return (
     <div className="w-full max-w-2xl mx-auto px-4 py-8">
       {/* Step Progress */}
       <StepProgress current={currentStep + 1} total={config.questions.length} />
+      
+      {/* Trust Badge - shows on sensitive fields */}
+      {isSensitiveStep && (
+        <div className="mt-6 flex items-center justify-center gap-6 text-xs text-foreground/50">
+          <div className="flex items-center gap-1.5">
+            <Shield size={14} className="text-primary/60" />
+            <span>256-bit SSL Encrypted</span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            <Lock size={14} className="text-primary/60" />
+            <span>Never shared or sold</span>
+          </div>
+        </div>
+      )}
 
       {/* Form Container */}
       <div className="mt-8 min-h-96 flex flex-col justify-between">
@@ -116,6 +133,20 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
               {submitting ? 'Processing...' : 'Schedule Call'} <ChevronRight size={16} />
             </button>
           )}
+        </div>
+        
+        {/* Footer Trust Section */}
+        <div className="mt-8 pt-6 border-t border-border/20">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 text-xs text-foreground/40">
+            <div className="flex items-center gap-1.5">
+              <Clock size={12} />
+              <span>Takes about 2 minutes</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <Shield size={12} />
+              <span>Your data is secure and never shared</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
