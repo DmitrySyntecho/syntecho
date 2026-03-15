@@ -60,6 +60,18 @@ const formConfigs: { [key: string]: any } = {
     ],
     urgency: 'Your call slot is open now. Booking today ensures we solve your integration challenges quickly.',
   },
+  'custom-application': {
+    headline: 'Thanks — Let's Design Your Custom Application',
+    message: 'Based on your workflow needs, our team is ready to design an application that works around how your business actually operates. We'll discuss requirements, scope, and the best implementation approach.',
+    bullets: [
+      'Map your workflow and operational requirements',
+      'Define application scope and key features',
+      'Plan integration with your existing systems',
+      'Outline implementation phases and timeline',
+      'Review investment and resource requirements',
+    ],
+    urgency: 'Your application strategy session is available now. Booking today keeps momentum while your needs are fresh.',
+  },
 }
 
 export default function FormThankYou() {

@@ -360,3 +360,84 @@ export const softwareConsultingFormConfig: FormConfig = {
     'Outline rough scope, timeline, and investment',
   ],
 }
+
+export const customApplicationFormConfig: FormConfig = {
+  id: 'custom-application',
+  title: 'Let\'s Understand Your Application Needs',
+  description: 'Understanding your workflow helps us design the right solution',
+  questions: [
+    {
+      id: 'application_type',
+      question: 'What type of application do you need?',
+      type: 'multiple-choice',
+      options: [
+        'Internal operations or business management app',
+        'Customer, vendor, or partner portal',
+        'Workflow or approval system',
+        'Reporting or dashboard application',
+        'Field service or mobile application',
+        'Not sure yet',
+      ],
+    },
+    {
+      id: 'users',
+      question: 'Who will use this application?',
+      type: 'multiple-choice',
+      options: [
+        'Internal team only',
+        'Customers/clients only',
+        'Vendors/partners only',
+        'Multiple groups (internal + external)',
+      ],
+    },
+    {
+      id: 'problem',
+      question: 'What problem are you trying to solve?',
+      type: 'text',
+      placeholder: 'E.g., "Too much work in spreadsheets" or "Need better workflow control"',
+    },
+    {
+      id: 'integrations',
+      question: 'Do you need to integrate with existing systems?',
+      type: 'multiple-choice',
+      options: [
+        'Yes (CRM, ERP, accounting, etc.)',
+        'Maybe - we have several systems',
+        'No - standalone application',
+      ],
+    },
+    {
+      id: 'team_size',
+      question: 'How many people will use this app?',
+      type: 'multiple-choice',
+      options: ['1-10', '11-50', '51-200', '200+'],
+    },
+    {
+      id: 'urgency',
+      question: 'When do you need this application?',
+      type: 'multiple-choice',
+      options: ['ASAP (1-2 months)', 'Next quarter', 'Next 6 months', 'Planning phase'],
+    },
+    {
+      id: 'name',
+      question: 'What\'s your name?',
+      type: 'text',
+      placeholder: 'Your full name',
+    },
+    {
+      id: 'email',
+      question: 'Best email to reach you?',
+      type: 'email',
+      placeholder: 'you@company.com',
+    },
+  ],
+  successHeadline: 'Let\'s Design Your Custom Application',
+  successMessage: 'On our strategy call, we\'ll help you plan the right application for your business:',
+  successBullets: [
+    'Map your current workflow and pain points',
+    'Define application requirements and scope',
+    'Discuss integration with existing systems',
+    'Outline implementation phases and timeline',
+    'Review investment and resource requirements',
+  ],
+}
