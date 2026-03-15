@@ -516,64 +516,72 @@ const servicesData: Record<string, ServiceData> = {
   },
   'odoo-integration-services': {
     icon: Plug,
-    title: 'Odoo Integration Services',
-    subtitle: 'Strategic ERP implementation without enterprise costs',
-    description: 'Odoo ERP/CRM implementation and integration for mid-market companies. We handle implementation strategy, custom module development, third-party integrations, and data migration - turning Odoo into the operational nerve center of your business.',
-    metaTitle: 'Odoo Integration Services | ERP Implementation & Customization | Syntheco',
-    metaDescription: 'Professional Odoo ERP and CRM implementation. Custom module development, third-party integrations, data migration, and ongoing support for mid-market companies.',
-    keywords: ['odoo integration services', 'odoo implementation', 'odoo customization', 'odoo erp', 'odoo crm', 'odoo development'],
+    title: 'Odoo Integration Services for Connected Business Operations',
+    subtitle: 'We help businesses connect Odoo with the systems they already use so data, workflows, reporting, and operations move more cleanly across the business',
+    description: 'Syntecho provides Odoo integration services for businesses that need Odoo connected with CRM, finance, eCommerce, portals, reporting, and custom operational workflows. We help you turn Odoo into an operational hub by integrating it cleanly with your entire tech stack.',
+    metaTitle: 'Odoo Integration Services for ERP, CRM, Finance & Operations | Syntecho',
+    metaDescription: 'Syntecho provides Odoo integration services for businesses that need Odoo connected with CRM, finance, eCommerce, portals, reporting, and custom operational workflows.',
+    keywords: ['odoo integration services', 'odoo integration', 'odoo integrations', 'odoo integrator', 'odoo integrators', 'odoo integration consultants', 'odoo erp integration', 'odoo api integration', 'connect odoo', 'best odoo integration'],
     benefits: [
-      'Unified business system connecting sales, inventory, accounting, and operations in one platform',
-      'Cost-effective vs enterprise ERPs (SAP, Oracle) - 1/10th the price with 80% of functionality',
-      'Open-source flexibility - we extend Odoo exactly to your workflows instead of fitting you to software',
-      'Fast implementation - 3-6 months typical (vs 1-2 years for traditional ERP)',
-      'Scalable from startups to enterprise - same platform grows with you',
-      'Lower total cost of ownership - no per-user licensing, support scales with you',
+      'Cleaner data flow - Odoo stays synchronized with CRM, finance, eCommerce, and portals without manual work',
+      'Less operational friction - workflows connect across systems instead of relying on exports and manual data entry',
+      'Better reporting and visibility - unified operational dashboards instead of fragmented spreadsheets',
+      'Stronger system adoption - teams work in systems that are actually connected and relevant to their role',
+      'Faster processes - automation replaces manual workarounds between disconnected tools',
+      'Long-term scalability - integrations grow with your business without expensive rebuilds',
     ],
     useCases: [
       { 
-        title: 'ERP Consolidation', 
-        description: 'Replace fragmented systems (QuickBooks, spreadsheets, legacy accounting, manual CRM) with unified Odoo foundation. One source of truth for all operations.' 
+        title: 'Odoo and CRM Integration', 
+        description: 'Keep CRM and Odoo aligned so leads flow from CRM into sales orders, and customer data stays consistent across both systems.' 
       },
       { 
-        title: 'Manufacturing Operations', 
-        description: 'Production planning, work orders, materials management, quality control, and supply chain visibility - custom workflows for your shop floor.' 
+        title: 'Odoo and Finance Integration', 
+        description: 'Connect Odoo accounting with QuickBooks, external banking, or corporate finance systems. Invoices, expenses, and reconciliation flow cleanly.' 
       },
       { 
-        title: 'Retail & E-Commerce', 
-        description: 'Connect Odoo inventory with Shopify, Amazon, physical locations. Real-time stock sync, unified order management, and profitability by channel.' 
+        title: 'Odoo and eCommerce/Website Integration', 
+        description: 'Sync Odoo inventory with Shopify, WooCommerce, or custom websites. Orders, product data, and fulfillment connect in real-time.' 
       },
       { 
-        title: 'Service Businesses', 
-        description: 'Project management, resource scheduling, time tracking, invoicing, and profitability tracking - all in Odoo with mobile access for field teams.' 
+        title: 'Odoo and Portal Integration', 
+        description: 'Build customer or vendor portals that connect to Odoo - order tracking, invoice access, and reporting without logging into Odoo directly.' 
       },
       { 
-        title: 'Sales Operations', 
-        description: 'CRM integrated with proposals, contracts, invoicing, and fulfillment. Sales teams work in Odoo from opportunity through recurring revenue.' 
+        title: 'Odoo and Workflow Automation', 
+        description: 'Automate workflows triggered by Odoo data - approvals, notifications, task creation, and status updates across connected systems.' 
       },
       { 
-        title: 'Financial Consolidation', 
-        description: 'Multi-company accounting, intercompany transactions, consolidation reporting - Odoo handles complex financial structures cleanly.' 
+        title: 'Odoo as Operational Hub', 
+        description: 'Use Odoo as the system of record for operations, connected to CRM, finance, eCommerce, portals, and reporting dashboards.' 
+      },
+      { 
+        title: 'Odoo API and Custom Integration', 
+        description: 'Build custom integrations connecting Odoo with proprietary systems, legacy platforms, or specialized business tools.' 
+      },
+      { 
+        title: 'Odoo Reporting and Data Sync', 
+        description: 'Synchronize data from Odoo to data warehouses, analytics platforms, or custom reporting systems for business intelligence.' 
       },
     ],
-    integrations: ['Odoo ERP', 'Odoo CRM', 'Odoo Inventory', 'Odoo Accounting', 'Shopify', 'Stripe', 'QuickBooks', 'HubSpot', 'Slack', 'REST APIs'],
+    integrations: ['Odoo ERP', 'Odoo CRM', 'Odoo API', 'Salesforce', 'HubSpot', 'Shopify', 'WooCommerce', 'QuickBooks', 'Stripe', 'Custom Systems'],
     process: [
-      { step: 'Strategic Assessment', description: 'Map your current systems and workflows. Identify what stays, what moves to Odoo, what integrates. Create implementation roadmap.' },
-      { step: 'Solution Design', description: 'Design Odoo configuration, custom module requirements, and integration points with your existing tools.' },
-      { step: 'Configuration & Development', description: 'Configure core Odoo modules and build custom functionality. We minimize custom code - maximize Odoo standard features.' },
-      { step: 'Data Migration', description: 'Validate, transform, and migrate data from legacy systems. Test thoroughly to ensure accuracy.' },
-      { step: 'User Training & Rollout', description: 'Train your team on Odoo workflows. Phased rollout with power users first, then company-wide.' },
-      { step: 'Post-Launch Support', description: '30-90 days intensive support, then retainer-based ongoing maintenance, optimization, and scaling.' },
+      { step: 'Workflow and Data Assessment', description: 'Map how data currently flows between systems. Identify manual work, disconnects, and integration opportunities.' },
+      { step: 'Integration Architecture Design', description: 'Design clean integration points between Odoo and your tech stack. Plan APIs, data sync, and automation workflows.' },
+      { step: 'Integration Development', description: 'Build and test integrations. We use Odoo native integration tools, middleware, or custom APIs depending on what makes sense.' },
+      { step: 'Data Synchronization', description: 'Ensure data stays clean across systems with conflict resolution and error handling built in.' },
+      { step: 'Testing and Validation', description: 'Thoroughly test all integration workflows with real data before production. Validate data accuracy and system performance.' },
+      { step: 'Production Launch and Support', description: 'Deploy integrations with monitoring, runbooks, and on-call support to ensure smooth operation.' },
     ],
     faqs: [
-      { question: 'Why Odoo over SAP, NetSuite, or Microsoft Dynamics?', answer: 'Odoo is 1/10th the price, 1/5th the implementation time, and more flexible (open-source). Best for mid-market - enterprise enough for complex needs, agile enough to adapt.' },
-      { question: 'How much does Odoo implementation cost?', answer: 'Typical mid-market implementation: $75K-$250K depending on modules and customization. We provide fixed estimates after assessment. Compare to SAP (millions) or NetSuite ($500K+).' },
-      { question: 'How long does implementation take?', answer: 'Standard implementations: 3-6 months. Complex with heavy customization: 6-12 months. Much faster than enterprise ERP implementations (usually 12-24 months).' },
-      { question: 'Can we keep our current tools and integrate with Odoo?', answer: 'Yes, that is core to our approach. Integrate Shopify, Stripe, HubSpot, QuickBooks - whatever tools you already use. Odoo becomes the operational hub.' },
-      { question: 'What if we outgrow Odoo later?', answer: 'You would have to migrate. But Odoo supports massive scale - we typically recommend it through $100M+ revenue. By then you know if you need a migration.' },
-      { question: 'Do you support Odoo after implementation?', answer: 'Yes, we offer ongoing support packages: urgent issue response, monthly maintenance, feature development, and optimization. You are never on your own.' },
+      { question: 'What are Odoo integration services?', answer: 'Odoo integration services help businesses connect Odoo with the other systems they use - CRM, accounting, eCommerce, portals, reporting, and custom tools. Integration ensures data flows cleanly between systems so teams do not need to export and re-enter data manually.' },
+      { question: 'Can Odoo integrate with the systems we already use?', answer: 'Yes, that is the core value of Odoo integration services. We connect Odoo with Salesforce, HubSpot, Shopify, QuickBooks, Stripe, and custom systems. Odoo becomes the operational hub with everything else feeding clean data into and out of it.' },
+      { question: 'What types of Odoo integrations does Syntecho help with?', answer: 'We help with Odoo API integrations, CRM and lead flow integration, finance and accounting sync, website and eCommerce integration, portal and workflow integration, reporting and data synchronization, and custom system integrations.' },
+      { question: 'Do we need custom development for Odoo integrations?', answer: 'It depends on what you are connecting. Many Odoo integrations use native connectors or middleware. Some require custom development for unique workflows. We assess your situation and recommend the most practical approach.' },
+      { question: 'How do we know if Odoo should be the system of record?', answer: 'Odoo works as your operational system of record when it is connected to CRM, finance, inventory, and reporting. If your current setup is fragmented with data in multiple places, Odoo as a hub usually makes sense. We help you assess during discovery.' },
+      { question: 'Can Odoo integration help reduce manual work?', answer: 'Yes, that is the primary benefit. Integration eliminates manual exports, data re-entry, and workarounds. Workflows automate across systems. Data stays synchronized without human intervention.' },
     ],
-    relatedServices: ['business-systems-engineering', 'automation-integrations', 'custom-software-development'],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'automation-integrations', 'portals-dashboards', 'api-integration-services', 'business-systems-engineering'],
   },
 }
 
