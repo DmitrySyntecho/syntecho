@@ -1,0 +1,20 @@
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Partner With Syntheco - Consulting Firm Partnerships',
+  description: 'White-label software engineering and AI automation services for consulting firms. Expand service offerings, deepen client relationships, and grow recurring revenue.',
+  keywords: 'consulting firm partnerships, white-label software, software engineering partner, AI automation partner, business services',
+  openGraph: {
+    title: 'For Consulting Firms - Syntheco',
+    description: 'Partnership opportunities for consulting firms to expand service offerings',
+    type: 'website',
+  },
+}
+
+export default function ForConsultingFirmsLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return children
+}

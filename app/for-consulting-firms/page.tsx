@@ -2,7 +2,6 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import type { Metadata } from 'next'
 import {
   ArrowRight, CheckCircle2, Users, TrendingUp, Zap, Shield,
   Briefcase, Code, Brain, BarChart3, Lock, Handshake, Award,
@@ -10,17 +9,6 @@ import {
 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { DecorativeBgDark } from '@/components/decorative-bg-dark'
-
-export const metadata: Metadata = {
-  title: 'Partner With Syntheco - Consulting Firm Partnerships',
-  description: 'White-label software engineering and AI automation services for consulting firms. Expand service offerings, deepen client relationships, and grow recurring revenue.',
-  keywords: 'consulting firm partnerships, white-label software, software engineering partner, AI automation partner, business services',
-  openGraph: {
-    title: 'For Consulting Firms - Syntheco',
-    description: 'Partnership opportunities for consulting firms to expand service offerings',
-    type: 'website',
-  },
-}
 
 /* ────────────────────────────────────────────
    PARTNER BENEFITS
