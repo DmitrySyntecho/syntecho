@@ -81,12 +81,12 @@ const servicesMenuData = [
       'QA and testing',
       '60 days post-launch support'
     ],
-    href: '/services/custom-software-development',
+    href: '/services/custom-software-development-services',
   },
   {
     id: 'automation',
     iconName: 'Workflow',
-    title: 'Automation & Integrations',
+    title: 'API Integration Services',
     tagline: 'Eliminate Manual Work',
     color: 'oklch(0.72 0.19 145)',
     bgColor: 'oklch(0.72 0.19 145 / 0.15)',
@@ -115,12 +115,12 @@ const servicesMenuData = [
       'Deployment and monitoring (1 week)',
       '30 days support'
     ],
-    href: '/services/automation-integrations',
+    href: '/services/api-integration-services',
   },
   {
-    id: 'portals-dashboards',
+    id: 'portal-development',
     iconName: 'LayoutDashboard',
-    title: 'Portals & Dashboards',
+    title: 'Portal Development Services',
     tagline: 'Empower Your Users',
     color: 'oklch(0.75 0.18 60)',
     bgColor: 'oklch(0.75 0.18 60 / 0.15)',
@@ -149,12 +149,12 @@ const servicesMenuData = [
       'Testing and refinement',
       'Deployment and 30 days support'
     ],
-    href: '/services/portals-dashboards',
+    href: '/services/portal-development-services',
   },
   {
-    id: 'support-scale',
+    id: 'ai-automation',
     iconName: 'Headphones',
-    title: 'Support & Scale',
+    title: 'AI Automation Services',
     tagline: 'Keep Systems Running Strong',
     color: 'oklch(0.7 0.19 340)',
     bgColor: 'oklch(0.7 0.19 340 / 0.15)',
@@ -183,7 +183,7 @@ const servicesMenuData = [
       'On-call support team',
       'Infrastructure optimization'
     ],
-    href: '/services/support-scale',
+    href: '/services/ai-automation-services',
   },
 ]
 

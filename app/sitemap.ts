@@ -86,7 +86,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
 
-    // Core Service Pages (High Priority Money Pages)
+    // Core Service Pages (Canonical URLs Only)
     {
       url: `${baseUrl}/services/business-systems-engineering`,
       lastModified: new Date(),
@@ -94,33 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/services/custom-software-development`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/automation-integrations`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/portals-dashboards`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/support-scale`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-
-    // Specialized Service Pages (Priority SEO Targets)
-    {
-      url: `${baseUrl}/services/software-development-services`,
+      url: `${baseUrl}/services/custom-software-development-services`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.95,
@@ -138,19 +112,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/services/odoo-integration-services`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/custom-software-development-services`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/odoo-consulting`,
+      url: `${baseUrl}/services/portal-development-services`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.9,
@@ -162,7 +124,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/services/portal-development-services`,
+      url: `${baseUrl}/services/odoo-consulting`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/services/odoo-integration-services`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.9,
