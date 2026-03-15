@@ -1,59 +1,64 @@
 'use client'
 
 import { useSearchParams } from 'next/navigation'
-import { ArrowRight, Calendar, CheckCircle } from 'lucide-react'
+import { ArrowRight, Calendar, CheckCircle, Lock, Clock } from 'lucide-react'
 import Link from 'next/link'
 
 const formConfigs: { [key: string]: any } = {
   'home-qualification': {
-    headline: 'Let\'s Talk Strategy',
-    message: 'Your answers help us tailor our approach.',
+    headline: 'Thanks — Your Answers Helped Us Understand What You Need',
+    message: 'Based on your responses, the best next step is a free strategy call with our team. This gives us a chance to review your goals, current systems, workflow challenges, and the best path forward based on what you need.',
     bullets: [
-      'Your current workflows and biggest bottlenecks',
-      'What solutions make sense for your situation',
-      'Rough scope, timeline, and investment range',
-      'Next steps if we\'re a good fit',
+      'Review your current setup and operational workflows',
+      'Identify system and workflow bottlenecks',
+      'Discuss the best-fit solution path for your business',
+      'Outline practical next steps for implementation',
     ],
+    urgency: 'Your strategy call is available right now while your project details are still fresh. Choose a time now to continue.',
   },
   'custom-software-qualification': {
-    headline: 'Let\'s Design Your Solution',
-    message: 'We\'ll walk through your requirements and show how we approach custom software:',
+    headline: 'Thanks — We're Ready to Design Your Solution',
+    message: 'Based on your requirements, our team is ready for a focused strategy call. We'll discuss your specific needs, system integration challenges, and chart the most practical path forward.',
     bullets: [
-      'System architecture tailored to your workflows',
-      'Integration strategy with your existing tools',
-      'Implementation timeline and phases',
-      'Investment range and next steps',
+      'Review your custom software requirements',
+      'Discuss system architecture and integration strategy',
+      'Clarify implementation timeline and phases',
+      'Outline investment and resource requirements',
     ],
+    urgency: 'Your call slot is open now. Booking immediately ensures we dive deep while your requirements are top of mind.',
   },
   'odoo-integration-qualification': {
-    headline: 'Let\'s Connect Your Systems',
-    message: 'On our call, we\'ll design your Odoo integration strategy:',
+    headline: 'Thanks — We're Ready to Plan Your Integration',
+    message: 'Your Odoo integration strategy call is next. We'll design how your systems connect, how data flows, and the most practical path to implementation.',
     bullets: [
-      'Data flow between Odoo and your other systems',
-      'Integration approach (APIs, middleware, custom)',
-      'Implementation phases and timeline',
-      'Cost and resource requirements',
+      'Map clean data flow between Odoo and your systems',
+      'Design your integration approach (APIs, middleware, custom)',
+      'Plan implementation phases and timeline',
+      'Review cost and resource requirements',
     ],
+    urgency: 'Your strategy session is available now. Scheduling today keeps momentum on your project.',
   },
   'ai-automation-qualification': {
-    headline: 'Let\'s Automate Your Workflows',
-    message: 'We\'ll identify where AI automation saves the most time:',
+    headline: 'Thanks — We're Ready to Identify Your Automation Opportunities',
+    message: 'Your AI automation strategy call is ready. We'll pinpoint high-impact processes, discuss realistic benefits, and design your automation roadmap.',
     bullets: [
-      'High-impact processes to automate first',
-      'Realistic impact and time savings',
-      'Integration with your existing systems',
-      'Implementation approach and cost',
+      'Identify high-impact processes to automate first',
+      'Discuss realistic impact and time savings',
+      'Plan integration with your existing systems',
+      'Design implementation approach and investment',
     ],
+    urgency: 'Book your call now while your workflow challenges are clear. Let's move fast on automation opportunities.',
   },
   'api-integration-qualification': {
-    headline: 'Let\'s Connect Your Business Systems',
-    message: 'We\'ll design API integrations that work for you:',
+    headline: 'Thanks — We're Ready to Connect Your Systems',
+    message: 'Your API integration strategy call is next. We'll design how your business systems connect, how data flows, and the most practical implementation approach.',
     bullets: [
-      'Clean data flow between your systems',
-      'Automated workflows across platforms',
-      'Real-time reporting and visibility',
-      'Implementation strategy and timeline',
+      'Design clean data flow between your systems',
+      'Plan automated workflows across platforms',
+      'Discuss real-time reporting and visibility',
+      'Chart your integration strategy and timeline',
     ],
+    urgency: 'Your call slot is open now. Booking today ensures we solve your integration challenges quickly.',
   },
 }
 
@@ -65,81 +70,111 @@ export default function FormThankYou() {
   const config = formConfigs[formType] || formConfigs['home-qualification']
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background to-background/50 py-12 px-4">
-      <div className="max-w-2xl mx-auto">
-        {/* Success Message */}
-        <div className="text-center mb-12">
-          <div className="flex justify-center mb-6">
-            <div className="p-4 rounded-full bg-primary/10">
-              <CheckCircle size={40} className="text-primary" />
+    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background py-12 px-4">
+      <div className="max-w-3xl mx-auto">
+        {/* Success Icon */}
+        <div className="flex justify-center mb-8">
+          <div className="relative">
+            {/* Animated background circle */}
+            <div className="absolute inset-0 rounded-full bg-primary/10 blur-xl animate-pulse" />
+            {/* Icon container */}
+            <div className="relative p-5 rounded-full bg-primary/5 border border-primary/20 backdrop-blur-sm">
+              <CheckCircle size={48} className="text-primary" strokeWidth={1.5} />
             </div>
           </div>
+        </div>
 
-          <h1 className="text-4xl font-bold text-foreground mb-4 text-balance">
+        {/* Main Content */}
+        <div className="text-center mb-12">
+          {/* Headline */}
+          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 text-balance leading-tight">
             {config.headline}
           </h1>
 
-          <p className="text-lg text-foreground/70 mb-8 text-balance">
+          {/* Body Message */}
+          <p className="text-lg text-foreground/70 mb-10 text-balance leading-relaxed max-w-2xl mx-auto">
             {config.message}
           </p>
 
-          {/* Bullet Points */}
-          <div className="bg-card rounded-xl border border-border p-8 mb-8 text-left">
+          {/* What We'll Cover Section */}
+          <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/50 p-8 md:p-10 mb-10">
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-foreground/60 mb-6 text-left">
+              What We'll Cover
+            </h2>
             <div className="space-y-4">
               {config.bullets.map((bullet: string, index: number) => (
-                <div key={index} className="flex gap-4">
+                <div key={index} className="flex gap-4 text-left">
                   <div className="flex-shrink-0 mt-1">
-                    <div className="flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 text-primary text-sm font-semibold">
-                      ✓
+                    <div className="flex items-center justify-center h-6 w-6 rounded-full bg-primary/15 border border-primary/30">
+                      <span className="text-xs font-semibold text-primary">✓</span>
                     </div>
                   </div>
-                  <div className="flex-1 text-foreground">{bullet}</div>
+                  <div className="flex-1">
+                    <p className="text-foreground/80 font-medium">{bullet}</p>
+                  </div>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Calendar Embed Section */}
-          <div className="mb-8">
-            <div className="flex items-center justify-center gap-2 mb-6 text-foreground/70">
-              <Calendar size={20} />
-              <span className="text-sm font-medium">Schedule a Strategy Call</span>
-            </div>
-
-            {/* iClosed Calendar Embed */}
-            <div className="bg-card rounded-xl border border-border overflow-hidden">
-              <iframe
-                src="https://calendar.iclosed.com/syntecho"
-                style={{
-                  width: '100%',
-                  height: '600px',
-                  border: 'none',
-                  borderRadius: '12px',
-                }}
-                frameBorder="0"
-              />
+          {/* Urgency Block */}
+          <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 md:p-8 mb-12">
+            <div className="flex gap-3 items-start">
+              <Clock size={20} className="text-primary flex-shrink-0 mt-0.5" />
+              <p className="text-foreground/85 font-medium text-sm md:text-base text-left leading-relaxed">
+                {config.urgency}
+              </p>
             </div>
           </div>
 
-          {/* Alternative Contact */}
-          <p className="text-sm text-foreground/60 mb-4">
-            {email && (
-              <>
-                We've sent details to <span className="font-medium">{email}</span>. 
-              </>
-            )}
-            Can't find a time? <a href="mailto:hello@syntecho.io" className="text-primary hover:underline">Email us directly</a>.
-          </p>
+          {/* CTA Section */}
+          <div className="mb-8">
+            <a
+              href="https://calendar.iclosed.com/syntecho"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200 active:scale-95 shadow-lg hover:shadow-xl text-lg w-full md:w-auto"
+            >
+              <Calendar size={20} />
+              Book My Free Strategy Call
+            </a>
+          </div>
 
-          {/* Back to Site */}
+          {/* Trust Text */}
+          <div className="space-y-4 mb-10">
+            <p className="text-xs text-foreground/50 flex items-center justify-center gap-2">
+              <Lock size={14} className="text-primary/60" />
+              No generic sales pitch — this is a focused strategy conversation
+            </p>
+            <p className="text-sm text-foreground/60 text-center leading-relaxed">
+              We'll discuss your goals, systems, and the right next step for your business.
+              <br />
+              Your information stays private and is only used for your request.
+            </p>
+          </div>
+
+          {/* Alternative Contact */}
+          {email && (
+            <div className="mb-8 p-4 bg-background/50 rounded-lg border border-border/30">
+              <p className="text-sm text-foreground/70">
+                We've sent confirmation details to <span className="font-medium text-foreground">{email}</span>
+              </p>
+            </div>
+          )}
+
+          {/* Secondary CTA */}
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors"
+            className="inline-flex items-center gap-2 text-foreground/60 hover:text-foreground font-medium transition-colors duration-200 text-sm"
           >
-            Back to Syntecho <ArrowRight size={16} />
+            Return to Site <ArrowRight size={16} />
           </Link>
         </div>
+
+        {/* Hidden iClosed Calendar - loaded in background */}
+        <script async src="https://calendar.iclosed.com/syntecho" />
       </div>
     </main>
   )
 }
+
