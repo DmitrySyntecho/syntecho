@@ -29,6 +29,7 @@ const servicesItems = [
   { name: 'Software Development Consulting', href: '/services/software-development-consulting', icon: Users, color: 'oklch(0.7 0.18 250)' },
   { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
   { name: 'Odoo Integration Services', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
+  { name: 'API Integration Services', href: '/services/api-integration-services', icon: Plug, color: 'oklch(0.72 0.19 145)' },
 ]
 
 const industriesItems = [

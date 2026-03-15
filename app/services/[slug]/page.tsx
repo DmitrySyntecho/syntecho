@@ -583,6 +583,75 @@ const servicesData: Record<string, ServiceData> = {
     ],
     relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'automation-integrations', 'portals-dashboards', 'api-integration-services', 'business-systems-engineering'],
   },
+  'api-integration-services': {
+    icon: Plug,
+    title: 'API Integration Services for Connected Business Systems',
+    subtitle: 'We help businesses connect ERP, CRM, finance, portals, websites, dashboards, and custom applications so data and workflows move more reliably across the organization',
+    description: 'Syntecho provides API integration services for businesses that need ERP, CRM, finance, portals, websites, dashboards, and operational systems connected through reliable workflows and data sync. We help you turn fragmented software environments into connected operational systems.',
+    metaTitle: 'API Integration Services for ERP, CRM, Portals & Business Systems | Syntecho',
+    metaDescription: 'Syntecho provides API integration services for businesses that need ERP, CRM, finance, portals, websites, dashboards, and operational systems connected through reliable workflows and data sync.',
+    keywords: ['api integration services', 'api integration', 'api integration company', 'api integration solutions', 'api integration service', 'api integration consultants', 'api integration development services', 'custom api integration services', 'business system integration services'],
+    benefits: [
+      'Less duplicate data entry - systems stay synchronized without manual work',
+      'Faster operational workflows - data moves cleanly between systems automatically',
+      'Better reporting consistency - unified data across ERP, CRM, finance, and dashboards',
+      'Stronger process control - structured workflows and automation across systems',
+      'Better scalability - integrations grow with your business without breaking',
+      'Reduced manual handoffs - teams work in connected systems instead of exporting and re-entering',
+    ],
+    useCases: [
+      { 
+        title: 'ERP Integrations', 
+        description: 'Connect ERP systems (NetSuite, Odoo, SAP) with CRM, accounting, inventory, and operational workflows. Data flows cleanly from order to fulfillment to accounting.' 
+      },
+      { 
+        title: 'CRM Integrations', 
+        description: 'Sync CRM with ERP, accounting, eCommerce, and support systems. Leads flow automatically, customer data stays consistent, sales and operations align.' 
+      },
+      { 
+        title: 'Finance and Accounting Integrations', 
+        description: 'Connect accounting systems (QuickBooks, Xero) with ERP, CRM, and expense management. Invoices, expenses, and reconciliation happen automatically.' 
+      },
+      { 
+        title: 'Portal and Website Integrations', 
+        description: 'Build customer and vendor portals connected to your backend systems. Orders, tracking, invoices, and data sync without manual intervention.' 
+      },
+      { 
+        title: 'Custom Application Integrations', 
+        description: 'Connect custom apps, legacy systems, and specialized tools. Custom API workflows for unique business processes and automation.' 
+      },
+      { 
+        title: 'Workflow Automation Through APIs', 
+        description: 'Automate workflows triggered by system events - approvals, notifications, task creation, status updates across connected platforms.' 
+      },
+      { 
+        title: 'Reporting and Data Synchronization', 
+        description: 'Sync data from multiple systems into data warehouses, analytics platforms, or custom reporting dashboards for business intelligence.' 
+      },
+      { 
+        title: 'Website and Form Integrations', 
+        description: 'Connect website forms, eCommerce systems, and customer touchpoints to backend operational systems. Lead capture, order processing, and data collection automated.' 
+      },
+    ],
+    integrations: ['ERP Systems', 'CRM Platforms', 'Accounting Software', 'API Development', 'Middleware Solutions', 'Data Synchronization', 'Webhooks', 'Custom Workflows'],
+    process: [
+      { step: 'Systems and Workflow Assessment', description: 'Map your current systems, data flows, and manual work. Identify integration opportunities and prioritize business-critical connections.' },
+      { step: 'Integration Architecture Design', description: 'Design clean API connections between systems. Plan data sync, conflict resolution, error handling, and workflow automation.' },
+      { step: 'API Integration Development', description: 'Build and test integrations using APIs, webhooks, middleware, or custom connectors depending on the systems and requirements.' },
+      { step: 'Data Mapping and Validation', description: 'Map data fields between systems, set up transformation logic, and validate data accuracy and consistency.' },
+      { step: 'Testing and Monitoring Setup', description: 'Test all integration workflows with real data. Set up monitoring, alerting, and error recovery processes.' },
+      { step: 'Production Launch and Support', description: 'Deploy integrations with documentation and runbooks. Provide ongoing support for maintenance, optimization, and scaling.' },
+    ],
+    faqs: [
+      { question: 'What are API integration services?', answer: 'API integration services help businesses connect their software systems so data and workflows move reliably across the organization. Instead of manual exports, re-entry, and duplicate data, integrations create clean connections between ERP, CRM, finance, portals, and other platforms.' },
+      { question: 'What types of systems can be integrated through APIs?', answer: 'Virtually any system with an API can be integrated. ERP systems (NetSuite, Odoo, SAP), CRM platforms (Salesforce, HubSpot), accounting software (QuickBooks, Xero), eCommerce platforms, custom applications, websites, and data warehouses can all be connected.' },
+      { question: 'Do API integrations require custom development?', answer: 'It depends on the systems and complexity. Some integrations use pre-built connectors or middleware. Others require custom API development for unique workflows or specialized logic. We assess your situation and recommend the most practical approach.' },
+      { question: 'Can API integrations reduce manual work?', answer: 'Yes, that is the primary benefit. Integrations eliminate manual exports, data re-entry, duplicate entry across systems, and fragmented workflows. Data syncs automatically, processes automate across systems, and teams work in connected tools.' },
+      { question: 'How do we know what should be integrated first?', answer: 'We prioritize based on business impact - start with connections that eliminate the most manual work or create the biggest operational friction. Usually this is CRM-to-ERP, ERP-to-accounting, or order-to-fulfillment workflows.' },
+      { question: 'Can Syntecho help with both integration strategy and implementation?', answer: 'Yes. We can assess your situation and recommend integration strategy, then implement the integrations we design. We can also provide consulting on integration roadmaps or handle implementation if you define the strategy.' },
+    ],
+    relatedServices: ['software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'automation-integrations', 'portals-dashboards', 'business-systems-engineering'],
+  },
 }
 
 export async function generateStaticParams() {
