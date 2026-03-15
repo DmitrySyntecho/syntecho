@@ -121,6 +121,17 @@ export default function QualifyPage() {
               triggerLabel="Start Portal Qualification"
             />
           </div>
+
+          {/* AI Automation Form */}
+          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
+            <h2 className="text-xl font-semibold text-foreground mb-2">{aiAutomationFormConfig.title}</h2>
+            <p className="text-sm text-foreground/60 mb-4">{aiAutomationFormConfig.description}</p>
+            <FormModal
+              config={aiAutomationFormConfig}
+              onComplete={handleFormComplete}
+              triggerLabel="Start Automation Qualification"
+            />
+          </div>
         </div>
       </div>
     </div>

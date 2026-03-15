@@ -524,3 +524,92 @@ export const portalDevelopmentFormConfig: FormConfig = {
     'Review investment and resource requirements',
   ],
 }
+
+export const aiAutomationFormConfig: FormConfig = {
+  id: 'ai-automation',
+  title: 'Let\'s Identify Your Automation Opportunities',
+  description: 'Understanding your workflows and pain points helps us design practical automation',
+  questions: [
+    {
+      id: 'workflow_type',
+      question: 'What workflow are you most interested in automating?',
+      type: 'multiple-choice',
+      options: [
+        'Lead qualification and routing',
+        'Sales or customer follow-up',
+        'Communications (email, SMS, notifications)',
+        'Document or data processing',
+        'ERP, CRM, or portal automation',
+        'Internal workflows and approvals',
+        'Not sure yet',
+      ],
+    },
+    {
+      id: 'automation_focus',
+      question: 'Which type of automation interests you most?',
+      type: 'multiple-choice',
+      options: [
+        'Rules-based automation (if this happens, do that)',
+        'AI-driven automation (scoring, routing, classification)',
+        'Both - depends on the workflow',
+      ],
+    },
+    {
+      id: 'current_systems',
+      question: 'What systems are you currently using?',
+      type: 'checkbox',
+      options: [
+        'CRM (Salesforce, HubSpot, Pipedrive)',
+        'ERP (Odoo, NetSuite, SAP, Oracle)',
+        'Accounting software',
+        'Custom portal or application',
+        'Email or communication platform',
+        'Project or task management',
+      ],
+    },
+    {
+      id: 'erp_status',
+      question: 'Are you using Odoo or do you have an ERP system?',
+      type: 'multiple-choice',
+      options: [
+        'Using Odoo currently',
+        'Using another ERP (NetSuite, SAP, etc.)',
+        'No ERP system',
+        'Planning to implement',
+      ],
+    },
+    {
+      id: 'team_size',
+      question: 'How many people are on your team?',
+      type: 'multiple-choice',
+      options: ['1-10', '11-50', '51-200', '200+'],
+    },
+    {
+      id: 'urgency',
+      question: 'What\'s your timeline for automation?',
+      type: 'multiple-choice',
+      options: ['ASAP (1-3 months)', 'Next quarter', 'Next 6 months', 'Planning phase'],
+    },
+    {
+      id: 'name',
+      question: 'What\'s your name?',
+      type: 'text',
+      placeholder: 'Your full name',
+    },
+    {
+      id: 'email',
+      question: 'Best email to reach you?',
+      type: 'email',
+      placeholder: 'you@company.com',
+    },
+  ],
+  successHeadline: 'Let\'s Identify Your Automation Opportunities',
+  successMessage: 'On our strategy call, we\'ll help you find high-impact automation opportunities and design a practical implementation approach:',
+  successBullets: [
+    'Map your current workflows and identify bottlenecks',
+    'Pinpoint high-impact automation opportunities',
+    'Discuss AI vs rules-based automation approaches',
+    'Plan integration with your existing systems',
+    'Outline implementation phases and ROI potential',
+  ],
+}

@@ -84,6 +84,18 @@ const formConfigs: { [key: string]: any } = {
     ],
     urgency: 'Your portal strategy call is available now. Booking today ensures we capture all requirements while they're top of mind.',
   },
+  'ai-automation': {
+    headline: 'Thanks — Let's Identify Your Automation Opportunities',
+    message: 'Based on your workflow needs, our team is ready to design practical automation that reduces manual work, improves speed, and makes operations more consistent. We'll discuss real opportunities tied to your systems and business outcomes.',
+    bullets: [
+      'Map your current workflows and pain points',
+      'Pinpoint high-impact automation opportunities',
+      'Discuss AI vs rules-based automation approaches',
+      'Plan integration with your existing systems',
+      'Outline implementation phases and business impact',
+    ],
+    urgency: 'Your automation strategy call is available now. Booking today keeps momentum while your workflow challenges are clear.',
+  },
 }
 
 export default function FormThankYou() {
