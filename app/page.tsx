@@ -9,7 +9,21 @@ import { AITeaserSection } from '@/components/home/ai-teaser-section'
 import { IndustriesSection } from '@/components/home/industries-section'
 import { ProcessSection } from '@/components/home/process-section'
 import { ProofSection } from '@/components/home/proof-section'
+import { ResourcesSection } from '@/components/home/resources-section'
+import { FAQSection } from '@/components/home/faq-section'
 import { CTASection } from '@/components/home/cta-section'
+
+export const metadata = {
+  title: 'Software Development Company for Custom Systems & Integrations | Syntecho',
+  description: 'Syntecho is a software development company that helps growing businesses build custom systems, portals, integrations, dashboards, and AI automation around real operations.',
+  keywords: 'software development company, custom software development company, software development services company, software development company usa, systems integration company, custom software company',
+  openGraph: {
+    title: 'Software Development Company for Custom Systems & Integrations | Syntecho',
+    description: 'Syntecho is a software development company that helps growing businesses build custom systems, portals, integrations, dashboards, and AI automation around real operations.',
+    type: 'website',
+    url: 'https://syntecho.dev',
+  },
+}
 
 export default function HomePage() {
   return (
@@ -36,7 +50,11 @@ export default function HomePage() {
       <ProcessSection />
       {/* 11. Case Studies Preview */}
       <ProofSection />
-      {/* 12. Final CTA */}
+      {/* 12. Insights and Resources */}
+      <ResourcesSection />
+      {/* 13. FAQ */}
+      <FAQSection />
+      {/* 14. Final CTA */}
       <CTASection />
     </>
   )
