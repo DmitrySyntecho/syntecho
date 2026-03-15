@@ -145,6 +145,67 @@ const servicesData: Record<string, ServiceData> = {
     ],
     relatedServices: ['business-systems-engineering', 'software-development-services', 'automation-integrations'],
   },
+  'custom-software-development-services': {
+    icon: Code,
+    title: 'Custom Software Development Services',
+    subtitle: 'Custom Software Development Services Built Around Your Business',
+    description: 'Syntecho designs and builds custom software for companies that need better workflows, cleaner operations, stronger visibility, and systems that fit how the business actually runs. We specialize in internal business systems, client and vendor portals, workflow automation, dashboards and reporting, ERP/CRM integrations, and API-connected systems.',
+    metaTitle: 'Custom Software Development Services | Syntecho',
+    metaDescription: 'Syntecho provides custom software development services for businesses that need tailored systems, portals, workflows, dashboards, and integrations built around real operations.',
+    keywords: ['custom software development services', 'custom software development', 'custom software development company', 'custom software solutions', 'custom software engineering services', 'custom business software development'],
+    benefits: [
+      'Internal business systems built around your real operations and workflows',
+      'Client and vendor portals that extend your capabilities',
+      'Workflow automation that eliminates manual work and reduces errors',
+      'Custom dashboards and reporting for operational visibility',
+      'Seamless integration with your existing CRM, ERP, and business tools',
+      'Software that scales with your business without expensive redesigns',
+    ],
+    useCases: [
+      { 
+        title: 'Internal Business Systems', 
+        description: 'Custom systems purpose-built for your operations: inventory management, project tracking, resource scheduling, financial forecasting, and operational dashboards.' 
+      },
+      { 
+        title: 'Client and Vendor Portals', 
+        description: 'Self-service portals that let clients track orders, manage accounts, and collaborate with your team. Vendor portals for supply chain visibility and integration.' 
+      },
+      { 
+        title: 'Workflow Automation Tools', 
+        description: 'Eliminate manual processes: form submission → approval → execution → reporting, all automated with smart routing and notifications.' 
+      },
+      { 
+        title: 'Custom Dashboards and Reporting', 
+        description: 'Real-time operational dashboards for leadership, management, and teams. Business intelligence built into your operations instead of external reports.' 
+      },
+      { 
+        title: 'CRM, ERP, and API Integrations', 
+        description: 'Connect your entire tech stack: Salesforce, NetSuite, Odoo, QuickBooks, Stripe, and custom integrations that keep data synchronized across systems.' 
+      },
+      { 
+        title: 'Customer-Facing and Partner Applications', 
+        description: 'Applications that extend your business: marketplaces, collaboration platforms, customer communities, and partner-facing software.' 
+      },
+    ],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Stripe', 'Salesforce', 'NetSuite', 'Odoo', 'AWS', 'Vercel', 'GraphQL'],
+    process: [
+      { step: 'Discovery and Workflow Analysis', description: 'We interview stakeholders, map current processes, identify pain points, and understand your operational challenges. This discovery informs everything that follows.' },
+      { step: 'System Planning and Architecture', description: 'We design scalable systems with clear data models, service boundaries, and integration points. You review and approve the architecture before development starts.' },
+      { step: 'Design and Development', description: 'Our team builds your system in 2-week sprints with regular demos and feedback incorporation. You control priorities and see working software continuously.' },
+      { step: 'Integration and Implementation', description: 'We integrate with your existing systems, migrate data carefully, and prepare your team for go-live with training and documentation.' },
+      { step: 'Launch and Support', description: 'We manage controlled production rollout with monitoring and on-call support. You have peace of mind that your systems are reliable.' },
+      { step: 'Iteration and Improvement', description: 'Post-launch, we work with you on optimization, new features, and scaling. Your software evolves with your business needs.' },
+    ],
+    faqs: [
+      { question: 'What are custom software development services?', answer: 'Custom software development services involve designing and building software systems specifically for your business needs. Unlike off-the-shelf platforms, custom software is engineered around your exact workflows, operations, and integrations. This means better fit, higher efficiency, and less workaround.' },
+      { question: 'When should a business invest in custom software?', answer: 'Invest in custom software when: (1) your competitive advantage depends on unique workflows, (2) off-the-shelf tools require painful workarounds, (3) you need tight integrations across your tech stack, (4) you want to avoid per-user licensing fees, or (5) your scaling plans require custom solutions. If your needs are standard industry processes, platforms are usually better.' },
+      { question: 'What types of software can Syntecho build?', answer: 'We build internal business systems, client and vendor portals, workflow automation tools, custom dashboards and reporting, integrations between systems, SaaS applications, and customer-facing platforms. Basically, any software that gives you operational advantage or extends your capabilities.' },
+      { question: 'Can custom software integrate with our existing systems?', answer: 'Yes, integration is a core part of our approach. We build software that connects seamlessly with your CRM, ERP, accounting software, payment processing, and custom systems. This ensures data flows cleanly across your entire tech stack without manual entry.' },
+      { question: 'Is custom software better than off-the-shelf software?', answer: 'It depends. Custom software is better when flexibility, integration, and workflow fit matter most. Off-the-shelf is better when you have standard needs, limited budget, or prefer vendor support. Most mature companies use both: custom for competitive advantages, off-the-shelf for commodity functions.' },
+      { question: 'How long does a custom software project take?', answer: 'Typical projects range from 3-6 months, depending on complexity and scope. Simple internal tools might take 6-8 weeks. Complex enterprise systems with heavy integrations might take 6-12 months. We provide detailed timelines after discovery and planning phases.' },
+    ],
+    relatedServices: ['software-development-services', 'custom-application-development', 'automation-integrations', 'odoo-integration-services'],
+  },
   'automation-integrations': {
     icon: Workflow,
     title: 'Automation & Integrations',
