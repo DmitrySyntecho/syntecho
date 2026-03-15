@@ -87,36 +87,63 @@ const servicesData: Record<string, ServiceData> = {
   'custom-software-development': {
     icon: Code,
     title: 'Custom Software Development',
-    subtitle: 'Web apps and platforms built for your business',
-    description: 'We build custom web applications from the ground up using modern frameworks and best practices. Whether you need an MVP, a SaaS platform, or a complex enterprise system, we deliver software that scales.',
+    subtitle: 'Strategic software systems built for competitive advantage',
+    description: 'Custom software development for mid-market companies and enterprises that outgrow generic tools. We build the operational systems that give you competitive advantage: from real-time inventory management to AI-powered forecasting. Not outsourcing - strategic partnerships with businesses growing faster than their technology.',
+    metaTitle: 'Custom Software Development Services | Enterprise Solutions | Syntheco',
+    metaDescription: 'Strategic custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms that work exactly how your business works.',
+    keywords: ['custom software development', 'custom software development services', 'bespoke software', 'custom business software', 'enterprise software development'],
     benefits: [
-      'Modern tech stack (React, Next.js, Node.js)',
-      'Responsive, mobile-first design',
-      'Scalable architecture from day one',
-      'Full ownership of code and IP',
-      'Post-launch support and iteration',
+      'Software engineered around your exact workflows, not forced into generic boxes',
+      'Full ownership of code and data - no licensing lockdown or per-user fees',
+      'Systems that scale with your growth without expensive migrations',
+      'Integration with your entire tech stack, not siloed solutions',
+      'Competitive moat through proprietary technology and processes',
+      'Clear cost structure with transparent timelines and fixed scopes when needed',
     ],
     useCases: [
-      { title: 'SaaS Platforms', description: 'Multi-tenant applications with subscriptions, user management, and analytics dashboards.' },
-      { title: 'E-Commerce', description: 'Custom storefronts with payment processing, inventory management, and fulfillment integrations.' },
-      { title: 'Internal Tools', description: 'Admin panels, reporting dashboards, and workflow tools that save your team hours daily.' },
-      { title: 'Customer Portals', description: 'Self-service portals for clients to manage accounts, view data, and interact with your business.' },
+      { 
+        title: 'Operational Systems', 
+        description: 'Real-time inventory management, dynamic pricing, fulfillment automation, and resource scheduling built to your exact workflows - not Shopify plugins or generic WMS.' 
+      },
+      { 
+        title: 'SaaS Platforms', 
+        description: 'Multi-tenant platforms with subscriptions, usage tracking, and customer reporting. Whether you are monetizing a tool or serving your market, we engineer production-grade infrastructure.' 
+      },
+      { 
+        title: 'Data Integration Hubs', 
+        description: 'Connect CRM, billing, operations, and analytics into unified dashboards. Data flows consistently; reporting is real-time; no manual data entry between systems.' 
+      },
+      { 
+        title: 'Internal AI Systems', 
+        description: 'Custom ML models for demand forecasting, anomaly detection, customer churn prediction, and workflow optimization - built into your operations.' 
+      },
+      { 
+        title: 'Legacy Migration', 
+        description: 'Escape outdated mainframe systems or monolithic apps. We modernize your architecture while preserving data and business logic - zero business downtime.' 
+      },
+      { 
+        title: 'API and Integration Layer', 
+        description: 'Build the backbone that connects all your tools. GraphQL APIs, webhooks, and real-time event streams that enable your whole stack to communicate.' 
+      },
     ],
-    integrations: ['React', 'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'AWS', 'Vercel', 'Docker'],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Redis', 'Stripe', 'AWS', 'Vercel', 'Docker', 'Kubernetes'],
     process: [
-      { step: 'Discovery & Scoping', description: 'We define requirements, user stories, and technical architecture together.' },
-      { step: 'Design & Prototyping', description: 'UI/UX design with interactive prototypes for feedback before development.' },
-      { step: 'Agile Development', description: 'Two-week sprints with demos and continuous delivery of working features.' },
-      { step: 'QA & Launch', description: 'Comprehensive testing, performance optimization, and monitored deployment.' },
-      { step: 'Post-Launch', description: 'Bug fixes, monitoring, and feature iteration based on real user feedback.' },
+      { step: 'Strategic Discovery', description: 'Deep stakeholder interviews, workflow mapping, and competitive analysis. We understand not just what you need, but why you need it.' },
+      { step: 'Architecture Design', description: 'Scalable system design with clear data models, service boundaries, and integration points. You review and approve before a line of code is written.' },
+      { step: 'Sprint Development', description: 'Bi-weekly sprints with working software demos, your feedback, and continuous iteration. No surprises at launch - you guide the direction.' },
+      { step: 'Quality Assurance', description: 'Automated test coverage, load testing, and security scanning. Your systems are production-ready from day one.' },
+      { step: 'Staged Rollout', description: 'Controlled production deployment with monitoring, runbooks, and on-call support. We own reliability - not you.' },
+      { step: 'Growth Support', description: 'Post-launch retainers for optimization, feature expansion, and scaling as your business grows.' },
     ],
     faqs: [
-      { question: 'How long does a typical project take?', answer: 'Most projects take 8-16 weeks depending on scope. MVPs can be delivered in 6-8 weeks, while complex platforms may take 4-6 months.' },
-      { question: 'Do we own the code?', answer: 'Yes, 100%. You own all code, designs, and intellectual property we create for you.' },
-      { question: 'What technologies do you use?', answer: 'We primarily work with React/Next.js for frontend, Node.js for backend, and PostgreSQL for databases. We choose the best tools for each project.' },
-      { question: 'Can you work with our existing team?', answer: 'Absolutely. We can augment your team or work independently, integrating with your existing workflows and tools.' },
+      { question: 'When should we build custom software vs use a platform?', answer: 'Custom when your competitive advantage depends on unique workflows, data, or capabilities. Platforms for standard processes. Many companies use both - custom for differentiators, platforms for commodity functions.' },
+      { question: 'How much does custom software development really cost?', answer: 'Complexity drives cost, not features. A well-scoped project that solves a real problem typically ranges $100K-$500K+. We provide fixed estimates after discovery and can structure payment across milestones.' },
+      { question: 'How do you handle scope creep?', answer: 'Clear requirements, written specifications, and milestone-based delivery. New requests go into future phases or are prioritized in sprint planning. You always see working software and control the direction.' },
+      { question: 'Can we expand the system later?', answer: 'That is the entire point of custom development - your architecture is designed for growth. Adding features in year two costs a fraction of rebuilding.' },
+      { question: 'What if we need developers fast?', answer: 'We can structure team augmentation where our developers embed with yours, or lead full projects independently. We integrate into your existing culture and processes.' },
+      { question: 'Who owns the code?', answer: 'You do. Full source code, documentation, and infrastructure access. If you part ways, you have everything to operate or hand off to another team.' },
     ],
-    relatedServices: ['software-development-services', 'custom-application-development', 'portals-dashboards'],
+    relatedServices: ['business-systems-engineering', 'software-development-services', 'automation-integrations'],
   },
   'automation-integrations': {
     icon: Workflow,
@@ -223,171 +250,246 @@ const servicesData: Record<string, ServiceData> = {
   'software-development-services': {
     icon: Code,
     title: 'Software Development Services',
-    subtitle: 'End-to-end software engineering for growing businesses',
-    description: 'Comprehensive software development services including custom web applications, SaaS platforms, mobile apps, and enterprise systems. We handle the full development lifecycle from discovery to deployment and ongoing support.',
-    metaTitle: 'Software Development Services | Custom Web & App Development | Syntheco',
-    metaDescription: 'Professional software development services for businesses. Custom web apps, SaaS platforms, mobile development, and enterprise solutions. Get a free assessment today.',
-    keywords: ['software development services', 'custom software development', 'web application development', 'software engineering', 'SaaS development', 'enterprise software'],
+    subtitle: 'Full-cycle engineering from concept to operations',
+    description: 'End-to-end software development services for companies building products or solving operational challenges. We own the full lifecycle: discovery, design, build, launch, and scale. Whether you need a new platform, system modernization, or team augmentation - we deliver production-grade software.',
+    metaTitle: 'Software Development Services | Full-Cycle Engineering | Syntheco',
+    metaDescription: 'End-to-end software development services. We handle discovery through deployment and ongoing support. Custom web apps, SaaS, internal tools, and system modernization.',
+    keywords: ['software development services', 'full-cycle software development', 'software engineering services', 'custom development', 'web application development'],
     benefits: [
-      'Full-cycle development from concept to launch',
-      'Modern tech stack (React, Next.js, Node.js, Python)',
-      'Agile methodology with bi-weekly demos',
-      'Dedicated project manager and QA team',
-      'Post-launch support and maintenance included',
-      'Transparent pricing with fixed-scope options',
+      'Full responsibility from discovery to production - no hand-offs or missing pieces',
+      'Dedicated team that becomes extension of your organization, not vendor commodity',
+      'Agile methodology with bi-weekly demos - you control direction and priorities',
+      'Modern technology stack (React, Next.js, Python, PostgreSQL) with cloud-native architecture',
+      'Built-in quality: automated testing, performance optimization, security hardening',
+      'Post-launch support and retainer options for continued growth and iteration',
     ],
     useCases: [
-      { title: 'Custom Web Applications', description: 'Bespoke web apps built to your exact specifications, from internal tools to customer-facing platforms.' },
-      { title: 'SaaS Platform Development', description: 'Multi-tenant SaaS applications with subscriptions, user management, and analytics built in.' },
-      { title: 'Enterprise Software', description: 'Large-scale systems for operations, logistics, HR, and cross-departmental workflows.' },
-      { title: 'MVP Development', description: 'Rapid prototyping and MVP builds to validate your product idea before scaling.' },
-      { title: 'Legacy Modernization', description: 'Upgrade outdated systems to modern architectures while preserving business logic.' },
-      { title: 'API Development', description: 'RESTful and GraphQL APIs for internal systems or third-party integrations.' },
+      { 
+        title: 'Product Development', 
+        description: 'Launch your SaaS product or platform. We handle infrastructure, user auth, billing, analytics, and everything needed for a production-grade service.' 
+      },
+      { 
+        title: 'MVP Acceleration', 
+        description: 'Validate your idea fast. We build lean MVPs in 6-8 weeks with core functionality and room to iterate based on market feedback.' 
+      },
+      { 
+        title: 'Enterprise Systems', 
+        description: 'Mission-critical software for large operations: 24/7 uptime, audit trails, compliance, scaling to millions of transactions.' 
+      },
+      { 
+        title: 'Mobile + Web', 
+        description: 'Connected ecosystem with React/Next.js web apps and React Native mobile clients - same backend, consistent experience across devices.' 
+      },
+      { 
+        title: 'API & Backend Services', 
+        description: 'Build the core backend powering your operations. GraphQL or REST APIs, real-time event systems, and worker infrastructure.' 
+      },
+      { 
+        title: 'Dashboard & Analytics', 
+        description: 'Real-time operational dashboards and business intelligence interfaces. See your data work for you instead of getting lost in spreadsheets.' 
+      },
     ],
-    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'AWS', 'Vercel', 'Docker'],
+    integrations: ['React', 'Next.js', 'Node.js', 'Python', 'TypeScript', 'PostgreSQL', 'MongoDB', 'Redis', 'Stripe', 'AWS', 'Vercel', 'Docker', 'Sentry'],
     process: [
-      { step: 'Discovery & Planning', description: 'Requirements gathering, user research, and technical architecture design.' },
-      { step: 'UI/UX Design', description: 'Wireframes, prototypes, and user interface design with your approval.' },
-      { step: 'Development Sprints', description: 'Bi-weekly sprints with demos and continuous integration/deployment.' },
-      { step: 'Quality Assurance', description: 'Automated testing, manual QA, and performance optimization.' },
-      { step: 'Deployment & Launch', description: 'Production deployment with monitoring, alerting, and documentation.' },
-      { step: 'Ongoing Support', description: 'Post-launch maintenance, bug fixes, and feature iterations.' },
+      { step: 'Strategic Discovery', description: 'Understand your business model, competitive landscape, and technical requirements. We ask hard questions to get it right.' },
+      { step: 'Architecture & Design', description: 'Propose scalable system architecture, data models, and user experience flows for your approval before development.' },
+      { step: 'Incremental Development', description: 'Build in 2-week sprints with working software delivered each sprint. Demos with your team inform the next sprint.' },
+      { step: 'Quality & Testing', description: 'Automated test coverage, load testing under realistic conditions, and security scanning built into every deployment.' },
+      { step: 'Production Launch', description: 'Controlled rollout with monitoring, alerting, and runbooks. We own reliability for the first 30-90 days.' },
+      { step: 'Scaling & Evolution', description: 'Retainer-based support for new features, performance optimization, and scaling as your user base grows.' },
     ],
     faqs: [
-      { question: 'How long does a typical software project take?', answer: 'Most projects range from 8-20 weeks depending on complexity. MVPs can be delivered in 6-8 weeks, while enterprise systems may take 4-6 months.' },
-      { question: 'What technologies do you specialize in?', answer: 'Our core stack is React/Next.js for frontend, Node.js/Python for backend, and PostgreSQL/MongoDB for databases. We select the best tools for each project.' },
-      { question: 'Do you provide ongoing support after launch?', answer: 'Yes, all projects include 30 days of post-launch support. We also offer retainer agreements for ongoing maintenance and feature development.' },
-      { question: 'How do you handle project management?', answer: 'Each project has a dedicated project manager. We use agile methodology with Jira/Linear for tracking, Slack for communication, and bi-weekly demo calls.' },
-      { question: 'Can you work with our existing development team?', answer: 'Absolutely. We can augment your team, lead specific initiatives, or work independently while integrating with your workflows.' },
-      { question: 'What is your pricing model?', answer: 'We offer both fixed-scope projects and time-and-materials engagements. Fixed-scope provides budget certainty, while T&M offers flexibility for evolving requirements.' },
+      { question: 'What technologies do you use and why?', answer: 'React/Next.js for frontend (fast, scalable, great DX), Node.js or Python for backend (both excellent for different use cases), PostgreSQL for data (proven, reliable, powerful). We choose tools based on your problem, not trends.' },
+      { question: 'How do you stay within budget and timeline?', answer: 'Clear scope agreements, fixed-price estimates for defined features, and milestone-based payments. If scope expands, we discuss and reprioritize rather than just add work.' },
+      { question: 'Can we see progress before launch?', answer: 'Absolutely - bi-weekly demos are core to our process. You see working software every two weeks and guide the direction. No launch surprises.' },
+      { question: 'What happens if we want to change direction?', answer: 'That is why we use agile. New requirements get prioritized with existing work. We adapt instead of fight requirements changes.' },
+      { question: 'Do you support systems you did not build?', answer: 'Yes, we regularly take over maintenance and support for systems built by other teams. We audit, document, and integrate quickly.' },
+      { question: 'What about team continuity after launch?', answer: 'Your core team stays through launch and post-launch. We offer retainers or dedicated support hours so there are no knowledge gaps when transitioning to operations.' },
     ],
-    relatedServices: ['custom-software-development', 'custom-application-development', 'software-development-consulting'],
+    relatedServices: ['custom-software-development', 'custom-application-development', 'business-systems-engineering'],
   },
   'custom-application-development': {
     icon: Code,
     title: 'Custom Application Development',
-    subtitle: 'Bespoke software built exactly for your business',
-    description: 'Custom application development services for businesses that need software tailored to their unique processes. We build web applications, mobile apps, and enterprise systems that off-the-shelf software cannot provide.',
+    subtitle: 'When off-the-shelf software is not enough',
+    description: 'Custom application development for companies whose workflows are too unique for generic software. We build applications around how you actually work - not force your processes into pre-built templates. Whether web, mobile, or multi-platform - we engineer the exact system you need.',
     metaTitle: 'Custom Application Development | Bespoke Software Solutions | Syntheco',
-    metaDescription: 'Custom application development services for unique business needs. We build bespoke web apps, mobile applications, and enterprise software tailored to your workflows.',
-    keywords: ['custom application development', 'bespoke software', 'custom web application', 'enterprise application development', 'tailored software solutions'],
+    metaDescription: 'Custom application development for unique business workflows. Bespoke web apps, mobile applications, and enterprise software tailored exactly to how your business operates.',
+    keywords: ['custom application development', 'bespoke software', 'custom web application', 'enterprise application development', 'tailored software'],
     benefits: [
-      'Software designed around your exact workflows',
-      'No licensing fees or per-user costs',
-      'Full ownership of code and intellectual property',
-      'Scalable architecture that grows with you',
-      'Integration with your existing tech stack',
-      'Competitive advantage through unique capabilities',
+      'Application designed around your workflows, not generic templates forcing you to change processes',
+      'No licensing per-user fees or platform lock-in - you own the code and infrastructure',
+      'Competitive advantage through proprietary systems competitors cannot replicate',
+      'Scalable from day one - architecture built for 10x growth without redesign',
+      'Integration with your entire ecosystem - CRM, ERP, analytics, custom tools',
+      'True workflow automation that works how your team actually works',
     ],
     useCases: [
-      { title: 'Operations Management', description: 'Custom systems for inventory, logistics, scheduling, and resource management unique to your business.' },
-      { title: 'Client Management Platforms', description: 'CRM alternatives built around how you actually manage client relationships and projects.' },
-      { title: 'Industry-Specific Software', description: 'Applications for healthcare, finance, construction, or other verticals with specialized requirements.' },
-      { title: 'Data Management Systems', description: 'Custom databases and interfaces for complex data that generic tools cannot handle.' },
-      { title: 'Workflow Automation Platforms', description: 'Systems that automate your specific business processes end-to-end.' },
-      { title: 'Multi-Platform Applications', description: 'Web and mobile apps with shared backend for consistent experience across devices.' },
+      { 
+        title: 'Operations Management Platforms', 
+        description: 'Purpose-built for your specific workflows: inventory visibility, scheduling, resource allocation, work order management - exactly as you operate.' 
+      },
+      { 
+        title: 'Client/Project Management', 
+        description: 'CRM alternative built around how you actually manage relationships, projects, and delivery. Not a generic system with customizations, but architecture built for your business model.' 
+      },
+      { 
+        title: 'Industry-Specific Software', 
+        description: 'Healthcare practices, financial services, construction, logistics, manufacturing - we build systems specific to your industry requirements and compliance needs.' 
+      },
+      { 
+        title: 'Workflow Automation Platforms', 
+        description: 'Eliminate manual processes end-to-end: form submission → approval → execution → reporting with AI-powered routing and smart task assignment.' 
+      },
+      { 
+        title: 'Data & Analytics Systems', 
+        description: 'Complex data management that generic databases cannot handle. Real-time ETL, predictive analytics, and reporting for operational intelligence.' 
+      },
+      { 
+        title: 'Multi-Platform Applications', 
+        description: 'Consistent experience across web, tablet, and mobile with one backend and data store. Your team collaborates on any device.' 
+      },
     ],
-    integrations: ['React', 'React Native', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'GraphQL', 'AWS', 'Azure'],
+    integrations: ['React', 'React Native', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'GraphQL', 'AWS', 'Azure', 'Stripe'],
     process: [
-      { step: 'Business Analysis', description: 'Deep dive into your processes, pain points, and requirements with stakeholder interviews.' },
-      { step: 'Solution Architecture', description: 'Technical design with data models, system architecture, and integration plans.' },
-      { step: 'Prototype & Validation', description: 'Interactive prototypes to validate the solution before full development.' },
-      { step: 'Iterative Development', description: 'Phased delivery with regular demos and feedback incorporation.' },
-      { step: 'Testing & Deployment', description: 'Comprehensive testing, training, and monitored production rollout.' },
-      { step: 'Evolution & Support', description: 'Ongoing improvements based on real usage and changing business needs.' },
+      { step: 'Deep Business Analysis', description: 'We work like consultants first - mapping your workflows, identifying automation opportunities, documenting requirements from every stakeholder.' },
+      { step: 'Solution Architecture', description: 'Comprehensive design with data models, service architecture, security, and scalability. You review and approve before we write code.' },
+      { step: 'Interactive Prototyping', description: 'Build working prototypes of critical workflows so you can test and validate before we commit to full development.' },
+      { step: 'Phased Development', description: 'Build in phases with delivered features every sprint. Early feedback from real users shapes later features.' },
+      { step: 'User Training & Rollout', description: 'Comprehensive documentation, video training, and hands-on sessions. We phase rollout with power users first, then full team.' },
+      { step: 'Continuous Improvement', description: 'Monitor usage, gather feedback, optimize workflows. Your application evolves based on real-world usage patterns.' },
     ],
     faqs: [
-      { question: 'When should I choose custom development over off-the-shelf?', answer: 'When your processes are unique enough that generic software requires significant workarounds, or when you need a competitive advantage through proprietary technology.' },
-      { question: 'How much does custom application development cost?', answer: 'Projects typically range from $50K-$300K+ depending on complexity. We provide detailed estimates after discovery and can structure payments across milestones.' },
-      { question: 'How do you ensure the application meets our needs?', answer: 'We use iterative development with frequent demos, user testing, and feedback loops. You see working software early and often.' },
-      { question: 'What happens if our requirements change during development?', answer: 'Agile methodology accommodates change. We prioritize features in sprints and can adjust scope as you learn more about what you need.' },
-      { question: 'Do you provide training for our team?', answer: 'Yes, we provide documentation, training sessions, and video guides for all users and administrators of the system.' },
+      { question: 'How is custom development different from choosing a platform and customizing it?', answer: 'Platforms bolt customizations on top of fixed architecture - slow, expensive, fragile. Custom apps have your workflows as the foundation - everything fits naturally.' },
+      { question: 'When does custom development make financial sense?', answer: 'When the pain of forcing your workflow into generic software (workarounds, manual steps, lost efficiency) exceeds the cost of custom development. Usually true for competitive processes.' },
+      { question: 'How long does custom application development take?', answer: 'Simple applications: 8-12 weeks. Medium complexity: 4-6 months. Complex enterprise systems: 6-12 months. Speed depends on scope clarity and your feedback responsiveness.' },
+      { question: 'What if we need to integrate with existing systems?', answer: 'That is a core requirement we plan for in architecture. APIs, database connections, real-time sync - we ensure your new app works seamlessly with your existing stack.' },
+      { question: 'Can we expand the application after launch?', answer: 'Yes - the entire point of custom development is flexibility. New features, new users, new workflows integrate naturally without expensive migrations.' },
+      { question: 'What about training your team to use the new app?', answer: 'We handle comprehensive training: documentation, video guides, hands-on sessions, and ongoing support during transition. Your team is confident and productive from day one.' },
     ],
     relatedServices: ['software-development-services', 'business-systems-engineering', 'portals-dashboards'],
   },
   'software-development-consulting': {
     icon: Users,
     title: 'Software Development Consulting',
-    subtitle: 'Strategic guidance for your technology initiatives',
-    description: 'Software development consulting services to help you make the right technology decisions. We provide architecture consulting, technology assessments, team augmentation, and strategic planning for businesses at any stage.',
+    subtitle: 'Strategic technology guidance for competitive advantage',
+    description: 'Software development consulting for companies making critical technology decisions. We provide unbiased guidance on architecture, platform selection, team structure, and technology strategy - helping you build the right foundation for scaling.',
     metaTitle: 'Software Development Consulting | Tech Strategy & Architecture | Syntheco',
-    metaDescription: 'Expert software development consulting services. Technology strategy, architecture design, team augmentation, and technical due diligence for growing businesses.',
-    keywords: ['software development consulting', 'technology consulting', 'software architecture consulting', 'tech strategy', 'CTO consulting', 'technical advisory'],
+    metaDescription: 'Expert software development consulting. Technology strategy, system architecture, team building, and technical advisory for growing companies.',
+    keywords: ['software development consulting', 'technology consulting', 'software architecture consulting', 'tech strategy', 'CTO services', 'technical advisory'],
     benefits: [
-      'Unbiased technology recommendations',
-      'Architecture design and review',
-      'Vendor evaluation and selection',
-      'Technical due diligence for investments',
-      'Team assessment and hiring guidance',
-      'Roadmap planning and prioritization',
+      'Unbiased guidance (no vendor relationships to hide)',
+      'Experience across industries and technology choices - best practices from thousands of implementations',
+      'Identify hidden risks before expensive mistakes',
+      'Architecture that supports 10x growth without redesign',
+      'Team structure recommendations aligned with your strategy',
+      'Vendor evaluation and negotiation on your behalf',
     ],
     useCases: [
-      { title: 'Technology Strategy', description: 'Define your technology roadmap aligned with business goals and budget constraints.' },
-      { title: 'Architecture Consulting', description: 'Design scalable, maintainable system architectures or review existing ones for improvement.' },
-      { title: 'Technical Due Diligence', description: 'Assess technology assets for M&A, investments, or internal audits.' },
-      { title: 'Vendor Selection', description: 'Evaluate and select the right platforms, tools, and development partners.' },
-      { title: 'Team Building', description: 'Help hiring, structuring, and managing internal development teams.' },
-      { title: 'Fractional CTO Services', description: 'Part-time technology leadership for companies without a full-time CTO.' },
+      { 
+        title: 'Technology Roadmap Planning', 
+        description: 'Define your 2-3 year technology strategy aligned with business goals. Prioritize platform migrations, modernization efforts, and build-vs-buy decisions.' 
+      },
+      { 
+        title: 'Architecture & System Design', 
+        description: 'Design scalable systems for growth or review existing architecture for bottlenecks. We produce documented designs, data models, and migration plans.' 
+      },
+      { 
+        title: 'Technical Due Diligence', 
+        description: 'Pre-acquisition assessment of target company technology. M&A teams need to understand tech debt, scalability issues, and hidden costs before closing deals.' 
+      },
+      { 
+        title: 'Platform & Vendor Selection', 
+        description: 'Evaluate enterprise platforms (ERPs, CRMs, data warehouses). We compare options objectively, negotiate terms, and plan implementation.' 
+      },
+      { 
+        title: 'Engineering Team Building', 
+        description: 'Structure your engineering org, define roles, hire the right people. We interview candidates, assess culture fit, and mentor early leads.' 
+      },
+      { 
+        title: 'Fractional CTO Services', 
+        description: 'Part-time technology leadership for companies without a full-time CTO. Set strategy, evaluate decisions, hire leadership, and guide execution.' 
+      },
     ],
-    integrations: ['Strategy Frameworks', 'Architecture Patterns', 'Cloud Platforms', 'Development Methodologies', 'Security Standards', 'Compliance Frameworks'],
+    integrations: ['Architecture Frameworks', 'Cloud Platforms', 'Development Methodologies', 'Security Practices', 'Compliance Standards', 'DevOps Patterns'],
     process: [
-      { step: 'Discovery Session', description: 'Understand your business, current technology, and strategic objectives.' },
-      { step: 'Assessment', description: 'Evaluate existing systems, processes, and team capabilities.' },
-      { step: 'Analysis & Recommendations', description: 'Identify gaps, risks, and opportunities with prioritized recommendations.' },
-      { step: 'Roadmap Development', description: 'Create actionable plans with timelines, budgets, and success metrics.' },
-      { step: 'Implementation Support', description: 'Guide execution, review work, and ensure quality throughout delivery.' },
-      { step: 'Ongoing Advisory', description: 'Continued strategic guidance as your technology evolves.' },
+      { step: 'Strategic Discovery', description: 'Understand your business model, growth plans, current technology, and constraints. We ask the hard questions.' },
+      { step: 'Assessment & Analysis', description: 'Evaluate existing systems, team capabilities, and competitive landscape. Identify opportunities and risks.' },
+      { step: 'Recommendations & Options', description: 'Present multiple options with pros/cons, costs, and timelines. No "one size fits all" - solutions tailored to your situation.' },
+      { step: 'Roadmap Development', description: 'Create phased implementation plans with clear milestones, budgets, and success metrics.' },
+      { step: 'Implementation Support', description: 'Guide execution, review decisions, manage vendor relationships, and ensure quality delivery.' },
+      { step: 'Ongoing Advisory', description: 'Monthly strategic reviews and decision support as your technology evolves.' },
     ],
     faqs: [
-      { question: 'Do I need consulting if I already have a development team?', answer: 'Yes, external perspective often identifies blind spots, validates decisions, and brings best practices from across industries.' },
-      { question: 'What deliverables do I get from a consulting engagement?', answer: 'Typically: written assessments, architecture diagrams, roadmaps, vendor recommendations, and recorded strategy sessions.' },
-      { question: 'How is consulting different from development services?', answer: 'Consulting is advisory -- we help you make decisions and plans. Development is execution -- we build the software. Many clients use both.' },
-      { question: 'Can you help us hire developers?', answer: 'Yes, we can help define roles, screen candidates, conduct technical interviews, and structure your engineering organization.' },
-      { question: 'How long is a typical consulting engagement?', answer: 'Engagements range from one-time assessments (2-4 weeks) to ongoing advisory relationships (monthly retainer).' },
+      { question: 'When should we hire a consulting firm vs an internal CTO?', answer: 'Consulting is best for specific strategic questions (platform selection, architecture review, team building). Long-term execution needs an internal CTO. Most companies benefit from both.' },
+      { question: 'What exactly do we get from consulting?', answer: 'Deliverables depend on engagement. Typically: written assessments, architecture diagrams, roadmaps, vendor comparisons, and recorded strategy sessions. All IP is yours.' },
+      { question: 'How is consulting different from hiring developers?', answer: 'Consulting = making the right decisions. Development = building software. Consulting guides the "what and why". Developers handle the "how". You often need both.' },
+      { question: 'Can you help us evaluate and negotiate with vendors?', answer: 'Yes, that is a core consulting service. We evaluate platforms objectively and negotiate pricing and terms on your behalf - usually saving more than our fees.' },
+      { question: 'How long is a typical consulting engagement?', answer: 'One-time strategic assessments: 4-6 weeks. Detailed roadmaps: 8-12 weeks. Ongoing advisory: Monthly retainers. It depends on your questions and pace.' },
+      { question: 'Can consulting help us interview and hire developers?', answer: 'Yes. We help define roles, screen resumes, conduct technical interviews, and assess culture fit. We build your team right from the start.' },
     ],
-    relatedServices: ['software-development-services', 'business-systems-engineering', 'support-scale'],
+    relatedServices: ['software-development-services', 'business-systems-engineering', 'custom-software-development'],
   },
   'odoo-integration-services': {
     icon: Plug,
     title: 'Odoo Integration Services',
-    subtitle: 'Expert Odoo implementation, customization, and integration',
-    description: 'Specialized Odoo ERP/CRM integration services for businesses looking to implement or optimize their Odoo systems. We handle implementation, customization, third-party integrations, and ongoing support.',
-    metaTitle: 'Odoo Integration Services | Odoo Implementation & Customization | Syntheco',
-    metaDescription: 'Professional Odoo integration and implementation services. Custom Odoo development, third-party integrations, migration, and ongoing support for businesses.',
-    keywords: ['odoo integration', 'odoo implementation', 'odoo customization', 'odoo development', 'odoo consulting', 'odoo erp integration'],
+    subtitle: 'Strategic ERP implementation without enterprise costs',
+    description: 'Odoo ERP/CRM implementation and integration for mid-market companies. We handle implementation strategy, custom module development, third-party integrations, and data migration - turning Odoo into the operational nerve center of your business.',
+    metaTitle: 'Odoo Integration Services | ERP Implementation & Customization | Syntheco',
+    metaDescription: 'Professional Odoo ERP and CRM implementation. Custom module development, third-party integrations, data migration, and ongoing support for mid-market companies.',
+    keywords: ['odoo integration services', 'odoo implementation', 'odoo customization', 'odoo erp', 'odoo crm', 'odoo development'],
     benefits: [
-      'Certified Odoo implementation expertise',
-      'Custom module development',
-      'Third-party system integrations',
-      'Data migration from legacy systems',
-      'User training and documentation',
-      'Ongoing support and optimization',
+      'Unified business system connecting sales, inventory, accounting, and operations in one platform',
+      'Cost-effective vs enterprise ERPs (SAP, Oracle) - 1/10th the price with 80% of functionality',
+      'Open-source flexibility - we extend Odoo exactly to your workflows instead of fitting you to software',
+      'Fast implementation - 3-6 months typical (vs 1-2 years for traditional ERP)',
+      'Scalable from startups to enterprise - same platform grows with you',
+      'Lower total cost of ownership - no per-user licensing, support scales with you',
     ],
     useCases: [
-      { title: 'Odoo Implementation', description: 'Full Odoo deployment including configuration, customization, and go-live support.' },
-      { title: 'Odoo Customization', description: 'Custom modules, workflows, and reports tailored to your business processes.' },
-      { title: 'E-Commerce Integration', description: 'Connect Odoo with Shopify, WooCommerce, or custom e-commerce platforms.' },
-      { title: 'Payment Gateway Integration', description: 'Integrate Stripe, PayPal, or other payment systems with Odoo.' },
-      { title: 'Third-Party Integrations', description: 'Connect Odoo to your CRM, marketing tools, shipping providers, and more.' },
-      { title: 'Migration to Odoo', description: 'Migrate from legacy ERP systems or spreadsheets to Odoo with data integrity.' },
+      { 
+        title: 'ERP Consolidation', 
+        description: 'Replace fragmented systems (QuickBooks, spreadsheets, legacy accounting, manual CRM) with unified Odoo foundation. One source of truth for all operations.' 
+      },
+      { 
+        title: 'Manufacturing Operations', 
+        description: 'Production planning, work orders, materials management, quality control, and supply chain visibility - custom workflows for your shop floor.' 
+      },
+      { 
+        title: 'Retail & E-Commerce', 
+        description: 'Connect Odoo inventory with Shopify, Amazon, physical locations. Real-time stock sync, unified order management, and profitability by channel.' 
+      },
+      { 
+        title: 'Service Businesses', 
+        description: 'Project management, resource scheduling, time tracking, invoicing, and profitability tracking - all in Odoo with mobile access for field teams.' 
+      },
+      { 
+        title: 'Sales Operations', 
+        description: 'CRM integrated with proposals, contracts, invoicing, and fulfillment. Sales teams work in Odoo from opportunity through recurring revenue.' 
+      },
+      { 
+        title: 'Financial Consolidation', 
+        description: 'Multi-company accounting, intercompany transactions, consolidation reporting - Odoo handles complex financial structures cleanly.' 
+      },
     ],
-    integrations: ['Odoo ERP', 'Odoo CRM', 'Odoo Inventory', 'Odoo Accounting', 'Shopify', 'Stripe', 'QuickBooks', 'HubSpot', 'REST APIs'],
+    integrations: ['Odoo ERP', 'Odoo CRM', 'Odoo Inventory', 'Odoo Accounting', 'Shopify', 'Stripe', 'QuickBooks', 'HubSpot', 'Slack', 'REST APIs'],
     process: [
-      { step: 'Requirements Analysis', description: 'Map your business processes and Odoo configuration requirements.' },
-      { step: 'Solution Design', description: 'Design the Odoo architecture, customizations, and integration points.' },
-      { step: 'Configuration & Development', description: 'Configure Odoo modules and develop custom functionality.' },
-      { step: 'Data Migration', description: 'Migrate data from existing systems with validation and cleanup.' },
-      { step: 'Testing & Training', description: 'User acceptance testing and comprehensive staff training.' },
-      { step: 'Go-Live & Support', description: 'Production deployment with monitoring and ongoing support.' },
+      { step: 'Strategic Assessment', description: 'Map your current systems and workflows. Identify what stays, what moves to Odoo, what integrates. Create implementation roadmap.' },
+      { step: 'Solution Design', description: 'Design Odoo configuration, custom module requirements, and integration points with your existing tools.' },
+      { step: 'Configuration & Development', description: 'Configure core Odoo modules and build custom functionality. We minimize custom code - maximize Odoo standard features.' },
+      { step: 'Data Migration', description: 'Validate, transform, and migrate data from legacy systems. Test thoroughly to ensure accuracy.' },
+      { step: 'User Training & Rollout', description: 'Train your team on Odoo workflows. Phased rollout with power users first, then company-wide.' },
+      { step: 'Post-Launch Support', description: '30-90 days intensive support, then retainer-based ongoing maintenance, optimization, and scaling.' },
     ],
     faqs: [
-      { question: 'Why choose Odoo over other ERP systems?', answer: 'Odoo offers exceptional value with a modular approach, open-source flexibility, and lower total cost of ownership compared to SAP or NetSuite.' },
-      { question: 'Can you customize Odoo for our specific industry?', answer: 'Yes, we build custom modules and workflows for manufacturing, retail, services, and other industries with unique requirements.' },
-      { question: 'How long does an Odoo implementation take?', answer: 'Basic implementations take 4-8 weeks. Complex implementations with multiple modules and integrations typically take 3-6 months.' },
-      { question: 'Can you integrate Odoo with our existing systems?', answer: 'Yes, we specialize in connecting Odoo to CRMs, e-commerce platforms, payment systems, shipping providers, and custom applications.' },
-      { question: 'Do you provide Odoo support after implementation?', answer: 'Yes, we offer ongoing support packages including bug fixes, upgrades, user support, and continuous improvement.' },
+      { question: 'Why Odoo over SAP, NetSuite, or Microsoft Dynamics?', answer: 'Odoo is 1/10th the price, 1/5th the implementation time, and more flexible (open-source). Best for mid-market - enterprise enough for complex needs, agile enough to adapt.' },
+      { question: 'How much does Odoo implementation cost?', answer: 'Typical mid-market implementation: $75K-$250K depending on modules and customization. We provide fixed estimates after assessment. Compare to SAP (millions) or NetSuite ($500K+).' },
+      { question: 'How long does implementation take?', answer: 'Standard implementations: 3-6 months. Complex with heavy customization: 6-12 months. Much faster than enterprise ERP implementations (usually 12-24 months).' },
+      { question: 'Can we keep our current tools and integrate with Odoo?', answer: 'Yes, that is core to our approach. Integrate Shopify, Stripe, HubSpot, QuickBooks - whatever tools you already use. Odoo becomes the operational hub.' },
+      { question: 'What if we outgrow Odoo later?', answer: 'You would have to migrate. But Odoo supports massive scale - we typically recommend it through $100M+ revenue. By then you know if you need a migration.' },
+      { question: 'Do you support Odoo after implementation?', answer: 'Yes, we offer ongoing support packages: urgent issue response, monthly maintenance, feature development, and optimization. You are never on your own.' },
     ],
-    relatedServices: ['automation-integrations', 'business-systems-engineering', 'custom-software-development'],
+    relatedServices: ['business-systems-engineering', 'automation-integrations', 'custom-software-development'],
   },
 }
 
