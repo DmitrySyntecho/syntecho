@@ -185,9 +185,8 @@ export function SoftwareProjectEstimator() {
 
       if (response.ok) {
         setCompleted(true)
-        // Redirect with scoring data
+        // Redirect to estimator results page
         const params = new URLSearchParams({
-          type: 'cost-estimator',
           email: formData.email || '',
           score: String(score.total),
           complexity: score.complexity,
@@ -196,7 +195,7 @@ export function SoftwareProjectEstimator() {
           timeline: String(timelineEstimate.max),
         })
         setTimeout(() => {
-          window.location.href = `/qualify/thank-you?${params.toString()}`
+          window.location.href = `/estimator/results?${params.toString()}`
         }, 2000)
       }
     } catch (error) {
@@ -206,7 +205,6 @@ export function SoftwareProjectEstimator() {
       const timelineEstimate = getTimelineEstimate(score.complexity)
       setCompleted(true)
       const params = new URLSearchParams({
-        type: 'cost-estimator',
         email: formData.email || '',
         score: String(score.total),
         complexity: score.complexity,
@@ -215,7 +213,7 @@ export function SoftwareProjectEstimator() {
         timeline: String(timelineEstimate.max),
       })
       setTimeout(() => {
-        window.location.href = `/qualify/thank-you?${params.toString()}`
+        window.location.href = `/estimator/results?${params.toString()}`
       }, 2000)
     }
   }
