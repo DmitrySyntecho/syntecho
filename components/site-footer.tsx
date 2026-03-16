@@ -74,12 +74,10 @@ export function SiteFooter() {
           {/* Company Info */}
           <div className="space-y-5">
             <Link href="/" className="flex items-center">
-              <Image
-                src="/images/syntheco-logo.png"
-                alt="Syntheco"
-                width={320}
-                height={160}
-                className="h-20 w-auto -my-4"
+              <img
+                src="/images/syntecho-logo.svg"
+                alt="Syntecho"
+                className="h-12 w-auto"
               />
             </Link>
             <p className="text-sm leading-relaxed text-foreground/50">
