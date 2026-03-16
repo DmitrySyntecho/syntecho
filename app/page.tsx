@@ -3,6 +3,7 @@ import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
 import { TechSection } from '@/components/home/tech-section'
 import { CapabilitiesSection } from '@/components/home/capabilities-section'
+import { EstimatorTeaserSection } from '@/components/home/estimator-teaser-section'
 import { PremiumPositioningSection } from '@/components/home/premium-positioning-section'
 import { NavigationHubSection } from '@/components/home/navigation-hub-section'
 import { AITeaserSection } from '@/components/home/ai-teaser-section'
@@ -38,6 +39,8 @@ export default function HomePage() {
       <TechSection />
       {/* 5. Core Services Overview */}
       <CapabilitiesSection />
+      {/* 5b. Cost Estimator Teaser */}
+      <EstimatorTeaserSection />
       {/* 6. Premium Positioning & Why Syntheco */}
       <PremiumPositioningSection />
       {/* 7. Navigation Hub (explore by interest) */}

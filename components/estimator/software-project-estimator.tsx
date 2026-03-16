@@ -2,9 +2,16 @@
 
 import { useState, useCallback } from 'react'
 import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
-import { StepProgress } from './step-progress'
+import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
+
+type EstimatorMode = 'full' | 'modal' | 'embedded'
+
+interface SoftwareProjectEstimatorProps {
+  mode?: EstimatorMode
+  className?: string
+}
 
 interface EstimatorData {
   projectType?: string
@@ -94,7 +101,10 @@ const steps: EstimatorStep[] = [
   },
 ]
 
-export function SoftwareProjectEstimator() {
+export function SoftwareProjectEstimator({ 
+  mode = 'full',
+  className = '' 
+}: SoftwareProjectEstimatorProps) {
   const [currentStep, setCurrentStep] = useState(0)
   const [formData, setFormData] = useState<EstimatorData>({})
   const [submitting, setSubmitting] = useState(false)
@@ -215,7 +225,7 @@ export function SoftwareProjectEstimator() {
 
   if (completed) {
     return (
-      <div className="w-full max-w-2xl mx-auto px-4 py-16 flex flex-col items-center justify-center">
+      <div className={`w-full ${mode === 'modal' ? 'px-4 py-8' : 'max-w-2xl mx-auto px-4 py-16'} flex flex-col items-center justify-center ${className}`}>
         <div className="rounded-full bg-primary/10 p-4 mb-6">
           <Zap size={32} className="text-primary" />
         </div>
@@ -226,7 +236,7 @@ export function SoftwareProjectEstimator() {
   }
 
   return (
-    <div className="w-full max-w-2xl mx-auto px-4 py-8">
+    <div className={`w-full ${mode === 'modal' ? 'px-4 py-6' : 'max-w-2xl mx-auto px-4 py-8'} ${className}`}>
       {/* Header */}
       <div className="mb-10">
         <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-balance">

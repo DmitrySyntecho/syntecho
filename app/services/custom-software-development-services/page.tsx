@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Code, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Services | Enterprise Solutions | Syntecho',
@@ -329,6 +330,18 @@ export default function CustomSoftwareDevelopment() {
                 </FadeIn>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Estimator Teaser */}
+        <section className="py-12 px-4 md:px-6 lg:px-8 bg-muted/30">
+          <div className="max-w-4xl mx-auto">
+            <FadeIn>
+              <EstimatorTeaser 
+                variant="compact"
+                headline="Get Your Project Estimate"
+              />
+            </FadeIn>
           </div>
         </section>
 
