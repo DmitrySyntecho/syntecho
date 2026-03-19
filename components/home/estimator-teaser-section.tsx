@@ -1,6 +1,6 @@
 'use client'
 
-import { FadeIn } from '@/components/ui/fade-in'
+import { FadeIn } from '@/components/fade-in'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 export function EstimatorTeaserSection() {
