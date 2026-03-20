@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3 } from 'lucide-react'
+import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3, Globe } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Company in Raleigh, NC | Syntecho',
-  description: 'Custom software for Raleigh technology, SaaS, biotech, and life sciences companies. We build scalable platforms that drive innovation and growth.',
+  title: 'Custom Software Development for Raleigh Businesses | Syntecho',
+  description: 'Custom software development services for Raleigh, North Carolina. We serve technology, SaaS, biotech, and life sciences companies — fully remote team, nationwide service.',
   keywords: 'custom software development Raleigh, software developer Raleigh NC, tech software company Raleigh, Raleigh SaaS development, software development services Raleigh, Raleigh tech companies',
   openGraph: {
     title: 'Custom Software Development in Raleigh, NC | Syntecho',
@@ -138,14 +138,14 @@ export default function RaleighPage() {
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={20} />
-              <span className="text-sm font-semibold uppercase tracking-wider">Raleigh, North Carolina</span>
+              <Globe size={20} />
+              <span className="text-sm font-semibold uppercase tracking-wider">Remote Development for Raleigh</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
               Custom Software Development for Raleigh Tech Companies
             </h1>
             <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              We build scalable SaaS platforms, biotech software, and enterprise applications for Raleigh's growing tech and innovation sectors.
+              We build scalable SaaS platforms, biotech software, and enterprise applications for Raleigh's tech and innovation companies. U.S.-based remote team, enterprise-grade solutions, direct communication.
             </p>
             <Link href="/qualify?type=location-inquiry" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
               Get Free Estimate <ArrowRight size={20} />

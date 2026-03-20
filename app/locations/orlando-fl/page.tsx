@@ -1,15 +1,15 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3 } from 'lucide-react'
+import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3, Globe } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Company in Orlando, FL | Syntecho',
-  description: 'Custom software development services in Orlando, Florida. We build scalable business applications for hospitality, tourism, financial services, and healthcare companies. Local team, enterprise quality.',
-  keywords: 'custom software development Orlando, software developer Orlando, custom software company Orlando FL, Orlando businesses software, software development services Orlando, Orlando-based software development',
+  title: 'Custom Software Development for Orlando Businesses | Syntecho',
+  description: 'Custom software development services for Orlando, Florida businesses. We serve hospitality, tourism, healthcare, and financial services companies — fully remote team, nationwide service.',
+  keywords: 'custom software development Orlando, software developer Orlando, custom software company Orlando FL, Orlando businesses software, software development services Orlando, software development for Orlando companies',
   openGraph: {
-    title: 'Custom Software Development in Orlando, FL | Syntecho',
-    description: 'Local custom software development for Orlando businesses — hospitality, tourism, finance, and healthcare industries.',
+    title: 'Custom Software Development for Orlando Businesses | Syntecho',
+    description: 'Custom software for Orlando companies — hospitality, tourism, finance, and healthcare. Remote development, enterprise quality.',
     type: 'website',
     url: 'https://syntecho.com/locations/orlando-fl',
   },
@@ -21,10 +21,10 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Why choose a local custom software development company in Orlando?',
+      name: 'Why choose Syntecho for custom software development in Orlando?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A local Orlando software development company understands the regional business landscape — the competitive pressures on hospitality and tourism businesses, the compliance requirements for healthcare and financial services, and the growth challenges specific to Central Florida. We work in your timezone, communicate face-to-face, and maintain ongoing relationships with your team. This local connection means faster decisions, fewer misalignments, and software built with Central Florida business culture in mind.',
+        text: 'We specialize in enterprise custom software for Orlando businesses in hospitality, tourism, healthcare, and financial services. We understand your industry challenges and build software that drives efficiency, growth, and competitive advantage. As a fully remote, U.S.-based firm, we offer flexible engagement, clear communication, and dedicated expertise without the overhead of local staffing.',
       },
     },
     {
@@ -138,14 +138,14 @@ export default function OrlandoPage() {
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={20} />
-              <span className="text-sm font-semibold uppercase tracking-wider">Orlando, Florida</span>
+              <Globe size={20} />
+              <span className="text-sm font-semibold uppercase tracking-wider">Remote Development for Orlando</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
               Custom Software Development for Orlando Businesses
             </h1>
             <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              We build scalable, custom software for Orlando's hospitality, healthcare, real estate, and financial services companies. Local expertise. Enterprise-grade solutions.
+              We build scalable, custom software for Orlando's hospitality, healthcare, real estate, and financial services companies. U.S.-based remote team, enterprise-grade solutions, direct communication.
             </p>
             <Link href="/qualify?type=location-inquiry" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
               Get Free Estimate <ArrowRight size={20} />

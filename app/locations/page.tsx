@@ -5,11 +5,11 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   title: 'Custom Software Development by Location | Syntecho',
-  description: 'Custom software development services in Orlando, Tampa, Raleigh, Nashville, and Salt Lake City. Local expertise, enterprise solutions.',
-  keywords: 'custom software development locations, local software companies, software development Orlando Tampa Raleigh Nashville',
+  description: 'Custom software development company in West Palm Beach, Florida, serving South Florida including Boca Raton, Fort Lauderdale, and Miami. Remote services available nationwide.',
+  keywords: 'custom software development locations, local software company West Palm Beach, software development South Florida, local software companies',
   openGraph: {
-    title: 'Custom Software Development Services by Location',
-    description: 'Find local custom software development services in your city.',
+    title: 'Custom Software Development Company in West Palm Beach, FL | Syntecho',
+    description: 'Local software development in West Palm Beach and South Florida. Remote services nationwide.',
     type: 'website',
     url: 'https://syntecho.com/locations',
   },
@@ -17,43 +17,58 @@ export const metadata: Metadata = {
 
 const locations = [
   {
+    city: 'West Palm Beach',
+    state: 'FL',
+    href: '/locations/west-palm-beach-fl',
+    type: 'primary',
+    industries: ['Financial Services', 'Real Estate', 'Healthcare', 'Hospitality'],
+    description: 'Our headquarters in West Palm Beach. Serving South Florida including Boca Raton, Fort Lauderdale, and Miami with on-site consultations and local team expertise.',
+  },
+  {
     city: 'Orlando',
     state: 'FL',
     href: '/locations/orlando-fl',
+    type: 'remote',
     industries: ['Hospitality & Tourism', 'Healthcare', 'Real Estate', 'Financial Services'],
-    description: 'Custom software for Orlando's tourism, hospitality, healthcare, and financial services industries.',
+    description: 'Remote software development for Orlando businesses. Specialized expertise in hospitality, tourism, healthcare, and financial services.',
   },
   {
     city: 'Tampa',
     state: 'FL',
     href: '/locations/tampa-fl',
+    type: 'remote',
     industries: ['Insurance', 'Maritime & Logistics', 'Manufacturing', 'Business Services'],
-    description: 'Software solutions for Tampa's insurance, maritime, manufacturing, and logistics businesses.',
+    description: 'Remote software development for Tampa companies. Expertise in insurance, maritime, manufacturing, and logistics industries.',
   },
   {
     city: 'Raleigh',
     state: 'NC',
     href: '/locations/raleigh-nc',
-    industries: ['Technology & SaaS', 'Biotech & Life Sciences', 'Business Services', 'Education'],
-    description: 'Tech-forward software development for Raleigh's growing tech and biotech sectors.',
+    type: 'remote',
+    industries: ['Technology', 'SaaS', 'Biotech', 'Life Sciences'],
+    description: 'Remote software development for Raleigh and Research Triangle tech companies. SaaS, biotech, and life sciences expertise.',
   },
   {
     city: 'Nashville',
     state: 'TN',
     href: '/locations/nashville-tn',
-    industries: ['Entertainment & Media', 'Healthcare', 'Music & Creative', 'Real Estate'],
-    description: 'Custom solutions for Nashville's entertainment, healthcare, and creative industries.',
+    type: 'remote',
+    industries: ['Entertainment', 'Music', 'Healthcare', 'Creative Services'],
+    description: 'Remote software development for Nashville entertainment and healthcare companies. Music industry and creative business expertise.',
   },
   {
     city: 'Salt Lake City',
     state: 'UT',
     href: '/locations/salt-lake-city-ut',
-    industries: ['Finance & Wealth Management', 'Technology', 'Outdoor & Recreation', 'Energy'],
-    description: 'Software development for Salt Lake City's finance, tech, and outdoor recreation sectors.',
+    type: 'remote',
+    industries: ['Finance', 'Technology', 'Outdoor Recreation', 'Manufacturing'],
+    description: 'Remote software development for Salt Lake City financial and tech companies. Finance and fintech expertise.',
   },
 ]
 
 export default function LocationsPage() {
+  const primaryLocation = locations.find(l => l.type === 'primary')
+  const remoteLocations = locations.filter(l => l.type === 'remote')
   return (
     <main className="bg-background">
       {/* Hero */}
@@ -65,20 +80,55 @@ export default function LocationsPage() {
               <span className="text-sm font-semibold uppercase tracking-wider">Locations</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Local Custom Software Development
+              Custom Software Development Company in West Palm Beach
             </h1>
             <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              We work with businesses across the United States. Select your location to learn how we serve your local market.
+              We're based in West Palm Beach, Florida, serving South Florida and nationwide with remote development services. Choose your location to learn how we serve your market.
             </p>
           </FadeIn>
         </div>
       </section>
 
-      {/* Locations Grid */}
+      {/* Primary Location - West Palm Beach */}
+      <section className="py-12 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/10 via-primary/5 to-background">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl font-bold text-foreground mb-8">Our Office</h2>
+          <FadeIn>
+            {primaryLocation && (
+              <Link href={primaryLocation.href}>
+                <div className="p-8 rounded-lg border-2 border-primary bg-gradient-to-br from-primary/10 to-primary/5 hover:from-primary/15 hover:to-primary/10 transition-all duration-200 cursor-pointer group">
+                  <div className="flex items-start justify-between mb-6">
+                    <div>
+                      <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 border border-primary/40 rounded-full text-sm font-semibold text-primary mb-4">
+                        Local Presence
+                      </div>
+                      <h2 className="text-4xl font-bold text-foreground group-hover:text-primary transition-colors mb-2">
+                        {primaryLocation.city}, {primaryLocation.state}
+                      </h2>
+                      <p className="text-lg text-foreground/70">{primaryLocation.description}</p>
+                    </div>
+                    <ArrowRight size={28} className="text-primary/60 group-hover:text-primary transition-colors flex-shrink-0" />
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {primaryLocation.industries.map((industry) => (
+                      <span key={industry} className="px-3 py-1 bg-background/80 text-foreground/70 text-sm rounded-full">
+                        {industry}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </Link>
+            )}
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* Remote Locations */}
       <section className="py-24 px-4 md:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl font-bold text-foreground mb-8">Serving Nationwide with Remote Development</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {locations.map((location, i) => (
+            {remoteLocations.map((location, i) => (
               <FadeIn key={i} delay={i * 50}>
                 <Link href={location.href}>
                   <div className="h-full p-8 rounded-lg border border-border/50 hover:border-primary hover:bg-primary/5 transition-all duration-200 cursor-pointer group">

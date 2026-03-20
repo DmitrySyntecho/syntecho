@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { MapPin, Music, Stethoscope, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3 } from 'lucide-react'
+import { MapPin, Music, Stethoscope, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3, Globe } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Company in Nashville, TN | Syntecho',
-  description: 'Custom software development for Nashville entertainment, healthcare, music industry, and media companies. We build solutions for creative businesses.',
+  title: 'Custom Software Development for Nashville Businesses | Syntecho',
+  description: 'Custom software development services for Nashville, Tennessee. We serve entertainment, music, healthcare, and creative industry companies — fully remote team, nationwide service.',
   keywords: 'custom software development Nashville, software developer Nashville TN, entertainment software Nashville, healthcare software Nashville, Nashville-based software development, software development services Nashville',
   openGraph: {
     title: 'Custom Software Development in Nashville, TN | Syntecho',
@@ -21,10 +21,10 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Why choose a Nashville software development company?',
+      name: 'Why choose Syntecho for custom software development in Nashville?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Nashville is home to a thriving music industry, entertainment sector, healthcare innovation, and media companies. A local Nashville software development company understands these creative and regulated industries — the unique workflows, business models, and challenges specific to entertainment, music production, healthcare, and media. We work in your market and understand your customers.',
+        text: 'We specialize in enterprise custom software for Nashville-based entertainment, music, healthcare, and creative companies. We understand your industry challenges and build software that drives innovation and growth. As a fully remote, U.S.-based firm, we offer flexible engagement, clear communication, and dedicated expertise without the overhead of local staffing.',
       },
     },
     {
@@ -138,14 +138,14 @@ export default function NashvillePage() {
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={20} />
-              <span className="text-sm font-semibold uppercase tracking-wider">Nashville, Tennessee</span>
+              <Globe size={20} />
+              <span className="text-sm font-semibold uppercase tracking-wider">Remote Development for Nashville</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
               Custom Software for Nashville's Creative and Healthcare Industries
             </h1>
             <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              We build software for music, entertainment, media, and healthcare companies. Specialized solutions that support creative workflows and healthcare operations.
+              We build software for music, entertainment, media, and healthcare companies. U.S.-based remote team, enterprise-grade solutions, direct communication.
             </p>
             <Link href="/qualify?type=location-inquiry" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
               Get Free Estimate <ArrowRight size={20} />

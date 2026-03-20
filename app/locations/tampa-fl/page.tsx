@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3 } from 'lucide-react'
+import { MapPin, Building2, Users, TrendingUp, Shield, Zap, ArrowRight, CheckCircle2, DollarSign, BarChart3, Globe } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Company in Tampa, FL | Syntecho',
-  description: 'Custom software development for Tampa businesses — insurance, maritime, manufacturing, and logistics. We build scalable applications that drive efficiency and growth.',
+  title: 'Custom Software Development for Tampa Businesses | Syntecho',
+  description: 'Custom software development services for Tampa, Florida businesses. We serve insurance, maritime, manufacturing, and logistics companies — fully remote team, nationwide service.',
   keywords: 'custom software development Tampa, software developer Tampa, software company Tampa FL, Tampa businesses software, Tampa-based software development, software development services Tampa',
   openGraph: {
     title: 'Custom Software Development in Tampa, FL | Syntecho',
@@ -21,10 +21,10 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Why work with a local custom software company in Tampa?',
+      name: 'Why work with Syntecho for custom software development in Tampa?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Tampa's economy runs on insurance, maritime shipping, manufacturing, and logistics — industries with complex, specialized needs. A local Tampa software development company understands these industry workflows, compliance requirements (insurance regulations, maritime protocols, logistics standards), and the competitive challenges unique to our region. We work alongside your team, understand your market, and build software that accelerates growth.',
+        text: 'We specialize in enterprise custom software for Tampa businesses in insurance, maritime, manufacturing, and logistics. We understand your industry challenges and build software that drives efficiency, growth, and competitive advantage. As a fully remote, U.S.-based firm, we offer flexible engagement, clear communication, and dedicated expertise without the overhead of local staffing.',
       },
     },
     {
@@ -138,14 +138,14 @@ export default function TampaPage() {
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={20} />
-              <span className="text-sm font-semibold uppercase tracking-wider">Tampa, Florida</span>
+              <Globe size={20} />
+              <span className="text-sm font-semibold uppercase tracking-wider">Remote Development for Tampa</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
               Custom Software Development for Tampa Businesses
             </h1>
             <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              Software built for Tampa's insurance, maritime, manufacturing, and logistics industries. Automate operations. Reduce costs. Compete smarter.
+              Software built for Tampa's insurance, maritime, manufacturing, and logistics industries. U.S.-based remote team, enterprise-grade solutions, direct communication.
             </p>
             <Link href="/qualify?type=location-inquiry" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
               Get Free Estimate <ArrowRight size={20} />
