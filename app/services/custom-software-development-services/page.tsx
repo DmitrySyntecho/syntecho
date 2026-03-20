@@ -140,20 +140,18 @@ const relatedServices = [
 export default function CustomSoftwareDevelopment() {
   return (
     <>
-      <head>
-        <script type="application/ld+json">
-          {JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            name: 'Custom Software Development Services',
-            description: 'Strategic custom software development for enterprise growth and competitive advantage',
-            provider: {
-              '@type': 'Organization',
-              name: 'Syntecho',
-            },
-          })}
-        </script>
-      </head>
+      <script type="application/ld+json">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Custom Software Development Services',
+          description: 'Strategic custom software development for enterprise growth and competitive advantage',
+          provider: {
+            '@type': 'Organization',
+            name: 'Syntecho',
+          },
+        })}
+      </script>
 
       <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
         {/* Hero Section */}
