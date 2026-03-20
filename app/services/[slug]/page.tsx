@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug, Zap } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ServiceFAQ } from '@/components/service-faq'
+import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 // Breadcrumb component for SEO
 function Breadcrumb({ service }: { service: string }) {
@@ -773,6 +774,20 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
           </div>
         </section>
       )}
+
+      {/* Cost Estimator Teaser */}
+      <section className="py-16 bg-muted/30">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <EstimatorTeaser 
+              variant="default"
+              headline="Get a Project Estimate"
+              description="Answer a few questions about your project scope, timeline, and requirements to get an instant cost estimate."
+              ctaText="Start Free Estimate"
+            />
+          </FadeIn>
+        </div>
+      </section>
 
       {/* CTA */}
       <section className="relative py-24">

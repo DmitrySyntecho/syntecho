@@ -4,6 +4,7 @@ import { useSearchParams } from 'next/navigation'
 import { ArrowRight, Calendar, CheckCircle, Lock, Clock, DollarSign, TrendingUp } from 'lucide-react'
 import Link from 'next/link'
 import { formatCurrency, getCategoryLabel, LeadScoreCategory } from '@/lib/lead-scoring'
+import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 const formConfigs: { [key: string]: any } = {
   'home-qualification': {
@@ -242,6 +243,20 @@ export default function FormThankYou() {
             Return to Site <ArrowRight size={16} />
           </Link>
         </div>
+
+        {/* Estimator Teaser - Alternative Path */}
+        {!hasScoreData && (
+          <div className="mt-12 pt-8 border-t border-border/30">
+            <p className="text-sm text-foreground/60 text-center mb-6">
+              Want a quick estimate before your call?
+            </p>
+            <EstimatorTeaser 
+              variant="compact"
+              headline="Get a Quick Cost Estimate"
+              ctaText="Start Estimate"
+            />
+          </div>
+        )}
 
         {/* Hidden iClosed Calendar - loaded in background */}
         <script async src="https://calendar.iclosed.com/syntecho" />
