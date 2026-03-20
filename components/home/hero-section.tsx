@@ -205,30 +205,30 @@ export function HeroSection() {
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
                 <div className="h-1.5 w-1.5 animate-pulse rounded-full bg-green-500" />
                 <span className="text-[11px] font-medium uppercase tracking-wider text-primary">
-                  Systems Engineering • Implementation • Automation • Integrations • AI
+                  Custom Software • AI Automation • ERP Solutions • Integrations
                 </span>
               </div>
             </FadeIn>
 
             <FadeIn delay={100}>
               <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl xl:text-[3.4rem]">
-                Systems Engineering Company for Business Execution
+                Custom Software Development Company
               </h1>
             </FadeIn>
 
             <FadeIn delay={200}>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-foreground/55 md:text-base">
-                We analyze, design, and implement custom systems for sales, operations, finance, and AI automation. Building the infrastructure your business runs on.
+                We build custom software, AI automation systems, and scalable business infrastructure for growing companies.
               </p>
             </FadeIn>
 
             <FadeIn delay={300}>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <Link
-                  href="/assessment"
+                  href="/tools/ai-readiness-assessment"
                   className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
                 >
-                  Start Your Assessment
+                  Start Your Project Assessment
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </Link>
                 <Link
