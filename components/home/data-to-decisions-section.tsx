@@ -2,9 +2,8 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { TrendingUp, BarChart3, PieChart, Zap, CheckCircle2, ArrowRight } from 'lucide-react'
+import { TrendingUp, BarChart3, PieChart, Zap, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { DecorativeBgDark } from '@/components/decorative-bg-dark'
 
 const visibilityBenefits = [
   {
@@ -72,7 +71,6 @@ export function DataToDecisionsSection() {
   return (
     <>
       <section className="relative py-24">
-        <DecorativeBgDark variant="metrics" opacity={0.12} />
         <div className="relative mx-auto max-w-7xl px-6">
           {/* Header */}
           <FadeIn className="text-center mb-16">

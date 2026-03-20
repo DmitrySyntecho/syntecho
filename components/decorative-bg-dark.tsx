@@ -377,5 +377,3 @@ export function DecorativeBgDark({ variant, opacity = 0.5 }: DecorativeBgDarkPro
     </div>
   )
 }
-
-export { DecorativeBgDark }
