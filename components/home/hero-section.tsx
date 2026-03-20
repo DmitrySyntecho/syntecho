@@ -248,30 +248,6 @@ export function HeroSection() {
               </div>
             </FadeIn>
 
-            <FadeIn delay={200}>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-foreground/55 md:text-base">
-                We build custom software, AI automation systems, and scalable business infrastructure for growing companies.
-              </p>
-            </FadeIn>
-
-            <FadeIn delay={300}>
-              <div className="mt-6 flex flex-wrap items-center gap-3">
-                <Link
-                  href="/tools/ai-readiness-assessment"
-                  className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
-                >
-                  Start Your Project Assessment
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </Link>
-                <Link
-                  href="/solutions"
-                  className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-card/50 px-5 py-3 text-sm font-medium text-foreground/80 transition-all hover:border-primary/30 hover:text-foreground"
-                >
-                  Explore Solutions
-                </Link>
-              </div>
-            </FadeIn>
-
             {/* Stats Row */}
             <FadeIn delay={400}>
               <div className="mt-8 flex flex-wrap gap-6">
