@@ -205,20 +205,20 @@ export function HeroSection() {
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
                 <div className="h-1.5 w-1.5 animate-pulse rounded-full bg-green-500" />
                 <span className="text-[11px] font-medium uppercase tracking-wider text-primary">
-                  Custom Software • Portals • Integrations • Dashboards • AI Automation
+                  Systems Engineering • Implementation • Automation • Integrations • AI
                 </span>
               </div>
             </FadeIn>
 
             <FadeIn delay={100}>
               <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl xl:text-[3.4rem]">
-                Software Development Company for Custom Systems and Integrations
+                Systems Engineering Company for Business Execution
               </h1>
             </FadeIn>
 
             <FadeIn delay={200}>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-foreground/55 md:text-base">
-                Syntecho helps growing businesses design, build, and improve custom software, portals, dashboards, workflows, and integrations that support real operations.
+                We analyze, design, and implement custom systems for sales, operations, finance, and AI automation. Building the infrastructure your business runs on.
               </p>
             </FadeIn>
 
@@ -228,14 +228,14 @@ export function HeroSection() {
                   href="/assessment"
                   className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
                 >
-                  Talk Through Your Requirements
+                  Start Your Assessment
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </Link>
                 <Link
-                  href="/services"
+                  href="/solutions"
                   className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-card/50 px-5 py-3 text-sm font-medium text-foreground/80 transition-all hover:border-primary/30 hover:text-foreground"
                 >
-                  Explore Our Services
+                  Explore Solutions
                 </Link>
               </div>
             </FadeIn>

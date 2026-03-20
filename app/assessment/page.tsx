@@ -108,7 +108,7 @@ export default function AssessmentPage() {
 
   const handleSubmit = () => {
     // In production, post data to API here
-    router.push('/assessment/thank-you')
+    router.push('/assessment/qualification')
   }
 
   return (

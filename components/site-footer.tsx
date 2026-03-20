@@ -3,6 +3,20 @@ import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
 
 const footerLinks = {
+  Solutions: [
+    { name: 'Sales Systems', href: '/solutions/sales-systems' },
+    { name: 'Operations Systems', href: '/solutions/operations-systems' },
+    { name: 'Finance Systems', href: '/solutions/finance-systems' },
+    { name: 'AI Automation Systems', href: '/solutions/ai-automation-systems' },
+    { name: 'Internal Tools', href: '/solutions/internal-tools' },
+  ],
+  Platforms: [
+    { name: 'All Platforms', href: '/platforms' },
+    { name: 'Odoo', href: '/integrations/odoo-integration-services' },
+    { name: 'NetSuite', href: '/integrations/netsuite-integration-services' },
+    { name: 'Salesforce', href: '/integrations/salesforce-integration-services' },
+    { name: 'HubSpot', href: '/integrations/hubspot-integration-services' },
+  ],
   Services: [
     { name: 'Services Menu', href: '/services-menu' },
     { name: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
@@ -12,7 +26,6 @@ const footerLinks = {
     { name: 'Portal Development Services', href: '/services/portal-development-services' },
     { name: 'API Integration Services', href: '/services/api-integration-services' },
     { name: 'Odoo Consulting', href: '/services/odoo-consulting' },
-    { name: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
     { name: 'AI Automation Services', href: '/services/ai-automation-services' },
   ],
   'AI Automation': [
@@ -89,8 +102,7 @@ export function SiteFooter() {
               />
             </Link>
             <p className="text-sm leading-relaxed text-foreground/50">
-              Full-cycle software and AI automation company. We engineer business systems,
-              build custom software, and deploy AI to help companies scale.
+              Systems engineering company specializing in business infrastructure. We analyze, design, and implement custom systems for sales, operations, finance, and AI automation.
             </p>
             <div className="flex gap-3">
               {socialLinks.map((social) => (

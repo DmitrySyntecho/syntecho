@@ -15,12 +15,12 @@ import { FAQSection } from '@/components/home/faq-section'
 import { CTASection } from '@/components/home/cta-section'
 
 export const metadata = {
-  title: 'Software Development Company for Custom Systems & Integrations | Syntecho',
-  description: 'Syntecho is a software development company that helps growing businesses build custom systems, portals, integrations, dashboards, and AI automation around real operations.',
-  keywords: 'software development company, custom software development company, software development services company, software development company usa, systems integration company, custom software company',
+  title: 'Systems Engineering Company | Business Infrastructure & Implementation | Syntecho',
+  description: 'Systems engineering company specializing in sales, operations, finance, and AI automation systems. We analyze, design, and implement the infrastructure your business runs on.',
+  keywords: 'systems engineering, business systems, implementation partner, automation systems, business infrastructure, enterprise systems',
   openGraph: {
-    title: 'Software Development Company for Custom Systems & Integrations | Syntecho',
-    description: 'Syntecho is a software development company that helps growing businesses build custom systems, portals, integrations, dashboards, and AI automation around real operations.',
+    title: 'Systems Engineering Company | Syntecho',
+    description: 'Expert systems engineering for business execution and automation.',
     type: 'website',
     url: 'https://syntecho.dev',
   },

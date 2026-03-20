@@ -19,6 +19,8 @@ import { cn } from '@/lib/utils'
    ──────────────────────────────────────────── */
 
 const servicesItems = [
+  { name: 'Solutions', href: '/solutions', icon: Cog, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Platforms', href: '/platforms', icon: Plug, color: 'oklch(0.72 0.19 145)' },
   { name: 'Services Menu', href: '/services-menu', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Custom Software Development Services', href: '/services/custom-software-development-services', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
