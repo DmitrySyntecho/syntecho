@@ -20,16 +20,15 @@ import { cn } from '@/lib/utils'
 
 const servicesItems = [
   { name: 'Solutions', href: '/solutions', icon: Cog, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Platforms', href: '/platforms', icon: Plug, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Services Menu', href: '/services-menu', icon: Cog, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Custom Software Development Services', href: '/services/custom-software-development-services', icon: Code, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Services', href: '/services', icon: Cog, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Custom Software Development', href: '/services/custom-software-development-services', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
   { name: 'Software Development Consulting', href: '/services/software-development-consulting', icon: Users, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Portal Development Services', href: '/services/portal-development-services', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Portal Development', href: '/services/portal-development-services', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
   { name: 'API Integration Services', href: '/services/api-integration-services', icon: Plug, color: 'oklch(0.72 0.19 145)' },
   { name: 'Odoo Consulting', href: '/services/odoo-consulting', icon: Plug, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Odoo Integration Services', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Odoo Integration', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
   { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
 ]
 
@@ -46,19 +45,16 @@ const industriesItems = [
 ]
 
 const aiItems = [
-  { name: 'Overview', href: '/ai-automation/overview', icon: Brain, color: 'oklch(0.72 0.15 195)' },
-  { name: 'AI Integration', href: '/ai-automation/integration', icon: Plug, color: 'oklch(0.58 0.23 290)' },
-  { name: 'AI Workflow Automation', href: '/ai-automation/workflows', icon: GitBranch, color: 'oklch(0.72 0.19 145)' },
-  { name: 'AI Agents', href: '/ai-automation/ai-agents', icon: Bot, color: 'oklch(0.75 0.18 60)' },
-  { name: 'AI Reporting & Insights', href: '/ai-automation/reporting-insights', icon: BarChart3, color: 'oklch(0.7 0.19 340)' },
-  { name: 'AI Security & Governance', href: '/ai-automation/security-governance', icon: ShieldCheck, color: 'oklch(0.7 0.18 250)' },
+  { name: 'AI Business Automation', href: '/solutions/ai-business-automation-system', icon: Brain, color: 'oklch(0.72 0.15 195)' },
+  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Tools', href: '/tools', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
 ]
 
 const resourcesItems = [
-  { name: 'Blog / Insights', href: '/resources?tab=blog', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Use Cases', href: '/resources?tab=use-cases', icon: FileText, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Guides & Checklists', href: '/resources?tab=guides', icon: CheckSquare, color: 'oklch(0.72 0.19 145)' },
-  { name: 'FAQs', href: '/resources?tab=faq', icon: HelpCircle, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Resources', href: '/resources', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Tools', href: '/tools', icon: CheckSquare, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Comparisons', href: '/comparisons', icon: FileText, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Case Studies', href: '/work', icon: Briefcase, color: 'oklch(0.75 0.18 60)' },
 ]
 
 const companyItems = [
