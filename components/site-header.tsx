@@ -19,17 +19,35 @@ import { cn } from '@/lib/utils'
    ──────────────────────────────────────────── */
 
 const servicesItems = [
-  { name: 'Solutions', href: '/solutions', icon: Cog, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Services', href: '/services', icon: Cog, color: 'oklch(0.72 0.15 195)' },
   { name: 'Custom Software Development', href: '/services/custom-software-development-services', icon: Code, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Business Systems Engineering', href: '/services/business-systems-engineering', icon: Cog, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
   { name: 'Software Development Consulting', href: '/services/software-development-consulting', icon: Users, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
   { name: 'Portal Development', href: '/services/portal-development-services', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
   { name: 'API Integration Services', href: '/services/api-integration-services', icon: Plug, color: 'oklch(0.72 0.19 145)' },
+  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
+  { name: 'AI Agent Development', href: '/services/ai-agent-development-services', icon: Bot, color: 'oklch(0.72 0.15 195)' },
+  { name: 'AI Integration Services', href: '/services/ai-integration-services', icon: Brain, color: 'oklch(0.58 0.23 290)' },
+  { name: 'ERP Consulting', href: '/services/erp-consulting-services', icon: Cog, color: 'oklch(0.72 0.15 195)' },
+  { name: 'ERP Implementation', href: '/services/erp-implementation-services', icon: Cog, color: 'oklch(0.75 0.18 60)' },
   { name: 'Odoo Consulting', href: '/services/odoo-consulting', icon: Plug, color: 'oklch(0.75 0.18 60)' },
   { name: 'Odoo Integration', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
-  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
+]
+
+const solutionsItems = [
+  { name: 'Sales Automation System', href: '/solutions/sales-automation-system', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Operations Management', href: '/solutions/operations-management-system', icon: Workflow, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Business Intelligence', href: '/solutions/business-intelligence-dashboard', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
+  { name: 'AI Business Automation', href: '/solutions/ai-business-automation-system', icon: Brain, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Client Portal System', href: '/solutions/client-portal-system', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
+  { name: 'ERP Implementation', href: '/solutions/erp-system-implementation', icon: Cog, color: 'oklch(0.7 0.19 340)' },
+]
+
+const locationsItems = [
+  { name: 'West Palm Beach', href: '/locations/custom-software-development-west-palm-beach', icon: Route, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Orlando', href: '/locations/custom-software-development-orlando', icon: Route, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Tampa', href: '/locations/custom-software-development-tampa', icon: Route, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Raleigh', href: '/locations/custom-software-development-raleigh', icon: Route, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Nashville', href: '/locations/custom-software-development-nashville', icon: Route, color: 'oklch(0.75 0.18 60)' },
 ]
 
 const industriesItems = [
@@ -44,11 +62,7 @@ const industriesItems = [
   { name: 'Insurance', href: '/industries/insurance-software-development', icon: ShieldCheck, color: 'oklch(0.7 0.19 340)' },
 ]
 
-const aiItems = [
-  { name: 'AI Business Automation', href: '/solutions/ai-business-automation-system', icon: Brain, color: 'oklch(0.72 0.15 195)' },
-  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Tools', href: '/tools', icon: Workflow, color: 'oklch(0.72 0.19 145)' },
-]
+
 
 const resourcesItems = [
   { name: 'Resources', href: '/resources', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
@@ -69,7 +83,7 @@ const companyItems = [
    TYPES
    ──────────────────────────────────────────── */
 
-type DropdownKey = 'services' | 'industries' | 'ai' | 'resources' | 'company'
+type DropdownKey = 'services' | 'solutions' | 'industries' | 'locations' | 'resources' | 'company'
 
 interface NavDropdownItem {
   name: string
@@ -262,11 +276,12 @@ export function SiteHeader() {
           />
         </Link>
 
-        {/* Desktop Nav — 5 dropdowns */}
+        {/* Desktop Nav — 6 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} wide />
+          <DesktopDropdown label="Solutions" id="solutions" icon={Workflow} items={solutionsItems} hubHref="/solutions" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="AI Automation" id="ai" icon={Brain} items={aiItems} hubHref="/ai-automation" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <DesktopDropdown label="Locations" id="locations" icon={Route} items={locationsItems} hubHref="/locations" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
@@ -307,8 +322,9 @@ export function SiteHeader() {
         <div className="glass border-t border-border/50">
           <div className="mx-auto max-w-7xl space-y-1 overflow-y-auto px-6 py-4" style={{ maxHeight: '75vh' }}>
             <MobileAccordion label="Services" id="services" items={servicesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Solutions" id="solutions" items={solutionsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Industries" id="industries" items={industriesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="AI Automation" id="ai" items={aiItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Locations" id="locations" items={locationsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
 
