@@ -137,7 +137,7 @@ const relatedServices = [
 
 export default function OdooConsulting() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+    <>
       <script type="application/ld+json">
         {JSON.stringify({
           '@context': 'https://schema.org',
@@ -150,6 +150,7 @@ export default function OdooConsulting() {
           },
         })}
       </script>
+      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
         {/* Hero Section */}
         <section className="relative pt-32 pb-24 px-4 md:px-6 lg:px-8">
           <div className="max-w-6xl mx-auto">
@@ -343,7 +344,6 @@ export default function OdooConsulting() {
           </div>
         </section>
       </main>
-    )
-  }
-}
+    </>
+  )
 }
