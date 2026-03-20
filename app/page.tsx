@@ -16,11 +16,11 @@ import { CTASection } from '@/components/home/cta-section'
 
 export const metadata = {
   title: 'Custom Software Development Company | AI Automation & ERP Solutions | Syntecho',
-  description: 'We build custom software, AI automation systems, and scalable business infrastructure for growing companies. From strategic consulting to full implementation.',
+  description: 'Custom software development company helping businesses build scalable systems, automate operations, and integrate AI-driven solutions.',
   keywords: 'custom software development, software development company, custom software development services, ai software development company, erp consulting, business automation',
   openGraph: {
     title: 'Custom Software Development Company | AI Automation & ERP Solutions | Syntecho',
-    description: 'Custom software development, AI automation systems, and business infrastructure solutions for growing companies.',
+    description: 'Custom software development company helping businesses build scalable systems, automate operations, and integrate AI-driven solutions.',
     type: 'website',
     url: 'https://syntecho.dev',
   },

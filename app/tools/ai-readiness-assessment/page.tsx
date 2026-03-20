@@ -1,13 +1,29 @@
-import Link from 'next/link'
-import type { Metadata } from 'next'
-import { QualificationForm } from '@/components/qualify/qualification-form'
+'use client'
 
-export const metadata: Metadata = {
-  title: 'AI Readiness Assessment | Syntecho',
-  description: 'Assess your business readiness for AI automation and identify automation opportunities.',
-}
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
+import { FormModal } from '@/components/forms/form-modal'
+import { aiAutomationFormConfig } from '@/lib/form-configs'
 
 export default function AIReadinessAssessment() {
+  const router = useRouter()
+
+  const handleFormComplete = async (formData: any) => {
+    try {
+      const response = await fetch('/api/forms/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      })
+      
+      if (response.ok) {
+        router.push('/tools/ai-readiness-assessment/results')
+      }
+    } catch (error) {
+      console.error('Form submission error:', error)
+    }
+  }
+
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-12 px-4">
@@ -18,6 +34,12 @@ export default function AIReadinessAssessment() {
               Evaluate your business readiness for AI automation and identify opportunities to reduce manual work and improve efficiency.
             </p>
           </div>
+          <FormModal config={aiAutomationFormConfig} onComplete={handleFormComplete} />
+        </div>
+      </section>
+    </main>
+  )
+}
 
           <div className="rounded-lg border border-border bg-card/50 p-8">
             <QualificationForm />
