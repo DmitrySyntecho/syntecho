@@ -3,6 +3,7 @@ import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
 import { SolutionSection } from '@/components/home/solution-section'
 import { SystemsIntegrationSection } from '@/components/home/systems-integration-section'
+import { DataToDecisionsSection } from '@/components/home/data-to-decisions-section'
 import { CapabilitiesSection } from '@/components/home/capabilities-section'
 import { EstimatorTeaserSection } from '@/components/home/estimator-teaser-section'
 import { PremiumPositioningSection } from '@/components/home/premium-positioning-section'
@@ -40,6 +41,8 @@ export default function HomePage() {
       <SolutionSection />
       {/* 4b. Systems Integration Visualization */}
       <SystemsIntegrationSection />
+      {/* 4c. Data to Decisions Dashboard */}
+      <DataToDecisionsSection />
       {/* 5. Core Services Overview */}
       <CapabilitiesSection />
       {/* 5b. Cost Estimator Teaser */}
