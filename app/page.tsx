@@ -1,7 +1,7 @@
 import { HeroSection } from '@/components/home/hero-section'
 import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
-import { TechSection } from '@/components/home/tech-section'
+import { SolutionSection } from '@/components/home/solution-section'
 import { CapabilitiesSection } from '@/components/home/capabilities-section'
 import { EstimatorTeaserSection } from '@/components/home/estimator-teaser-section'
 import { PremiumPositioningSection } from '@/components/home/premium-positioning-section'
@@ -31,12 +31,12 @@ export default function HomePage() {
     <>
       {/* 1. Hero */}
       <HeroSection />
-      {/* 2. Integrations icon grid */}
+      {/* 2. Trust Bar / Integrations icon grid */}
       <IntegrationsSection />
-      {/* 3. What We Build (systems, not apps) */}
+      {/* 3. Problem Statement */}
       <ProblemSection />
-      {/* 4. Platforms We Work With */}
-      <TechSection />
+      {/* 4. Solution Statement */}
+      <SolutionSection />
       {/* 5. Core Services Overview */}
       <CapabilitiesSection />
       {/* 5b. Cost Estimator Teaser */}
