@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://syntheco.dev'
+  const baseUrl = 'https://syntecho.com'
 
   return [
     // Homepage
@@ -90,6 +90,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/assessment/thank-you`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
+      url: `${baseUrl}/integrations`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
     },
 
     // Core Service Pages (Canonical URLs Only)
@@ -238,26 +250,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
 
-    // Lead Qualification Pages
+    // Lead Qualification Pages (indexable entry points only)
     {
       url: `${baseUrl}/qualify`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
-    },
-    {
-      url: `${baseUrl}/qualify/thank-you`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-
-    // Estimator Pages
-    {
-      url: `${baseUrl}/estimator/results`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
     },
   ]
 }
