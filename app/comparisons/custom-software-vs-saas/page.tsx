@@ -21,10 +21,13 @@ export default function CustomSoftwareVsSaaS() {
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
             <h1 className="text-4xl font-bold leading-tight md:text-5xl text-foreground">
-              Custom Software vs SaaS
+              Custom Software vs SaaS: What's the Right Choice?
             </h1>
             <p className="mt-6 text-lg text-foreground/70 max-w-2xl leading-relaxed">
-              Choosing between custom software and SaaS platforms is one of the most important technology decisions for growing businesses. Understand the key tradeoffs to make the right choice.
+              Choosing between custom software and SaaS can define how your business scales.
+            </p>
+            <p className="mt-4 text-lg text-foreground/70 max-w-2xl leading-relaxed">
+              This guide breaks down when each option makes sense — and when it doesn't.
             </p>
           </FadeIn>
         </div>
@@ -33,7 +36,32 @@ export default function CustomSoftwareVsSaaS() {
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Detailed Comparison</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Custom Software vs SaaS Comparison</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-bold text-foreground mb-4">Custom Software</h3>
+                <ul className="space-y-2">
+                  {['built for your workflow', 'fully flexible', 'scalable', 'higher upfront cost'].map((item, i) => (
+                    <li key={i} className="flex gap-2 text-foreground/70">
+                      <span className="text-primary">•</span> {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-bold text-foreground mb-4">SaaS</h3>
+                <ul className="space-y-2">
+                  {['fast to deploy', 'lower upfront cost', 'limited customization', 'depends on external tools'].map((item, i) => (
+                    <li key={i} className="flex gap-2 text-foreground/70">
+                      <span className="text-primary">•</span> {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
             <div className="overflow-x-auto">
               <table className="w-full">
                 <thead>
@@ -68,21 +96,19 @@ export default function CustomSoftwareVsSaaS() {
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">When to Choose Custom Software</h2>
-            <div className="space-y-4">
+            <h2 className="text-2xl font-bold text-foreground mb-8">When SaaS Makes Sense</h2>
+            <ul className="space-y-3">
               {[
-                'Unique business processes that SaaS platforms don\'t support',
-                'Need deep integrations with existing systems and data',
-                'Scaling to millions of users or complex data volumes',
-                'Industry-specific requirements or compliance needs',
-                'Long-term cost savings with high transaction volume',
+                'early-stage business',
+                'simple workflows',
+                'low operational complexity',
               ].map((item, i) => (
-                <div key={i} className="flex gap-3">
-                  <CheckCircle2 size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{item}</p>
-                </div>
+                <li key={i} className="flex gap-3">
+                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span className="text-foreground/70">{item}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </FadeIn>
         </div>
       </section>
@@ -90,21 +116,20 @@ export default function CustomSoftwareVsSaaS() {
       <section className="py-16 bg-card/30">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">When SaaS Makes Sense</h2>
-            <div className="space-y-4">
+            <h2 className="text-2xl font-bold text-foreground mb-8">When Custom Software Makes Sense</h2>
+            <ul className="space-y-3">
               {[
-                'Standard business processes that match SaaS functionality',
-                'Quick time-to-market is critical',
-                'Limited IT resources or development expertise',
-                'Predictable monthly costs align with budget planning',
-                'Rapid scaling without infrastructure management',
+                'complex operations',
+                'multiple systems',
+                'need automation',
+                'scaling business',
               ].map((item, i) => (
-                <div key={i} className="flex gap-3">
-                  <CheckCircle2 size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{item}</p>
-                </div>
+                <li key={i} className="flex gap-3">
+                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span className="text-foreground/70">{item}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </FadeIn>
         </div>
       </section>
@@ -112,7 +137,100 @@ export default function CustomSoftwareVsSaaS() {
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Custom Software Solutions We Build</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Real Business Scenarios</h2>
+            <div className="space-y-6">
+              {[
+                { title: 'Example 1', desc: 'Startup using HubSpot → SaaS is enough' },
+                { title: 'Example 2', desc: 'Service business with operations + CRM + reporting → Custom system needed' },
+                { title: 'Example 3', desc: 'Company scaling with multiple tools → Custom integration layer required' },
+              ].map((item, i) => (
+                <div key={i} className="p-6 rounded-lg border border-border/50 bg-background/50">
+                  <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
+                  <p className="text-foreground/70">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16 bg-card/30 border-y border-border/50">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">The Hybrid Approach (Most Common)</h2>
+            <p className="text-lg text-foreground/70 mb-6">Most businesses use:</p>
+            <ul className="space-y-3 mb-8">
+              {[
+                'SaaS tools for standard needs',
+                'Custom software to connect and automate',
+              ].map((item, i) => (
+                <li key={i} className="flex gap-3">
+                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span className="text-foreground/70">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-lg font-semibold text-foreground italic border-l-4 border-primary pl-4">
+              This creates a scalable system without replacing everything.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Explore Our Services</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                <p className="text-sm text-foreground/70">Strategic software systems engineered around your business model and growth plans.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom revenue operations platform for pipeline management and deal acceleration.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Operational platform for order fulfillment, scheduling, and workflow automation.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Custom Software Pricing</Link></h3>
+                <p className="text-sm text-foreground/70">Understand the cost of custom software development and ROI potential.</p>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16 text-center border-t border-border/30">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-4">Not Sure What You Need?</h2>
+            <p className="text-foreground/70 mb-8">We'll map your current systems and recommend the right approach.</p>
+            <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold hover:bg-primary/90 transition-colors">
+              Start Free Assessment <ArrowRight size={18} />
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16 bg-primary/5 border-y border-primary/20">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-6">The Real Difference</h2>
+            <p className="text-lg text-foreground/70 mb-4">
+              <span className="font-semibold text-foreground">SaaS gives you tools.</span>
+            </p>
+            <p className="text-lg text-foreground/70 mb-6">
+              <span className="font-semibold text-foreground">Custom software gives you a system.</span>
+            </p>
+            <p className="text-lg font-semibold text-foreground italic border-l-4 border-primary pl-4">
+              If your business depends on operations, not just marketing — systems win.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="p-6 rounded-lg border border-border/50 bg-card/30">
                 <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
