@@ -13,6 +13,7 @@ import {
   Users, Route, Lock, Mail, Zap
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { ThemeToggle } from '@/components/theme-toggle'
 
 /* ────────────────────────────────────────────
    DROPDOWN DATA
@@ -118,19 +119,17 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
       {hubHref ? (
         <Link
           href={hubHref}
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors"
-          style={lightMode ? { color: '#374151' } : undefined}
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: lightMode ? '#6d28d9' : 'oklch(0.72 0.19 290)' }} />
+          <Icon className="h-4 w-4 shrink-0 text-primary" />
           <span>{label}</span>
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </Link>
       ) : (
         <button
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors"
-          style={lightMode ? { color: '#374151' } : undefined}
+          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
         >
-          <Icon className="h-4 w-4 shrink-0" style={{ color: lightMode ? '#6d28d9' : 'oklch(0.72 0.19 290)' }} />
+          <Icon className="h-4 w-4 shrink-0 text-primary" />
           <span>{label}</span>
           <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
         </button>
@@ -142,22 +141,14 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
         )}
       >
         <div className={cn(
-          'rounded-xl p-2 shadow-xl',
-          lightMode
-            ? 'border border-gray-200 bg-white shadow-black/10'
-            : 'glass glow-border shadow-background/50',
+          'rounded-xl p-2 shadow-xl glass border border-border/50 shadow-black/10',
           wide ? 'w-80' : 'w-72'
         )}>
           {items.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={cn(
-                'flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors',
-                lightMode
-                  ? 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
-                  : 'text-foreground/70 hover:bg-secondary hover:text-foreground'
-              )}
+              className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
             >
               <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
               {item.name}
@@ -166,10 +157,7 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
           {hubHref && (
             <Link
               href={hubHref}
-              className={cn(
-                'mt-1 flex items-center gap-2 rounded-lg border-t px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80',
-                lightMode ? 'border-gray-100' : 'border-border/30'
-              )}
+              className="mt-1 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
               View All <ArrowRight className="h-3.5 w-3.5" />
             </Link>
@@ -229,8 +217,8 @@ export function SiteHeader() {
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
-  // Detect if the page starts with a light background (e.g. resources, blog)
-  const isLightPage = ['/resources', '/contact'].some((p) => pathname.startsWith(p))
+  // Theme-aware styling handled via CSS variables now
+  const isLightPage = false // Deprecated - using CSS theme variables instead
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
@@ -253,14 +241,9 @@ export function SiteHeader() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         scrolled
-          ? isLightPage
-            ? 'border-b border-gray-200 bg-white shadow-lg shadow-black/5'
-            : 'glass border-b border-border/50 shadow-lg shadow-background/50'
-          : isLightPage
-            ? 'bg-white'
-            : 'bg-transparent'
+          ? 'glass border-b border-border/50 shadow-lg shadow-black/5'
+          : 'bg-transparent'
       )}
-      style={isLightPage ? { color: '#1f2937' } : undefined}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
@@ -286,12 +269,14 @@ export function SiteHeader() {
           <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
 
-        {/* CTA + Mobile Toggle */}
-        <div className="flex items-center gap-4">
+        {/* CTA + Theme Toggle + Mobile Toggle */}
+        <div className="flex items-center gap-3">
+          <div className="hidden lg:block">
+            <ThemeToggle />
+          </div>
           <Link
             href="/contact"
-            className="hidden text-sm font-medium transition-colors lg:block"
-            style={isLightPage ? { color: '#6b7280' } : undefined}
+            className="hidden text-sm font-medium transition-colors lg:block text-foreground/70 hover:text-foreground"
           >
             Book a Call
           </Link>
@@ -301,9 +286,11 @@ export function SiteHeader() {
           >
             Get an Assessment
           </Link>
+          <div className="lg:hidden">
+            <ThemeToggle />
+          </div>
           <button
-            className="rounded-lg p-2 transition-colors lg:hidden"
-            style={isLightPage ? { color: '#374151' } : undefined}
+            className="rounded-lg p-2 transition-colors lg:hidden text-foreground/80 hover:text-foreground"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
