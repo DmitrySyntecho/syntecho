@@ -1,3 +1,4 @@
+// Rebuild trigger
 import { HeroSection } from '@/components/home/hero-section'
 import { WhenCustomSoftwareSection } from '@/components/home/when-custom-software-section'
 import { WhatWeBuildSection } from '@/components/home/what-we-build-section'
