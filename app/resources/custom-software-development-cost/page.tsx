@@ -1,8 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { DollarSign, TrendingUp, Clock, CheckCircle2, AlertCircle, BarChart3, ArrowRight } from 'lucide-react'
+import { DollarSign, CheckCircle2, AlertCircle, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 export const metadata: Metadata = {
   title: 'How Much Does Custom Software Development Cost? | Syntecho',
@@ -22,10 +21,13 @@ export default function SoftwareCost() {
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
             <h1 className="text-4xl font-bold leading-tight md:text-5xl text-foreground">
-              How Much Does Custom Software Cost?
+              How Much Does Custom Software Development Cost?
             </h1>
             <p className="mt-6 text-lg text-foreground/70 max-w-2xl leading-relaxed">
-              Custom software development costs vary significantly based on project scope, complexity, timeline, and team experience. Whether you're building a <Link href="/solutions/sales-automation-system" className="text-primary hover:underline">sales automation system</Link>, an <Link href="/solutions/operations-management-system" className="text-primary hover:underline">operations management platform</Link>, or a <Link href="/services/custom-software-development-services" className="text-primary hover:underline">fully custom application</Link>, learn what to expect and how to get accurate estimates.
+              Custom software can cost anywhere from $15,000 to $150,000+, depending on complexity, integrations, and business requirements.
+            </p>
+            <p className="mt-4 text-lg text-foreground/70 max-w-2xl leading-relaxed">
+              This guide breaks down real costs, examples, and what actually affects pricing.
             </p>
           </FadeIn>
         </div>
@@ -34,18 +36,17 @@ export default function SoftwareCost() {
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Cost Breakdown by Project Type</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Real Project Cost Examples</h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
-                { title: 'Small Projects', range: '$25K - $75K', timeline: '1-3 months' },
-                { title: 'Medium Projects', range: '$75K - $200K', timeline: '3-8 months' },
-                { title: 'Large Projects', range: '$200K - $500K+', timeline: '8-18+ months' },
+                { title: 'CRM + automation system', range: '$40K – $80K' },
+                { title: 'ERP system for operations', range: '$80K – $150K' },
+                { title: 'Client portal + integrations', range: '$30K – $70K' },
               ].map((item, i) => (
                 <div key={i} className="p-6 rounded-lg bg-card border border-border/50 hover:border-primary/30 transition-colors">
                   <DollarSign size={32} className="text-primary mb-3" />
                   <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-lg font-semibold text-primary mb-2">{item.range}</p>
-                  <p className="text-sm text-foreground/70">{item.timeline}</p>
+                  <p className="text-lg font-semibold text-primary">{item.range}</p>
                 </div>
               ))}
             </div>
@@ -56,36 +57,65 @@ export default function SoftwareCost() {
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Key Cost Factors</h2>
-            <div className="space-y-4">
+            <h2 className="text-2xl font-bold text-foreground mb-8">What Affects Cost</h2>
+            <ul className="space-y-3">
               {[
-                { icon: Clock, title: 'Timeline & Urgency', desc: 'Faster timelines cost more due to resource allocation and expedited development' },
-                { icon: BarChart3, title: 'Complexity & Features', desc: <>More complex features, <Link href="/services/api-integration-services" className="text-primary hover:underline">third-party integrations</Link>, and scalability requirements increase costs</> },
-                { icon: CheckCircle2, title: 'Team Experience', desc: 'Senior developers and specialized expertise command higher rates but deliver better results' },
-                { icon: TrendingUp, title: 'Maintenance & Support', desc: 'Budget for ongoing support, updates, and infrastructure maintenance post-launch' },
+                'number of integrations',
+                'automation complexity',
+                'UI/UX requirements',
+                'system architecture',
+                'data processing needs',
               ].map((item, i) => (
-                <div key={i} className="flex gap-4 p-4 rounded-lg bg-card/50 border border-border/30">
-                  <item.icon size={24} className="text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-bold text-foreground">{item.title}</h3>
-                    <p className="text-sm text-foreground/70">{item.desc}</p>
-                  </div>
-                </div>
+                <li key={i} className="flex gap-3 text-foreground/70">
+                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span>{item}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </FadeIn>
         </div>
       </section>
 
+      <section className="py-16 bg-destructive/5 border-y border-destructive/20">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">When You Should NOT Build Custom Software</h2>
+            <div className="space-y-4 mb-8">
+              {[
+                'if SaaS already solves your problem',
+                'if your processes are not defined',
+                'if you don't have operational complexity',
+              ].map((item, i) => (
+                <div key={i} className="flex gap-3">
+                  <AlertCircle size={20} className="text-destructive flex-shrink-0 mt-0.5" />
+                  <span className="text-foreground/70">{item}</span>
+                </div>
+              ))}
+            </div>
+            <p className="text-lg font-semibold text-foreground italic border-l-4 border-destructive pl-4">
+              Custom software is not for early-stage simplicity.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
       <section className="py-16 bg-card/30">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <EstimatorTeaser 
-              variant="default"
-              headline="Get Your Custom Software Cost Estimate"
-              description="Answer a few questions about your project requirements to get an accurate pricing estimate."
-              ctaText="Start Cost Calculator"
-            />
+            <h2 className="text-2xl font-bold text-foreground mb-8">Estimate Your Project</h2>
+            <div className="space-y-6">
+              <p className="text-lg text-foreground/70">Use our calculator to get a personalized estimate:</p>
+              <div className="flex flex-col gap-4">
+                <Link href="/tools/software-cost-calculator" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors w-fit">
+                  Open Software Cost Calculator
+                  <ArrowRight size={20} />
+                </Link>
+                <p className="text-foreground/70">Or schedule a free assessment to discuss your needs:</p>
+                <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/10 transition-colors w-fit">
+                  Start Free Assessment
+                  <ArrowRight size={20} />
+                </Link>
+              </div>
+            </div>
           </FadeIn>
         </div>
       </section>
