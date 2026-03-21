@@ -4,6 +4,7 @@ import { ProblemSection } from '@/components/home/problem-section'
 import { SolutionSection } from '@/components/home/solution-section'
 import { SystemsArchitectureSection } from '@/components/home/systems-architecture-section'
 import { DashboardOutcomeSection } from '@/components/home/dashboard-outcome-section'
+import { AIAutomationArchitectureSection } from '@/components/home/ai-automation-architecture-section'
 import { CapabilitiesSection } from '@/components/home/capabilities-section'
 import { EstimatorTeaserSection } from '@/components/home/estimator-teaser-section'
 import { PremiumPositioningSection } from '@/components/home/premium-positioning-section'
@@ -43,6 +44,8 @@ export default function HomePage() {
       <SystemsArchitectureSection />
       {/* 4c. Dashboard Outcome Visualization */}
       <DashboardOutcomeSection />
+      {/* 4d. AI Automation Architecture */}
+      <AIAutomationArchitectureSection />
       {/* 5. Core Services Overview */}
       <CapabilitiesSection />
       {/* 5b. Cost Estimator Teaser */}
