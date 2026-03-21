@@ -108,8 +108,11 @@ export default function WestPalmBeach() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="p-6 rounded-lg border border-border">
               <MapPin className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Serving South Florida</h3>
-              <p className="text-foreground/60 text-sm">West Palm Beach, Boca Raton, Fort Lauderdale, and surrounding areas</p>
+              <h3 className="font-bold mb-2">Office Location</h3>
+              <p className="text-foreground/60 text-sm">
+                700 S. Rosemary Ave, Suite 204<br/>
+                West Palm Beach, FL, US
+              </p>
             </div>
             <div className="p-6 rounded-lg border border-border">
               <Phone className="w-8 h-8 text-primary mb-4" />

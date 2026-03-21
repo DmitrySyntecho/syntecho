@@ -142,7 +142,7 @@ export function SiteFooter() {
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
           <span>contact@syntheco.dev</span>
           <span>+1 (555) 000-0000</span>
-          <span>United States</span>
+          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL, US</span>
         </div>
 
         {/* Bottom Bar */}

@@ -220,8 +220,16 @@ export default function ContactPage() {
                       <div className="flex items-start gap-3">
                         <MapPin className="mt-0.5 h-5 w-5 text-primary" />
                         <div>
-                          <p className="text-sm font-medium text-foreground">Location</p>
-                          <p className="text-sm text-muted-foreground">United States</p>
+                          <p className="text-sm font-medium text-foreground">Address</p>
+                          <a 
+                            href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="text-sm text-muted-foreground transition-colors hover:text-primary"
+                          >
+                            700 S. Rosemary Ave, Suite 204<br/>
+                            West Palm Beach, FL, US
+                          </a>
                         </div>
                       </div>
                       <div className="flex items-start gap-3">

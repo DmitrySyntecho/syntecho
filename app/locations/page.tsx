@@ -22,7 +22,7 @@ const locations = [
     href: '/locations/west-palm-beach-fl',
     type: 'primary',
     industries: ['Financial Services', 'Real Estate', 'Healthcare', 'Hospitality'],
-    description: 'Our headquarters in West Palm Beach. Serving South Florida including Boca Raton, Fort Lauderdale, and Miami with on-site consultations and local team expertise.',
+    description: 'Our headquarters at 700 S. Rosemary Ave, Suite 204. Serving South Florida including Boca Raton, Fort Lauderdale, and Miami with on-site consultations and local team expertise.',
   },
   {
     city: 'Orlando',
