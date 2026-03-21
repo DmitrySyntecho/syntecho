@@ -36,7 +36,7 @@ export default function AIAutomationCost() {
             </FadeIn>
             <FadeIn delay={200}>
               <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-                Understanding the cost of AI automation implementation. From small process automation to enterprise-scale systems, here's what to expect.
+                Understanding the cost of <Link href="/services/ai-automation-services" className="text-primary hover:underline">AI automation</Link> implementation. From small process automation to enterprise-scale systems built on <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom software</Link>, here's what to expect.
               </p>
             </FadeIn>
             <FadeIn delay={300}>
@@ -82,7 +82,7 @@ export default function AIAutomationCost() {
               <div className="space-y-4">
                 {[
                   { icon: Brain, title: 'Automation Complexity', desc: 'Simple rules-based automation costs less than sophisticated AI-driven workflows with training and refinement.' },
-                  { icon: TrendingUp, title: 'System Integration', desc: 'Connecting to ERP, CRM, portals, and existing systems adds integration complexity and cost.' },
+                  { icon: TrendingUp, title: 'System Integration', desc: <><Link href="/services/api-integration-services" className="text-primary hover:underline">Connecting to ERP, CRM, portals</Link>, and existing systems adds integration complexity and cost.</> },
                   { icon: BarChart3, title: 'AI Model Training', desc: 'Custom AI models for classification, scoring, or routing require data, training, and refinement.' },
                   { icon: DollarSign, title: 'Team & Support', desc: 'Ongoing monitoring, optimization, and support add to total cost of ownership.' },
                 ].map((item, i) => (
@@ -102,7 +102,7 @@ export default function AIAutomationCost() {
         <section className="py-16">
           <div className="mx-auto max-w-4xl px-6">
             <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">Related Services</h2>
+              <h2 className="text-2xl font-bold text-foreground mb-8">Related Services, Solutions & Tools</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="p-6 rounded-lg border border-border/50 bg-card/30">
                   <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
@@ -117,8 +117,16 @@ export default function AIAutomationCost() {
                   <p className="text-sm text-foreground/70">Build complete platforms that integrate AI automation as a core capability.</p>
                 </div>
                 <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Custom Software Cost Guide</Link></h3>
-                  <p className="text-sm text-foreground/70">See pricing for building custom software systems that include automation.</p>
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                  <p className="text-sm text-foreground/70">AI-powered sales pipeline management, lead qualification, and deal acceleration.</p>
+                </div>
+                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                  <p className="text-sm text-foreground/70">Automate order fulfillment, scheduling, and operational workflows end-to-end.</p>
+                </div>
+                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link></h3>
+                  <p className="text-sm text-foreground/70">Compare building custom automation to using off-the-shelf SaaS tools.</p>
                 </div>
               </div>
             </FadeIn>

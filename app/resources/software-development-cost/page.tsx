@@ -37,7 +37,7 @@ const costFactors = [
   {
     icon: Workflow,
     title: 'Integrations',
-    description: 'Connecting to CRMs, ERPs, payment processors, or third-party APIs adds development time and ongoing maintenance.',
+    description: 'Connecting to CRMs, ERPs, payment processors, or third-party APIs via our API integration services adds development time and ongoing maintenance.',
   },
   {
     icon: Clock,
@@ -81,6 +81,14 @@ const faqs = [
     question: 'What happens after I get my estimate?',
     answer: 'You can schedule a free strategy call to discuss your project in detail. We will review your requirements, answer questions, and provide a more refined estimate based on your specific needs.',
   },
+  {
+    question: 'What types of software do you build?',
+    answer: 'We build custom software across sales, operations, and AI automation — including sales automation systems, operations management platforms, client portals, business intelligence dashboards, and ERP implementations.',
+  },
+  {
+    question: 'Should I build custom software or use SaaS?',
+    answer: 'It depends on your requirements, volume, and growth trajectory. See our Custom Software vs. SaaS comparison for a detailed breakdown of when each approach makes sense.',
+  },
 ]
 
 export default function SoftwareDevelopmentCostPage() {
@@ -102,7 +110,7 @@ export default function SoftwareDevelopmentCostPage() {
               </h1>
               
               <p className="text-lg md:text-xl text-foreground/70 mb-8 text-balance leading-relaxed">
-                Get a personalized estimate for your project in under 2 minutes. No sales pitch, no obligation - just helpful numbers to inform your planning.
+                Get a personalized estimate for your <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom software project</Link> in under 2 minutes. No sales pitch, no obligation — just helpful numbers to inform your planning.
               </p>
               
               <div className="flex flex-wrap justify-center gap-6 text-sm text-foreground/60">
@@ -230,6 +238,43 @@ export default function SoftwareDevelopmentCostPage() {
               </FadeIn>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Related Links Section */}
+      <section className="py-16 md:py-20 border-t border-border/30">
+        <div className="container mx-auto px-4">
+          <FadeIn>
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-2xl font-bold text-foreground mb-8 text-center">Related Services, Solutions & Resources</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                  <p className="text-sm text-foreground/70">Strategic software systems engineered around your business model and growth trajectory.</p>
+                </div>
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
+                  <p className="text-sm text-foreground/70">Build AI-driven automation into your custom software to reduce manual work at scale.</p>
+                </div>
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
+                  <p className="text-sm text-foreground/70">Connect your custom software to existing tools, ERPs, and third-party platforms.</p>
+                </div>
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                  <p className="text-sm text-foreground/70">Custom revenue operations platform for pipeline management and deal acceleration.</p>
+                </div>
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                  <p className="text-sm text-foreground/70">Custom platform for order fulfillment, scheduling, and end-to-end operations.</p>
+                </div>
+                <div className="p-6 rounded-xl border border-border bg-background">
+                  <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link></h3>
+                  <p className="text-sm text-foreground/70">Not sure if custom is the right fit? Compare it to off-the-shelf SaaS products.</p>
+                </div>
+              </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 

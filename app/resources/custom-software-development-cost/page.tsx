@@ -25,7 +25,7 @@ export default function SoftwareCost() {
               How Much Does Custom Software Cost?
             </h1>
             <p className="mt-6 text-lg text-foreground/70 max-w-2xl leading-relaxed">
-              Custom software development costs vary significantly based on project scope, complexity, timeline, and team experience. Learn what to expect and how to get accurate estimates for your project.
+              Custom software development costs vary significantly based on project scope, complexity, timeline, and team experience. Whether you're building a <Link href="/solutions/sales-automation-system" className="text-primary hover:underline">sales automation system</Link>, an <Link href="/solutions/operations-management-system" className="text-primary hover:underline">operations management platform</Link>, or a <Link href="/services/custom-software-development-services" className="text-primary hover:underline">fully custom application</Link>, learn what to expect and how to get accurate estimates.
             </p>
           </FadeIn>
         </div>
@@ -60,7 +60,7 @@ export default function SoftwareCost() {
             <div className="space-y-4">
               {[
                 { icon: Clock, title: 'Timeline & Urgency', desc: 'Faster timelines cost more due to resource allocation and expedited development' },
-                { icon: BarChart3, title: 'Complexity & Features', desc: 'More complex features, integrations, and scalability requirements increase costs' },
+                { icon: BarChart3, title: 'Complexity & Features', desc: <>More complex features, <Link href="/services/api-integration-services" className="text-primary hover:underline">third-party integrations</Link>, and scalability requirements increase costs</> },
                 { icon: CheckCircle2, title: 'Team Experience', desc: 'Senior developers and specialized expertise command higher rates but deliver better results' },
                 { icon: TrendingUp, title: 'Maintenance & Support', desc: 'Budget for ongoing support, updates, and infrastructure maintenance post-launch' },
               ].map((item, i) => (
@@ -93,7 +93,7 @@ export default function SoftwareCost() {
       <section className="py-16 border-t border-border/30">
         <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Explore Our Services</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Explore Our Services & Solutions</h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="p-6 rounded-lg border border-border/50 bg-card/30">
                 <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
@@ -108,8 +108,16 @@ export default function SoftwareCost() {
                 <p className="text-sm text-foreground/70">Automate workflows, reduce manual work, and improve consistency across operations.</p>
               </div>
               <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
-                <p className="text-sm text-foreground/70">Connect your business systems and eliminate manual data entry across platforms.</p>
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom operations platform for order fulfillment, scheduling, and workflow automation.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link></h3>
+                <p className="text-sm text-foreground/70">Not sure if custom is right for you? See how it compares to off-the-shelf software.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/tools/software-cost-calculator" className="text-primary hover:underline">Software Cost Calculator</Link></h3>
+                <p className="text-sm text-foreground/70">Get an instant personalized estimate based on your project scope and requirements.</p>
               </div>
             </div>
           </FadeIn>

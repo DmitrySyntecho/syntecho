@@ -27,7 +27,7 @@ export default function ERPImplementationCost() {
           </FadeIn>
           <FadeIn delay={200}>
             <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-              Understand ERP implementation costs, from Odoo to custom systems. Budget planning, ROI analysis, and cost breakdown by implementation phase.
+              Understand <Link href="/services/erp-implementation-services" className="text-primary hover:underline">ERP implementation</Link> costs, from Odoo to <Link href="/services/custom-software-development-services" className="text-primary hover:underline">fully custom systems</Link>. Budget planning, ROI analysis, and cost breakdown by implementation phase.
             </p>
           </FadeIn>
           <FadeIn delay={300}>
@@ -35,8 +35,8 @@ export default function ERPImplementationCost() {
               <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
                 Talk to Our ERP Experts <ArrowRight size={18} />
               </Link>
-              <Link href="/services/erp-implementation-services" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
-                Explore ERP Services
+              <Link href="/services/erp-consulting-services" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
+                Explore ERP Consulting
               </Link>
             </div>
           </FadeIn>
@@ -76,7 +76,7 @@ export default function ERPImplementationCost() {
             {[
               { title: 'System Selection', desc: 'Odoo, NetSuite, SAP, or custom — each has different licensing and implementation costs.' },
               { title: 'Business Complexity', desc: 'Number of modules, departments, locations, and custom workflows drives implementation scope.' },
-              { title: 'Integration Scope', desc: 'Connecting to existing systems (CRM, accounting, portals) adds development and testing effort.' },
+              { title: 'Integration Scope', desc: <><Link href="/services/api-integration-services" className="text-primary hover:underline">Connecting to existing systems</Link> (CRM, accounting, portals) adds development and testing effort.</> },
               { title: 'Data Migration', desc: 'Volume and quality of historical data, legacy system complexity, and data cleanup requirements.' },
               { title: 'Team & Training', desc: 'Consulting, development hours, project management, and end-user training costs.' },
               { title: 'Go-Live Support', desc: 'Stabilization period, UAT support, and post-launch optimization and fine-tuning.' },
@@ -92,6 +92,40 @@ export default function ERPImplementationCost() {
               </FadeIn>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 border-t border-border/30">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Related Services, Solutions & Resources</h2>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/erp-implementation-services" className="text-primary hover:underline">ERP Implementation Services</Link></h3>
+                <p className="text-sm text-foreground/70">End-to-end ERP implementation including configuration, data migration, and go-live support.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/erp-consulting-services" className="text-primary hover:underline">ERP Consulting Services</Link></h3>
+                <p className="text-sm text-foreground/70">System selection, readiness assessment, and implementation strategy for ERP projects.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/odoo-integration-services" className="text-primary hover:underline">Odoo Integration Services</Link></h3>
+                <p className="text-sm text-foreground/70">Connect Odoo ERP to your existing business tools, portals, and third-party systems.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom operations platform as a lighter alternative or complement to full ERP implementation.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation</Link></h3>
+                <p className="text-sm text-foreground/70">Structured implementation solution designed for mid-market businesses.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/odoo-vs-netsuite" className="text-primary hover:underline">Odoo vs. NetSuite</Link></h3>
+                <p className="text-sm text-foreground/70">Compare the two most popular mid-market ERP platforms side by side.</p>
+              </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 

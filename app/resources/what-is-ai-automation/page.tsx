@@ -27,13 +27,18 @@ export default function WhatIsAIAutomation() {
           </FadeIn>
           <FadeIn delay={200}>
             <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-              AI automation combines artificial intelligence with workflow automation to reduce manual work, improve consistency, and handle complex tasks at scale. Unlike generic RPA, AI learns patterns and makes decisions.
+              AI automation combines artificial intelligence with workflow automation to reduce manual work, improve consistency, and handle complex tasks at scale. Unlike generic RPA, AI learns patterns and makes decisions — enabling businesses to build <Link href="/solutions/sales-automation-system" className="text-primary hover:underline">sales automation systems</Link> and <Link href="/solutions/operations-management-system" className="text-primary hover:underline">operations management platforms</Link> that run themselves.
             </p>
           </FadeIn>
           <FadeIn delay={300}>
-            <Link href="/services/ai-automation-services" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-              Explore AI Automation Services <ArrowRight size={18} />
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <Link href="/services/ai-automation-services" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+                Explore AI Automation Services <ArrowRight size={18} />
+              </Link>
+              <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
+                Take AI Readiness Assessment
+              </Link>
+            </div>
           </FadeIn>
         </div>
       </section>
@@ -89,11 +94,45 @@ export default function WhatIsAIAutomation() {
         </div>
       </section>
 
+      <section className="py-16 px-6 border-t border-border/30">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Explore AI Automation Services & Solutions</h2>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
+                <p className="text-sm text-foreground/70">Design and implement AI-driven automation systems that reduce manual work at scale.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
+                <p className="text-sm text-foreground/70">Connect your systems so AI automation can flow intelligently across all platforms.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                <p className="text-sm text-foreground/70">Build AI-native custom platforms engineered around your specific workflows.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                <p className="text-sm text-foreground/70">AI-powered pipeline management, lead scoring, and deal acceleration system.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Automate order fulfillment, scheduling, and end-to-end operational workflows.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/ai-automation-cost" className="text-primary hover:underline">AI Automation Cost Guide</Link></h3>
+                <p className="text-sm text-foreground/70">Understand what AI automation implementation costs and what affects pricing.</p>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
       <section className="py-16 px-6 text-center border-t border-border/50">
         <div className="mx-auto max-w-4xl">
           <FadeIn>
             <h2 className="text-3xl font-bold text-foreground mb-4">Ready to Implement AI Automation?</h2>
-            <p className="text-foreground/70 mb-8">Let's identify where AI automation can create the most value in your operations.</p>
+            <p className="text-foreground/70 mb-8">Let's identify where AI automation can create the most value in your operations. Use our <Link href="/tools/ai-readiness-assessment" className="text-primary hover:underline">AI Readiness Assessment</Link> or schedule a discovery call.</p>
             <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
               Schedule Discovery Call <ArrowRight size={18} />
             </Link>

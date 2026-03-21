@@ -27,13 +27,18 @@ export default function WhatIsERPSystem() {
           </FadeIn>
           <FadeIn delay={200}>
             <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-              An ERP (Enterprise Resource Planning) system is unified business software that connects finance, operations, sales, inventory, and HR in one platform. It eliminates data silos and enables real-time decision-making.
+              An ERP (Enterprise Resource Planning) system is unified business software that connects finance, operations, sales, inventory, and HR in one platform. It eliminates data silos and enables real-time decision-making. For businesses not ready for full ERP, a <Link href="/solutions/operations-management-system" className="text-primary hover:underline">custom operations management system</Link> can deliver similar visibility with less complexity.
             </p>
           </FadeIn>
           <FadeIn delay={300}>
-            <Link href="/services/erp-implementation-services" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-              Explore ERP Services <ArrowRight size={18} />
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <Link href="/services/erp-implementation-services" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+                Explore ERP Implementation <ArrowRight size={18} />
+              </Link>
+              <Link href="/services/erp-consulting-services" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
+                ERP Consulting
+              </Link>
+            </div>
           </FadeIn>
         </div>
       </section>
@@ -94,6 +99,40 @@ export default function WhatIsERPSystem() {
               </tbody>
             </table>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 border-t border-border/30">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">ERP Services, Solutions & Resources</h2>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/erp-implementation-services" className="text-primary hover:underline">ERP Implementation Services</Link></h3>
+                <p className="text-sm text-foreground/70">Full-cycle ERP implementation including configuration, data migration, training, and go-live.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/erp-consulting-services" className="text-primary hover:underline">ERP Consulting Services</Link></h3>
+                <p className="text-sm text-foreground/70">ERP selection, readiness assessment, and strategic planning before implementation begins.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/odoo-integration-services" className="text-primary hover:underline">Odoo Integration Services</Link></h3>
+                <p className="text-sm text-foreground/70">Extend and connect your Odoo ERP to portals, tools, and third-party platforms.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation Solution</Link></h3>
+                <p className="text-sm text-foreground/70">Structured ERP implementation package designed for mid-market businesses.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/erp-implementation-cost" className="text-primary hover:underline">ERP Implementation Cost Guide</Link></h3>
+                <p className="text-sm text-foreground/70">Understand ERP pricing from $50K to $2M+ and what drives implementation cost.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/odoo-vs-netsuite" className="text-primary hover:underline">Odoo vs. NetSuite Comparison</Link></h3>
+                <p className="text-sm text-foreground/70">Compare the two most popular mid-market ERP systems side by side.</p>
+              </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 
