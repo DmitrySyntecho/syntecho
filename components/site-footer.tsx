@@ -6,7 +6,7 @@ const footerColumns = {
   Services: [
     { name: 'Custom Software Development', href: '/services/custom-software-development-services' },
     { name: 'AI Automation Services', href: '/services/ai-automation-services' },
-    { name: 'AI Agent Development', href: '/services/ai-agent-development' },
+    { name: 'AI Agent Development', href: '/services/ai-agent-development-services' },
     { name: 'AI Integration Services', href: '/services/ai-integration-services' },
     { name: 'ERP Consulting Services', href: '/services/erp-consulting-services' },
     { name: 'ERP Implementation Services', href: '/services/erp-implementation-services' },
@@ -64,7 +64,7 @@ export function SiteFooter() {
           </div>
           <div className="flex flex-wrap items-center gap-3">
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="rounded-xl border border-primary/50 px-5 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10"
             >
               Get an Assessment
@@ -92,7 +92,7 @@ export function SiteFooter() {
               We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
             </p>
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary/90"
             >
               Get Free Assessment <ArrowRight className="h-4 w-4" />

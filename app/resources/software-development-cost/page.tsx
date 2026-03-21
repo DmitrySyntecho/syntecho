@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Calculator, DollarSign, Clock, Users, Layers, Code, Workflow, BarChart3, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { SoftwareProjectEstimator } from '@/components/estimator/software-project-estimator'
-import { FadeIn } from '@/components/ui/fade-in'
+import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   title: 'Software Development Cost Estimator | Free Project Calculator | Syntecho',
