@@ -1,0 +1,113 @@
+import Link from 'next/link'
+import type { Metadata } from 'next'
+import { Database, Zap, TrendingUp, BarChart3, ArrowRight } from 'lucide-react'
+import { FadeIn } from '@/components/fade-in'
+
+export const metadata: Metadata = {
+  title: 'What is an ERP System? | Enterprise Resource Planning Definition | Syntecho',
+  description: 'Understand what ERP systems are, how they work, and why businesses use them. Compare ERP, CRM, and accounting software.',
+  keywords: 'what is erp, erp system, enterprise resource planning, erp definition, erp software, erp system definition',
+}
+
+export default function WhatIsERPSystem() {
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <section className="py-20 md:py-32 px-6">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
+              <div className="h-1.5 w-1.5 bg-green-500 rounded-full" />
+              <span className="text-xs font-medium uppercase tracking-wider text-primary">Resources</span>
+            </div>
+          </FadeIn>
+          <FadeIn delay={100}>
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
+              What is an ERP System?
+            </h1>
+          </FadeIn>
+          <FadeIn delay={200}>
+            <p className="text-lg text-foreground/70 max-w-2xl mb-8">
+              An ERP (Enterprise Resource Planning) system is unified business software that connects finance, operations, sales, inventory, and HR in one platform. It eliminates data silos and enables real-time decision-making.
+            </p>
+          </FadeIn>
+          <FadeIn delay={300}>
+            <Link href="/services/erp-implementation-services" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+              Explore ERP Services <ArrowRight size={18} />
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 bg-card/30">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-12">Core ERP Modules</h2>
+          </FadeIn>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { icon: BarChart3, title: 'Finance & Accounting', desc: 'General ledger, accounts payable/receivable, budgeting, and financial reporting.' },
+              { icon: Database, title: 'Inventory & Procurement', desc: 'Stock management, purchase orders, supplier tracking, and warehouse operations.' },
+              { icon: TrendingUp, title: 'Sales & Order Management', desc: 'Quote generation, order processing, fulfillment tracking, and revenue recognition.' },
+              { icon: Zap, title: 'Operations & Manufacturing', desc: 'Production planning, job costing, resource scheduling, and quality control.' },
+            ].map((item, i) => (
+              <FadeIn key={i} delay={i * 50}>
+                <div className="flex gap-4 p-6 rounded-lg border border-border/50">
+                  <item.icon size={28} className="text-primary flex-shrink-0 mt-0.5" />
+                  <div>
+                    <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
+                    <p className="text-sm text-foreground/70">{item.desc}</p>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-12">ERP vs. Individual Systems</h2>
+          </FadeIn>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b border-border/50">
+                  <th className="text-left p-4 font-bold text-foreground">Aspect</th>
+                  <th className="text-left p-4 font-bold text-foreground">ERP System</th>
+                  <th className="text-left p-4 font-bold text-foreground">Individual Systems</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { aspect: 'Data Integration', erp: 'Unified database', individual: 'Multiple disconnected systems' },
+                  { aspect: 'Reporting', erp: 'Unified reporting across all functions', individual: 'Data reconciliation needed' },
+                  { aspect: 'Implementation', erp: 'More complex upfront', individual: 'Faster initial setup' },
+                  { aspect: 'Customization', erp: 'More flexibility in custom builds', individual: 'Limited integration options' },
+                ].map((row, i) => (
+                  <tr key={i} className="border-b border-border/30">
+                    <td className="p-4 font-bold text-foreground">{row.aspect}</td>
+                    <td className="p-4 text-foreground/70">{row.erp}</td>
+                    <td className="p-4 text-foreground/70">{row.individual}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 text-center border-t border-border/50">
+        <div className="mx-auto max-w-4xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-4">Ready to Implement an ERP System?</h2>
+            <p className="text-foreground/70 mb-8">Let's discuss whether an ERP system is right for your business and what implementation looks like.</p>
+            <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+              Talk to ERP Experts <ArrowRight size={18} />
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+    </main>
+  )
+}

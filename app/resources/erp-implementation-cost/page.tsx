@@ -1,0 +1,111 @@
+import Link from 'next/link'
+import type { Metadata } from 'next'
+import { DollarSign, TrendingUp, BarChart3, ArrowRight } from 'lucide-react'
+import { FadeIn } from '@/components/fade-in'
+
+export const metadata: Metadata = {
+  title: 'ERP Implementation Cost Guide | ERP Pricing | Syntecho',
+  description: 'ERP implementation cost breakdown. Understand pricing for Odoo, NetSuite, and custom ERP systems. See ROI potential and budget planning guide.',
+  keywords: 'erp implementation cost, erp pricing, erp cost calculator, odoo implementation cost, erp system cost, enterprise resource planning cost',
+}
+
+export default function ERPImplementationCost() {
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <section className="py-20 md:py-32 px-6">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
+              <div className="h-1.5 w-1.5 bg-green-500 rounded-full" />
+              <span className="text-xs font-medium uppercase tracking-wider text-primary">Resources</span>
+            </div>
+          </FadeIn>
+          <FadeIn delay={100}>
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
+              ERP Implementation Cost Guide
+            </h1>
+          </FadeIn>
+          <FadeIn delay={200}>
+            <p className="text-lg text-foreground/70 max-w-2xl mb-8">
+              Understand ERP implementation costs, from Odoo to custom systems. Budget planning, ROI analysis, and cost breakdown by implementation phase.
+            </p>
+          </FadeIn>
+          <FadeIn delay={300}>
+            <div className="flex gap-3">
+              <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+                Talk to Our ERP Experts <ArrowRight size={18} />
+              </Link>
+              <Link href="/services/erp-implementation-services" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
+                Explore ERP Services
+              </Link>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 bg-card/30">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-12">ERP Implementation Cost Ranges</h2>
+          </FadeIn>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { title: 'Small Implementation', range: '$50K - $150K', timeline: '2-4 months', desc: 'Single department, basic customization' },
+              { title: 'Mid-Market Implementation', range: '$150K - $500K', timeline: '4-9 months', desc: 'Multiple departments, integrations' },
+              { title: 'Enterprise Implementation', range: '$500K - $2M+', timeline: '9-18 months', desc: 'Complex workflows, multi-location, custom development' },
+            ].map((item, i) => (
+              <FadeIn key={i} delay={i * 50}>
+                <div className="p-6 rounded-lg border border-border/50">
+                  <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
+                  <p className="text-2xl font-bold text-primary mb-2">{item.range}</p>
+                  <p className="text-sm text-foreground/70 mb-3">{item.timeline}</p>
+                  <p className="text-xs text-foreground/60">{item.desc}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6">
+        <div className="mx-auto max-w-5xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-12">What Affects ERP Implementation Cost?</h2>
+          </FadeIn>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { title: 'System Selection', desc: 'Odoo, NetSuite, SAP, or custom — each has different licensing and implementation costs.' },
+              { title: 'Business Complexity', desc: 'Number of modules, departments, locations, and custom workflows drives implementation scope.' },
+              { title: 'Integration Scope', desc: 'Connecting to existing systems (CRM, accounting, portals) adds development and testing effort.' },
+              { title: 'Data Migration', desc: 'Volume and quality of historical data, legacy system complexity, and data cleanup requirements.' },
+              { title: 'Team & Training', desc: 'Consulting, development hours, project management, and end-user training costs.' },
+              { title: 'Go-Live Support', desc: 'Stabilization period, UAT support, and post-launch optimization and fine-tuning.' },
+            ].map((item, i) => (
+              <FadeIn key={i} delay={i * 40}>
+                <div className="flex gap-3">
+                  <BarChart3 size={20} className="text-primary flex-shrink-0 mt-0.5" />
+                  <div>
+                    <h3 className="font-bold text-foreground mb-1">{item.title}</h3>
+                    <p className="text-sm text-foreground/70">{item.desc}</p>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 text-center border-t border-border/50">
+        <div className="mx-auto max-w-4xl">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground mb-4">Need Help Planning Your ERP Project?</h2>
+            <p className="text-foreground/70 mb-8">Get a free assessment to understand your ERP needs and budget.</p>
+            <Link href="/qualify" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
+              Get Free ERP Assessment <ArrowRight size={18} />
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+    </main>
+  )
+}
