@@ -1,19 +1,27 @@
 'use client'
 
+import React, { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Database, BarChart3, Zap, Settings, Users, Code, Workflow } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { useState } from 'react'
 
-const nodes = [
-  { id: 'crm', label: 'CRM', icon: Users, description: 'Lead, customer, and pipeline data sync into your central system.' },
-  { id: 'marketing', label: 'Marketing', icon: Workflow, description: 'Campaign data and customer engagement feeds operations.' },
-  { id: 'payments', label: 'Payments', icon: Database, description: 'Transaction and revenue data flows into accounting.' },
-  { id: 'accounting', label: 'Accounting', icon: BarChart3, description: 'Financial data becomes visible alongside operations.' },
-  { id: 'ai', label: 'AI Systems', icon: Zap, description: 'AI can automate, summarize, route across the business.' },
-  { id: 'internal', label: 'Internal Tools', icon: Settings, description: 'Custom workflows and applications integrated.' },
-  { id: 'apis', label: 'APIs/Integrations', icon: Code, description: 'APIs unify disconnected tools into one workflow.' },
-  { id: 'dashboards', label: 'Dashboards', icon: BarChart3, description: 'Reports and dashboards powered by connected data.' },
+type SystemNode = {
+  id: string
+  label: string
+  icon: React.ElementType
+  description: string
+  cta: { label: string; href: string }
+}
+
+const nodes: SystemNode[] = [
+  { id: 'crm', label: 'CRM', icon: Users, description: 'Lead, customer, and pipeline data sync into your central system.', cta: { label: 'Connect Your CRM', href: '/services/api-integration-services' } },
+  { id: 'marketing', label: 'Marketing', icon: Workflow, description: 'Campaign data and customer engagement feeds operations.', cta: { label: 'Unify Your Marketing Stack', href: '/services/api-integration-services' } },
+  { id: 'payments', label: 'Payments', icon: Database, description: 'Transaction and revenue data flows into accounting.', cta: { label: 'Integrate Your Payments', href: '/services/api-integration-services' } },
+  { id: 'accounting', label: 'Accounting', icon: BarChart3, description: 'Financial data becomes visible alongside operations.', cta: { label: 'Automate Your Accounting', href: '/services/erp-implementation-services' } },
+  { id: 'ai', label: 'AI Systems', icon: Zap, description: 'AI can automate, summarize, route across the business.', cta: { label: 'Add AI to Your Workflow', href: '/services/ai-automation-services' } },
+  { id: 'internal', label: 'Internal Tools', icon: Settings, description: 'Custom workflows and applications integrated.', cta: { label: 'Build Smarter Internal Tools', href: '/services/custom-software-development-services' } },
+  { id: 'apis', label: 'APIs/Integrations', icon: Code, description: 'APIs unify disconnected tools into one workflow.', cta: { label: 'Connect Your Systems', href: '/services/api-integration-services' } },
+  { id: 'dashboards', label: 'Dashboards', icon: BarChart3, description: 'Reports and dashboards powered by connected data.', cta: { label: 'Build Your Reporting Stack', href: '/services/custom-software-development-services' } },
 ]
 
 const erpModules = [
@@ -97,31 +105,29 @@ export function SystemsArchitectureSection() {
 
               {/* Animated pulse lines */}
               <svg className="absolute inset-0 w-full h-full" style={{ filter: 'drop-shadow(0 0 8px rgba(59, 130, 246, 0.2))' }}>
-                {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
-                  const angle = (i / 8) * Math.PI * 2
-                  const x = Math.cos(angle) * 90
-                  const y = Math.sin(angle) * 90
-                  const centerX = 50
-                  const centerY = 50
-                  return (
-                    <line
-                      key={`line-${i}`}
-                      x1={`${centerX}%`}
-                      y1={`${centerY}%`}
-                      x2={`${centerX + (x / window.innerWidth) * 100}%`}
-                      y2={`${centerY + (y / window.innerHeight) * 100}%`}
-                      stroke="url(#gradient)"
-                      strokeWidth="2"
-                      opacity="0.6"
-                    />
-                  )
-                })}
                 <defs>
                   <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stopColor="rgb(59, 130, 246)" />
                     <stop offset="100%" stopColor="rgb(139, 92, 246)" />
                   </linearGradient>
                 </defs>
+                {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
+                  const angle = (i / 8) * Math.PI * 2
+                  const x = Math.cos(angle) * 90
+                  const y = Math.sin(angle) * 90
+                  return (
+                    <line
+                      key={`line-${i}`}
+                      x1="50%"
+                      y1="50%"
+                      x2={`${50 + (x / 200)}%`}
+                      y2={`${50 + (y / 200)}%`}
+                      stroke="url(#gradient)"
+                      strokeWidth="2"
+                      opacity="0.6"
+                    />
+                  )
+                })}
               </svg>
             </div>
           </div>
@@ -132,7 +138,7 @@ export function SystemsArchitectureSection() {
               <div className="p-6 rounded-lg border border-border/30 bg-card/60 backdrop-blur-sm">
                 <h3 className="text-xl font-bold text-foreground mb-3">{selectedNodeData.label}</h3>
                 <p className="text-foreground/70 mb-4">{selectedNodeData.description}</p>
-                <ul className="space-y-2 text-sm text-foreground/60">
+                <ul className="space-y-2 text-sm text-foreground/60 mb-5">
                   <li className="flex gap-2">
                     <span className="text-primary">•</span>
                     <span>Real-time data synchronization</span>
@@ -146,6 +152,14 @@ export function SystemsArchitectureSection() {
                     <span>Unified visibility across teams</span>
                   </li>
                 </ul>
+                <div className="pt-4 border-t border-border/30">
+                  <Link
+                    href={selectedNodeData.cta.href}
+                    className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 bg-primary text-primary-foreground rounded-lg text-sm font-semibold hover:bg-primary/90 transition-colors"
+                  >
+                    {selectedNodeData.cta.label} <ArrowRight size={15} />
+                  </Link>
+                </div>
               </div>
             )}
 

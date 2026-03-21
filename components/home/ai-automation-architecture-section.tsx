@@ -1,98 +1,83 @@
 'use client'
 
+import React, { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Brain, MessageSquare, TrendingUp, Zap, Settings, Users, BookOpen, Mail, BarChart3 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { useState } from 'react'
 
-const aiNodes = [
+type AiNode = {
+  id: string
+  label: string
+  icon: React.ElementType
+  description: string
+  outcomes: string[]
+  cta: { label: string; href: string }
+}
+
+const aiNodes: AiNode[] = [
   {
     id: 'crm',
     label: 'CRM',
     icon: Users,
     description: 'AI processes leads, scores opportunities, and automates follow-ups.',
-    outcomes: [
-      'Lead qualification automation',
-      'Opportunity scoring',
-      'Automated follow-up sequences'
-    ]
+    outcomes: ['Lead qualification automation', 'Opportunity scoring', 'Automated follow-up sequences'],
+    cta: { label: 'Automate Your Sales Process', href: '/solutions/sales-automation-solution' },
   },
   {
     id: 'support',
     label: 'Customer Support',
     icon: MessageSquare,
     description: 'AI handles tickets, answers questions, and routes issues automatically.',
-    outcomes: [
-      'Intelligent ticket routing',
-      'Automated responses',
-      'Issue prioritization'
-    ]
+    outcomes: ['Intelligent ticket routing', 'Automated responses', 'Issue prioritization'],
+    cta: { label: 'Automate Customer Support', href: '/services/ai-automation-services' },
   },
   {
     id: 'sales',
     label: 'Sales Pipeline',
     icon: TrendingUp,
     description: 'AI analyzes deals, predicts closure rates, and optimizes pipeline health.',
-    outcomes: [
-      'Deal prediction models',
-      'Pipeline optimization',
-      'Revenue forecasting'
-    ]
+    outcomes: ['Deal prediction models', 'Pipeline optimization', 'Revenue forecasting'],
+    cta: { label: 'Optimize Your Pipeline', href: '/solutions/sales-automation-solution' },
   },
   {
     id: 'operations',
     label: 'Operations',
     icon: Zap,
     description: 'AI triggers workflows, alerts, and task automation across systems.',
-    outcomes: [
-      'Automated workflows',
-      'Real-time alerts',
-      'Task prioritization'
-    ]
+    outcomes: ['Automated workflows', 'Real-time alerts', 'Task prioritization'],
+    cta: { label: 'Streamline Your Operations', href: '/services/ai-automation-services' },
   },
   {
     id: 'internal',
     label: 'Internal Tools',
     icon: Settings,
     description: 'AI enhances custom applications with intelligent features.',
-    outcomes: [
-      'Smart recommendations',
-      'Automated processes',
-      'Insight generation'
-    ]
+    outcomes: ['Smart recommendations', 'Automated processes', 'Insight generation'],
+    cta: { label: 'Build Smarter Internal Tools', href: '/services/custom-software-development-services' },
   },
   {
     id: 'knowledge',
     label: 'Knowledge Base',
     icon: BookOpen,
     description: 'AI creates summaries, finds answers, and learns from your data.',
-    outcomes: [
-      'Document summarization',
-      'Q&A automation',
-      'Knowledge extraction'
-    ]
+    outcomes: ['Document summarization', 'Q&A automation', 'Knowledge extraction'],
+    cta: { label: 'Put Your Data to Work', href: '/services/ai-automation-services' },
   },
   {
     id: 'email',
-    label: 'Email / Communication',
+    label: 'Email / Comms',
     icon: Mail,
     description: 'AI categorizes, responds to, and manages communications intelligently.',
-    outcomes: [
-      'Email categorization',
-      'Auto-responses',
-      'Sentiment analysis'
-    ]
+    outcomes: ['Email categorization', 'Auto-responses', 'Sentiment analysis'],
+    cta: { label: 'Automate Your Communications', href: '/services/ai-automation-services' },
   },
   {
     id: 'apis',
     label: 'APIs',
     icon: BarChart3,
     description: 'AI powers integrations between systems with intelligent data flow.',
-    outcomes: [
-      'Data enrichment',
-      'Intelligent routing',
-      'System orchestration'
-    ]
+    outcomes: ['Data enrichment', 'Intelligent routing', 'System orchestration'],
+    cta: { label: 'Connect Your Systems with AI', href: '/services/api-integration-services' },
   },
 ]
 
@@ -104,13 +89,11 @@ export function AIAutomationArchitectureSection() {
 
   return (
     <section className="relative py-24 bg-gradient-to-b from-background via-background/95 to-background">
-      {/* Background glow effect */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div className="absolute w-96 h-96 rounded-full bg-gradient-to-r from-cyan-500/5 via-blue-500/5 to-purple-500/5 blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-6">
-        {/* Header */}
         <FadeIn className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4 text-balance">
             How AI Automates Your Business
@@ -120,7 +103,6 @@ export function AIAutomationArchitectureSection() {
           </p>
         </FadeIn>
 
-        {/* Interactive AI Architecture */}
         <FadeIn delay={100} className="grid lg:grid-cols-3 gap-12 items-center mb-16">
           {/* Left: Node Grid */}
           <div className="lg:col-span-1">
@@ -142,34 +124,30 @@ export function AIAutomationArchitectureSection() {
             </div>
           </div>
 
-          {/* Center: AI Engine Central Visualization */}
+          {/* Center: AI Engine Visualization */}
           <div className="lg:col-span-1 flex justify-center">
             <div className="relative w-full aspect-square max-w-xs">
-              {/* Animated background rings */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="absolute w-40 h-40 rounded-full border border-cyan-500/20 animate-pulse" />
                 <div className="absolute w-48 h-48 rounded-full border border-cyan-500/10" style={{ animation: 'spin 20s linear infinite' }} />
                 <div className="absolute w-56 h-56 rounded-full border border-cyan-500/5" />
               </div>
 
-              {/* Center AI Engine button */}
               <button
-                onClick={() => setAiHovered(!aiHovered)}
                 onMouseEnter={() => setAiHovered(true)}
                 onMouseLeave={() => setAiHovered(false)}
                 className={`absolute inset-0 flex items-center justify-center m-auto w-32 h-32 rounded-full transition-all duration-300 ${
                   aiHovered
                     ? 'bg-gradient-to-br from-cyan-500 via-blue-500 to-purple-500 shadow-2xl shadow-cyan-500/50'
-                    : 'bg-gradient-to-br from-cyan-600 to-blue-600 shadow-xl shadow-cyan-500/30 hover:shadow-cyan-500/50'
+                    : 'bg-gradient-to-br from-cyan-600 to-blue-600 shadow-xl shadow-cyan-500/30'
                 }`}
               >
-                <div className="text-center text-white relative z-10">
+                <div className="text-center text-white">
                   <Brain className="w-8 h-8 mx-auto mb-2" />
                   <span className="text-sm font-bold">AI Engine</span>
                 </div>
               </button>
 
-              {/* Connection lines with animation */}
               <svg className="absolute inset-0 w-full h-full" style={{ filter: 'drop-shadow(0 0 12px rgba(6, 182, 212, 0.3))' }}>
                 <defs>
                   <linearGradient id="aiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -185,43 +163,36 @@ export function AIAutomationArchitectureSection() {
                     </feMerge>
                   </filter>
                 </defs>
-                {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
-                  const angle = (i / 8) * Math.PI * 2
+                {aiNodes.map((node, i) => {
+                  const angle = (i / aiNodes.length) * Math.PI * 2
                   const x = Math.cos(angle) * 90
                   const y = Math.sin(angle) * 90
-                  const centerX = 50
-                  const centerY = 50
+                  const isActive = selectedNode === node.id
                   return (
-                    <g key={`group-${i}`}>
+                    <g key={`g-${i}`}>
                       <line
-                        x1={`${centerX}%`}
-                        y1={`${centerY}%`}
-                        x2={`${centerX + (x / 200)}%`}
-                        y2={`${centerY + (y / 200)}%`}
+                        x1="50%" y1="50%"
+                        x2={`${50 + (x / 200)}%`}
+                        y2={`${50 + (y / 200)}%`}
                         stroke="url(#aiGradient)"
-                        strokeWidth="2"
-                        opacity={aiHovered ? "0.9" : "0.5"}
+                        strokeWidth={isActive ? '3' : '2'}
+                        opacity={isActive || aiHovered ? '0.85' : '0.4'}
                         filter="url(#glow)"
-                        style={{ transition: 'opacity 0.3s' }}
+                        style={{ transition: 'opacity 0.3s, stroke-width 0.3s' }}
                       />
-                      {/* Pulsing dots on nodes */}
                       <circle
-                        cx={`${centerX + (x / 200)}%`}
-                        cy={`${centerY + (y / 200)}%`}
+                        cx={`${50 + (x / 200)}%`}
+                        cy={`${50 + (y / 200)}%`}
                         r="3"
                         fill="rgb(6, 182, 212)"
-                        opacity={aiHovered ? "1" : "0.5"}
-                        style={{
-                          animation: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                          transition: 'opacity 0.3s'
-                        }}
+                        opacity={isActive ? '1' : '0.5'}
+                        style={{ transition: 'opacity 0.3s' }}
                       />
                     </g>
                   )
                 })}
               </svg>
 
-              {/* Surrounding node indicators */}
               {aiNodes.map((node, i) => {
                 const angle = (i / aiNodes.length) * Math.PI * 2
                 const x = Math.cos(angle) * 90
@@ -229,16 +200,16 @@ export function AIAutomationArchitectureSection() {
                 const NodeIcon = node.icon
                 return (
                   <div
-                    key={`node-${node.id}`}
+                    key={`dot-${node.id}`}
                     className="absolute inset-0 flex items-center justify-center m-auto w-12 h-12"
                     style={{ transform: `translate(${x}px, ${y}px)` }}
                   >
-                    <div className={`w-full h-full rounded-lg border transition-all ${
+                    <div className={`w-full h-full rounded-lg border flex items-center justify-center transition-all ${
                       selectedNode === node.id
                         ? 'bg-cyan-500/30 border-cyan-500/60 shadow-lg shadow-cyan-500/30'
                         : 'bg-border/20 border-border/50'
                     }`}>
-                      <NodeIcon className="w-5 h-5 mx-auto mt-1.5 text-foreground/60" />
+                      <NodeIcon className="w-5 h-5 text-foreground/60" />
                     </div>
                   </div>
                 )
@@ -251,36 +222,35 @@ export function AIAutomationArchitectureSection() {
             {selectedNodeData && (
               <div className="p-6 rounded-lg border border-cyan-500/30 bg-gradient-to-br from-cyan-500/10 to-blue-500/10 backdrop-blur-sm">
                 <h3 className="text-xl font-bold text-foreground mb-3">{selectedNodeData.label}</h3>
-                <p className="text-foreground/70 mb-6">{selectedNodeData.description}</p>
-                <div className="space-y-3">
-                  <p className="text-sm font-semibold text-foreground/80">Business Outcomes:</p>
-                  {selectedNodeData.outcomes.map((outcome, i) => (
-                    <div key={i} className="flex gap-3">
-                      <div className="w-1.5 h-1.5 rounded-full bg-cyan-500 mt-1.5 flex-shrink-0" />
-                      <span className="text-sm text-foreground/70">{outcome}</span>
-                    </div>
-                  ))}
+                <p className="text-foreground/70 mb-5">{selectedNodeData.description}</p>
+                <div className="mb-5">
+                  <p className="text-xs font-semibold text-foreground/50 uppercase tracking-wider mb-2">Business Outcomes</p>
+                  <div className="space-y-2">
+                    {selectedNodeData.outcomes.map((outcome, i) => (
+                      <div key={i} className="flex gap-3">
+                        <div className="w-1.5 h-1.5 rounded-full bg-cyan-500 mt-1.5 flex-shrink-0" />
+                        <span className="text-sm text-foreground/70">{outcome}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div className="pt-4 border-t border-cyan-500/20">
+                  <Link
+                    href={selectedNodeData.cta.href}
+                    className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 bg-cyan-600 text-white rounded-lg text-sm font-semibold hover:bg-cyan-700 transition-colors"
+                  >
+                    {selectedNodeData.cta.label} <ArrowRight size={15} />
+                  </Link>
                 </div>
               </div>
             )}
           </div>
         </FadeIn>
 
-        {/* Caption */}
-        <FadeIn delay={200} className="text-center mb-12">
+        <FadeIn delay={200} className="text-center">
           <p className="text-lg text-foreground/60 italic">
             AI doesn't replace your systems — it makes them work smarter.
           </p>
-        </FadeIn>
-
-        {/* CTA */}
-        <FadeIn delay={300} className="text-center">
-          <Link
-            href="/services/ai-automation-services"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-600 text-white rounded-lg font-semibold hover:bg-cyan-700 transition-colors"
-          >
-            Explore AI Automation <ArrowRight size={18} />
-          </Link>
         </FadeIn>
       </div>
 
@@ -294,157 +264,6 @@ export function AIAutomationArchitectureSection() {
           50% { opacity: 0.5; }
         }
       `}</style>
-    </section>
-  )
-}
-
-  const selectedNodeData = nodes.find(n => n.id === selectedNode)
-
-  return (
-    <section className="relative py-24 bg-gradient-to-b from-background/50 to-background">
-      <div className="mx-auto max-w-7xl px-6">
-        {/* Header */}
-        <FadeIn className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4 text-balance">
-            How Your Systems Work Together
-          </h2>
-          <p className="text-lg text-foreground/70 max-w-3xl mx-auto">
-            We connect your tools, workflows, and data into one centralized system so your business runs with more control, less manual work, and better visibility.
-          </p>
-        </FadeIn>
-
-        {/* Interactive Architecture */}
-        <FadeIn delay={100} className="grid lg:grid-cols-3 gap-12 items-center mb-16">
-          {/* Left: Node Grid */}
-          <div className="lg:col-span-1">
-            <div className="grid grid-cols-2 gap-3">
-              {nodes.map((node) => (
-                <button
-                  key={node.id}
-                  onClick={() => setSelectedNode(node.id)}
-                  className={`p-3 rounded-lg border-2 transition-all text-sm font-medium ${
-                    selectedNode === node.id
-                      ? 'border-primary bg-primary/10 text-foreground'
-                      : 'border-border/50 bg-card/40 text-foreground/70 hover:border-primary/50'
-                  }`}
-                >
-                  <node.icon className="w-4 h-4 mb-1" />
-                  {node.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Center: ERP Central Visualization */}
-          <div className="lg:col-span-1 flex justify-center">
-            <div className="relative w-full aspect-square max-w-xs">
-              {/* Center ERP circle */}
-              <button
-                onClick={() => setShowModules(!showModules)}
-                className="absolute inset-0 flex items-center justify-center m-auto w-32 h-32 rounded-full bg-gradient-to-br from-primary to-primary/60 text-white font-bold shadow-2xl shadow-primary/30 hover:shadow-primary/50 transition-all hover:scale-105"
-              >
-                <div className="text-center">
-                  <Database className="w-8 h-8 mx-auto mb-2" />
-                  <span>ERP System</span>
-                </div>
-              </button>
-
-              {/* Surrounding nodes animated */}
-              {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
-                const angle = (i / 8) * Math.PI * 2
-                const x = Math.cos(angle) * 90
-                const y = Math.sin(angle) * 90
-                return (
-                  <div
-                    key={i}
-                    className="absolute inset-0 flex items-center justify-center m-auto w-12 h-12"
-                    style={{ transform: `translate(${x}px, ${y}px)` }}
-                  >
-                    <div className={`w-full h-full rounded-lg ${i < nodes.length ? 'bg-border/20' : 'bg-transparent'} border border-border/30`} />
-                  </div>
-                )
-              })}
-
-              {/* Animated pulse lines */}
-              <svg className="absolute inset-0 w-full h-full" style={{ filter: 'drop-shadow(0 0 8px rgba(59, 130, 246, 0.2))' }}>
-                {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
-                  const angle = (i / 8) * Math.PI * 2
-                  const x = Math.cos(angle) * 90
-                  const y = Math.sin(angle) * 90
-                  const centerX = 50
-                  const centerY = 50
-                  return (
-                    <line
-                      key={`line-${i}`}
-                      x1={`${centerX}%`}
-                      y1={`${centerY}%`}
-                      x2={`${centerX + (x / window.innerWidth) * 100}%`}
-                      y2={`${centerY + (y / window.innerHeight) * 100}%`}
-                      stroke="url(#gradient)"
-                      strokeWidth="2"
-                      opacity="0.6"
-                    />
-                  )
-                })}
-                <defs>
-                  <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="rgb(59, 130, 246)" />
-                    <stop offset="100%" stopColor="rgb(139, 92, 246)" />
-                  </linearGradient>
-                </defs>
-              </svg>
-            </div>
-          </div>
-
-          {/* Right: Info Panel */}
-          <div className="lg:col-span-1">
-            {selectedNodeData && (
-              <div className="p-6 rounded-lg border border-border/30 bg-card/60 backdrop-blur-sm">
-                <h3 className="text-xl font-bold text-foreground mb-3">{selectedNodeData.label}</h3>
-                <p className="text-foreground/70 mb-4">{selectedNodeData.description}</p>
-                <ul className="space-y-2 text-sm text-foreground/60">
-                  <li className="flex gap-2">
-                    <span className="text-primary">•</span>
-                    <span>Real-time data synchronization</span>
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-primary">•</span>
-                    <span>Automated workflow triggers</span>
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-primary">•</span>
-                    <span>Unified visibility across teams</span>
-                  </li>
-                </ul>
-              </div>
-            )}
-
-            {/* ERP Modules */}
-            {showModules && (
-              <div className="mt-6 p-6 rounded-lg border border-primary/30 bg-primary/5">
-                <p className="text-sm font-medium text-foreground mb-3">ERP Modules</p>
-                <div className="grid grid-cols-2 gap-2">
-                  {erpModules.map((mod) => (
-                    <div key={mod.label} className={`p-2 rounded text-xs font-medium text-center ${mod.color}`}>
-                      {mod.label}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        </FadeIn>
-
-        {/* CTA */}
-        <FadeIn delay={200} className="text-center">
-          <Link
-            href="/services/custom-software-development-services"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors"
-          >
-            See How We Build Systems <ArrowRight size={18} />
-          </Link>
-        </FadeIn>
-      </div>
     </section>
   )
 }
