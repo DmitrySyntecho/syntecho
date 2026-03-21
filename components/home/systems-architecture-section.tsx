@@ -201,7 +201,7 @@ export function SystemsArchitectureSection() {
               Answer a few quick questions and we'll identify where automation and custom systems can improve your operations.
             </p>
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-background text-foreground font-semibold hover:bg-background/90 transition-all shadow-lg hover:shadow-xl"
             >
               Start Free Assessment <ArrowRight size={17} />
@@ -213,7 +213,7 @@ export function SystemsArchitectureSection() {
       {/* Persistent assessment CTA — bottom-right corner */}
       <div className="hidden lg:flex absolute bottom-8 right-8 flex-col items-end gap-1 z-10">
         <Link
-          href="/assessment"
+          href="/tools/ai-readiness-assessment"
           className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border/60 bg-card/80 backdrop-blur-sm text-sm font-semibold text-foreground hover:bg-card hover:border-primary/40 hover:text-primary transition-all shadow-sm"
         >
           Get Your System Assessment <ArrowRight size={14} />

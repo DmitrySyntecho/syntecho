@@ -35,7 +35,7 @@ export default function ERPSystemImplementation() {
           </div>
 
           <div className="flex gap-4">
-            <Link href="/assessment" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
+            <Link href="/tools/ai-readiness-assessment" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
               Get Started <ArrowRight size={18} />
             </Link>
             <Link href="/contact" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">

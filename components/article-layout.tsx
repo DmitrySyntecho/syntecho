@@ -121,7 +121,7 @@ export function ArticleLayout({
                       Get a free assessment from our engineering team.
                     </p>
                     <Link
-                      href="/assessment"
+                      href="/tools/ai-readiness-assessment"
                       className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
                     >
                       Get an Assessment <ArrowRight className="h-3.5 w-3.5" />

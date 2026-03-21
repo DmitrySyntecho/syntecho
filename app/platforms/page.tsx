@@ -169,7 +169,7 @@ export default function PlatformsPage() {
             <p className="text-xl text-foreground/70 mb-8 text-balance max-w-2xl mx-auto">
               Start with a free assessment. We'll design the integrations and automations your business needs.
             </p>
-            <Link href="/assessment" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all">
+            <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all">
               Start Assessment <ArrowRight size={20} className="ml-2" />
             </Link>
           </FadeIn>

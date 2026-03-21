@@ -40,7 +40,7 @@ export function StickyCTA() {
               Book a Call
             </Link>
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90"
             >
               Get an Assessment <ArrowRight className="h-3.5 w-3.5" />

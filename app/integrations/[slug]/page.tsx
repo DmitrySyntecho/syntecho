@@ -183,7 +183,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
                 Discuss Your {integration.platformName} Project <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
               >
                 Free Assessment
@@ -370,7 +370,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
                 Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
               >
                 Get a Free Assessment

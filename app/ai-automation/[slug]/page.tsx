@@ -250,7 +250,7 @@ export default async function AIServiceDetailPage({ params }: { params: Promise<
         </div>
         <div className="relative mx-auto max-w-7xl px-6">
           <FadeIn>
-            <Link href="/ai-automation" className="mb-6 inline-flex items-center gap-1.5 text-sm text-foreground/50 transition-colors hover:text-accent">
+            <Link href="/services/ai-automation-services" className="mb-6 inline-flex items-center gap-1.5 text-sm text-foreground/50 transition-colors hover:text-accent">
               <ArrowRight className="h-3.5 w-3.5 rotate-180" /> Back to AI Automation
             </Link>
             <div className="flex items-start gap-5">
@@ -389,7 +389,7 @@ export default async function AIServiceDetailPage({ params }: { params: Promise<
               <Link href="/contact" className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90">
                 Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-              <Link href="/assessment" className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10">
+              <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10">
                 Get a Free Assessment
               </Link>
             </div>

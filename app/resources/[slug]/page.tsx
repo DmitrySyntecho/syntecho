@@ -462,7 +462,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* CTA */}
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="group inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-semibold shadow-lg transition-all hover:bg-white/90"
                 style={{ color: 'oklch(0.42 0.22 290)' }}
               >
@@ -569,7 +569,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     See how your systems stack up and where to improve.
                   </p>
                   <Link
-                    href="/assessment"
+                    href="/tools/ai-readiness-assessment"
                     className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors"
                     style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.42 0.22 290)' }}
                   >
@@ -666,7 +666,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </p>
                     <div className="mt-5 flex flex-wrap items-center gap-4">
                       <Link
-                        href="/assessment"
+                        href="/tools/ai-readiness-assessment"
                         className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
                       >
                         Get a Free Assessment
@@ -715,7 +715,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </div>
             <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold transition-colors"
                 style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
               >
@@ -857,7 +857,7 @@ function StickyBottomBar() {
         </div>
         <div className="flex w-full items-center gap-3 sm:w-auto">
           <Link
-            href="/assessment"
+            href="/tools/ai-readiness-assessment"
             className="flex flex-1 items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-colors sm:flex-none"
             style={{ backgroundColor: 'oklch(0.98 0.005 285)', color: 'oklch(0.52 0.22 290)' }}
           >
