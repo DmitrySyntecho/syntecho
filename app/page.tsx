@@ -2,6 +2,7 @@ import { HeroSection } from '@/components/home/hero-section'
 import { WhenCustomSoftwareSection } from '@/components/home/when-custom-software-section'
 import { WhatWeBuildSection } from '@/components/home/what-we-build-section'
 import { CostOverviewSection } from '@/components/home/cost-overview-section'
+import { WhyProjectsFailSection } from '@/components/home/why-projects-fail-section'
 import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
 import { SolutionSection } from '@/components/home/solution-section'
@@ -44,6 +45,8 @@ export default function HomePage() {
       <WhatWeBuildSection />
       {/* 1d. How Much Does Custom Software Cost? */}
       <CostOverviewSection />
+      {/* 1e. Why Most Software Projects Fail */}
+      <WhyProjectsFailSection />
       {/* 2. Trust Bar / Integrations icon grid */}
       <IntegrationsSection />
       {/* 3. Problem Statement */}
