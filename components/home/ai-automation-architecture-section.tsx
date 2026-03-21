@@ -254,6 +254,26 @@ export function AIAutomationArchitectureSection() {
         </FadeIn>
       </div>
 
+      {/* Bottom CTA Banner */}
+      <div className="mt-16 mx-6">
+        <div className="relative mx-auto max-w-4xl rounded-2xl overflow-hidden">
+          <div className="bg-foreground px-8 py-12 text-center">
+            <h3 className="text-2xl md:text-3xl font-bold text-background mb-3 text-balance">
+              See What Your System Could Look Like
+            </h3>
+            <p className="text-background/70 max-w-xl mx-auto mb-8">
+              Answer a few quick questions and we'll identify where automation and custom systems can improve your operations.
+            </p>
+            <Link
+              href="/assessment"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-background text-foreground font-semibold hover:bg-background/90 transition-all shadow-lg hover:shadow-xl"
+            >
+              Start Free Assessment <ArrowRight size={17} />
+            </Link>
+          </div>
+        </div>
+      </div>
+
       {/* Persistent assessment CTA — bottom-right corner */}
       <div className="hidden lg:flex absolute bottom-8 right-8 flex-col items-end gap-1 z-10">
         <Link
