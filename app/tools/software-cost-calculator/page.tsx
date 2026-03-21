@@ -33,7 +33,7 @@ export default function SoftwareCostCalculator() {
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">2.</span>
-                  <span>Provide details on timeline, team requirements, and integrations</span>
+                  <span>Provide details on timeline, team requirements, and <Link href="/services/api-integration-services" className="text-primary hover:underline">integrations</Link></span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">3.</span>
@@ -61,6 +61,36 @@ export default function SoftwareCostCalculator() {
                 <Link href="/contact" className="inline-block mt-6 px-6 py-3 bg-primary text-primary-foreground rounded font-bold hover:bg-primary/90 transition-all">
                   Schedule a Call
                 </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-16 pt-12 border-t border-foreground/10">
+            <h2 className="text-2xl font-bold mb-8">Explore Services & Solutions</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                <p className="text-sm text-foreground/70">Strategic software systems engineered around your business model and growth trajectory.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
+                <p className="text-sm text-foreground/70">Build AI-driven automation into your custom software to reduce manual work at scale.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom revenue operations platform for pipeline management and deal acceleration.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom platform for order fulfillment, scheduling, and end-to-end operations.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Software Development Cost Guide</Link></h3>
+                <p className="text-sm text-foreground/70">Detailed breakdown of what factors into custom software pricing and budget planning.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link></h3>
+                <p className="text-sm text-foreground/70">Compare building custom to using off-the-shelf software and when each approach makes sense.</p>
               </div>
             </div>
           </div>

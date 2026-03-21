@@ -62,13 +62,13 @@ export default function OperationsManagementSystem() {
 
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Next Steps: Build Your Operations Management System</h2>
-              <p className="text-foreground/70 leading-relaxed">If your operations team is struggling with manual processes, visibility, or fulfillment speed, a custom operations management system can transform your execution. Start with a free assessment to understand your specific needs and opportunities.</p>
+              <p className="text-foreground/70 leading-relaxed">If your operations team is struggling with manual processes, visibility, or fulfillment speed, a custom operations management system can transform your execution. Start with a free assessment to understand your specific needs and opportunities. Use our <Link href="/tools/software-cost-calculator" className="text-primary hover:underline">software cost calculator</Link> to estimate project investment.</p>
             </section>
           </div>
 
           <div className="flex gap-4 mt-12">
-            <Link href="/assessment" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              Get Your Free Assessment <ArrowRight size={18} />
+            <Link href="/tools/software-cost-calculator" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
+              Get Cost Estimate <ArrowRight size={18} />
             </Link>
             <Link href="/contact" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
               Contact Our Operations Experts
@@ -76,7 +76,7 @@ export default function OperationsManagementSystem() {
           </div>
 
           <div className="mt-12 pt-8 border-t border-foreground/10">
-            <p className="text-sm text-foreground/60">Related: <Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></p>
+            <p className="text-sm text-foreground/60">Related: <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Software Development Cost</Link> | <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link> | <Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></p>
           </div>
         </div>
       </section>

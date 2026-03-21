@@ -62,7 +62,7 @@ export default function SalesAutomationSystem() {
               <ol className="list-decimal pl-6 space-y-2 text-foreground/70">
                 <li><strong>Sales Process Mapping:</strong> We conduct detailed interviews with sales leadership, reps, and finance to understand your current process, pain points, and desired workflows.</li>
                 <li><strong>System Architecture Design:</strong> We design a platform architecture around your specific needs — pipeline model, deal stages, approval workflows, integrations, and reporting requirements.</li>
-                <li><strong>Integration Planning:</strong> We integrate with your existing CRM, ERP, accounting software, e-signature platforms, and communication tools for unified data flow.</li>
+                <li><strong>Integration Planning:</strong> We integrate with your existing CRM, ERP, accounting software, e-signature platforms, and <Link href="/services/api-integration-services" className="text-primary hover:underline">communication tools via API integration</Link> for unified data flow.</li>
                 <li><strong>Data Migration:</strong> We migrate historical pipeline and customer data into the new system with data quality validation.</li>
                 <li><strong>Workflow Configuration:</strong> We configure automation rules, notifications, and workflows specific to your sales process.</li>
                 <li><strong>Training and Adoption:</strong> We provide comprehensive training to sales leadership and reps, with ongoing support during rollout.</li>
@@ -124,8 +124,8 @@ export default function SalesAutomationSystem() {
           </div>
 
           <div className="flex gap-4 mt-12">
-            <Link href="/tools/ai-readiness-assessment" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              Get Your Free Assessment <ArrowRight size={18} />
+            <Link href="/tools/software-cost-calculator" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
+              Get Cost Estimate <ArrowRight size={18} />
             </Link>
             <Link href="/contact" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
               Contact Our Sales Experts
@@ -133,7 +133,7 @@ export default function SalesAutomationSystem() {
           </div>
 
           <div className="mt-12 pt-8 border-t border-foreground/10">
-            <p className="text-sm text-foreground/60">Related: <Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation</Link></p>
+            <p className="text-sm text-foreground/60">Related: <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Software Development Cost</Link> | <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link> | <Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation</Link></p>
           </div>
         </div>
       </section>

@@ -118,6 +118,39 @@ export default function AIReadinessAssessment() {
           </Link>
         </div>
       </section>
+
+      {/* Related Services & Resources */}
+      <section className="py-16 px-4 bg-gradient-to-b from-transparent via-primary/5 to-transparent border-t border-border/30">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="text-2xl font-bold mb-8 text-center">Explore AI Automation Services & Solutions</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
+              <p className="text-sm text-foreground/70">Design and implement practical AI automation systems that reduce manual work and improve operations.</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+              <p className="text-sm text-foreground/70">Build AI-native custom platforms engineered around your specific workflows and business model.</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
+              <p className="text-sm text-foreground/70">Connect your systems so AI automation can flow intelligently across all platforms.</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+              <p className="text-sm text-foreground/70">AI-powered pipeline management, lead scoring, and deal acceleration platform.</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/ai-automation-cost" className="text-primary hover:underline">AI Automation Cost Guide</Link></h3>
+              <p className="text-sm text-foreground/70">Understand what AI automation costs and what factors drive implementation pricing.</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+              <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/what-is-ai-automation" className="text-primary hover:underline">What is AI Automation?</Link></h3>
+              <p className="text-sm text-foreground/70">Learn how AI automation differs from traditional RPA and what it can do for your business.</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   )
 }
