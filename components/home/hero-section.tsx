@@ -212,21 +212,13 @@ export function HeroSection() {
 
             <FadeIn delay={100}>
               <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl xl:text-[3.4rem]">
-                Custom Software Development Company
+                Custom Software Development That Runs Your Business
               </h1>
             </FadeIn>
 
             <FadeIn delay={200}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/70">
-                We design, build, and automate the systems that run your business — from sales and operations to AI-driven workflows.
-              </p>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-foreground/60">
-                Most companies don't need more tools.
-                <br />
-                They need systems that actually work together.
-              </p>
-              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground/55">
-                We build custom software, automation, and integrations that eliminate manual work, increase visibility, and scale operations.
+                We don't just build software — we design and implement systems that automate operations, connect your tools, and give you full control over your business.
               </p>
             </FadeIn>
 
@@ -236,7 +228,7 @@ export function HeroSection() {
                   href="/tools/ai-readiness-assessment"
                   className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
                 >
-                  Get a Free System Assessment
+                  Get Your System Assessment
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </Link>
                 <Link
