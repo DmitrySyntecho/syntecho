@@ -273,7 +273,7 @@ export function SiteHeader() {
             Book a Call
           </Link>
           <Link
-            href="/assessment"
+            href="/tools/ai-readiness-assessment"
             className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
           >
             Get an Assessment
@@ -309,7 +309,7 @@ export function SiteHeader() {
             {/* Mobile CTA */}
             <div className="pt-4">
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
               >
                 Get an Assessment <ArrowRight className="h-4 w-4" />
