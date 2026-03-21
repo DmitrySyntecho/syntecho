@@ -1,4 +1,5 @@
 import { HeroSection } from '@/components/home/hero-section'
+import { WhenCustomSoftwareSection } from '@/components/home/when-custom-software-section'
 import { IntegrationsSection } from '@/components/home/integrations-section'
 import { ProblemSection } from '@/components/home/problem-section'
 import { SolutionSection } from '@/components/home/solution-section'
@@ -35,6 +36,8 @@ export default function HomePage() {
     <>
       {/* 1. Hero */}
       <HeroSection />
+      {/* 1b. When Custom Software Is the Right Move */}
+      <WhenCustomSoftwareSection />
       {/* 2. Trust Bar / Integrations icon grid */}
       <IntegrationsSection />
       {/* 3. Problem Statement */}
