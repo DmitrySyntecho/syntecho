@@ -254,6 +254,17 @@ export function AIAutomationArchitectureSection() {
         </FadeIn>
       </div>
 
+      {/* Persistent assessment CTA — bottom-right corner */}
+      <div className="hidden lg:flex absolute bottom-8 right-8 flex-col items-end gap-1 z-10">
+        <Link
+          href="/assessment"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border/60 bg-card/80 backdrop-blur-sm text-sm font-semibold text-foreground hover:bg-card hover:border-cyan-500/40 hover:text-cyan-600 transition-all shadow-sm"
+        >
+          Get Your System Assessment <ArrowRight size={14} />
+        </Link>
+        <span className="text-xs text-foreground/40 pr-1">Takes 2 minutes. No commitment.</span>
+      </div>
+
       <style jsx>{`
         @keyframes spin {
           from { transform: rotate(0deg); }
