@@ -133,7 +133,10 @@ export default function ERPImplementationCost() {
         <div className="mx-auto max-w-4xl">
           <FadeIn>
             <h2 className="text-3xl font-bold text-foreground mb-4">Need Help Planning Your ERP Project?</h2>
-            <p className="text-foreground/70 mb-8">Get a free assessment to understand your ERP needs and budget.</p>
+            <p className="text-foreground/70 mb-4">Get a free assessment to understand your ERP needs and budget.</p>
+            <p className="text-sm text-foreground/60 mb-8">
+              Syntecho is a <Link href="/" className="text-primary hover:underline">custom software development company</Link> with expertise in ERP selection, implementation, integration, and building custom alternatives when ERP isn't the right fit.
+            </p>
             <Link href="/qualify" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
               Get Free ERP Assessment <ArrowRight size={18} />
             </Link>

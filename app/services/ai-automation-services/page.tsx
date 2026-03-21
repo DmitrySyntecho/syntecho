@@ -470,6 +470,12 @@ export default function AIAutomationServices() {
               </Link>
             </div>
           </FadeIn>
+
+          <FadeIn delay={0.2}>
+            <p className="mt-8 text-sm text-foreground/60">
+              Syntecho is a <Link href="/" className="text-primary hover:underline">custom software development company</Link> specializing in AI automation systems that streamline operations and reduce manual work across your business.
+            </p>
+          </FadeIn>
         </div>
       </section>
     </main>

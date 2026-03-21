@@ -480,6 +480,10 @@ export default function APIIntegrationServices() {
                 Request an Integration Review
               </Link>
             </div>
+
+            <p className="mt-8 text-sm text-foreground/60">
+              As a <Link href="/" className="text-primary hover:underline">custom software development company</Link>, Syntecho designs and builds API integrations that keep your business systems connected, data flowing, and teams productive.
+            </p>
           </FadeIn>
         </div>
       </section>

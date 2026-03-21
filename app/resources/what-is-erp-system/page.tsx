@@ -140,7 +140,10 @@ export default function WhatIsERPSystem() {
         <div className="mx-auto max-w-4xl">
           <FadeIn>
             <h2 className="text-3xl font-bold text-foreground mb-4">Ready to Implement an ERP System?</h2>
-            <p className="text-foreground/70 mb-8">Let's discuss whether an ERP system is right for your business and what implementation looks like.</p>
+            <p className="text-foreground/70 mb-4">Let's discuss whether an ERP system is right for your business and what implementation looks like.</p>
+            <p className="text-sm text-foreground/60 mb-8">
+              As a <Link href="/" className="text-primary hover:underline">custom software development company</Link>, Syntecho has implemented ERPs and built alternative custom operations management systems for hundreds of businesses.
+            </p>
             <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
               Talk to ERP Experts <ArrowRight size={18} />
             </Link>

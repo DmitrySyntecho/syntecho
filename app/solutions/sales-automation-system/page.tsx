@@ -133,7 +133,10 @@ export default function SalesAutomationSystem() {
           </div>
 
           <div className="mt-12 pt-8 border-t border-foreground/10">
-            <p className="text-sm text-foreground/60">Related: <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Software Development Cost</Link> | <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link> | <Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation</Link></p>
+            <p className="text-sm text-foreground/60 mb-4">Related: <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Software Development Cost</Link> | <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link> | <Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link> | <Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link> | <Link href="/solutions/erp-system-implementation" className="text-primary hover:underline">ERP System Implementation</Link></p>
+            <p className="text-xs text-foreground/50">
+              Syntecho is a <Link href="/" className="text-primary hover:underline">custom software development company</Link> specializing in sales automation systems and revenue operations platforms.
+            </p>
           </div>
         </div>
       </section>

@@ -29,7 +29,7 @@ export default function SoftwareCostCalculator() {
               <ul className="space-y-3 text-foreground/70">
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">1.</span>
-                  <span>Answer questions about your project scope and complexity</span>
+                  <span>Answer questions about your <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom software</Link> scope and complexity</span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">2.</span>
@@ -41,7 +41,7 @@ export default function SoftwareCostCalculator() {
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-bold">4.</span>
-                  <span>Schedule a consultation to refine and finalize your project</span>
+                  <span>Schedule a consultation to refine your <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom software development</Link> project</span>
                 </li>
               </ul>
             </div>

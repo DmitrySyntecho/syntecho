@@ -16,7 +16,7 @@ export default function AIReadinessAssessment() {
           <div className="mb-12">
             <h1 className="text-5xl font-bold mb-6">AI Readiness Assessment</h1>
             <p className="text-xl text-foreground/70 mb-8">
-              Evaluate your business readiness for AI automation and identify opportunities to reduce manual work, improve efficiency, and scale operations.
+              Evaluate your business readiness for <Link href="/services/ai-automation-services" className="text-primary hover:underline">AI automation</Link> and identify opportunities to reduce manual work, improve efficiency, and scale operations using <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom software</Link> systems.
             </p>
             <div className="flex gap-4">
               <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors">
