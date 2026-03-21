@@ -160,13 +160,13 @@ export default function AIAutomationServices() {
         <div className="max-w-4xl mx-auto text-center">
           <FadeIn>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              AI Automation Services for Smarter Business Workflows
+              AI Automation That Actually Replaces Manual Work
             </h1>
           </FadeIn>
 
           <FadeIn delay={0.1}>
             <p className="text-lg md:text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl mx-auto">
-              We help businesses design and implement AI automation systems that reduce manual work, improve speed, connect workflows, and make operations more consistent across teams, systems, and customer interactions.
+              We design AI-powered systems that automate workflows, process data, and support decisions — so your team can focus on what matters.
             </p>
           </FadeIn>
 
@@ -212,18 +212,38 @@ export default function AIAutomationServices() {
         </div>
       </section>
 
-      {/* Section: Real Business Execution */}
+      {/* Section: What AI Automation Actually Does */}
       <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
         <div className="max-w-4xl mx-auto">
           <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance">
-              AI Automation Services That Focus on Real Business Execution
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8 text-balance">
+              What AI Automation Actually Does
             </h2>
-            <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-              Businesses are interested in AI, but real value comes from applying automation and intelligence to workflows that are slow, repetitive, manual, inconsistent, or hard to scale. We use AI in a practical way—tied to your actual systems, workflows, and operational outcomes, not experimental pilots or vague innovation initiatives.
+            <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
+              AI is not just chatbots. It can:
             </p>
-            <p className="text-lg text-foreground/70 leading-relaxed">
-              Whether you\'re handling too many leads too slowly, copying data between systems by hand, managing approval workflows through email, or struggling to scale operations without hiring proportionally, automation creates measurable impact. Our approach focuses on workflows where AI or automation reduces cost, improves speed, increases consistency, or enables better leverage.
+          </FadeIn>
+
+          <FadeIn delay={0.1}>
+            <ul className="space-y-4 mb-8">
+              {[
+                'process incoming data',
+                'automate workflows',
+                'qualify leads',
+                'generate reports',
+                'support decision-making',
+              ].map((item, i) => (
+                <li key={i} className="flex gap-3 text-lg text-foreground/70">
+                  <CheckCircle2 size={24} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeIn>
+
+          <FadeIn delay={0.2}>
+            <p className="text-lg text-foreground/70 italic border-l-4 border-primary/30 pl-4">
+              The real value is not AI — it's automation.
             </p>
           </FadeIn>
         </div>
@@ -260,7 +280,105 @@ export default function AIAutomationServices() {
         </div>
       </section>
 
-      {/* Section: Problems Solved */}
+      {/* Section: Where AI Automation Creates Impact */}
+      <section className="py-16 md:py-24 px-4">
+        <div className="max-w-4xl mx-auto">
+          <FadeIn>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
+              Where AI Automation Creates Impact
+            </h2>
+          </FadeIn>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              'Lead qualification and routing',
+              'Customer support automation',
+              'Workflow automation across departments',
+              'Data processing and reporting',
+              'Internal operations optimization',
+            ].map((item, i) => (
+              <FadeIn key={i} delay={i * 0.05}>
+                <div className="p-6 rounded-lg border border-border/50 bg-card/50 hover:border-primary/30 transition-colors duration-200">
+                  <div className="flex gap-3">
+                    <Zap className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
+                    <span className="text-lg font-medium text-foreground">{item}</span>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section: AI Automation Cost */}
+      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
+        <div className="max-w-4xl mx-auto">
+          <FadeIn>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8 text-balance">
+              AI Automation Cost
+            </h2>
+            <p className="text-lg text-foreground/70 mb-8">
+              Typical range:
+            </p>
+          </FadeIn>
+
+          <FadeIn delay={0.1}>
+            <div className="space-y-4 mb-8">
+              {[
+                { label: 'Basic automation', range: '$10,000 – $30,000' },
+                { label: 'Integrated systems', range: '$30,000 – $100,000+' },
+              ].map((tier, i) => (
+                <div key={i} className="p-6 rounded-lg border border-border/50 bg-background/50 flex justify-between items-center">
+                  <span className="text-lg font-medium text-foreground">{tier.label}</span>
+                  <span className="text-lg font-bold text-primary">{tier.range}</span>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.2}>
+            <Link
+              href="/resources/ai-automation-cost"
+              className="inline-flex items-center gap-2 text-primary hover:underline text-lg font-medium"
+            >
+              View detailed cost breakdown
+              <ArrowRight size={20} />
+            </Link>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* Section: Why Most AI Projects Don't Work */}
+      <section className="py-16 md:py-24 px-4">
+        <div className="max-w-4xl mx-auto">
+          <FadeIn>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
+              Why Most AI Projects Don't Work
+            </h2>
+          </FadeIn>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            {[
+              'no integration with systems',
+              'no clear workflows',
+              'no business logic',
+            ].map((reason, i) => (
+              <FadeIn key={i} delay={i * 0.05}>
+                <div className="p-6 rounded-lg border-2 border-destructive/30 bg-destructive/5">
+                  <AlertCircle className="h-8 w-8 text-destructive mb-3" />
+                  <p className="text-lg font-medium text-foreground">{reason}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+
+          <FadeIn delay={0.3}>
+            <p className="text-xl font-semibold text-foreground italic border-l-4 border-destructive pl-4">
+              AI without systems = wasted investment.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
       <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
         <div className="max-w-5xl mx-auto">
           <FadeIn>
