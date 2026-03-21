@@ -1,4 +1,4 @@
-import { FadeIn } from '@/components/animations/fade-in'
+import { FadeIn } from '@/components/fade-in'
 import { X, Check } from 'lucide-react'
 
 export function WhyProjectsFailSection() {

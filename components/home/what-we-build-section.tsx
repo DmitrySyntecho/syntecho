@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { FadeIn } from '@/components/ui/fade-in'
+import { FadeIn } from '@/components/fade-in'
 import { Users, Cog, LayoutDashboard, BarChart3 } from 'lucide-react'
 
 const buildCategories = [

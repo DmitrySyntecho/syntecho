@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { ArrowRight, DollarSign, Layers, Users, Cog } from 'lucide-react'
-import { FadeIn } from '@/components/ui/fade-in'
+import { FadeIn } from '@/components/fade-in'
 
 const pricingTiers = [
   {
