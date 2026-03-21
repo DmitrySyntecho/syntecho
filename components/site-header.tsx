@@ -6,10 +6,10 @@ import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import {
   Menu, X, ChevronDown, ArrowRight,
-  Cog, Code, Workflow, LayoutDashboard, Headphones,
-  Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck,
+  Cog, Code, Workflow, LayoutDashboard,
+  Brain, Plug, Bot, BarChart3, ShieldCheck,
   Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck,
-  BookOpen, FileText, CheckSquare, HelpCircle,
+  BookOpen, FileText, CheckSquare,
   Users, Route, Lock, Mail, Zap
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
@@ -43,13 +43,6 @@ const solutionsItems = [
   { name: 'ERP Implementation', href: '/solutions/erp-system-implementation', icon: Cog, color: 'oklch(0.7 0.19 340)' },
 ]
 
-const locationsItems = [
-  { name: 'West Palm Beach', href: '/locations/custom-software-development-west-palm-beach', icon: Route, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Orlando', href: '/locations/custom-software-development-orlando', icon: Route, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Tampa', href: '/locations/custom-software-development-tampa', icon: Route, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Raleigh', href: '/locations/custom-software-development-raleigh', icon: Route, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Nashville', href: '/locations/custom-software-development-nashville', icon: Route, color: 'oklch(0.75 0.18 60)' },
-]
 
 const industriesItems = [
   { name: 'Professional Services', href: '/industries/professional-services-software-development', icon: Briefcase, color: 'oklch(0.7 0.18 250)' },
@@ -84,7 +77,7 @@ const companyItems = [
    TYPES
    ──────────────────────────────────────────── */
 
-type DropdownKey = 'services' | 'solutions' | 'industries' | 'locations' | 'resources' | 'company'
+type DropdownKey = 'services' | 'solutions' | 'industries' | 'resources' | 'company'
 
 interface NavDropdownItem {
   name: string
@@ -249,11 +242,11 @@ export function SiteHeader() {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
-            src="/images/syntheco-logo.png"
-            alt="Syntheco"
-            width={320}
-            height={160}
-            className="h-20 w-auto -my-4"
+            src="/images/syntecho-logo.svg"
+            alt="Syntecho"
+            width={162}
+            height={65}
+            className="h-10 w-auto"
             priority
             loading="eager"
           />
@@ -264,7 +257,6 @@ export function SiteHeader() {
           <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} wide />
           <DesktopDropdown label="Solutions" id="solutions" icon={Workflow} items={solutionsItems} hubHref="/solutions" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="Locations" id="locations" icon={Route} items={locationsItems} hubHref="/locations" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
@@ -311,7 +303,6 @@ export function SiteHeader() {
             <MobileAccordion label="Services" id="services" items={servicesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Solutions" id="solutions" items={solutionsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Industries" id="industries" items={industriesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Locations" id="locations" items={locationsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
 
