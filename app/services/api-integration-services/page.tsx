@@ -133,7 +133,7 @@ const faqs = [
   },
   {
     question: 'What is the difference between API integration and automation?',
-    answer: 'API integration connects systems so data flows between them automatically. Automation uses that integration to trigger actions or workflows. For example, API integration connects your CRM to your ERP; automation might trigger an order to be created in the ERP when a quote is closed in the CRM. They work together but serve different purposes.',
+    answer: 'API integration connects systems so data flows between them automatically. Automation uses that integration to trigger actions or workflows. For example, API integration connects your CRM to your ERP; <Link href="/services/ai-automation-services" className="text-primary hover:underline">automation</Link> might trigger an order to be created in the ERP when a quote is closed in the CRM. They work together but serve different purposes.',
   },
   {
     question: 'Do API integrations help reduce manual work?',
@@ -177,6 +177,10 @@ export default function APIIntegrationServices() {
               >
                 Explore Related Services
               </Link>
+            </div>
+
+            <div className="mt-6 text-sm text-foreground/60">
+              Based in <Link href="/locations/custom-software-development-west-palm-beach" className="text-primary hover:underline">West Palm Beach</Link>, serving South Florida and beyond.
             </div>
 
             {/* Hero Support Points */}

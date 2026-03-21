@@ -110,9 +110,30 @@ export default function CustomSoftwareVsSaaS() {
       </section>
 
       <section className="py-16">
-        <div className="mx-auto max-w-4xl px-6 text-center">
+        <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-4">Need Help Making the Right Choice?</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Custom Software Solutions We Build</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                <p className="text-sm text-foreground/70">Strategic software systems engineered around your business model and growth plans.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom revenue operations platform for pipeline management and deal acceleration.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
+                <p className="text-sm text-foreground/70">Operational platform for order fulfillment, scheduling, and workflow automation.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">Custom Software Pricing</Link></h3>
+                <p className="text-sm text-foreground/70">Understand the cost of custom software development and ROI potential.</p>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
             <p className="text-foreground/70 mb-8">Our experts can help you evaluate options and design the right solution for your business.</p>
             <Link href="/contact" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:bg-primary/90 transition-colors">
               Schedule Strategy Session <ArrowRight size={16} />

@@ -83,6 +83,7 @@ const benefits = [
 ]
 
 const relatedServices = [
+  { title: 'Custom Software Development Services', href: '/services/custom-software-development-services' },
   { title: 'API Integration Services', href: '/services/api-integration-services' },
   { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
   { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
@@ -90,7 +91,6 @@ const relatedServices = [
   { title: 'Portal Development Services', href: '/services/portal-development-services' },
   { title: 'Custom Application Development', href: '/services/custom-application-development' },
   { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
-  { title: 'Custom Software Development Services', href: '/services/custom-software-development-services' },
 ]
 
 const approach = [
@@ -131,7 +131,7 @@ const faqItems = [
   },
   {
     question: 'Can AI automation connect with our existing systems?',
-    answer: 'Yes. We design automation that integrates with your ERP, CRM, portal, accounting software, and operational tools. Data flows between systems so automation isn\'t limited to one platform. Integration requires APIs or middleware, which we help design and implement.',
+    answer: 'Yes. We design automation that integrates with your ERP, CRM, portal, accounting software, and operational tools. Data flows between systems so automation isn\'t limited to one platform. Integration requires APIs or middleware, which we help design and implement. See our <Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link> for more details on connecting your systems.',
   },
   {
     question: 'Can AI automation help with lead qualification and follow-up?',
@@ -185,6 +185,12 @@ export default function AIAutomationServices() {
                 Discuss Your Automation Goals
               </Link>
             </div>
+          </FadeIn>
+
+          <FadeIn delay={0.25}>
+            <p className="text-sm text-foreground/60">
+              Serving businesses across South Florida and beyond. <Link href="/locations/custom-software-development-west-palm-beach" className="text-primary hover:underline">Learn more about our West Palm Beach office</Link>.
+            </p>
           </FadeIn>
 
           <FadeIn delay={0.3}>

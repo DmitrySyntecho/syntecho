@@ -136,17 +136,19 @@ export default function WestPalmBeach() {
           </div>
 
           <div className="mt-12 pt-8 border-t border-foreground/10">
-            <p className="text-sm text-foreground/60 mb-4">Related Services:</p>
+            <p className="text-sm text-foreground/60 mb-4">Related Services & Solutions:</p>
             <div className="flex flex-wrap gap-2">
               <Link href="/services/custom-software-development-services" className="text-primary hover:underline text-sm">Custom Software Development</Link>
               <span className="text-foreground/40">•</span>
-              <Link href="/services/portal-development-services" className="text-primary hover:underline text-sm">Portal Development</Link>
+              <Link href="/solutions/sales-automation-system" className="text-primary hover:underline text-sm">Sales Automation System</Link>
+              <span className="text-foreground/40">•</span>
+              <Link href="/solutions/operations-management-system" className="text-primary hover:underline text-sm">Operations Management</Link>
               <span className="text-foreground/40">•</span>
               <Link href="/services/api-integration-services" className="text-primary hover:underline text-sm">API Integration</Link>
               <span className="text-foreground/40">•</span>
-              <Link href="/solutions/sales-automation-system" className="text-primary hover:underline text-sm">Sales Automation</Link>
+              <Link href="/services/ai-automation-services" className="text-primary hover:underline text-sm">AI Automation</Link>
               <span className="text-foreground/40">•</span>
-              <Link href="/industries/professional-services-software-development" className="text-primary hover:underline text-sm">Professional Services Software</Link>
+              <Link href="/services/portal-development-services" className="text-primary hover:underline text-sm">Portal Development</Link>
             </div>
           </div>
         </div>

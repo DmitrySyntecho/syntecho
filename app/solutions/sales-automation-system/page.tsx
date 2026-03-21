@@ -83,7 +83,7 @@ export default function SalesAutomationSystem() {
 
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Sales Automation vs. Off-the-Shelf CRM</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">Most companies start with off-the-shelf CRM platforms like Salesforce or HubSpot. These tools are excellent for basic customer relationship management, but they often require significant workarounds to match your specific sales process. Custom sales automation systems are purpose-built around your exact workflows, commission structures, and business model.</p>
+              <p className="text-foreground/70 leading-relaxed mb-4">Most companies start with off-the-shelf CRM platforms like Salesforce or HubSpot. These tools are excellent for basic customer relationship management, but they often require significant workarounds to match your specific sales process. A <Link href="/services/custom-software-development-services" className="text-primary hover:underline">custom sales automation system</Link> is purpose-built around your exact workflows, commission structures, and business model.</p>
               <p className="text-foreground/70 leading-relaxed">Off-the-shelf CRMs are generic. Custom sales automation is specific. The result is faster implementation, higher adoption rates, and better ROI. See our detailed comparison in our <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS guide</Link>.</p>
             </section>
 
@@ -92,7 +92,7 @@ export default function SalesAutomationSystem() {
               <div className="space-y-6">
                 <div>
                   <h3 className="font-bold text-lg mb-2">How much does a sales automation system cost?</h3>
-                  <p className="text-foreground/70">Sales automation system costs vary based on complexity, integrations, and team size. Enterprise systems typically range from $150K–$500K+ in development costs, with ongoing maintenance and enhancement budgets. See our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">software development cost guide</Link> for detailed pricing information.</p>
+                  <p className="text-foreground/70">Sales automation system costs vary based on complexity, integrations, and team size. Enterprise systems typically range from $150K–$500K+ in development costs, with ongoing maintenance and enhancement budgets. See our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">detailed software development cost guide</Link> for pricing information.</p>
                 </div>
                 <div>
                   <h3 className="font-bold text-lg mb-2">How long does it take to build a sales automation system?</h3>
@@ -104,7 +104,7 @@ export default function SalesAutomationSystem() {
                 </div>
                 <div>
                   <h3 className="font-bold text-lg mb-2">What systems should a sales automation system integrate with?</h3>
-                  <p className="text-foreground/70">A comprehensive sales automation system typically integrates with: CRM (Salesforce, HubSpot), accounting/billing (QuickBooks, NetSuite, Xero), e-signature (DocuSign, Ironclad), communication platforms (Slack, email), business intelligence tools, and ERP systems. Integration strategy depends on your specific tech stack.</p>
+                  <p className="text-foreground/70">A comprehensive sales automation system typically integrates with: CRM (Salesforce, HubSpot), accounting/billing (QuickBooks, NetSuite, Xero), e-signature (DocuSign, Ironclad), communication platforms (Slack, email), business intelligence tools, and ERP systems. See our <Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link> for details on connecting your tech stack.</p>
                 </div>
                 <div>
                   <h3 className="font-bold text-lg mb-2">How do you ensure sales adoption of a new sales automation system?</h3>

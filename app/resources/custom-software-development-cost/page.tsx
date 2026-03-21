@@ -90,8 +90,31 @@ export default function SoftwareCost() {
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-4xl px-6 text-center">
+      <section className="py-16 border-t border-border/30">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Explore Our Services</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
+                <p className="text-sm text-foreground/70">Strategic software systems engineered around your business model and growth trajectory.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
+                <p className="text-sm text-foreground/70">Custom revenue operations platform for pipeline management and deal acceleration.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
+                <p className="text-sm text-foreground/70">Automate workflows, reduce manual work, and improve consistency across operations.</p>
+              </div>
+              <div className="p-6 rounded-lg border border-border/50 bg-card/30">
+                <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
+                <p className="text-sm text-foreground/70">Connect your business systems and eliminate manual data entry across platforms.</p>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
           <FadeIn>
             <h2 className="text-2xl font-bold text-foreground mb-4">Ready to Start Your Project?</h2>
             <p className="text-foreground/70 mb-8">Let's discuss your software needs and create a customized proposal.</p>

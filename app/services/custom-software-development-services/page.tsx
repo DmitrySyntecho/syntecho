@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     question: 'When should we invest in custom software instead of using off-the-shelf?',
-    answer: 'Consider custom software when: (1) your operations are unique or specialized, (2) generic platforms force expensive compromises, (3) you\'re experiencing growth that outpaces platform capabilities, (4) competitive advantage depends on operational technology, (5) you have complex integration and data needs.',
+    answer: 'Consider custom software when: (1) your operations are unique or specialized, (2) generic platforms force expensive compromises, (3) you\'re experiencing growth that outpaces platform capabilities, (4) competitive advantage depends on operational technology, (5) you have complex integration and data needs. See our <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS comparison</Link> for detailed analysis.',
   },
   {
     question: 'How long does custom software development take?',
@@ -119,7 +119,7 @@ const faqs = [
   },
   {
     question: 'What about the cost of custom software?',
-    answer: 'Custom software is an investment, not an expense. Initial build costs are higher than licensing generic tools, but you avoid ongoing per-seat fees, licensing costs, and the hidden costs of workarounds and manual processes. Most clients see ROI within 12-24 months through operational efficiency, reduced manual work, and improved visibility.',
+    answer: 'Custom software is an investment, not an expense. Initial build costs are higher than licensing generic tools, but you avoid ongoing per-seat fees, licensing costs, and the hidden costs of workarounds and manual processes. Most clients see ROI within 12–24 months through operational efficiency, reduced manual work, and improved visibility. Check our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">detailed cost breakdown</Link> for more information.',
   },
   {
     question: 'Can custom software integrate with our existing platforms?',
@@ -128,12 +128,13 @@ const faqs = [
 ]
 
 const relatedServices = [
+  { title: 'Sales Automation System', href: '/solutions/sales-automation-system' },
+  { title: 'Operations Management System', href: '/solutions/operations-management-system' },
   { title: 'Custom Application Development', href: '/services/custom-application-development' },
   { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
   { title: 'Portal Development Services', href: '/services/portal-development-services' },
   { title: 'API Integration Services', href: '/services/api-integration-services' },
   { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
-  { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
   { title: 'AI Automation Services', href: '/services/ai-automation-services' },
 ]
 
@@ -177,6 +178,10 @@ export default function CustomSoftwareDevelopment() {
               <Link href="#form" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
                 Discuss Your Needs
               </Link>
+            </FadeIn>
+
+            <FadeIn delay={0.25} className="text-sm text-foreground/60">
+              Based in <Link href="/locations/custom-software-development-west-palm-beach" className="text-primary hover:underline">West Palm Beach</Link>, we serve businesses across South Florida and beyond.
             </FadeIn>
 
             <FadeIn delay={0.3}>
