@@ -4,11 +4,11 @@ import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Pl
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Software Development Services | Custom Development & Consulting | Syntheco',
-  description: 'Professional software development services including custom web applications, SaaS platforms, business systems engineering, automation, and consulting. Get a free assessment.',
+  title: 'Software Development Services | Custom, AI, API, ERP | Syntecho',
+  description: 'Professional software development services including custom applications, AI automation, API integration, ERP consulting, and business systems engineering. Get a free assessment.',
   keywords: 'software development services, custom software development, software consulting, web application development, SaaS development',
   openGraph: {
-    title: 'Software Development Services | Syntheco',
+    title: 'Software Development Services | Syntecho',
     description: 'Full-cycle software engineering services for growing businesses',
     type: 'website',
   },

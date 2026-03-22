@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 import { ArrowRight, Zap, Cog, BarChart3, Brain, Lock } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Business System Solutions | Syntecho',
-  description: 'Enterprise business system solutions for sales automation, operations, finance, AI automation, client portals, and ERP implementation.',
+  title: 'Business System Solutions | Sales, Operations, ERP, AI Automation | Syntecho',
+  description: 'Enterprise business system solutions from Syntecho: Sales Automation, Operations Management, ERP Implementation, Client Portals, Business Intelligence, and AI Business Automation.',
 }
 
 const solutions = [

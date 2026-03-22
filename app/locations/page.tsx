@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: 'Custom Software Development Company in West Palm Beach, FL | Syntecho',
     description: 'Local software development in West Palm Beach and South Florida. Remote services nationwide.',
     type: 'website',
-    url: 'https://syntecho.com/locations',
+    url: 'https://syntecho.dev/locations',
   },
 }
 

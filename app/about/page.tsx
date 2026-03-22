@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { ArrowRight, Target, Zap, Users, Shield } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'About Us | Syntheco',
-  description: 'Full-cycle software development company specializing in business systems engineering and AI automation for growing companies.',
+  title: 'About Us | Syntecho | Custom Software Development Company',
+  description: 'Syntecho is a full-cycle software development company specializing in business systems engineering, AI automation, and ERP solutions for growing companies.',
 }
 
 const values = [
