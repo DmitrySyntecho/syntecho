@@ -8,12 +8,12 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Web Development Company | Custom Web Design & Development | Syntecho',
-  description: 'Professional web development services building scalable, secure web applications. Custom web design, development, and hosting solutions for businesses.',
-  keywords: 'web development, web development company, custom web development, web design, web application development, responsive web design',
+  title: 'Web Development Company | Web Design & Development | Syntecho',
+  description: 'Syntecho is a top-rated web development company delivering expert web design and development services and website development solutions. Build your digital presence today.',
+  keywords: 'web development, web development company, web design, web design and development, website development, web development services',
   openGraph: {
-    title: 'Web Development Company | Custom Web Design & Development | Syntecho',
-    description: 'Build powerful web applications that drive business results. Custom web development for modern businesses.',
+    title: 'Web Development Company | Web Design & Development | Syntecho',
+    description: 'Expert web development and design services. Build scalable web applications and digital products.',
     type: 'website',
   },
 }

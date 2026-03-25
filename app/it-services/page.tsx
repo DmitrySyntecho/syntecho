@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   title: 'IT Company & IT Consulting Services | Syntecho',
-  description: 'Syntecho provides comprehensive IT services including IT consulting, managed IT support, cloud infrastructure, and strategic technology solutions for growing businesses.',
+  description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
   keywords: 'IT services, IT consulting, managed IT services, IT support, IT infrastructure, technology consulting',
   openGraph: {
     title: 'IT Company & IT Consulting Services | Syntecho',
-    description: 'Strategic IT services and consulting for growing businesses. Managed support, cloud solutions, and technology strategy.',
+    description: 'Trusted IT consulting and managed IT services for businesses. Expert IT support, cloud solutions, and infrastructure management.',
     type: 'website',
   },
 }
@@ -74,7 +74,7 @@ export default function ITServicesPage() {
       {/* Hero */}
       <HeroWithAnimation
         title="IT Company Delivering Managed Services & Strategic Consulting"
-        description="Syntecho provides comprehensive IT services—from managed infrastructure and 24/7 support to strategic consulting. Scale your technology without the overhead of an internal IT department."
+        description="Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services. Scale your operations with enterprise-grade technology solutions."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"
