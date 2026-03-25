@@ -223,14 +223,17 @@ export function HeroSection() {
             </FadeIn>
 
             <FadeIn delay={300}>
-              <div className="mt-8 flex flex-wrap items-center gap-3">
-                <Link
-                  href="/tools/ai-readiness-assessment"
-                  className="btn-primary group gap-2"
-                >
-                  Get a Free Consultation
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </Link>
+              <div className="mt-8 flex flex-wrap items-center gap-6">
+                <div>
+                  <Link
+                    href="/tools/ai-readiness-assessment"
+                    className="btn-primary group gap-2"
+                  >
+                    Get a Free Consultation
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                  <p className="microcopy">No credit card. 30-min call. Get a custom roadmap.</p>
+                </div>
                 <Link
                   href="/how-we-work"
                   className="btn-secondary"

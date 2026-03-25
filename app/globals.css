@@ -11,21 +11,21 @@
   --card-foreground: oklch(0.15 0.02 285);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.15 0.02 285);
-  --primary: oklch(0.52 0.24 290);
+  --primary: #7C3AED;
   --primary-foreground: oklch(0.99 0 0);
   --secondary: oklch(0.96 0.005 285);
   --secondary-foreground: oklch(0.25 0.02 285);
   --muted: oklch(0.96 0.005 285);
   --muted-foreground: oklch(0.45 0.015 285);
-  --accent: oklch(0.65 0.18 195);
-  --accent-foreground: oklch(0.15 0.02 285);
+  --accent: #7C3AED;
+  --accent-foreground: oklch(0.99 0 0);
   --destructive: oklch(0.55 0.25 27);
   --destructive-foreground: oklch(0.99 0 0);
   --border: oklch(0.9 0.01 285);
   --input: oklch(0.95 0.005 285);
-  --ring: oklch(0.52 0.24 290);
+  --ring: #7C3AED;
   --radius: 0.75rem;
-  --chart-1: oklch(0.52 0.24 290);
+  --chart-1: #7C3AED;
   --chart-2: oklch(0.65 0.18 195);
   --chart-3: oklch(0.58 0.22 310);
   --chart-4: oklch(0.62 0.2 250);
@@ -171,10 +171,7 @@
 
   /* Card Styles */
   .card-standard {
-    @apply p-8 rounded-xl border border-slate-200 bg-white;
-  }
-  .card-standard:hover {
-    @apply border-violet-200 shadow-lg;
+    @apply p-8 rounded-xl border border-slate-200 bg-white transition-all hover:border-violet-200 hover:shadow-lg;
   }
 
   /* Section Spacing */

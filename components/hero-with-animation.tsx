@@ -42,13 +42,16 @@ export function HeroWithAnimation({
               {description}
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
-              <Link
-                href={primaryCTA.href}
-                className="btn-primary gap-2"
-              >
-                {primaryCTA.text}
-                <ArrowRight className="h-5 w-5" />
-              </Link>
+              <div>
+                <Link
+                  href={primaryCTA.href}
+                  className="btn-primary gap-2"
+                >
+                  {primaryCTA.text}
+                  <ArrowRight className="h-5 w-5" />
+                </Link>
+                <p className="microcopy">No credit card required. Free consultation.</p>
+              </div>
               <Link
                 href={secondaryCTA.href}
                 className="btn-secondary"
