@@ -1,0 +1,37 @@
+import type { Metadata } from 'next'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { RelatedServices, type RelatedItem } from '@/components/related-services'
+import { AreasWeServe } from '@/components/areas-we-serve'
+
+export const metadata: Metadata = {
+  title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
+  description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.',
+  keywords: 'Odoo development, Odoo ERP development, Odoo integrator, Odoo customization, Odoo implementation',
+  openGraph: {
+    title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
+    description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development.',
+    type: 'website',
+  },
+}
+
+const relatedServices: RelatedItem[] = [
+  { title: 'Odoo Integration', description: 'Connect Odoo with your tools', href: '/odoo-integration/' },
+  { title: 'ERP Software Development', description: 'Custom ERP systems', href: '/erp-software-development/' },
+  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
+]
+
+export default function OooDevelopmentPage() {
+  return (
+    <main>
+      <HeroWithAnimation
+        title="Odoo Development Company for Seamless Business Operations"
+        description="Syntecho develops and customizes Odoo ERP solutions to automate your business processes, integrate systems, and scale operations efficiently."
+        primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
+        secondaryCTA={{ text: 'Learn More', href: '#services' }}
+        animationType="code"
+      />
+      <RelatedServices items={relatedServices} />
+      <AreasWeServe />
+    </main>
+  )
+}

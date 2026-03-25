@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   keywords: 'web development, web development company, web design, web design and development, website development, web development services',
   openGraph: {
     title: 'Web Development Company | Web Design & Development | Syntecho',
-    description: 'Expert web development and design services. Build scalable web applications and digital products.',
+    description: 'Syntecho is a top-rated web development company delivering expert web design and development services and website development solutions.',
     type: 'website',
   },
 }

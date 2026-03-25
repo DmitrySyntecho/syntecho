@@ -8,12 +8,12 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Software Consulting Services | Strategic IT Consulting | Syntecho',
-  description: 'Software consulting services for technology strategy, architecture, and transformation. Expert guidance for digital initiatives.',
-  keywords: 'software consulting, IT consulting services, technology consulting, software architecture, digital transformation consulting',
+  title: 'Software Consulting Company | Software Development Consultant | Syntecho',
+  description: 'Syntecho is a trusted software consulting company offering expert software development consulting services to guide your product strategy and architecture.',
+  keywords: 'software consulting, software development consulting, technology consulting, software architecture, digital transformation consulting',
   openGraph: {
-    title: 'Software Consulting Services | Strategic IT Consulting | Syntecho',
-    description: 'Strategic software consulting for technology transformation and business outcomes.',
+    title: 'Software Consulting Company | Software Development Consultant | Syntecho',
+    description: 'Syntecho is a trusted software consulting company offering expert software development consulting services to guide your product strategy and architecture.',
     type: 'website',
   },
 }

@@ -1,5 +1,5 @@
 # Syntecho Robots.txt
-# Last updated: 2026-03-15
+# Last updated: 2026-03-25
 
 # Allow all bots
 User-agent: *
@@ -21,4 +21,4 @@ Allow: /
 Crawl-delay: 1
 
 # Point to sitemap
-Sitemap: https://syntheco.dev/sitemap.xml
+Sitemap: https://syntecho.com/sitemap.xml

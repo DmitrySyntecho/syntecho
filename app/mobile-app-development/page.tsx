@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
   openGraph: {
     title: 'Mobile App Development Company | Syntecho',
-    description: 'Expert mobile app development for iOS and Android. Custom mobile applications built for business growth.',
+    description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services.',
     type: 'website',
   },
 }
