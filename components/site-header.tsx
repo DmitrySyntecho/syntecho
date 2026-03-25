@@ -10,7 +10,7 @@ import {
   Brain, Plug, Bot, BarChart3, ShieldCheck,
   Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck,
   BookOpen, FileText, CheckSquare,
-  Users, Route, Lock, Mail, Zap
+  Users, Route, Lock, Mail, Zap, ShoppingCart
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { ThemeToggle } from '@/components/theme-toggle'
@@ -19,19 +19,24 @@ import { ThemeToggle } from '@/components/theme-toggle'
    DROPDOWN DATA
    ──────────────────────────────────────────── */
 
-const servicesItems = [
-  { name: 'Custom Software Development', href: '/services/custom-software-development-services', icon: Code, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Software Development Consulting', href: '/services/software-development-consulting', icon: Users, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Custom Application Development', href: '/services/custom-application-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Portal Development', href: '/services/portal-development-services', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
-  { name: 'API Integration Services', href: '/services/api-integration-services', icon: Plug, color: 'oklch(0.72 0.19 145)' },
-  { name: 'AI Automation Services', href: '/services/ai-automation-services', icon: Zap, color: 'oklch(0.72 0.19 145)' },
-  { name: 'AI Agent Development', href: '/services/ai-agent-development-services', icon: Bot, color: 'oklch(0.72 0.15 195)' },
-  { name: 'AI Integration Services', href: '/services/ai-integration-services', icon: Brain, color: 'oklch(0.58 0.23 290)' },
-  { name: 'ERP Consulting', href: '/services/erp-consulting-services', icon: Cog, color: 'oklch(0.72 0.15 195)' },
-  { name: 'ERP Implementation', href: '/services/erp-implementation-services', icon: Cog, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Odoo Consulting', href: '/services/odoo-consulting', icon: Plug, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Odoo Integration', href: '/services/odoo-integration-services', icon: Plug, color: 'oklch(0.75 0.18 60)' },
+const servicesItemsColumn1 = [
+  { name: 'Custom Software Development', href: '/custom-software-development/', icon: Code, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Web Development', href: '/web-development/', icon: Code, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Mobile App Development', href: '/mobile-app-development/', icon: Zap, color: 'oklch(0.72 0.15 195)' },
+  { name: 'AI Software Development', href: '/ai-software-development/', icon: Brain, color: 'oklch(0.72 0.19 145)' },
+  { name: 'SaaS Development', href: '/saas-development/', icon: Code, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Enterprise Software', href: '/enterprise-software-development/', icon: Briefcase, color: 'oklch(0.75 0.18 60)' },
+  { name: 'ERP & Odoo Development', href: '/erp-software-development/', icon: Cog, color: 'oklch(0.58 0.23 290)' },
+]
+
+const servicesItemsColumn2 = [
+  { name: 'IT Services', href: '/it-services/', icon: Cog, color: 'oklch(0.7 0.18 250)' },
+  { name: 'IT Consulting', href: '/it-consulting/', icon: Users, color: 'oklch(0.72 0.15 195)' },
+  { name: 'IT Outsourcing', href: '/it-outsourcing/', icon: Plug, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Cloud Migration', href: '/cloud-migration/', icon: Workflow, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Data Analytics', href: '/data-analytics/', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Offshore Software Development', href: '/offshore-software-development/', icon: Route, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Software Consulting', href: '/software-consulting/', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
 ]
 
 const solutionsItems = [
@@ -44,16 +49,22 @@ const solutionsItems = [
 ]
 
 
-const industriesItems = [
-  { name: 'Professional Services', href: '/industries/professional-services-software-development', icon: Briefcase, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Marketing Agencies', href: '/industries/marketing-agencies-software-development', icon: Megaphone, color: 'oklch(0.7 0.19 340)' },
-  { name: 'Healthcare', href: '/industries/healthcare-software-development', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Finance & Lending', href: '/industries/finance-lending-operations-software', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Construction & Trades', href: '/industries/construction-trades-software', icon: HardHat, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Events & Operations', href: '/industries/events-operations-software', icon: CalendarCheck, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Logistics & Supply Chain', href: '/industries/logistics-software-development', icon: Route, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Real Estate', href: '/industries/real-estate-software-development', icon: Briefcase, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Insurance', href: '/industries/insurance-software-development', icon: ShieldCheck, color: 'oklch(0.7 0.19 340)' },
+const industriesItemsColumn1 = [
+  { name: 'Healthcare Software', href: '/healthcare-software-development/', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Fintech Software', href: '/fintech-software-development/', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Logistics Software', href: '/logistics-software-development/', icon: Route, color: 'oklch(0.75 0.18 60)' },
+  { name: 'IoT Software', href: '/iot-software-development/', icon: Plug, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Energy Management Software', href: '/energy-software-development/', icon: Zap, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Accounting Software', href: '/accounting-software-development/', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
+]
+
+const industriesItemsColumn2 = [
+  { name: 'Ecommerce Software', href: '/ecommerce-software-development/', icon: ShoppingCart, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Real Estate Software', href: '/real-estate-software-development/', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Insurance Software', href: '/insurance-software-development/', icon: ShieldCheck, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Education Software', href: '/education-software-development/', icon: BookOpen, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Automotive Software', href: '/automotive-software-development/', icon: Code, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Travel Software', href: '/travel-software-development/', icon: Route, color: 'oklch(0.72 0.19 145)' },
 ]
 
 
@@ -66,11 +77,11 @@ const resourcesItems = [
 ]
 
 const companyItems = [
-  { name: 'For Consulting Firms', href: '/for-consulting-firms', icon: Briefcase, color: 'oklch(0.72 0.15 195)' },
   { name: 'About Us', href: '/about', icon: Users, color: 'oklch(0.72 0.15 195)' },
-  { name: 'How We Work', href: '/how-we-work', icon: Route, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Security & Compliance', href: '/security', icon: Lock, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Careers', href: '/careers', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
   { name: 'Contact', href: '/contact', icon: Mail, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Privacy Policy', href: '/privacy-policy', icon: Lock, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Terms & Conditions', href: '/terms-and-conditions', icon: FileText, color: 'oklch(0.7 0.18 250)' },
 ]
 
 /* ────────────────────────────────────────────
@@ -90,12 +101,80 @@ interface DesktopDropdownProps {
   label: string
   id: DropdownKey
   icon: React.ComponentType<{ className?: string }>
-  items: NavDropdownItem[]
+  items?: NavDropdownItem[]
+  itemsColumn1?: NavDropdownItem[]
+  itemsColumn2?: NavDropdownItem[]
   hubHref?: string
   openDropdown: DropdownKey | null
   setOpenDropdown: (key: DropdownKey | null) => void
   wide?: boolean
   lightMode?: boolean
+}
+
+/* ────────────────────────────────────────────
+   MEGA MENU DROPDOWN (2-column)
+   ──────────────────────────────────────────── */
+
+function MegaMenuDropdown({ label, id, icon: Icon, itemsColumn1, itemsColumn2, hubHref, openDropdown, setOpenDropdown, lightMode }: DesktopDropdownProps & { itemsColumn1: NavDropdownItem[], itemsColumn2: NavDropdownItem[] }) {
+  return (
+    <div
+      className="relative"
+      onMouseEnter={() => setOpenDropdown(id)}
+      onMouseLeave={() => setOpenDropdown(null)}
+    >
+      <Link
+        href={hubHref || '#'}
+        className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
+      >
+        <Icon className="h-4 w-4 shrink-0 text-primary" />
+        <span>{label}</span>
+        <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+      </Link>
+      <div
+        className={cn(
+          'absolute top-full left-0 pt-2 transition-all duration-200',
+          openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
+        )}
+      >
+        <div className="rounded-xl p-3 shadow-xl glass border border-border/50 shadow-black/10 w-[700px]">
+          <div className="grid grid-cols-2 gap-6">
+            <div className="space-y-1">
+              {itemsColumn1.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
+                >
+                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+                  {item.name}
+                </Link>
+              ))}
+            </div>
+            <div className="space-y-1">
+              {itemsColumn2.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
+                >
+                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+                  {item.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+          {hubHref && (
+            <Link
+              href={hubHref}
+              className="mt-3 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+            >
+              View All Services <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          )}
+        </div>
+      </div>
+    </div>
+  )
 }
 
 /* ────────────────────────────────────────────
@@ -254,9 +333,9 @@ export function SiteHeader() {
 
         {/* Desktop Nav — 6 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          <DesktopDropdown label="Services" id="services" icon={Cog} items={servicesItems} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} wide />
+          <MegaMenuDropdown label="Services" id="services" icon={Cog} itemsColumn1={servicesItemsColumn1} itemsColumn2={servicesItemsColumn2} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Solutions" id="solutions" icon={Workflow} items={solutionsItems} hubHref="/solutions" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="Industries" id="industries" icon={Briefcase} items={industriesItems} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <MegaMenuDropdown label="Industries" id="industries" icon={Briefcase} itemsColumn1={industriesItemsColumn1} itemsColumn2={industriesItemsColumn2} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
@@ -273,10 +352,10 @@ export function SiteHeader() {
             Book a Call
           </Link>
           <Link
-            href="/tools/ai-readiness-assessment"
+            href="/contact"
             className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
           >
-            Get an Assessment
+            Get a Quote
           </Link>
           <div className="lg:hidden">
             <ThemeToggle />
@@ -309,10 +388,10 @@ export function SiteHeader() {
             {/* Mobile CTA */}
             <div className="pt-4">
               <Link
-                href="/tools/ai-readiness-assessment"
+                href="/contact"
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
               >
-                Get an Assessment <ArrowRight className="h-4 w-4" />
+                Get a Quote <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>

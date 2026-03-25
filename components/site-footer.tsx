@@ -4,45 +4,41 @@ import { ArrowRight } from 'lucide-react'
 
 const footerColumns = {
   Services: [
-    { name: 'Custom Software Development', href: '/services/custom-software-development-services' },
-    { name: 'AI Automation Services', href: '/services/ai-automation-services' },
-    { name: 'AI Agent Development', href: '/services/ai-agent-development-services' },
-    { name: 'AI Integration Services', href: '/services/ai-integration-services' },
-    { name: 'ERP Consulting Services', href: '/services/erp-consulting-services' },
-    { name: 'ERP Implementation Services', href: '/services/erp-implementation-services' },
-    { name: 'API Integration Services', href: '/services/api-integration-services' },
-    { name: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
+    { name: 'Custom Software Development', href: '/custom-software-development/' },
+    { name: 'Web Development', href: '/web-development/' },
+    { name: 'Mobile App Development', href: '/mobile-app-development/' },
+    { name: 'AI Software Development', href: '/ai-software-development/' },
+    { name: 'IT Services', href: '/it-services/' },
+    { name: 'IT Consulting', href: '/it-consulting/' },
+    { name: 'ERP Software Development', href: '/erp-software-development/' },
   ],
-  Solutions: [
-    { name: 'Sales Automation System', href: '/solutions/sales-automation-system' },
-    { name: 'Operations Management System', href: '/solutions/operations-management-system' },
-    { name: 'Client Portal System', href: '/solutions/client-portal-system' },
-    { name: 'AI Business Automation System', href: '/solutions/ai-business-automation-system' },
-    { name: 'Business Intelligence Dashboard', href: '/solutions/business-intelligence-dashboard' },
-    { name: 'ERP System Implementation', href: '/solutions/erp-system-implementation' },
+  Industries: [
+    { name: 'Healthcare Software', href: '/healthcare-software-development/' },
+    { name: 'Fintech Software', href: '/fintech-software-development/' },
+    { name: 'Logistics Software', href: '/logistics-software-development/' },
+    { name: 'Ecommerce Software', href: '/ecommerce-software-development/' },
+    { name: 'Real Estate Software', href: '/real-estate-software-development/' },
+    { name: 'Insurance Software', href: '/insurance-software-development/' },
   ],
   Resources: [
-    { name: 'Custom Software Development Cost', href: '/resources/custom-software-development-cost' },
-    { name: 'AI Automation Cost Guide', href: '/resources/ai-automation-cost' },
-    { name: 'ERP Implementation Cost', href: '/resources/erp-implementation-cost' },
-    { name: 'What is AI Automation', href: '/resources/what-is-ai-automation' },
-    { name: 'What is ERP System', href: '/resources/what-is-erp-system' },
+    { name: 'Resources & Blog', href: '/resources' },
+    { name: 'Tools', href: '/tools' },
+    { name: 'Comparisons', href: '/comparisons' },
+    { name: 'Case Studies', href: '/work' },
   ],
   Company: [
     { name: 'About', href: '/about' },
-    { name: 'How We Work', href: '/how-we-work' },
-    { name: 'Case Studies', href: '/case-studies' },
+    { name: 'Careers', href: '/careers' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Security', href: '/security' },
     { name: 'Privacy Policy', href: '/privacy-policy' },
     { name: 'Terms & Conditions', href: '/terms-and-conditions' },
   ],
   Locations: [
-    { name: 'West Palm Beach', href: '/locations/custom-software-development-west-palm-beach' },
-    { name: 'Orlando', href: '/locations/custom-software-development-orlando' },
-    { name: 'Tampa', href: '/locations/custom-software-development-tampa' },
-    { name: 'Raleigh', href: '/locations/custom-software-development-raleigh' },
-    { name: 'Nashville', href: '/locations/custom-software-development-nashville' },
+    { name: 'Chicago', href: '/locations/chicago' },
+    { name: 'New York', href: '/locations/new-york' },
+    { name: 'Dallas', href: '/locations/dallas' },
+    { name: 'Houston', href: '/locations/houston' },
+    { name: 'Los Angeles', href: '/locations/los-angeles' },
   ],
 }
 
@@ -64,10 +60,10 @@ export function SiteFooter() {
           </div>
           <div className="flex flex-wrap items-center gap-3">
             <Link
-              href="/tools/ai-readiness-assessment"
+              href="/contact"
               className="rounded-xl border border-primary/50 px-5 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10"
             >
-              Get an Assessment
+              Get a Quote
             </Link>
             <Link
               href="/contact"
@@ -92,10 +88,10 @@ export function SiteFooter() {
               We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
             </p>
             <Link
-              href="/tools/ai-readiness-assessment"
+              href="/contact"
               className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary/90"
             >
-              Get Free Assessment <ArrowRight className="h-4 w-4" />
+              Get a Quote <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -116,11 +112,11 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 3: Solutions */}
+          {/* Column 3: Industries */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Solutions</h4>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Industries</h4>
             <ul className="space-y-2.5">
-              {footerColumns.Solutions.map((link) => (
+              {footerColumns.Industries.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
@@ -188,16 +184,16 @@ export function SiteFooter() {
         {/* SEO Text Block */}
         <div className="mt-16 pt-12 border-t border-border/50">
           <p className="max-w-3xl text-sm text-foreground/70 leading-relaxed">
-            <strong>Custom Software Development Services Across the United States</strong><br/><br/>
-            Syntecho provides custom software development, AI automation, ERP implementation, and system integration services for businesses nationwide, with a strong presence in Florida, North Carolina, and Tennessee.
+            <strong>Leading Software Development Company in the USA</strong><br/><br/>
+            Syntecho is a full-cycle software development company specializing in custom software development, AI software development, web development, mobile app development, IT consulting, and enterprise solutions for businesses across the United States.
           </p>
         </div>
 
         {/* Contact Info */}
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <span>contact@syntheco.dev</span>
-          <span>+1 (555) 000-0000</span>
-          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL, US</span>
+          <span>contact@syntecho.dev</span>
+          <span>+1 (561) 808-0000</span>
+          <span>West Palm Beach, Florida, USA</span>
         </div>
 
         {/* Bottom Bar */}
