@@ -20,44 +20,44 @@ import { ThemeToggle } from '@/components/theme-toggle'
    ──────────────────────────────────────────── */
 
 const servicesItemsColumn1 = [
-  { name: 'Custom Software Development', href: '/custom-software-development/', icon: Code, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Web Development', href: '/web-development/', icon: Code, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Mobile App Development', href: '/mobile-app-development/', icon: Zap, color: 'oklch(0.72 0.15 195)' },
-  { name: 'AI Software Development', href: '/ai-software-development/', icon: Brain, color: 'oklch(0.72 0.19 145)' },
-  { name: 'SaaS Development', href: '/saas-development/', icon: Code, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Enterprise Software', href: '/enterprise-software-development/', icon: Briefcase, color: 'oklch(0.75 0.18 60)' },
-  { name: 'ERP & Odoo Development', href: '/erp-software-development/', icon: Cog, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Custom Software Development', href: '/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Web Development', href: '/web-development', icon: Code, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Mobile App Development', href: '/mobile-app-development', icon: Zap, color: 'oklch(0.72 0.15 195)' },
+  { name: 'AI Software Development', href: '/ai-software-development', icon: Brain, color: 'oklch(0.72 0.19 145)' },
+  { name: 'SaaS Development', href: '/saas-development', icon: Code, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Enterprise Software', href: '/enterprise-software-development', icon: Briefcase, color: 'oklch(0.75 0.18 60)' },
+  { name: 'ERP & Odoo Development', href: '/erp-software-development', icon: Cog, color: 'oklch(0.58 0.23 290)' },
 ]
 
 const servicesItemsColumn2 = [
-  { name: 'IT Services', href: '/it-services/', icon: Cog, color: 'oklch(0.7 0.18 250)' },
-  { name: 'IT Consulting', href: '/it-consulting/', icon: Users, color: 'oklch(0.72 0.15 195)' },
-  { name: 'IT Outsourcing', href: '/it-outsourcing/', icon: Plug, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Cloud Migration', href: '/cloud-migration/', icon: Workflow, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Data Analytics', href: '/data-analytics/', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Offshore Software Development', href: '/offshore-software-development/', icon: Route, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Software Consulting', href: '/software-consulting/', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
+  { name: 'IT Services', href: '/it-services', icon: Cog, color: 'oklch(0.7 0.18 250)' },
+  { name: 'IT Consulting', href: '/it-consulting', icon: Users, color: 'oklch(0.72 0.15 195)' },
+  { name: 'IT Outsourcing', href: '/it-outsourcing', icon: Plug, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Cloud Migration', href: '/cloud-migration', icon: Workflow, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Data Analytics', href: '/data-analytics', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Offshore Software Development', href: '/offshore-software-development', icon: Route, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Software Consulting', href: '/software-consulting', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
 ]
 
 // Combined for mobile
 const servicesItems = [...servicesItemsColumn1, ...servicesItemsColumn2]
 
 const industriesItemsColumn1 = [
-  { name: 'Healthcare Software', href: '/healthcare-software-development/', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Fintech Software', href: '/fintech-software-development/', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Logistics Software', href: '/logistics-software-development/', icon: Route, color: 'oklch(0.75 0.18 60)' },
-  { name: 'IoT Software', href: '/iot-software-development/', icon: Plug, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Energy Management Software', href: '/energy-software-development/', icon: Zap, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Accounting Software', href: '/accounting-software-development/', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Healthcare Software', href: '/healthcare-software-development', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Fintech Software', href: '/fintech-software-development', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Logistics Software', href: '/logistics-software-development', icon: Route, color: 'oklch(0.75 0.18 60)' },
+  { name: 'IoT Software', href: '/iot-software-development', icon: Plug, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Energy Management Software', href: '/energy-software-development', icon: Zap, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Accounting Software', href: '/accounting-software-development', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
 ]
 
 const industriesItemsColumn2 = [
-  { name: 'Ecommerce Software', href: '/ecommerce-software-development/', icon: ShoppingCart, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Real Estate Software', href: '/real-estate-software-development/', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Insurance Software', href: '/insurance-software-development/', icon: ShieldCheck, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Education Software', href: '/education-software-development/', icon: BookOpen, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Automotive Software', href: '/automotive-software-development/', icon: Code, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Travel Software', href: '/travel-software-development/', icon: Route, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Ecommerce Software', href: '/ecommerce-software-development', icon: ShoppingCart, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Real Estate Software', href: '/real-estate-software-development', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Insurance Software', href: '/insurance-software-development', icon: ShieldCheck, color: 'oklch(0.75 0.18 60)' },
+  { name: 'Education Software', href: '/education-software-development', icon: BookOpen, color: 'oklch(0.58 0.23 290)' },
+  { name: 'Automotive Software', href: '/automotive-software-development', icon: Code, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Travel Software', href: '/travel-software-development', icon: Route, color: 'oklch(0.72 0.19 145)' },
 ]
 
 // Combined for mobile
@@ -85,7 +85,7 @@ const companyItems = [
   { name: 'Careers', href: '/careers', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
   { name: 'Contact', href: '/contact', icon: Mail, color: 'oklch(0.75 0.18 60)' },
   { name: 'Privacy Policy', href: '/privacy-policy', icon: Lock, color: 'oklch(0.58 0.23 290)' },
-  { name: 'Terms & Conditions', href: '/terms-and-conditions', icon: FileText, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Terms of Service', href: '/terms-of-service', icon: FileText, color: 'oklch(0.7 0.18 250)' },
 ]
 
 /* ────────────────────────────────────────────
