@@ -1,6 +1,6 @@
 import Link from 'next/link'
-import Image from 'next/image'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Phone, MapPin } from 'lucide-react'
+import { ContactForm } from '@/components/contact-form'
 
 const footerColumns = {
   Services: [
@@ -51,26 +51,47 @@ const socialLinks = [
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/50 bg-background">
-      {/* CTA Banner */}
-      <div className="border-b border-border/50">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-12 md:flex-row">
-          <div>
-            <h3 className="text-xl font-bold text-foreground">Ready to streamline your business?</h3>
-            <p className="mt-1 text-sm text-foreground/60">Get a free assessment or book a call with our team.</p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link
-              href="/contact"
-              className="rounded-xl border border-primary/50 px-5 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10"
-            >
-              Get a Quote
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-            >
-              Book a Call <ArrowRight className="h-4 w-4" />
-            </Link>
+      {/* Footer Contact Form */}
+      <div className="border-b border-border/50 bg-slate-50">
+        <div className="mx-auto max-w-7xl px-6 py-16">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-start">
+            <div>
+              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
+              <h2 className="mt-3 text-2xl font-bold text-slate-900">
+                Ready to start your project?
+              </h2>
+              <p className="mt-3 text-slate-600 max-w-md">
+                Send us a message and we&apos;ll get back to you within 24 hours — no pressure, no sales pitch.
+              </p>
+
+              <div className="mt-8 space-y-4">
+                <a
+                  href="tel:+13478784663"
+                  className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                    <Phone className="h-4 w-4" />
+                  </div>
+                  +1 (347) 878-4663
+                </a>
+                <a
+                  href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                    <MapPin className="h-4 w-4" />
+                  </div>
+                  <span>
+                    700 S. Rosemary Ave, Suite 204<br />
+                    West Palm Beach, FL, US
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <ContactForm variant="compact" />
           </div>
         </div>
       </div>
@@ -191,9 +212,8 @@ export function SiteFooter() {
 
         {/* Contact Info */}
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <span>contact@syntecho.dev</span>
-          <span>+1 (561) 808-0000</span>
-          <span>West Palm Beach, Florida, USA</span>
+          <a href="tel:+13478784663" className="hover:text-primary transition-colors">+1 (347) 878-4663</a>
+          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL</span>
         </div>
 
         {/* Bottom Bar */}
