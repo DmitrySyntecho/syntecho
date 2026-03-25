@@ -4,39 +4,38 @@ import Image from 'next/image'
 interface ClientLogoBannerProps {
   title?: string
   subtitle?: string
-  logos: Array<{
-    src: string
-    alt: string
-  }>
 }
+
+const clientLogos = [
+  { name: 'Acme Corp' },
+  { name: 'TechFlow' },
+  { name: 'DataSync' },
+  { name: 'CloudBase' },
+  { name: 'ScaleUp' },
+]
 
 export function ClientLogoBanner({ 
   title = 'Trusted by Leading Companies', 
   subtitle,
-  logos 
 }: ClientLogoBannerProps) {
   return (
-    <div className="section-spacing bg-white">
+    <section className="py-16 bg-slate-50">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-slate-900 mb-2">{title}</h2>
-          {subtitle && <p className="text-slate-600">{subtitle}</p>}
-        </div>
+        <p className="text-center text-sm font-medium text-slate-500 mb-8">{title}</p>
         
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5 items-center justify-items-center">
-          {logos.map((logo, index) => (
-            <div key={index} className="grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all">
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={120}
-                height={60}
-                className="h-12 w-auto"
-              />
+        <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
+          {clientLogos.map((logo, index) => (
+            <div 
+              key={index} 
+              className="flex items-center justify-center h-10 px-4 text-slate-400 font-semibold text-lg grayscale opacity-60 hover:grayscale-0 hover:opacity-100 hover:text-slate-600 transition-all"
+            >
+              {logo.name}
             </div>
           ))}
         </div>
+        
+        {subtitle && <p className="text-center text-slate-500 text-sm mt-6">{subtitle}</p>}
       </div>
-    </div>
+    </section>
   )
 }
