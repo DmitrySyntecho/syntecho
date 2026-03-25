@@ -226,8 +226,8 @@ export function SiteFooter() {
               Privacy Policy
             </Link>
             <span className="text-foreground/20">|</span>
-            <Link href="/terms-and-conditions" className="text-foreground/40 transition-colors hover:text-primary">
-              Terms & Conditions
+            <Link href="/terms-of-service" className="text-foreground/40 transition-colors hover:text-primary">
+              Terms of Service
             </Link>
           </div>
         </div>

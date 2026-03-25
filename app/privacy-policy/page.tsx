@@ -140,7 +140,7 @@ export default function PrivacyPolicyPage() {
         {/* Footer Nav */}
         <div className="mt-16 pt-8 border-t border-border/50 flex flex-wrap gap-6 text-sm text-foreground/50">
           <Link href="/" className="hover:text-primary transition-colors">Home</Link>
-          <Link href="/terms-and-conditions" className="hover:text-primary transition-colors">Terms and Conditions</Link>
+          <Link href="/terms-of-service" className="hover:text-primary transition-colors">Terms of Service</Link>
           <Link href="/contact" className="hover:text-primary transition-colors">Contact</Link>
         </div>
 
