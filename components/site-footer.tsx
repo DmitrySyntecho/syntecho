@@ -21,7 +21,7 @@ const footerColumns = {
     { name: 'Insurance Software', href: '/insurance-software-development' },
   ],
   Resources: [
-    { name: 'Blog', href: '/blog' },
+    { name: 'Blog', href: '/resources' },
     { name: 'Tools', href: '/tools' },
     { name: 'Comparisons', href: '/comparisons' },
     { name: 'Case Studies', href: '/work' },

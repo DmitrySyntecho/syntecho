@@ -77,7 +77,7 @@ const resourcesItems = [
   { name: 'Tools', href: '/tools', icon: CheckSquare, color: 'oklch(0.58 0.23 290)' },
   { name: 'Comparisons', href: '/comparisons', icon: FileText, color: 'oklch(0.72 0.19 145)' },
   { name: 'Case Studies', href: '/work', icon: Briefcase, color: 'oklch(0.75 0.18 60)' },
-  { name: 'Blog', href: '/blog', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Blog', href: '/resources', icon: BookOpen, color: 'oklch(0.72 0.15 195)' },
 ]
 
 const companyItems = [
