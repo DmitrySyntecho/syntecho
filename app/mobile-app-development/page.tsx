@@ -11,10 +11,14 @@ export const metadata: Metadata = {
   title: 'Mobile App Development Company | Syntecho',
   description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services. Build your app today.',
   keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
+  alternates: {
+    canonical: '/mobile-app-development',
+  },
   openGraph: {
     title: 'Mobile App Development Company | Syntecho',
-    description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services.',
+    description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services. Build your app today.',
     type: 'website',
+    url: 'https://syntecho.com/mobile-app-development',
   },
 }
 

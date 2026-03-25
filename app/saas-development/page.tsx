@@ -11,10 +11,14 @@ export const metadata: Metadata = {
   title: 'SaaS Development Company | SaaS App Development | Syntecho',
   description: 'Syntecho is a leading SaaS development company offering expert SaaS application development, SaaS software development, and hire SaaS developer services.',
   keywords: 'SaaS development, SaaS development company, SaaS application development, SaaS software development, cloud application development, hire SaaS developer',
+  alternates: {
+    canonical: '/saas-development',
+  },
   openGraph: {
     title: 'SaaS Development Company | SaaS App Development | Syntecho',
-    description: 'Full-cycle SaaS development for scalable, cloud-native products. We build platforms that scale.',
+    description: 'Syntecho is a leading SaaS development company offering expert SaaS application development, SaaS software development, and hire SaaS developer services.',
     type: 'website',
+    url: 'https://syntecho.com/saas-development',
   },
 }
 

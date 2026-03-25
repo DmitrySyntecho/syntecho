@@ -11,10 +11,14 @@ export const metadata: Metadata = {
   title: 'AI Software Development Company | AI/ML Services | Syntecho',
   description: 'Syntecho is a leading AI software development company in the USA offering custom AI/ML software development services and enterprise AI implementation. Get started today.',
   keywords: 'AI software development, AI/ML development, machine learning development, AI development company, artificial intelligence solutions, custom AI services',
+  alternates: {
+    canonical: '/ai-software-development',
+  },
   openGraph: {
     title: 'AI Software Development Company | AI/ML Services | Syntecho',
-    description: 'AI software development that delivers real business value. Custom AI/ML solutions for intelligent automation and enterprise systems.',
+    description: 'Syntecho is a leading AI software development company in the USA offering custom AI/ML software development services and enterprise AI implementation. Get started today.',
     type: 'website',
+    url: 'https://syntecho.com/ai-software-development',
   },
 }
 

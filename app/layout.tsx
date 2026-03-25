@@ -11,9 +11,29 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Syntheco - Business Systems Engineering & AI Automation',
-  description: 'Full-cycle software development and AI automation for growing businesses. Business systems engineering, custom software, workflow automation, and more.',
+  title: {
+    default: 'Software Development Company | Custom Software Development | Syntecho',
+    template: '%s | Syntecho',
+  },
+  description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
   generator: 'v0.app',
+  metadataBase: new URL('https://syntecho.com'),
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://syntecho.com',
+    siteName: 'Syntecho',
+    title: 'Software Development Company | Custom Software Development | Syntecho',
+    description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Software Development Company | Custom Software Development | Syntecho',
+    description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+  },
   icons: {
     icon: [
       {
@@ -31,10 +51,81 @@ export const metadata: Metadata = {
     ],
     apple: '/apple-icon.png',
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#0B0B1A',
+  themeColor: '#7C3AED',
+}
+
+// Organization Schema (JSON-LD)
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Syntecho',
+  url: 'https://syntecho.com',
+  logo: 'https://syntecho.com/logo.png',
+  description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '700 S. Rosemary Ave, Suite 204',
+    addressLocality: 'West Palm Beach',
+    addressRegion: 'FL',
+    postalCode: '33401',
+    addressCountry: 'US',
+  },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+1-347-878-4663',
+    contactType: 'sales',
+    areaServed: 'US',
+    availableLanguage: 'English',
+  },
+  sameAs: [
+    'https://www.linkedin.com/company/syntecho',
+    'https://twitter.com/syntecho',
+  ],
+}
+
+// LocalBusiness Schema (JSON-LD)
+const localBusinessSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Syntecho',
+  image: 'https://syntecho.com/logo.png',
+  '@id': 'https://syntecho.com',
+  url: 'https://syntecho.com',
+  telephone: '+1-347-878-4663',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '700 S. Rosemary Ave, Suite 204',
+    addressLocality: 'West Palm Beach',
+    addressRegion: 'FL',
+    postalCode: '33401',
+    addressCountry: 'US',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 26.7153,
+    longitude: -80.0534,
+  },
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '09:00',
+    closes: '18:00',
+  },
+  priceRange: '$$$$',
 }
 
 export default function RootLayout({
@@ -44,10 +135,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
+      </head>
       <body className="font-sans antialiased">
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
+          defaultTheme="light"
           enableSystem
           disableTransitionOnChange
         >

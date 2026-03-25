@@ -6,15 +6,21 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
+import { BreadcrumbSchema } from '@/components/breadcrumb-schema'
+import { ServiceSchema } from '@/components/service-schema'
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Company | Syntecho',
   description: 'Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions.',
   keywords: 'custom software development, custom software development company, custom software development services, custom software developer, enterprise software development, bespoke software',
+  alternates: {
+    canonical: '/custom-software-development',
+  },
   openGraph: {
     title: 'Custom Software Development Company | Syntecho',
-    description: 'Build strategic custom software systems that give you competitive advantage. From operational platforms to specialized business systems.',
+    description: 'Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions.',
     type: 'website',
+    url: 'https://syntecho.com/custom-software-development',
   },
 }
 
@@ -105,10 +111,21 @@ const relatedServices: RelatedItem[] = [
 export default function CustomSoftwareDevelopmentPage() {
   return (
     <main>
+      <ServiceSchema
+        name="Custom Software Development"
+        description="Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions."
+        url="/custom-software-development"
+        serviceType="Custom Software Development"
+      />
+      
+      <div className="mx-auto max-w-7xl px-6">
+        <BreadcrumbSchema currentPageTitle="Custom Software Development" />
+      </div>
+
       <HeroWithAnimation
         title="Custom Software Development Company for Enterprise Solutions"
         description="Syntecho builds strategic custom software that gives you competitive advantage. From operational platforms to specialized business systems, we deliver solutions exactly tailored to your needs."
-        primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
+        primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'See Case Studies', href: '/work' }}
         animationType="code"
       />

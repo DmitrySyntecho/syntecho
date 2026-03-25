@@ -10,10 +10,14 @@ export const metadata: Metadata = {
   title: 'IT Company & IT Consulting Services | Syntecho',
   description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
   keywords: 'IT services, IT consulting, managed IT services, IT support, IT infrastructure, technology consulting',
+  alternates: {
+    canonical: '/it-services',
+  },
   openGraph: {
     title: 'IT Company & IT Consulting Services | Syntecho',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes.',
+    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
     type: 'website',
+    url: 'https://syntecho.com/it-services',
   },
 }
 

@@ -15,16 +15,12 @@ const homepageFaqs = [
     answer: 'We work with growing companies ($5M-$50M+), professional services firms (law, consulting, accounting), and organizations in digital transition. Our clients typically have outgrown off-the-shelf platforms, need tight integrations across multiple systems, or require software specifically designed around their unique workflows.'
   },
   {
-    question: 'Does Syntecho only build custom software?',
-    answer: 'No. We build custom software, but we also specialize in integrations and optimization of existing platforms like Odoo, Salesforce, and NetSuite. Many of our projects involve combinations of custom development, platform implementations, and integration work.'
-  },
-  {
     question: 'Can Syntecho integrate with our current systems?',
     answer: 'Yes. Integration is a core part of our approach. We build systems that connect seamlessly with your CRM, ERP, accounting software, payment processing, and custom systems. Data flows cleanly across your entire tech stack without manual entry.'
   },
   {
-    question: 'How do I know if we need custom software or better integrations?',
-    answer: 'If your competitive advantage depends on unique workflows, you likely need custom software. If your problem is disconnected tools and data silos, integrations might solve it. If you\'re experiencing both—unique workflows AND disconnected systems—you probably need both. We help diagnose this during discovery conversations.'
+    question: 'How long does a typical project take?',
+    answer: 'Discovery and planning typically takes 2-4 weeks. Development timelines vary based on scope: small integrations or automations can be delivered in 4-6 weeks, while full custom platforms typically take 3-6 months. We provide detailed timelines after discovery.'
   },
 ]
 
