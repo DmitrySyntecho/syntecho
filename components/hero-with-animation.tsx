@@ -23,7 +23,7 @@ interface HeroWithAnimationProps {
 export function HeroWithAnimation({
   title,
   description,
-  primaryCTA = { text: 'Get a Quote', href: '/contact' },
+  primaryCTA = { text: 'Get a Free Consultation', href: '/contact' },
   secondaryCTA = { text: 'See Our Work', href: '/work' },
   animationType,
 }: HeroWithAnimationProps) {
@@ -44,14 +44,14 @@ export function HeroWithAnimation({
             <div className="flex flex-wrap gap-4 pt-4">
               <Link
                 href={primaryCTA.href}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
+                className="btn-primary gap-2"
               >
                 {primaryCTA.text}
                 <ArrowRight className="h-5 w-5" />
               </Link>
               <Link
                 href={secondaryCTA.href}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-border/50 px-6 py-3 text-base font-medium text-foreground transition-all hover:bg-secondary"
+                className="btn-secondary"
               >
                 {secondaryCTA.text}
               </Link>
