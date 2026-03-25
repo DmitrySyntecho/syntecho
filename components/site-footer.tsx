@@ -66,13 +66,13 @@ export function SiteFooter() {
 
               <div className="mt-8 space-y-4">
                 <a
-                  href="tel:+13478784663"
+                  href="tel:8888078315"
                   className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
                 >
                   <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
                     <Phone className="h-4 w-4" />
                   </div>
-                  +1 (347) 878-4663
+                  (888) 807-8315
                 </a>
                 <a
                   href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
@@ -212,8 +212,8 @@ export function SiteFooter() {
 
         {/* Contact Info */}
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <a href="tel:+13478784663" className="hover:text-primary transition-colors">+1 (347) 878-4663</a>
-          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL</span>
+          <a href="tel:8888078315" className="hover:text-primary transition-colors">(888) 807-8315</a>
+          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL, US</span>
         </div>
 
         {/* Bottom Bar */}

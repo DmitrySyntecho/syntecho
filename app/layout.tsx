@@ -86,7 +86,7 @@ const organizationSchema = {
   },
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+1-347-878-4663',
+    telephone: '+1-888-807-8315',
     contactType: 'sales',
     areaServed: 'US',
     availableLanguage: 'English',
@@ -105,7 +105,7 @@ const localBusinessSchema = {
   image: 'https://syntecho.com/logo.png',
   '@id': 'https://syntecho.com',
   url: 'https://syntecho.com',
-  telephone: '+1-347-878-4663',
+  telephone: '+1-888-807-8315',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '700 S. Rosemary Ave, Suite 204',

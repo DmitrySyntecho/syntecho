@@ -27,7 +27,7 @@ export function ServiceSchema({ name, description, url, serviceType = 'Software 
       },
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+1-347-878-4663',
+        telephone: '+1-888-807-8315',
         contactType: 'sales',
       },
     },
