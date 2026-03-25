@@ -9,11 +9,11 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'AI Software Development Company | AI/ML Services | Syntecho',
-  description: 'Custom AI software development and machine learning solutions. Build intelligent systems that automate workflows, improve decisions, and drive business growth.',
-  keywords: 'AI software development, machine learning development, AI development company, artificial intelligence solutions',
+  description: 'Syntecho is a leading AI software development company in the USA offering custom AI/ML software development services and enterprise AI implementation. Get started today.',
+  keywords: 'AI software development, AI/ML development, machine learning development, AI development company, artificial intelligence solutions, custom AI services',
   openGraph: {
     title: 'AI Software Development Company | AI/ML Services | Syntecho',
-    description: 'AI software development that delivers real business value. Custom AI/ML solutions for automation, analytics, and intelligent automation.',
+    description: 'AI software development that delivers real business value. Custom AI/ML solutions for intelligent automation and enterprise systems.',
     type: 'website',
   },
 }

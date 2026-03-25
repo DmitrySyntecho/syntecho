@@ -24,14 +24,13 @@ import { FAQSection } from '@/components/home/faq-section'
 import { CTASection } from '@/components/home/cta-section'
 
 export const metadata = {
-  title: 'Custom Software Development Company | AI Automation & ERP Solutions | Syntecho',
-  description: 'Custom software development company helping businesses build scalable systems, automate operations, and integrate AI-driven solutions.',
-  keywords: 'custom software development, software development company, custom software development services, ai software development company, erp consulting, business automation',
+  title: 'Software Development Company | Custom Software Development | Syntecho',
+  description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+  keywords: 'software development company, custom software development, software development services, software development agency, software development firms, business software solutions',
   openGraph: {
-    title: 'Custom Software Development Company | AI Automation & ERP Solutions | Syntecho',
-    description: 'Custom software development company helping businesses build scalable systems, automate operations, and integrate AI-driven solutions.',
+    title: 'Software Development Company | Custom Software Development | Syntecho',
+    description: 'Leading software development company delivering custom software, AI automation, and enterprise solutions for growing businesses.',
     type: 'website',
-    url: 'https://syntecho.dev',
   },
 }
 

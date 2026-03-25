@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Insurance Software Development | Insurance Tech Solutions | Syntecho',
-  description: 'Insurance software development for policy management, claims processing, underwriting, and insurance platform solutions.',
-  keywords: 'insurance software development, insurance platform, policy management, claims management, insurance technology',
+  title: 'Insurance Software Development Company | Syntecho',
+  description: 'Syntecho is a leading insurance software development company offering custom insurance software development services, policy management, and claims processing solutions.',
+  keywords: 'insurance software development, insurance software development company, insurance platform, policy management, claims management, insurance technology',
   openGraph: {
-    title: 'Insurance Software Development | Insurance Tech Solutions | Syntecho',
+    title: 'Insurance Software Development Company | Syntecho',
     description: 'Insurance software for policy, claims, underwriting, and operational excellence.',
     type: 'website',
   },

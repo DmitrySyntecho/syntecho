@@ -9,8 +9,8 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'SaaS Development Company | SaaS App Development | Syntecho',
-  description: 'Build scalable SaaS platforms with Syntecho. From concept to launch to scale, we develop cloud-native SaaS applications with recurring revenue models.',
-  keywords: 'SaaS development, SaaS development company, cloud application development, multi-tenant SaaS',
+  description: 'Syntecho is a leading SaaS development company offering expert SaaS application development, SaaS software development, and hire SaaS developer services.',
+  keywords: 'SaaS development, SaaS development company, SaaS application development, SaaS software development, cloud application development, hire SaaS developer',
   openGraph: {
     title: 'SaaS Development Company | SaaS App Development | Syntecho',
     description: 'Full-cycle SaaS development for scalable, cloud-native products. We build platforms that scale.',

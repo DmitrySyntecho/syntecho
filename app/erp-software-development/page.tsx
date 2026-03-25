@@ -9,8 +9,8 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Business Software Solutions | ERP Software Development | Syntecho',
-  description: 'ERP software development and Odoo implementation. Build or migrate to powerful enterprise resource planning systems that unify your operations.',
-  keywords: 'ERP software development, ERP implementation, enterprise resource planning, business software',
+  description: 'Syntecho is a leading business software and ERP software development company offering enterprise resource planning solutions and Odoo implementation services.',
+  keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',
   openGraph: {
     title: 'Business Software Solutions | ERP Software Development | Syntecho',
     description: 'ERP and business software solutions for operational excellence. Implementation, customization, and integration.',

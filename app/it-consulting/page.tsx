@@ -9,11 +9,11 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'IT Consulting Company | IT Support for Small Business | Syntecho',
-  description: 'Strategic IT consulting services helping businesses leverage technology for growth. Digital transformation, IT strategy, and technology planning.',
-  keywords: 'IT consulting, IT consulting company, IT strategy, digital transformation, IT planning',
+  description: 'Syntecho delivers expert IT consulting and IT support for small companies. Our IT management company services help businesses scale securely and efficiently.',
+  keywords: 'IT consulting, IT consulting company, IT support, IT support for small business, IT management company, IT consulting services, managed IT support',
   openGraph: {
     title: 'IT Consulting Company | IT Support for Small Business | Syntecho',
-    description: 'Strategic IT consulting to align technology with your business goals. Transform your operations with expert guidance.',
+    description: 'Expert IT consulting and managed support services for growing businesses. Scale with confidence.',
     type: 'website',
   },
 }

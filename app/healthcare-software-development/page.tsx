@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Healthcare Software Development | Healthcare IT Solutions | Syntecho',
-  description: 'Healthcare software development for patient care, HIPAA-compliant systems, EHR/EMR, telemedicine, and clinical management platforms.',
-  keywords: 'healthcare software development, medical software, EHR development, HIPAA compliance, telemedicine software',
+  title: 'Healthcare Software Development Company | Syntecho',
+  description: 'Syntecho is a leading healthcare software development company offering custom healthcare software development services, EHR solutions, and medical software development.',
+  keywords: 'healthcare software development, healthcare software development company, medical software development, EHR development, HIPAA compliance, healthcare IT',
   openGraph: {
-    title: 'Healthcare Software Development | Healthcare IT Solutions | Syntecho',
+    title: 'Healthcare Software Development Company | Syntecho',
     description: 'HIPAA-compliant healthcare software solutions for modern patient care and clinical operations.',
     type: 'website',
   },

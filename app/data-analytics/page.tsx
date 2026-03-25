@@ -9,8 +9,8 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Data Analytics Companies | Data Analytics Services | Syntecho',
-  description: 'Data analytics services turning raw data into actionable business intelligence. Custom analytics platforms, dashboards, and insights.',
-  keywords: 'data analytics, data analytics company, business analytics, data visualization, business intelligence',
+  description: 'Syntecho is among the top data analytics companies offering data analytics consulting, data analytics services, and big data solutions for enterprises.',
+  keywords: 'data analytics companies, data analytics services, data analytics consulting, business analytics, business intelligence, big data analytics',
   openGraph: {
     title: 'Data Analytics Companies | Data Analytics Services | Syntecho',
     description: 'Turn data into competitive advantage. Custom analytics platforms and business intelligence solutions.',

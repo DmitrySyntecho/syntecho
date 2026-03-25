@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Enterprise Software Development Company | Complex Systems | Syntecho',
-  description: 'Enterprise software development for large organizations. We build complex, mission-critical systems that handle scale, security, and regulatory requirements.',
-  keywords: 'enterprise software development, enterprise solutions, large-scale software, mission-critical systems',
+  title: 'Enterprise Software Development Company | Top Software Dev | Syntecho',
+  description: 'Syntecho is a leading enterprise software development company. Explore our top software development companies ranking and custom enterprise solutions for large businesses.',
+  keywords: 'enterprise software development, top software development companies, enterprise software solutions, large-scale software development, mission-critical systems',
   openGraph: {
-    title: 'Enterprise Software Development Company | Complex Systems | Syntecho',
+    title: 'Enterprise Software Development Company | Top Software Dev | Syntecho',
     description: 'Build enterprise-grade systems for large organizations. Scale, security, and reliability built-in.',
     type: 'website',
   },

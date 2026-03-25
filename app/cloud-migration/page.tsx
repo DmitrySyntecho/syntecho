@@ -9,8 +9,8 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Cloud Migration Companies | Cloud Migration Services | Syntecho',
-  description: 'Cloud migration services for seamless infrastructure transitions. Migrate to AWS, Azure, Google Cloud with zero downtime and expert guidance.',
-  keywords: 'cloud migration, cloud migration services, AWS migration, cloud infrastructure, cloud transformation',
+  description: 'Syntecho is a leading cloud migration company offering expert cloud migration services, cloud infrastructure strategy, and seamless cloud transformation solutions.',
+  keywords: 'cloud migration, cloud migration company, cloud migration services, AWS migration, cloud infrastructure, cloud transformation, cloud strategy',
   openGraph: {
     title: 'Cloud Migration Companies | Cloud Migration Services | Syntecho',
     description: 'Expert cloud migration with zero downtime. Secure, planned transitions to cloud infrastructure.',

@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Real Estate Software Development | Property Management Solutions | Syntecho',
-  description: 'Real estate software development for property management, CRM, rental platforms, and real estate marketplace solutions.',
-  keywords: 'real estate software, property management software, real estate CRM, rental platform, property management system',
+  title: 'Real Estate Software Development Company | Syntecho',
+  description: 'Syntecho is a leading real estate software development company offering custom real estate software development services, property management systems, and real estate platform development.',
+  keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',
   openGraph: {
-    title: 'Real Estate Software Development | Property Management Solutions | Syntecho',
+    title: 'Real Estate Software Development Company | Syntecho',
     description: 'Real estate software for property management, tenant relations, and marketplace success.',
     type: 'website',
   },

@@ -8,12 +8,12 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Mobile App Development Company | iOS & Android Development | Syntecho',
-  description: 'Custom mobile app development for iOS and Android. Build scalable, user-friendly mobile applications that drive engagement and revenue.',
-  keywords: 'mobile app development, iOS development, Android development, mobile app developer, cross-platform development',
+  title: 'Mobile App Development Company | Syntecho',
+  description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services. Build your app today.',
+  keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
   openGraph: {
-    title: 'Mobile App Development Company | iOS & Android Development | Syntecho',
-    description: 'Professional mobile app development services for iOS, Android, and cross-platform solutions.',
+    title: 'Mobile App Development Company | Syntecho',
+    description: 'Expert mobile app development for iOS and Android. Custom mobile applications built for business growth.',
     type: 'website',
   },
 }

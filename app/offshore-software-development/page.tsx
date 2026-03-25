@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Offshore Software Development Company | Outsourcing Services | Syntecho',
-  description: 'Offshore software development with onshore quality. Cost-effective development teams delivering enterprise-grade solutions with local oversight.',
-  keywords: 'offshore software development, software outsourcing, offshore development company, nearshore development',
+  title: 'Offshore Software Development Company | Outsourcing | Syntecho',
+  description: 'Syntecho is a trusted offshore software development company offering software development outsourcing, nearshore development, and offshore custom software development.',
+  keywords: 'offshore software development, software outsourcing, offshore software development company, nearshore development, software development outsourcing, offshore developers',
   openGraph: {
-    title: 'Offshore Software Development Company | Outsourcing Services | Syntecho',
+    title: 'Offshore Software Development Company | Outsourcing | Syntecho',
     description: 'Offshore development teams with onshore oversight. Cost-effective, quality solutions.',
     type: 'website',
   },

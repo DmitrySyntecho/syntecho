@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Company | Enterprise Solutions | Syntecho',
-  description: 'Strategic custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms that work exactly how your business works.',
-  keywords: 'custom software development, custom software development services, custom software development company, bespoke software development, enterprise software development',
+  title: 'Custom Software Development Company | Syntecho',
+  description: 'Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions.',
+  keywords: 'custom software development, custom software development company, custom software development services, custom software developer, enterprise software development, bespoke software',
   openGraph: {
-    title: 'Custom Software Development Company | Enterprise Solutions | Syntecho',
+    title: 'Custom Software Development Company | Syntecho',
     description: 'Build strategic custom software systems that give you competitive advantage. From operational platforms to specialized business systems.',
     type: 'website',
   },

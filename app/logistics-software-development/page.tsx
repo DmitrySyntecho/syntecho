@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Logistics Software Development | Supply Chain Solutions | Syntecho',
-  description: 'Logistics software development for supply chain management, fleet tracking, warehouse management, and logistics optimization.',
-  keywords: 'logistics software, supply chain software, fleet management, warehouse management system, logistics platform',
+  title: 'Logistics Software Development Company | Syntecho',
+  description: 'Syntecho builds custom logistics software development solutions including transportation software, supply chain management, and logistics software for enterprises.',
+  keywords: 'logistics software development, logistics software, supply chain software, fleet management, warehouse management, transportation software, logistics platform',
   openGraph: {
-    title: 'Logistics Software Development | Supply Chain Solutions | Syntecho',
+    title: 'Logistics Software Development Company | Syntecho',
     description: 'End-to-end logistics software for supply chain optimization and operational efficiency.',
     type: 'website',
   },

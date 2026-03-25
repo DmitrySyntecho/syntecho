@@ -8,11 +8,11 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Fintech Software Development | Financial Technology Solutions | Syntecho',
-  description: 'Fintech software development for payments, banking, investments, and financial services. Secure, scalable solutions with regulatory compliance.',
-  keywords: 'fintech development, financial software, payment systems, banking software, investment platforms',
+  title: 'Fintech Software Development Company | Banking Software | Syntecho',
+  description: 'Syntecho is a leading fintech software development company offering financial software development, banking software development, and custom financial software solutions.',
+  keywords: 'fintech software development, fintech development company, banking software development, financial software, payment systems, financial technology',
   openGraph: {
-    title: 'Fintech Software Development | Financial Technology Solutions | Syntecho',
+    title: 'Fintech Software Development Company | Banking Software | Syntecho',
     description: 'Secure fintech solutions for payments, banking, and financial services with regulatory compliance built-in.',
     type: 'website',
   },
