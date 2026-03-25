@@ -39,15 +39,8 @@ const servicesItemsColumn2 = [
   { name: 'Software Consulting', href: '/software-consulting/', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
 ]
 
-const solutionsItems = [
-  { name: 'Sales Automation System', href: '/solutions/sales-automation-system', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
-  { name: 'Operations Management', href: '/solutions/operations-management-system', icon: Workflow, color: 'oklch(0.72 0.15 195)' },
-  { name: 'Business Intelligence', href: '/solutions/business-intelligence-dashboard', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
-  { name: 'AI Business Automation', href: '/solutions/ai-business-automation-system', icon: Brain, color: 'oklch(0.7 0.18 250)' },
-  { name: 'Client Portal System', href: '/solutions/client-portal-system', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
-  { name: 'ERP Implementation', href: '/solutions/erp-system-implementation', icon: Cog, color: 'oklch(0.7 0.19 340)' },
-]
-
+// Combined for mobile
+const servicesItems = [...servicesItemsColumn1, ...servicesItemsColumn2]
 
 const industriesItemsColumn1 = [
   { name: 'Healthcare Software', href: '/healthcare-software-development/', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
@@ -67,6 +60,17 @@ const industriesItemsColumn2 = [
   { name: 'Travel Software', href: '/travel-software-development/', icon: Route, color: 'oklch(0.72 0.19 145)' },
 ]
 
+// Combined for mobile
+const industriesItems = [...industriesItemsColumn1, ...industriesItemsColumn2]
+
+const solutionsItems = [
+  { name: 'Sales Automation System', href: '/solutions/sales-automation-system', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
+  { name: 'Operations Management', href: '/solutions/operations-management-system', icon: Workflow, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Business Intelligence', href: '/solutions/business-intelligence-dashboard', icon: BarChart3, color: 'oklch(0.58 0.23 290)' },
+  { name: 'AI Business Automation', href: '/solutions/ai-business-automation-system', icon: Brain, color: 'oklch(0.7 0.18 250)' },
+  { name: 'Client Portal System', href: '/solutions/client-portal-system', icon: LayoutDashboard, color: 'oklch(0.75 0.18 60)' },
+  { name: 'ERP Implementation', href: '/solutions/erp-system-implementation', icon: Cog, color: 'oklch(0.7 0.19 340)' },
+]
 
 
 const resourcesItems = [
