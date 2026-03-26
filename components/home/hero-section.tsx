@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
 import { useEffect, useState, useCallback } from "react";
+import { QuoteFormModal } from "@/components/quote-form-modal";
 
 const rotatingPhrases = [
   "Business Systems.",
@@ -168,6 +168,7 @@ function MetricsCard() {
 
 export function HeroSection() {
   const typedText = useTypewriter(rotatingPhrases);
+  const [modalOpen, setModalOpen] = useState(false);
 
   return (
     <section className="relative overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-14">
@@ -223,17 +224,15 @@ export function HeroSection() {
             </FadeIn>
 
             <FadeIn delay={300}>
-              <div className="mt-8 flex flex-wrap items-center gap-6">
-                <div>
-                  <Link
-                    href="/tools/ai-readiness-assessment"
-                    className="btn-primary group gap-2"
-                  >
-                    Get a Free Consultation
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                  <p className="microcopy">No credit card. 30-min call. Get a custom roadmap.</p>
-                </div>
+              <div className="mt-8">
+                <button
+                  onClick={() => setModalOpen(true)}
+                  className="btn-primary group gap-2"
+                >
+                  Get a Free Consultation
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </button>
+                <p className="microcopy">No credit card. 30-min call. Get a custom roadmap.</p>
               </div>
             </FadeIn>
 
@@ -291,6 +290,8 @@ export function HeroSection() {
           </div>
         </div>
       </div>
+
+      <QuoteFormModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
     </section>
   );
 }

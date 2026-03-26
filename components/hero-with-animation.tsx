@@ -1,8 +1,9 @@
 'use client'
 
-import Link from 'next/link'
+import { useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { QuoteFormModal } from '@/components/quote-form-modal'
 
 type AnimationType = 'code' | 'ai' | 'mobile' | 'cloud' | 'data' | 'erp' | 'web' | 'system'
 
@@ -11,8 +12,9 @@ interface HeroWithAnimationProps {
   description: string
   primaryCTA?: {
     text: string
-    href: string
+    href?: string
   }
+  // secondaryCTA kept in interface for backward compat but no longer rendered
   secondaryCTA?: {
     text: string
     href: string
@@ -23,10 +25,11 @@ interface HeroWithAnimationProps {
 export function HeroWithAnimation({
   title,
   description,
-  primaryCTA = { text: 'Get a Free Consultation', href: '/contact' },
-  secondaryCTA = { text: 'See Our Work', href: '/work' },
+  primaryCTA = { text: 'Get a Free Consultation' },
   animationType,
 }: HeroWithAnimationProps) {
+  const [modalOpen, setModalOpen] = useState(false)
+
   return (
     <section className="relative min-h-screen overflow-hidden py-20">
       <div className="mx-auto max-w-7xl px-6">
@@ -41,23 +44,15 @@ export function HeroWithAnimation({
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
               {description}
             </p>
-            <div className="flex flex-wrap gap-4 pt-4">
-              <div>
-                <Link
-                  href={primaryCTA.href}
-                  className="btn-primary gap-2"
-                >
-                  {primaryCTA.text}
-                  <ArrowRight className="h-5 w-5" />
-                </Link>
-                <p className="microcopy">No credit card required. Free consultation.</p>
-              </div>
-              <Link
-                href={secondaryCTA.href}
-                className="btn-secondary"
+            <div className="pt-4">
+              <button
+                onClick={() => setModalOpen(true)}
+                className="btn-primary gap-2"
               >
-                {secondaryCTA.text}
-              </Link>
+                {primaryCTA.text}
+                <ArrowRight className="h-5 w-5" />
+              </button>
+              <p className="microcopy">No credit card required. Free consultation.</p>
             </div>
           </FadeIn>
 
@@ -67,6 +62,8 @@ export function HeroWithAnimation({
           </FadeIn>
         </div>
       </div>
+
+      <QuoteFormModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
     </section>
   )
 }
