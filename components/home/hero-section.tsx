@@ -234,12 +234,6 @@ export function HeroSection() {
                   </Link>
                   <p className="microcopy">No credit card. 30-min call. Get a custom roadmap.</p>
                 </div>
-                <Link
-                  href="/how-we-work"
-                  className="btn-secondary"
-                >
-                  See How It Works
-                </Link>
               </div>
             </FadeIn>
 
