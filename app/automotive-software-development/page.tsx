@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/automotive-software-development',
   },
-  title: 'Automotive Software Development | Fleet & Connected Vehicle Solutions | Syntecho',
-  description: 'Automotive software development for connected vehicles and fleet management. Build telematics, diagnostics, and mobility solutions.',
+  title: 'Automotive Software Development Company | Syntecho',
+  description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   keywords: 'automotive software development, connected vehicles, fleet management, telematics, vehicle diagnostics',
   openGraph: {
     title: 'Automotive Software Development | Fleet & Connected Vehicle Solutions | Syntecho',
@@ -76,7 +76,7 @@ export default function AutomotiveSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Automotive Software Development for Connected Vehicles"
+        title="Automotive Software Development Company for Connected Vehicles"
         description="Syntecho builds fleet management and connected vehicle platforms. From telematics to diagnostics, we deliver scalable automotive software solutions."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

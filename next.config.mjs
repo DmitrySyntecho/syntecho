@@ -75,6 +75,12 @@ const nextConfig = {
       destination: '/offshore-software-development/',
       permanent: true,
     },
+    // Indexed legacy URLs — 301 to canonical equivalents
+    {
+      source: '/services/support-scale',
+      destination: '/services/ai-automation-services',
+      permanent: true,
+    },
     // Industry redirects
     {
       source: '/industries/healthcare',

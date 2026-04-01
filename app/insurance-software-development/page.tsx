@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/insurance-software-development',
   },
   title: 'Insurance Software Development Company | Syntecho',
-  description: 'Syntecho is a leading insurance software development company offering custom insurance software development services, policy management, and claims processing solutions.',
+  description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
   keywords: 'insurance software development, insurance software development company, insurance platform, policy management, claims management, insurance technology',
   openGraph: {
     title: 'Insurance Software Development Company | Syntecho',
@@ -76,7 +76,7 @@ export default function InsuranceSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Insurance Software Development for Modern Insurance Operations"
+        title="Insurance Software Development Company for Carriers & Insurtechs"
         description="Syntecho builds insurance software that automates operations and improves customer experience. From policies to claims, we deliver secure, compliant solutions for insurers."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/cloud-migration',
   },
   title: 'Cloud Migration Companies | Cloud Migration Services | Syntecho',
-  description: 'Syntecho is a leading cloud migration company offering expert cloud migration services, cloud infrastructure strategy, and seamless cloud transformation solutions.',
+  description: 'Syntecho is among the best cloud migration companies in the USA offering IT service management and cloud migration services for manufacturing and enterprise businesses.',
   keywords: 'cloud migration, cloud migration company, cloud migration services, AWS migration, cloud infrastructure, cloud transformation, cloud strategy',
   openGraph: {
     title: 'Cloud Migration Companies | Cloud Migration Services | Syntecho',

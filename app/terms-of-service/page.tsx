@@ -4,7 +4,7 @@ import { ArrowLeft } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Syntecho',
-  description: 'Terms of Service for Syntecho. Read our terms and conditions for using our services.',
+  description: 'Read the Syntecho Terms of Service governing the use of our website, software development services, and digital products.',
   alternates: {
     canonical: '/terms-of-service',
   },

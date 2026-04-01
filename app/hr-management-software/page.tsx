@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software',
   },
-  title: 'HR Management Software | Human Resources System | Syntecho',
-  description: 'HR management software development for businesses. Build HRIS platforms with payroll, benefits, employee management, and compliance automation.',
+  title: 'Human Resource Management System Software | HRMS | Syntecho',
+  description: 'Syntecho builds custom human resource management system software (HRMS) for businesses seeking automated HR, payroll, and workforce management solutions.',
   keywords: 'HR management software, HRIS, payroll system, employee management, human resources platform',
   openGraph: {
     title: 'HR Management Software | Human Resources System | Syntecho',
@@ -76,7 +76,7 @@ export default function HRSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="HR Management Software for Employee Operations"
+        title="Human Resource Management System Software for Automated Workforce Operations"
         description="Syntecho builds HRIS platforms for human resources. From payroll to benefits, we deliver HR software that streamlines operations and improves compliance."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

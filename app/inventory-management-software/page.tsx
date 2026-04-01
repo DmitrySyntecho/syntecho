@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software',
   },
-  title: 'Inventory Management Software | Stock Tracking & Fulfillment | Syntecho',
-  description: 'Inventory management software development for retail and warehouses. Build custom inventory systems with real-time tracking and fulfillment automation.',
+  title: 'Inventory Software Management | Inventory Management Program | Syntecho',
+  description: 'Syntecho builds custom inventory software management and inventory management programs for businesses seeking real-time stock control and automation.',
   keywords: 'inventory management software, inventory tracking, warehouse management, stock management, fulfillment',
   openGraph: {
     title: 'Inventory Management Software | Stock Tracking & Fulfillment | Syntecho',
@@ -76,7 +76,7 @@ export default function InventorySoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Inventory Management Software for Supply Chain Optimization"
+        title="Inventory Software Management for Real-Time Stock Control & Automation"
         description="Syntecho builds inventory management systems for retail and warehouses. From real-time tracking to fulfillment automation, we deliver supply chain software."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

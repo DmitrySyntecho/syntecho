@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development',
   },
-  title: 'Travel Software Development | Booking & Reservation Systems | Syntecho',
-  description: 'Travel software development for tourism and hospitality. Build booking systems, reservation platforms, and travel management software.',
+  title: 'Travel Software Development Company | Syntecho',
+  description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
   keywords: 'travel software development, booking system, travel reservation, tourism software, hospitality platform',
   openGraph: {
     title: 'Travel Software Development | Booking & Reservation Systems | Syntecho',
@@ -76,7 +76,7 @@ export default function TravelSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Travel Software Development for Booking & Reservations"
+        title="Travel Software Development Company for Booking & Portal Solutions"
         description="Syntecho builds travel software platforms for tourism and hospitality. From booking systems to destination management, we deliver travel solutions that drive revenue."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

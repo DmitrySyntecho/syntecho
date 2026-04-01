@@ -76,7 +76,7 @@ export default function FintechSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Fintech Software Development for Financial Innovation"
+        title="Fintech Software Development Company for Banks & Startups"
         description="Syntecho builds secure, compliant fintech solutions for payments, banking, and investments. From payment processors to investment platforms, we deliver technology that powers financial services."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

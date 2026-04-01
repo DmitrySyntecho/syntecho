@@ -77,7 +77,7 @@ export default function HealthcareSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Healthcare Software Development for Patient Care Innovation"
+        title="Healthcare Software Development Company for HIPAA-Compliant Systems"
         description="Syntecho builds HIPAA-compliant healthcare software that improves patient outcomes. From EHR systems to telemedicine platforms, we deliver secure, scalable solutions for modern healthcare."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

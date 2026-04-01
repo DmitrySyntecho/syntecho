@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/accounting-software-development',
   },
-  title: 'Accounting Software Development | Financial Management Systems | Syntecho',
-  description: 'Accounting software development for businesses and accountants. Build custom accounting systems, financial reporting, and compliance management.',
+  title: 'Custom Accounting Software Development | Syntecho',
+  description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   keywords: 'accounting software development, financial management, bookkeeping software, accounting system',
   openGraph: {
     title: 'Accounting Software Development | Financial Management Systems | Syntecho',
@@ -76,7 +76,7 @@ export default function AccountingSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Accounting Software Development for Financial Control"
+        title="Custom Accounting Software Development for Finance Teams & SMBs"
         description="Syntecho builds custom accounting systems for businesses and accountants. From invoicing to reporting, we deliver financial management software that scales."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

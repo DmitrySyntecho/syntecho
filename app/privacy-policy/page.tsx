@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Syntecho',
-  description: 'Learn how Syntecho collects, uses, and protects your personal information.',
+  description: 'Read the Syntecho Privacy Policy to understand how we collect, use, and protect your personal data and information.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://syntecho.com/privacy-policy' },
 }

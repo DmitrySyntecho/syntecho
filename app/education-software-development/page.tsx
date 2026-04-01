@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/education-software-development',
   },
-  title: 'Education Software Development | EdTech Solutions | Syntecho',
-  description: 'Education software development for online learning. Build LMS platforms, student portals, and educational applications for schools and universities.',
+  title: 'Education Software Development Company | eLearning | Syntecho',
+  description: 'Syntecho is a trusted education software development company offering eLearning software development, custom education software, and e-learning platform solutions.',
   keywords: 'education software development, EdTech, learning management system, LMS, student portal, online learning',
   openGraph: {
     title: 'Education Software Development | EdTech Solutions | Syntecho',
@@ -76,7 +76,7 @@ export default function EducationSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Education Software Development for Digital Learning"
+        title="Education Software Development Company for Modern eLearning"
         description="Syntecho builds LMS platforms and EdTech solutions that transform education. From student portals to learning analytics, we deliver scalable education software."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

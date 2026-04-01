@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/real-estate-software-development',
   },
   title: 'Real Estate Software Development Company | Syntecho',
-  description: 'Syntecho is a leading real estate software development company offering custom real estate software development services, property management systems, and real estate platform development.',
+  description: 'Syntecho is a leading real estate software development company offering custom real estate software development for property management, CRM, and MLS platforms.',
   keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',
   openGraph: {
     title: 'Real Estate Software Development Company | Syntecho',
@@ -76,7 +76,7 @@ export default function RealEstateSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Real Estate Software Development for Property Success"
+        title="Real Estate Software Development Company for Property & CRM Platforms"
         description="Syntecho builds real estate software that streamlines operations and improves customer experience. From property management to marketplaces, we deliver solutions that scale your business."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

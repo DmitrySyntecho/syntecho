@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development',
   },
-  title: 'Ecommerce Software Development | Online Store Solutions | Syntecho',
-  description: 'Ecommerce software development for online retail. Build scalable shopping platforms with payment integration, inventory management, and customer analytics.',
+  title: 'Ecommerce Software Development Company | Custom Retail | Syntecho',
+  description: 'Syntecho is a leading ecommerce software development company offering custom retail software development and retail software development company services.',
   keywords: 'ecommerce software development, online store, shopping cart, payment processing, inventory management',
   openGraph: {
     title: 'Ecommerce Software Development | Online Store Solutions | Syntecho',
@@ -76,7 +76,7 @@ export default function EcommerceSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Ecommerce Software Development for Retail Growth"
+        title="Ecommerce Software Development Company for Retail & Online Growth"
         description="Syntecho builds powerful online stores with secure payments, inventory management, and sales analytics. Scale your retail business with a custom ecommerce platform."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

@@ -76,7 +76,7 @@ export default function LogisticsSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Logistics Software Development for Supply Chain Optimization"
+        title="Logistics Software Development for Supply Chain Automation"
         description="Syntecho builds logistics software that optimizes your supply chain. From fleet tracking to warehouse management, we deliver systems that reduce costs and improve efficiency."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

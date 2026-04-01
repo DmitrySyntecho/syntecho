@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing',
   },
-  title: 'IT Outsourcing Services | IT Staffing | Syntecho',
-  description: 'IT outsourcing and staffing services for technical talent. Scale your team with experienced developers, architects, and IT professionals.',
+  title: 'IT Outsourcing Company | IT Outsourcing Services | Syntecho',
+  description: 'Syntecho is a trusted IT outsourcing company providing IT outsourcing services to businesses looking to scale engineering teams efficiently.',
   keywords: 'IT outsourcing, IT staffing, software staff augmentation, dedicated developer teams, IT staffing companies',
   openGraph: {
     title: 'IT Outsourcing Services | IT Staffing | Syntecho',
@@ -76,7 +76,7 @@ export default function ITOutsourcingPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="IT Outsourcing Services for Flexible Technical Capacity"
+        title="IT Outsourcing Company for Scalable Engineering Teams"
         description="Syntecho provides IT outsourcing and staffing services with experienced developers and architects. Scale your team cost-effectively with expert talent."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

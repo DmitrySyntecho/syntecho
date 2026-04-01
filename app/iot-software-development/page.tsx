@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development',
   },
-  title: 'IoT Software Development | IoT Solutions | Syntecho',
-  description: 'IoT software development for connected devices and systems. Build scalable IoT platforms with sensor integration, analytics, and cloud connectivity.',
+  title: 'IoT Software Development Company | Custom IoT Solutions | Syntecho',
+  description: 'Syntecho is a leading IoT software development company delivering custom software development for IoT devices, sensors, and connected systems.',
   keywords: 'IoT software development, Internet of Things, IoT applications, connected devices, IoT platforms',
   openGraph: {
     title: 'IoT Software Development | IoT Solutions | Syntecho',
@@ -76,7 +76,7 @@ export default function IoTSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="IoT Software Development for Connected Operations"
+        title="IoT Software Development Company for Connected Devices & Systems"
         description="Syntecho builds IoT platforms that connect devices and systems. From sensors to cloud analytics, we deliver scalable solutions for smart operations."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

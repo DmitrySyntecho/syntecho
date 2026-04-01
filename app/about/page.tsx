@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/about',
   },
-  title: 'About Us | Syntecho | Custom Software Development Company',
-  description: 'Syntecho is a full-cycle software development company specializing in business systems engineering, AI automation, and ERP solutions for growing companies.',
+  title: 'About Us | Syntecho Software Development Company',
+  description: 'Learn about Syntecho, a leading software development company dedicated to building scalable digital products and enterprise solutions.',
 }
 
 const values = [
@@ -57,7 +57,7 @@ export default function AboutPage() {
         <div className="relative mx-auto max-w-7xl px-6 text-center">
           <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
           <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-            Full-Cycle Software Development
+            About Syntecho
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-foreground/70">
             We engineer the systems that power growing businesses -- from initial architecture
