@@ -1,4 +1,4 @@
-// Rebuild trigger
+// Rebuild trigger — deploy
 import { HeroSection } from '@/components/home/hero-section'
 import { ClientLogoBanner } from '@/components/client-logo-banner'
 import { IntegrationsSection } from '@/components/home/integrations-section'
