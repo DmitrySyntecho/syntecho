@@ -203,7 +203,7 @@ export default function FormThankYou() {
           {/* CTA Section */}
           <div className="mb-8">
             <a
-              href="https://calendar.iclosed.com/syntecho"
+              href="https://app.iclosed.io/e/igorulasenka/systems-strategy-session"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200 active:scale-95 shadow-lg hover:shadow-xl text-lg w-full md:w-auto"
@@ -259,7 +259,7 @@ export default function FormThankYou() {
         )}
 
         {/* Hidden iClosed Calendar - loaded in background */}
-        <script async src="https://calendar.iclosed.com/syntecho" />
+        <script async src="https://app.iclosed.io/assets/widget.js" />
       </div>
     </main>
   )

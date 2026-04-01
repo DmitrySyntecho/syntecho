@@ -100,10 +100,7 @@ const organizationSchema = {
     areaServed: 'US',
     availableLanguage: 'English',
   },
-  sameAs: [
-    'https://www.linkedin.com/company/syntecho',
-    'https://twitter.com/syntecho',
-  ],
+  sameAs: [],
 }
 
 // LocalBusiness Schema (JSON-LD)
