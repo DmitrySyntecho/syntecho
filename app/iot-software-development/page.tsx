@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development',
   },
-  title: 'IoT Software Development Company | Custom IoT Solutions | Syntecho',
-  description: 'Syntecho is a leading IoT software development company delivering custom software development for IoT devices, sensors, and connected systems.',
+  title: 'IoT Software Development Company | Syntecho',
+  description: 'Syntecho builds custom IoT software for connected devices, sensors, and real-time data systems across industrial and commercial applications.',
   keywords: 'IoT software development, Internet of Things, IoT applications, connected devices, IoT platforms',
   openGraph: {
-    title: 'IoT Software Development | IoT Solutions | Syntecho',
+    title: 'IoT Software Development Company | Syntecho',
     description: 'Enterprise IoT solutions for connected operations and real-time insights.',
     type: 'website',
   },

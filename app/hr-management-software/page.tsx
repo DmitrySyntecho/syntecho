@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software',
   },
-  title: 'Human Resource Management System Software | HRMS | Syntecho',
-  description: 'Syntecho builds custom human resource management system software (HRMS) for businesses seeking automated HR, payroll, and workforce management solutions.',
+  title: 'HR Management Software Development | Syntecho',
+  description: 'Syntecho builds custom HR management software for payroll automation, employee management, and workforce analytics for growing businesses.',
   keywords: 'HR management software, HRIS, payroll system, employee management, human resources platform',
   openGraph: {
-    title: 'HR Management Software | Human Resources System | Syntecho',
+    title: 'HR Management Software Development | Syntecho',
     description: 'Enterprise HR management software for employee and payroll operations.',
     type: 'website',
   },

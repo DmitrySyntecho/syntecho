@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development',
   },
-  title: 'Enterprise Software Development Company | Top Software Dev | Syntecho',
-  description: 'Syntecho is a leading enterprise software development company. Explore our top software development companies ranking and custom enterprise solutions for large businesses.',
+  title: 'Enterprise Software Development Company | Syntecho',
+  description: 'Syntecho builds enterprise software for large organizations — ERP systems, AI platforms, and mission-critical infrastructure with full scalability.',
   keywords: 'enterprise software development, top software development companies, enterprise software solutions, large-scale software development, mission-critical systems',
   openGraph: {
-    title: 'Enterprise Software Development Company | Top Software Dev | Syntecho',
+    title: 'Enterprise Software Development Company | Syntecho',
     description: 'Build enterprise-grade systems for large organizations. Scale, security, and reliability built-in.',
     type: 'website',
   },

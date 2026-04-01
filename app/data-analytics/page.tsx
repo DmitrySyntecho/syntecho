@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics',
   },
-  title: 'Data Analytics Companies | Data Analytics Services | Syntecho',
-  description: 'Syntecho is among the top data analytics companies offering data analytics consulting, data analytics services, and big data solutions for enterprises.',
+  title: 'Data Analytics Services Company | Syntecho',
+  description: 'Syntecho builds custom data analytics platforms, BI dashboards, and reporting systems to turn business data into actionable intelligence.',
   keywords: 'data analytics companies, data analytics services, data analytics consulting, business analytics, business intelligence, big data analytics',
   openGraph: {
-    title: 'Data Analytics Companies | Data Analytics Services | Syntecho',
+    title: 'Data Analytics Services Company | Syntecho',
     description: 'Turn data into competitive advantage. Custom analytics platforms and business intelligence solutions.',
     type: 'website',
   },

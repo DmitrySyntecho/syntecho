@@ -11,7 +11,7 @@ import { ServiceSchema } from '@/components/service-schema'
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Company | Syntecho',
-  description: 'Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions.',
+  description: 'Syntecho is a custom software development company building scalable, enterprise-grade software for growing businesses across the United States.',
   keywords: 'custom software development, custom software development company, custom software development services, custom software developer, enterprise software development, bespoke software',
   alternates: {
     canonical: '/custom-software-development',

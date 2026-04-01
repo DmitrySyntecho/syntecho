@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/fintech-software-development',
   },
-  title: 'Fintech Software Development Company | Banking Software | Syntecho',
-  description: 'Syntecho is a leading fintech software development company offering financial software development, banking software development, and custom financial software solutions.',
+  title: 'Fintech Software Development Company | Syntecho',
+  description: 'Syntecho builds custom fintech software for payments, lending, banking, and financial compliance — secure, scalable, and regulation-ready.',
   keywords: 'fintech software development, fintech development company, banking software development, financial software, payment systems, financial technology',
   openGraph: {
-    title: 'Fintech Software Development Company | Banking Software | Syntecho',
+    title: 'Fintech Software Development Company | Syntecho',
     description: 'Secure fintech solutions for payments, banking, and financial services with regulatory compliance built-in.',
     type: 'website',
   },

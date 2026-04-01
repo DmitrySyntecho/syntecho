@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://syntecho.com/it-consulting/',
   },
-  title: 'IT Consulting Company | IT Support for Small Business | Syntecho',
-  description: 'Syntecho delivers expert IT consulting and IT support for small companies. Our IT management company services help businesses scale securely and efficiently.',
+  title: 'IT Consulting Company for Small Business | Syntecho',
+  description: 'Syntecho provides IT consulting and managed IT support for small and mid-size businesses — strategy, security, and infrastructure guidance.',
   keywords: 'IT consulting, IT consulting company, IT support, IT support for small business, IT management company, IT consulting services, managed IT support',
   openGraph: {
-    title: 'IT Consulting Company | IT Support for Small Business | Syntecho',
+    title: 'IT Consulting Company for Small Business | Syntecho',
     description: 'Syntecho delivers expert IT consulting and IT support for small companies. Our IT management company services help businesses scale securely and efficiently.',
     type: 'website',
   },

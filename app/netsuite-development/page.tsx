@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/netsuite-development',
   },
-  title: 'NetSuite Developer | NetSuite Development Services | Syntecho',
-  description: 'Syntecho provides expert NetSuite developer services including NetSuite development, NetSuite API development, and hire NetSuite developers for custom ERP solutions.',
+  title: 'NetSuite Development Services | Syntecho',
+  description: 'Syntecho provides expert NetSuite development services — custom scripts, workflows, integrations, and module builds for NetSuite ERP environments.',
   keywords: 'NetSuite developer, NetSuite development, NetSuite API development, NetSuite customization, ERP implementation',
   openGraph: {
-    title: 'NetSuite Developer | NetSuite Development Services | Syntecho',
+    title: 'NetSuite Development Services | Syntecho',
     description: 'Syntecho provides expert NetSuite developer services including NetSuite development, NetSuite API development, and hire NetSuite developers.',
     type: 'website',
   },

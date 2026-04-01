@@ -12,10 +12,10 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: 'Software Development Company | Custom Software Development | Syntecho',
+    default: 'Custom Software Development Company | Syntecho',
     template: '%s | Syntecho',
   },
-  description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+  description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
   generator: 'v0.app',
   metadataBase: new URL('https://syntecho.com'),
   alternates: {
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://syntecho.com',
     siteName: 'Syntecho',
-    title: 'Software Development Company | Custom Software Development | Syntecho',
-    description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+    title: 'Custom Software Development Company | Syntecho',
+    description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
     images: [
       {
         url: 'https://syntecho.com/images/og-default.png',
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Software Development Company | Custom Software Development | Syntecho',
-    description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+    title: 'Custom Software Development Company | Syntecho',
+    description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
     images: ['https://syntecho.com/images/og-default.png'],
   },
   icons: {

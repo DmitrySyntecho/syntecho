@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software',
   },
-  title: 'Inventory Software Management | Inventory Management Program | Syntecho',
-  description: 'Syntecho builds custom inventory software management and inventory management programs for businesses seeking real-time stock control and automation.',
+  title: 'Inventory Management Software Development | Syntecho',
+  description: 'Syntecho builds custom inventory management software for real-time stock control, warehouse automation, and supply chain visibility.',
   keywords: 'inventory management software, inventory tracking, warehouse management, stock management, fulfillment',
   openGraph: {
-    title: 'Inventory Management Software | Stock Tracking & Fulfillment | Syntecho',
+    title: 'Inventory Management Software Development | Syntecho',
     description: 'Enterprise inventory management for supply chain optimization.',
     type: 'website',
   },

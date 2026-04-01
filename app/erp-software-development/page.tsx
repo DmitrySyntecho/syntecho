@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development',
   },
-  title: 'Business Software Solutions | ERP Software Development | Syntecho',
-  description: 'Syntecho delivers business software solutions including ERP software development and NetSuite development services for growing enterprises.',
+  title: 'ERP Software Development Company | Syntecho',
+  description: 'Syntecho builds custom ERP systems and implements leading platforms like NetSuite and Odoo for growing mid-market and enterprise companies.',
   keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',
   openGraph: {
-    title: 'Business Software Solutions | ERP Software Development | Syntecho',
+    title: 'ERP Software Development Company | Syntecho',
     description: 'ERP and business software solutions for operational excellence. Implementation, customization, and integration.',
     type: 'website',
   },

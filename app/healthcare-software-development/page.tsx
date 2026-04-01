@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Healthcare Software Development Company | Syntecho',
-  description: 'Syntecho is a leading healthcare software development company offering custom healthcare software development services, EHR solutions, and medical software development.',
+  description: 'Syntecho builds HIPAA-compliant healthcare software — EHR systems, patient portals, telehealth platforms, and clinical data management tools.',
   keywords: 'healthcare software development, healthcare software development company, medical software development, EHR development, HIPAA compliance, healthcare IT',
   alternates: {
     canonical: '/healthcare-software-development',

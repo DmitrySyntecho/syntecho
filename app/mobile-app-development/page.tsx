@@ -9,7 +9,7 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Mobile App Development Company | Syntecho',
-  description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services. Build your app today.',
+  description: 'Syntecho builds native iOS and Android apps plus cross-platform mobile solutions for startups and enterprise companies across every industry.',
   keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
   alternates: {
     canonical: '/mobile-app-development',

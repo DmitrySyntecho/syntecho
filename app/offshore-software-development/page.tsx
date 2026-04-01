@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://syntecho.com/offshore-software-development/',
   },
-  title: 'Offshore Software Development Company | Outsourcing | Syntecho',
-  description: 'Syntecho is a trusted offshore software development company offering software development outsourcing, nearshore development, and offshore custom software development.',
+  title: 'Offshore Software Development Company | Syntecho',
+  description: 'Syntecho provides offshore software development services with dedicated teams, transparent delivery, and onshore-quality engineering standards.',
   keywords: 'offshore software development, software outsourcing, offshore software development company, nearshore development, software development outsourcing, offshore developers',
   openGraph: {
-    title: 'Offshore Software Development Company | Outsourcing | Syntecho',
+    title: 'Offshore Software Development Company | Syntecho',
     description: 'Offshore development teams with onshore oversight. Cost-effective, quality solutions.',
     type: 'website',
   },
