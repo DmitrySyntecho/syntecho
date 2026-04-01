@@ -3,8 +3,11 @@ import Link from 'next/link'
 import { ArrowRight, Shield, Lock, Eye, Server, FileCheck, RefreshCw } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Security & Compliance | Syntheco',
-  description: 'How Syntheco protects client data, ensures compliance, and maintains enterprise-grade security across all projects and platforms.',
+  alternates: {
+    canonical: '/security',
+  },
+  title: 'Security & Compliance | Syntecho',
+  description: 'How Syntecho protects client data, ensures compliance, and maintains enterprise-grade security across all projects and platforms.',
 }
 
 const practices = [
@@ -139,7 +142,7 @@ export default function SecurityPage() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
             >
               Get an Assessment <ArrowRight className="h-4 w-4" />

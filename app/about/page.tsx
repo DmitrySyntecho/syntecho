@@ -3,8 +3,11 @@ import Link from 'next/link'
 import { ArrowRight, Target, Zap, Users, Shield } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'About Us | Syntheco',
-  description: 'Full-cycle software development company specializing in business systems engineering and AI automation for growing companies.',
+  alternates: {
+    canonical: '/about',
+  },
+  title: 'About Us | Syntecho Software Development Company',
+  description: 'Learn about Syntecho, a leading software development company dedicated to building scalable digital products and enterprise solutions.',
 }
 
 const values = [
@@ -52,9 +55,9 @@ export default function AboutPage() {
           <div className="vignette absolute inset-0" />
         </div>
         <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntheco</span>
+          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
           <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-            Full-Cycle Software Development
+            About Syntecho
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-foreground/70">
             We engineer the systems that power growing businesses -- from initial architecture
@@ -134,7 +137,7 @@ export default function AboutPage() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
             >
               Get an Assessment <ArrowRight className="h-4 w-4" />

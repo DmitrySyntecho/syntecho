@@ -131,7 +131,7 @@ export function AITeaserSection() {
         <FadeIn delay={500}>
           <div className="mt-12 text-center">
             <Link
-              href="/ai-automation"
+              href="/services/ai-automation-services"
               className="group inline-flex items-center gap-2 rounded-xl bg-accent/10 px-6 py-3 text-sm font-semibold text-accent transition-all hover:bg-accent/20"
             >
               Explore AI Automation <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

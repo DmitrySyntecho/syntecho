@@ -1,19 +1,20 @@
-'use client'
-
-import { useState } from 'react'
-import { Send, Mail, Phone, MapPin, Clock, ChevronDown } from 'lucide-react'
+import type { Metadata } from 'next'
+import { Phone, MapPin, Clock, ChevronDown } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
-import { cn } from '@/lib/utils'
+import { ContactForm } from '@/components/contact-form'
 
-const systemOptions = [
-  'HubSpot', 'Salesforce', 'Stripe', 'QuickBooks', 'WordPress',
-  'Shopify', 'AWS', 'Custom API', 'Other',
-]
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/contact',
+  },
+  title: 'Contact Us | Syntecho',
+  description: 'Get in touch with Syntecho to discuss your next custom software development, AI, or IT consulting project.',
+}
 
 const faqs = [
   {
     question: 'How quickly can you start?',
-    answer: 'Most projects can kick off within 1-2 weeks of signing. We start with a discovery session to align on scope and timeline.',
+    answer: 'Most projects kick off within 1–2 weeks of signing. We start with a discovery session to align on scope and timeline.',
   },
   {
     question: 'What does a typical project cost?',
@@ -21,51 +22,32 @@ const faqs = [
   },
   {
     question: 'Do you work with startups?',
-    answer: 'Yes. We work with companies of all sizes, from funded startups building their first product to enterprises modernizing legacy systems.',
-  },
-  {
-    question: 'Can you work with our existing development team?',
-    answer: 'Absolutely. We can augment your team for specific skills or projects, or work independently and integrate with your existing workflows.',
+    answer: 'Yes. We work with companies of all sizes — from funded startups building their first product to enterprises modernizing legacy systems.',
   },
   {
     question: 'What happens after the project launches?',
     answer: 'We offer ongoing support and maintenance packages. Every project includes 30 days of post-launch support at no extra cost.',
   },
-  {
-    question: 'How do you handle communication?',
-    answer: 'Weekly status updates, shared project board, and direct access to your project manager via Slack or email. No layers of bureaucracy.',
-  },
 ]
 
 export default function ContactPage() {
-  const [selectedSystems, setSelectedSystems] = useState<string[]>([])
-  const [openFaq, setOpenFaq] = useState<number | null>(null)
-
-  const toggleSystem = (system: string) => {
-    setSelectedSystems((prev) =>
-      prev.includes(system) ? prev.filter((s) => s !== system) : [...prev, system]
-    )
-  }
-
   return (
     <>
       {/* Hero */}
       <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/15 blur-[160px]" />
+          <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/10 blur-[160px]" />
           <div className="vignette absolute inset-0" />
         </div>
         <div className="relative mx-auto max-w-7xl px-6 text-center">
           <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Book a Call</span>
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
             <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              Let&apos;s talk about{' '}
-              <span className="gradient-text">your systems</span>
+              Contact Our Team
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Tell us what you&apos;re working with and we&apos;ll come back with a clear plan.
-              No sales pitch -- just a real conversation with an engineer.
+              Tell us about your project and we&apos;ll come back with a clear plan — no sales pitch, just a real conversation.
             </p>
           </FadeIn>
         </div>
@@ -75,175 +57,82 @@ export default function ContactPage() {
       <section className="relative pb-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid gap-12 lg:grid-cols-3 lg:gap-16">
-            {/* Form */}
+
+            {/* Contact Form */}
             <div className="lg:col-span-2">
               <FadeIn>
-                <form
-                  className="space-y-6 rounded-2xl border border-border/50 bg-card p-8"
-                  onSubmit={(e) => e.preventDefault()}
-                >
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label htmlFor="contact-name" className="mb-2 block text-sm font-medium text-foreground">
-                        Name <span className="text-destructive">*</span>
-                      </label>
-                      <input
-                        id="contact-name"
-                        type="text"
-                        required
-                        placeholder="John Doe"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="contact-email" className="mb-2 block text-sm font-medium text-foreground">
-                        Email <span className="text-destructive">*</span>
-                      </label>
-                      <input
-                        id="contact-email"
-                        type="email"
-                        required
-                        placeholder="john@company.com"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label htmlFor="contact-company" className="mb-2 block text-sm font-medium text-foreground">
-                        Company
-                      </label>
-                      <input
-                        id="contact-company"
-                        type="text"
-                        placeholder="Acme Inc."
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="contact-website" className="mb-2 block text-sm font-medium text-foreground">
-                        Website URL
-                      </label>
-                      <input
-                        id="contact-website"
-                        type="url"
-                        placeholder="https://acme.com"
-                        className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label htmlFor="contact-phone" className="mb-2 block text-sm font-medium text-foreground">
-                      Phone
-                    </label>
-                    <input
-                      id="contact-phone"
-                      type="tel"
-                      placeholder="+1 (555) 000-0000"
-                      className="w-full rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-3 block text-sm font-medium text-foreground">
-                      What systems do you currently use?
-                    </label>
-                    <div className="flex flex-wrap gap-2">
-                      {systemOptions.map((system) => (
-                        <button
-                          key={system}
-                          type="button"
-                          onClick={() => toggleSystem(system)}
-                          className={cn(
-                            'rounded-lg border px-3 py-1.5 text-xs font-medium transition-all',
-                            selectedSystems.includes(system)
-                              ? 'border-primary bg-primary/20 text-primary'
-                              : 'border-border bg-secondary text-secondary-foreground hover:border-primary/50'
-                          )}
-                        >
-                          {system}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div>
-                    <label htmlFor="contact-message" className="mb-2 block text-sm font-medium text-foreground">
-                      Describe your project <span className="text-destructive">*</span>
-                    </label>
-                    <textarea
-                      id="contact-message"
-                      rows={5}
-                      required
-                      placeholder="Tell us about your current setup, pain points, and what you'd like to achieve..."
-                      className="w-full resize-none rounded-xl border border-border bg-input px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 transition-colors focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-primary to-accent/80 px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30 sm:w-auto"
-                  >
-                    Request a Project Review <Send className="h-4 w-4" />
-                  </button>
-                </form>
+                <ContactForm variant="full" />
               </FadeIn>
             </div>
 
             {/* Contact Info */}
-            <div>
+            <div className="space-y-6">
               <FadeIn delay={100}>
-                <div className="space-y-6">
-                  <div className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                    <h3 className="mb-5 text-lg font-semibold text-foreground">Get in touch</h3>
-                    <div className="space-y-4">
-                      <div className="flex items-start gap-3">
-                        <Mail className="mt-0.5 h-5 w-5 text-primary" />
-                        <div>
-                          <p className="text-sm font-medium text-foreground">Email</p>
-                          <a href="mailto:contact@syntheco.dev" className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                            contact@syntheco.dev
-                          </a>
-                        </div>
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                  <h2 className="mb-5 text-lg font-semibold text-slate-900">Contact details</h2>
+                  <div className="space-y-5">
+                    <div className="flex items-start gap-3">
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                        <Phone className="h-4 w-4" />
                       </div>
-                      <div className="flex items-start gap-3">
-                        <Phone className="mt-0.5 h-5 w-5 text-primary" />
-                        <div>
-                          <p className="text-sm font-medium text-foreground">Phone</p>
-                          <a href="tel:+15550000000" className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                            +1 (555) 000-0000
-                          </a>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <MapPin className="mt-0.5 h-5 w-5 text-primary" />
-                        <div>
-                          <p className="text-sm font-medium text-foreground">Location</p>
-                          <p className="text-sm text-muted-foreground">United States</p>
-                        </div>
-                      </div>
-                      <div className="flex items-start gap-3">
-                        <Clock className="mt-0.5 h-5 w-5 text-primary" />
-                        <div>
-                          <p className="text-sm font-medium text-foreground">Response Time</p>
-                          <p className="text-sm text-muted-foreground">Within 24 hours</p>
-                        </div>
+                      <div>
+                        <p className="text-sm font-medium text-slate-700">Phone</p>
+                <a
+                  href="tel:8888078315"
+                  className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                    <Phone className="h-4 w-4" />
+                  </div>
+                  (888) 807-8315
+                </a>
                       </div>
                     </div>
-                  </div>
 
-                  {/* Calendar Embed Placeholder */}
-                  <div className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                    <h3 className="mb-3 text-lg font-semibold text-foreground">Book a call</h3>
-                    <p className="text-sm leading-relaxed text-muted-foreground">
-                      Prefer to schedule a call directly? Use our calendar to find a time that works for you.
-                    </p>
-                    <div className="mt-4 flex h-32 items-center justify-center rounded-xl border border-dashed border-border/50 bg-secondary/50">
-                      <span className="text-xs text-muted-foreground">Calendar embed placeholder</span>
+                    <div className="flex items-start gap-3">
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                        <MapPin className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-medium text-slate-700">Office</p>
+                        <a
+                          href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-slate-600 transition-colors hover:text-violet-600"
+                        >
+                          700 S. Rosemary Ave, Suite 204<br />
+                          West Palm Beach, FL, US
+                        </a>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                        <Clock className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-medium text-slate-700">Response time</p>
+                        <p className="text-sm text-slate-600">Within 24 hours</p>
+                      </div>
                     </div>
                   </div>
+                </div>
+              </FadeIn>
+
+              {/* Map embed */}
+              <FadeIn delay={150}>
+                <div className="overflow-hidden rounded-2xl border border-slate-200">
+                  <iframe
+                    title="Syntecho office location"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3563.5!2d-80.0534!3d26.7153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s700+S+Rosemary+Ave%2C+West+Palm+Beach%2C+FL+33401!5e0!3m2!1sen!2sus!4v1"
+                    width="100%"
+                    height="220"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
                 </div>
               </FadeIn>
             </div>
@@ -252,49 +141,38 @@ export default function ContactPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn>
-            <div className="text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQs</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-                Common questions
-              </h2>
-            </div>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <div className="mt-10 space-y-3">
-              {faqs.map((faq, index) => (
-                <div
-                  key={index}
-                  className="card-glow rounded-xl border border-border/50 bg-card"
-                >
-                  <button
-                    onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                    className="flex w-full items-center justify-between px-6 py-4 text-left"
-                  >
-                    <span className="text-sm font-semibold text-foreground">{faq.question}</span>
-                    <ChevronDown
-                      className={cn(
-                        'h-4 w-4 shrink-0 text-muted-foreground transition-transform',
-                        openFaq === index && 'rotate-180'
-                      )}
-                    />
-                  </button>
-                  <div
-                    className={cn(
-                      'overflow-hidden transition-all duration-300',
-                      openFaq === index ? 'max-h-40 pb-4' : 'max-h-0'
-                    )}
-                  >
-                    <p className="px-6 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <FAQAccordion faqs={faqs} />
     </>
+  )
+}
+
+function FAQAccordion({ faqs }: { faqs: Array<{ question: string; answer: string }> }) {
+  return (
+    <section className="py-20 bg-slate-50">
+      <div className="mx-auto max-w-3xl px-6">
+        <div className="text-center mb-10">
+          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQs</span>
+          <h2 className="mt-3 text-3xl font-bold text-slate-900">Common questions</h2>
+        </div>
+        <FAQList faqs={faqs} />
+      </div>
+    </section>
+  )
+}
+
+// Server-compatible FAQ — no useState needed
+function FAQList({ faqs }: { faqs: Array<{ question: string; answer: string }> }) {
+  return (
+    <div className="space-y-3">
+      {faqs.map((faq, i) => (
+        <details key={i} className="group rounded-xl border border-slate-200 bg-white">
+          <summary className="flex cursor-pointer list-none items-center justify-between px-6 py-4">
+            <span className="text-sm font-semibold text-slate-900">{faq.question}</span>
+            <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+          </summary>
+          <p className="px-6 pb-4 text-sm leading-relaxed text-slate-600">{faq.answer}</p>
+        </details>
+      ))}
+    </div>
   )
 }

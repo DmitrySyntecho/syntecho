@@ -1,0 +1,167 @@
+import type { Metadata } from 'next'
+import { CheckCircle2, Zap, AlertTriangle, BarChart3, Gauge, Lock } from 'lucide-react'
+import Link from 'next/link'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { RelatedServices, type RelatedItem } from '@/components/related-services'
+import { AreasWeServe } from '@/components/areas-we-serve'
+import { FadeIn } from '@/components/fade-in'
+import { ArrowRight } from 'lucide-react'
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/energy-software-development',
+  },
+  title: 'Energy Management Software Development | Smart Grid Solutions | Syntecho',
+  description: 'Energy management software development for utilities and power companies. Build smart grid systems, demand forecasting, and renewable energy management.',
+  keywords: 'energy management software, smart grid, renewable energy, power management, demand forecasting',
+  openGraph: {
+    title: 'Energy Management Software Development | Smart Grid Solutions | Syntecho',
+    description: 'Enterprise energy management software for utilities and power operations.',
+    type: 'website',
+  },
+}
+
+const servicesOffered = [
+  {
+    icon: Zap,
+    title: 'Smart Grid Systems',
+    description: 'Build intelligent power distribution networks.',
+  },
+  {
+    icon: Gauge,
+    title: 'Demand Forecasting',
+    description: 'Predict energy demand patterns and usage.',
+  },
+  {
+    icon: AlertTriangle,
+    title: 'Monitoring & Alerts',
+    description: 'Real-time system monitoring and alerts.',
+  },
+  {
+    icon: BarChart3,
+    title: 'Analytics & Reporting',
+    description: 'Energy consumption analytics and insights.',
+  },
+  {
+    icon: Lock,
+    title: 'Cybersecurity',
+    description: 'Secure critical infrastructure.',
+  },
+  {
+    icon: CheckCircle2,
+    title: 'Integration',
+    description: 'Connect legacy and modern energy systems.',
+  },
+]
+
+const relatedServices: RelatedItem[] = [
+  {
+    title: 'IoT Software Development',
+    description: 'Smart meters and sensor integration.',
+    href: '/iot-software-development/',
+  },
+  {
+    title: 'Data Analytics',
+    description: 'Energy usage analytics and forecasting.',
+    href: '/data-analytics/',
+  },
+  {
+    title: 'Cloud Migration',
+    description: 'Move to scalable cloud infrastructure.',
+    href: '/cloud-migration/',
+  },
+]
+
+export default function EnergySoftwarePage() {
+  return (
+    <main>
+      <HeroWithAnimation
+        title="Energy Management Software for Smart Grids"
+        description="Syntecho builds energy management platforms for utilities and power companies. From smart grids to demand forecasting, we deliver software that optimizes power operations."
+        primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
+        secondaryCTA={{ text: 'Learn More', href: '#services' }}
+        animationType="data"
+      />
+
+      <section id="services" className="py-20 border-t border-border/30">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn>
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              Services
+            </span>
+            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
+              Energy Software Development
+            </h2>
+          </FadeIn>
+
+          <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {servicesOffered.map((service, idx) => {
+              const Icon = service.icon
+              return (
+                <FadeIn key={idx} delay={idx * 0.05}>
+                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 h-full hover:border-primary/50 hover:bg-primary/5 transition-all">
+                    <Icon className="h-10 w-10 text-primary mb-4" />
+                    <h3 className="text-lg font-bold text-foreground mb-2">{service.title}</h3>
+                    <p className="text-muted-foreground">{service.description}</p>
+                  </div>
+                </FadeIn>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 border-t border-border/30 bg-secondary/30">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn>
+            <h2 className="text-3xl font-bold text-foreground text-balance">
+              Why Choose Our Energy Software Services
+            </h2>
+          </FadeIn>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            {[
+              'Smart grid and smart meter expertise',
+              'Real-time monitoring and control',
+              'Predictive analytics and forecasting',
+              'Scalable infrastructure for millions of nodes',
+              'Cybersecurity for critical infrastructure',
+              'Regulatory compliance',
+            ].map((benefit, idx) => (
+              <FadeIn key={idx} delay={idx * 0.05}>
+                <div className="flex gap-4">
+                  <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-0.5" />
+                  <p className="text-lg text-foreground">{benefit}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 border-t border-border/30">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn className="rounded-xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-12 md:p-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-balance">
+              Ready to Build Your Energy Platform?
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl">
+              Let's develop an energy management solution that optimizes operations and reduces costs.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
+              >
+                Start Your Platform <ArrowRight className="h-5 w-5" />
+              </Link>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      <RelatedServices items={relatedServices} />
+      <AreasWeServe />
+    </main>
+  )
+}

@@ -23,7 +23,7 @@ const capabilities = [
     icon: Code,
     title: 'Custom Software Development',
     description: 'Web apps, internal tools, and customer-facing platforms built with modern frameworks for speed and scale.',
-    href: '/services/custom-software-development',
+    href: '/services/custom-software-development-services',
     color: 'oklch(0.58 0.23 290)', // purple
     bgColor: 'oklch(0.58 0.23 290 / 0.15)',
     ringColor: 'oklch(0.58 0.23 290 / 0.25)',
@@ -33,9 +33,9 @@ const capabilities = [
   },
   {
     icon: Workflow,
-    title: 'Automation & Integrations',
+    title: 'API Integration Services',
     description: 'API integrations, workflow automation, and AI-powered processes that eliminate manual data entry and human error.',
-    href: '/services/automation-integrations',
+    href: '/services/api-integration-services',
     color: 'oklch(0.72 0.19 145)', // green
     bgColor: 'oklch(0.72 0.19 145 / 0.15)',
     ringColor: 'oklch(0.72 0.19 145 / 0.25)',
@@ -45,9 +45,9 @@ const capabilities = [
   },
   {
     icon: LayoutDashboard,
-    title: 'Portals & Dashboards',
+    title: 'Portal Development Services',
     description: 'Client portals, admin dashboards, and reporting interfaces that give your team and customers real-time visibility.',
-    href: '/services/portals-dashboards',
+    href: '/services/portal-development-services',
     color: 'oklch(0.75 0.18 60)', // amber
     bgColor: 'oklch(0.75 0.18 60 / 0.15)',
     ringColor: 'oklch(0.75 0.18 60 / 0.25)',
@@ -56,10 +56,10 @@ const capabilities = [
     hoverShadow: '0 0 32px oklch(0.75 0.18 60 / 0.2), 0 0 64px oklch(0.75 0.18 60 / 0.08)',
   },
   {
-    icon: Headphones,
-    title: 'Support & Scale',
-    description: 'Ongoing monitoring, performance optimization, and dedicated support to keep your systems running at peak.',
-    href: '/services/support-scale',
+    icon: Workflow,
+    title: 'AI Automation Services',
+    description: 'AI-powered automation, intelligent routing, and workflow optimization that reduce manual work and improve consistency.',
+    href: '/services/ai-automation-services',
     color: 'oklch(0.7 0.19 340)', // pink
     bgColor: 'oklch(0.7 0.19 340 / 0.15)',
     ringColor: 'oklch(0.7 0.19 340 / 0.25)',

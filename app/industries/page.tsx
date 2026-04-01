@@ -4,8 +4,11 @@ import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, 
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Industries - Syntheco',
-  description: 'Software development and AI automation solutions for professional services, marketing agencies, healthcare, finance, construction, and events.',
+  alternates: {
+    canonical: '/industries',
+  },
+  title: 'Industry-Specific Software Solutions | Healthcare, Finance, Construction | Syntecho',
+  description: 'Syntecho provides industry-specific software solutions for professional services, marketing agencies, healthcare, finance, construction, events, logistics, real estate, and insurance.',
 }
 
 const industries = [
@@ -147,7 +150,7 @@ export default function IndustriesPage() {
                 Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
               >
                 Get a Free Assessment

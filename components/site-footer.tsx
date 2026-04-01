@@ -1,38 +1,44 @@
 import Link from 'next/link'
-import Image from 'next/image'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Phone, MapPin } from 'lucide-react'
+import { ContactForm } from '@/components/contact-form'
 
-const footerLinks = {
+const footerColumns = {
   Services: [
-    { name: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
-    { name: 'Custom Software Development', href: '/services/custom-software-development' },
-    { name: 'Automation & Integrations', href: '/services/automation-integrations' },
-    { name: 'Portals & Dashboards', href: '/services/portals-dashboards' },
-    { name: 'Support & Scale', href: '/services/support-scale' },
-  ],
-  'AI Automation': [
-    { name: 'AI Overview', href: '/ai-automation/overview' },
-    { name: 'AI Integration', href: '/ai-automation/integration' },
-    { name: 'AI Workflow Automation', href: '/ai-automation/workflows' },
-    { name: 'AI Agents for Operations', href: '/ai-automation/ai-agents' },
-    { name: 'AI Reporting & Insights', href: '/ai-automation/reporting-insights' },
-    { name: 'AI Security & Governance', href: '/ai-automation/security-governance' },
+    { name: 'Custom Software Development', href: '/custom-software-development' },
+    { name: 'Web Development', href: '/web-development' },
+    { name: 'Mobile App Development', href: '/mobile-app-development' },
+    { name: 'AI Software Development', href: '/ai-software-development' },
+    { name: 'IT Services', href: '/it-services' },
+    { name: 'IT Consulting', href: '/it-consulting' },
+    { name: 'ERP Software Development', href: '/erp-software-development' },
   ],
   Industries: [
-    { name: 'Professional Services', href: '/industries/professional-services-software-development' },
-    { name: 'Marketing Agencies', href: '/industries/marketing-agencies-software-development' },
-    { name: 'Healthcare', href: '/industries/healthcare-software-development' },
-    { name: 'Finance & Lending', href: '/industries/finance-lending-operations-software' },
-    { name: 'Construction & Trades', href: '/industries/construction-trades-software' },
-    { name: 'Events & Operations', href: '/industries/events-operations-software' },
+    { name: 'Healthcare Software', href: '/healthcare-software-development' },
+    { name: 'Fintech Software', href: '/fintech-software-development' },
+    { name: 'Logistics Software', href: '/logistics-software-development' },
+    { name: 'Ecommerce Software', href: '/ecommerce-software-development' },
+    { name: 'Real Estate Software', href: '/real-estate-software-development' },
+    { name: 'Insurance Software', href: '/insurance-software-development' },
+  ],
+  Resources: [
+    { name: 'Blog', href: '/resources' },
+    { name: 'Tools', href: '/tools' },
+    { name: 'Comparisons', href: '/comparisons' },
+    { name: 'Case Studies', href: '/work' },
   ],
   Company: [
-    { name: 'About Us', href: '/about' },
-    { name: 'How We Work', href: '/how-we-work' },
-    { name: 'Security & Compliance', href: '/security' },
+    { name: 'About', href: '/about' },
+    { name: 'Careers', href: '/careers' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Resources', href: '/resources' },
-    { name: 'Work', href: '/work' },
+    { name: 'Privacy Policy', href: '/privacy-policy' },
+    { name: 'Terms of Service', href: '/terms-of-service' },
+  ],
+  Locations: [
+    { name: 'West Palm Beach', href: '/custom-software-development/west-palm-beach/' },
+    { name: 'Orlando', href: '/custom-software-development/orlando/' },
+    { name: 'Tampa', href: '/custom-software-development/tampa/' },
+    { name: 'Raleigh', href: '/custom-software-development/raleigh/' },
+    { name: 'Nashville', href: '/custom-software-development/nashville/' },
   ],
 }
 
@@ -44,98 +50,183 @@ const socialLinks = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border/50" style={{ backgroundColor: 'oklch(0.11 0.025 285)' }}>
-      {/* CTA Banner */}
-      <div className="border-b border-border/50">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-12 md:flex-row">
-          <div>
-            <h3 className="text-xl font-bold text-foreground">Ready to streamline your business?</h3>
-            <p className="mt-1 text-sm text-foreground/60">Get a free assessment or book a call with our team.</p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link
-              href="/assessment"
-              className="rounded-xl border border-primary/50 px-5 py-2.5 text-sm font-medium text-primary transition-all hover:bg-primary/10"
-            >
-              Get an Assessment
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-            >
-              Book a Call <ArrowRight className="h-4 w-4" />
-            </Link>
+    <footer className="border-t border-border/50 bg-background">
+      {/* Footer Contact Form */}
+      <div className="border-b border-border/50 bg-slate-50">
+        <div className="mx-auto max-w-7xl px-6 py-16">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-start">
+            <div>
+              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
+              <h2 className="mt-3 text-2xl font-bold text-slate-900">
+                Ready to start your project?
+              </h2>
+              <p className="mt-3 text-slate-600 max-w-md">
+                Send us a message and we&apos;ll get back to you within 24 hours — no pressure, no sales pitch.
+              </p>
+
+              <div className="mt-8 space-y-4">
+                <a
+                  href="tel:8888078315"
+                  className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                    <Phone className="h-4 w-4" />
+                  </div>
+                  (888) 807-8315
+                </a>
+                <a
+                  href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+                    <MapPin className="h-4 w-4" />
+                  </div>
+                  <span>
+                    700 S. Rosemary Ave, Suite 204<br />
+                    West Palm Beach, FL, US
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <ContactForm variant="compact" />
           </div>
         </div>
       </div>
 
       <div className="mx-auto max-w-7xl px-6 py-16">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
-          {/* Company Info */}
-          <div className="space-y-5">
-            <Link href="/" className="flex items-center">
-              <img
-                src="/images/syntecho-logo.svg"
-                alt="Syntecho"
-                className="h-12 w-auto"
-              />
-            </Link>
-            <p className="text-sm leading-relaxed text-foreground/50">
-              Full-cycle software and AI automation company. We engineer business systems,
-              build custom software, and deploy AI to help companies scale.
-            </p>
-            <div className="flex gap-3">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.href}
-                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-border/50 text-xs font-semibold text-foreground/50 transition-all hover:border-primary/50 hover:text-primary"
-                  aria-label={social.name}
-                >
-                  {social.initial}
-                </a>
-              ))}
+        {/* 6-Column Layout */}
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-6">
+          {/* Column 1: Company (Brand + CTA) */}
+          <div className="space-y-5 lg:col-span-1">
+            <div>
+              <h3 className="text-2xl font-bold text-foreground">Syntecho</h3>
+              <p className="mt-1 text-xs text-foreground/60 font-medium uppercase tracking-wide">Custom Software Development Company</p>
             </div>
+            <p className="text-sm leading-relaxed text-foreground/70">
+              We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
+            </p>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary/90"
+            >
+              Get a Quote <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
 
-          {/* Link Columns */}
-          {Object.entries(footerLinks).map(([category, links]) => (
-            <div key={category}>
-              <h3 className="mb-4 text-sm font-semibold text-foreground">{category}</h3>
-              <ul className="space-y-2.5">
-                {links.map((link) => (
-                  <li key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="text-sm text-foreground/50 transition-colors hover:text-primary"
-                    >
-                      {link.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {/* Column 2: Services */}
+          <div>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Services</h4>
+            <ul className="space-y-2.5">
+              {footerColumns.Services.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 3: Industries */}
+          <div>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Industries</h4>
+            <ul className="space-y-2.5">
+              {footerColumns.Industries.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 4: Resources */}
+          <div>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Resources</h4>
+            <ul className="space-y-2.5">
+              {footerColumns.Resources.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 5: Company */}
+          <div>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Company</h4>
+            <ul className="space-y-2.5">
+              {footerColumns.Company.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 6: Locations */}
+          <div>
+            <h4 className="text-sm font-semibold text-foreground mb-4">Locations</h4>
+            <ul className="space-y-2.5">
+              {footerColumns.Locations.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* SEO Text Block */}
+        <div className="mt-16 pt-12 border-t border-border/50">
+          <p className="max-w-3xl text-sm text-foreground/70 leading-relaxed">
+            <strong>Leading Software Development Company in the USA</strong><br/><br/>
+            Syntecho is a full-cycle software development company specializing in custom software development, AI software development, web development, mobile app development, IT consulting, and enterprise solutions for businesses across the United States.
+          </p>
         </div>
 
         {/* Contact Info */}
         <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <span>contact@syntheco.dev</span>
-          <span>+1 (555) 000-0000</span>
-          <span>United States</span>
+          <a href="tel:8888078315" className="hover:text-primary transition-colors">(888) 807-8315</a>
+          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL, US</span>
         </div>
 
         {/* Bottom Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row">
           <p className="text-xs text-foreground/40">
-            &copy; {new Date().getFullYear()} Syntheco. All rights reserved.
+            &copy; {new Date().getFullYear()} Syntecho. All rights reserved. Serving clients across the United States.
           </p>
-          <div className="flex items-center gap-4">
-            <Link href="/privacy" className="text-xs text-foreground/40 transition-colors hover:text-primary">
+          <div className="flex items-center gap-3 text-xs">
+            <Link href="/privacy-policy" className="text-foreground/40 transition-colors hover:text-primary">
               Privacy Policy
             </Link>
             <span className="text-foreground/20">|</span>
-            <Link href="/terms" className="text-xs text-foreground/40 transition-colors hover:text-primary">
+            <Link href="/terms-of-service" className="text-foreground/40 transition-colors hover:text-primary">
               Terms of Service
             </Link>
           </div>

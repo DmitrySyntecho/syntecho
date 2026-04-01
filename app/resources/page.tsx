@@ -1,7 +1,22 @@
+import type { Metadata } from 'next'
 import { getAllPosts, type SanityPost } from './queries'
 import { urlFor } from '@/lib/sanity/image'
 import { ResourcesContent } from './resources-content'
 import { type BlogPost, posts as mockPosts } from '@/lib/blog-data'
+
+export const metadata: Metadata = {
+  title: 'Blog | Software Development Insights | Syntecho',
+  description: 'Practical insights on custom software development, AI automation, and business systems. Written by the engineers who build it every day.',
+  alternates: {
+    canonical: '/resources',
+  },
+  openGraph: {
+    title: 'Blog | Software Development Insights | Syntecho',
+    description: 'Practical insights on custom software development, AI automation, and business systems. Written by the engineers who build it every day.',
+    type: 'website',
+    url: 'https://syntecho.com/resources',
+  },
+}
 
 function formatDate(isoDate: string): string {
   const date = new Date(isoDate)
@@ -31,7 +46,7 @@ function sanityPostToBlogPost(sanityPost: SanityPost): BlogPost {
       ? formatDate(sanityPost.publishedAt)
       : (mockPost?.publishedAt ?? 'January 1, 2026'),
     updatedAt: mockPost?.updatedAt ?? (sanityPost.publishedAt ? formatDate(sanityPost.publishedAt) : 'January 1, 2026'),
-    author: mockPost?.author ?? 'Syntheco Engineering',
+    author: mockPost?.author ?? 'Syntecho Engineering',
     featured: mockPost?.featured ?? false,
     industry: mockPost?.industry ?? null,
     content: mockPost?.content ?? '',

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck } from 'lucide-react'
+import { ArrowRight, Check, Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ShieldCheck } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 type IndustryData = {
@@ -191,6 +191,93 @@ const industriesData: Record<string, IndustryData> = {
     platforms: ['Odoo', 'Stripe', 'Eventbrite API', 'HubSpot', 'Twilio', 'AWS'],
     ctaLabel: 'Get an Events Systems Assessment',
   },
+  'logistics-software-development': {
+    icon: HardHat,
+    title: 'Logistics & Supply Chain',
+    subtitle: 'Real-time visibility and automation for logistics operations',
+    description: 'We build operational systems for logistics and supply chain companies -- shipment tracking, fleet management, warehouse automation, and carrier coordination. Real-time visibility across your entire operation.',
+    problems: [
+      'Shipment tracking data scattered across carrier platforms',
+      'Manual exception handling for delays and issues',
+      'Warehouse and fleet management systems disconnected',
+      'No real-time visibility into delivery status and ETA',
+      'Billing and billing reconciliation is manual and error-prone',
+      'Lack of integration between TMS, WMS, and customer-facing tools',
+    ],
+    systemsBuilt: [
+      { title: 'Shipment Tracking Portals', description: 'Customer-facing portals with real-time shipment status, delivery ETA, and delivery proof.' },
+      { title: 'Fleet Management Systems', description: 'Vehicle tracking, route optimization, driver communication, and maintenance scheduling.' },
+      { title: 'Warehouse Automation', description: 'Pick/pack/ship workflows, inventory management, and real-time warehouse visibility.' },
+      { title: 'Carrier & Billing Integration', description: 'Unified carrier rate shopping, label generation, and automated billing reconciliation.' },
+    ],
+    automationExamples: [
+      'AI-powered route optimization based on real-time traffic',
+      'Automated exception alerts and customer notifications',
+      'Smart carrier selection based on cost and delivery time',
+      'Automated billing and invoice reconciliation',
+      'Predictive maintenance alerts for fleet vehicles',
+    ],
+    platforms: ['Odoo', 'ShipStation', 'Stripe', 'Google Maps API', 'Twilio', 'AWS'],
+    ctaLabel: 'Get a Logistics Systems Assessment',
+  },
+  'real-estate-software-development': {
+    icon: Briefcase,
+    title: 'Real Estate',
+    subtitle: 'Platforms for brokerages, property management, and development',
+    description: 'We build systems for real estate companies -- listing management, transaction workflows, property management dashboards, and investor reporting. From small brokerages to multi-office operations.',
+    problems: [
+      'MLS data disconnected from CRM and transaction management',
+      'Document management requires manual file organization',
+      'Commission calculations and payouts are manual and error-prone',
+      'Property management and sales data live in separate systems',
+      'Investor reporting requires pulling from multiple sources',
+      'Client communication workflows are fragmented',
+    ],
+    systemsBuilt: [
+      { title: 'Listing & Transaction Management', description: 'Unified pipeline from listing creation through closing, with automated document generation.' },
+      { title: 'Property Management Portals', description: 'Tenant communication, maintenance requests, rent collection, and occupancy dashboards.' },
+      { title: 'Commission & Accounting', description: 'Automated commission calculations, agent payouts, and reconciliation with accounting systems.' },
+      { title: 'Investor Reporting', description: 'Real-time dashboards showing portfolio performance, occupancy, revenue, and maintenance costs.' },
+    ],
+    automationExamples: [
+      'AI-powered property valuation based on market data',
+      'Automated lead scoring and routing to agents',
+      'Smart task assignment based on agent availability',
+      'Automated tenant communication sequences',
+      'Real-time occupancy and revenue reporting',
+    ],
+    platforms: ['Odoo', 'Stripe', 'Zillow/Trulia APIs', 'DocuSign', 'HubSpot', 'AWS'],
+    ctaLabel: 'Get a Real Estate Systems Assessment',
+  },
+  'insurance-software-development': {
+    icon: ShieldCheck,
+    title: 'Insurance',
+    subtitle: 'Operations systems for brokers, carriers, and agencies',
+    description: 'We build operational systems for insurance companies -- quote management, policy administration, claims tracking, and agent portals. Connect your entire insurance value chain.',
+    problems: [
+      'Quote systems disconnected from policy management',
+      'Claims tracking and communication is manual',
+      'Agent portal lacks self-service capabilities',
+      'Underwriting workflow requires multiple system entries',
+      'Commission tracking and agent statements are manual',
+      'Customer communication about policies and claims is inconsistent',
+    ],
+    systemsBuilt: [
+      { title: 'Quote & Policy Management', description: 'End-to-end quote creation, proposal generation, and policy administration.' },
+      { title: 'Claims Management Systems', description: 'Claims intake, status tracking, document management, and settlement workflow.' },
+      { title: 'Agent Portals', description: 'Self-service tools for quotes, policy lookup, commissions, and leads.' },
+      { title: 'Customer Self-Service', description: 'Policy lookup, payment, document access, and support chat interfaces.' },
+    ],
+    automationExamples: [
+      'AI-powered quote accuracy and fraud detection',
+      'Automated underwriting workflow triggers',
+      'Smart claims triage based on risk assessment',
+      'Automated policy renewal reminders and upsell opportunities',
+      'Real-time commission calculation and reporting',
+    ],
+    platforms: ['Odoo', 'Stripe', 'InsurTech APIs', 'Twilio', 'HubSpot', 'AWS'],
+    ctaLabel: 'Get an Insurance Systems Assessment',
+  },
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -198,7 +285,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const data = industriesData[slug]
   if (!data) return { title: 'Industry Not Found' }
   return {
-    title: `${data.title} Software Development - Syntheco`,
+    title: `${data.title} Software Development - Syntecho`,
     description: data.description,
   }
 }
@@ -235,7 +322,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
               >
                 {data.ctaLabel} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -370,7 +457,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
               >
                 {data.ctaLabel} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

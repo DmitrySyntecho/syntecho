@@ -1,0 +1,199 @@
+'use client'
+
+import { useRef, useState } from 'react'
+import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
+import { cn } from '@/lib/utils'
+
+interface ContactFormProps {
+  /** 'full' shows all fields; 'compact' shows name/email/message only */
+  variant?: 'full' | 'compact'
+  className?: string
+}
+
+type Status = 'idle' | 'submitting' | 'success' | 'error'
+
+export function ContactForm({ variant = 'full', className }: ContactFormProps) {
+  const [status, setStatus] = useState<Status>('idle')
+  const [errorMsg, setErrorMsg] = useState('')
+  const formRef = useRef<HTMLFormElement>(null)
+  // Record when the form was first rendered for the timing check
+  const startTimeRef = useRef<number>(Date.now())
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault()
+    setStatus('submitting')
+    setErrorMsg('')
+
+    const fd = new FormData(e.currentTarget)
+
+    const payload = {
+      name:        fd.get('name') as string,
+      email:       fd.get('email') as string,
+      phone:       fd.get('phone') as string,
+      company:     fd.get('company') as string,
+      message:     fd.get('message') as string,
+      honeypot:    fd.get('website_url') as string, // hidden bait field
+      submittedAt: startTimeRef.current,
+    }
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+
+      const data = await res.json()
+
+      if (!res.ok) {
+        setErrorMsg(data.error ?? 'Something went wrong.')
+        setStatus('error')
+        return
+      }
+
+      setStatus('success')
+      formRef.current?.reset()
+    } catch {
+      setErrorMsg('Network error. Please check your connection and try again.')
+      setStatus('error')
+    }
+  }
+
+  const inputClass =
+    'w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20'
+
+  const labelClass = 'mb-1.5 block text-sm font-medium text-slate-700'
+
+  if (status === 'success') {
+    return (
+      <div className={cn('flex flex-col items-center justify-center gap-4 rounded-2xl border border-slate-200 bg-white p-12 text-center', className)}>
+        <CheckCircle className="h-12 w-12 text-violet-600" />
+        <div>
+          <h3 className="text-xl font-bold text-slate-900">Message received</h3>
+          <p className="mt-1 text-slate-600">We&apos;ll get back to you within 24 hours.</p>
+        </div>
+        <button
+          onClick={() => { setStatus('idle'); startTimeRef.current = Date.now() }}
+          className="text-sm font-medium text-violet-600 hover:underline"
+        >
+          Send another message
+        </button>
+      </div>
+    )
+  }
+
+  return (
+    <form
+      ref={formRef}
+      onSubmit={handleSubmit}
+      noValidate
+      className={cn('space-y-5 rounded-2xl border border-slate-200 bg-white p-8', className)}
+    >
+      {/* Honeypot — hidden from real users, bots fill it */}
+      <div aria-hidden="true" className="absolute left-[-9999px] top-0 h-0 w-0 overflow-hidden opacity-0 pointer-events-none" tabIndex={-1}>
+        <label htmlFor="website_url">Website (leave blank)</label>
+        <input id="website_url" name="website_url" type="text" autoComplete="off" tabIndex={-1} />
+      </div>
+
+      {variant === 'full' ? (
+        <>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label htmlFor="cf-name" className={labelClass}>
+                Name <span className="text-red-500">*</span>
+              </label>
+              <input id="cf-name" name="name" type="text" required autoComplete="name" placeholder="Jane Smith" className={inputClass} />
+            </div>
+            <div>
+              <label htmlFor="cf-email" className={labelClass}>
+                Email <span className="text-red-500">*</span>
+              </label>
+              <input id="cf-email" name="email" type="email" required autoComplete="email" placeholder="jane@company.com" className={inputClass} />
+            </div>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label htmlFor="cf-phone" className={labelClass}>Phone</label>
+              <input id="cf-phone" name="phone" type="tel" autoComplete="tel" placeholder="+1 (347) 878-4663" className={inputClass} />
+            </div>
+            <div>
+              <label htmlFor="cf-company" className={labelClass}>Company</label>
+              <input id="cf-company" name="company" type="text" autoComplete="organization" placeholder="Acme Inc." className={inputClass} />
+            </div>
+          </div>
+
+          <div>
+            <label htmlFor="cf-message" className={labelClass}>
+              How can we help? <span className="text-red-500">*</span>
+            </label>
+            <textarea
+              id="cf-message"
+              name="message"
+              rows={5}
+              required
+              placeholder="Tell us about your project, goals, or the problems you&apos;re trying to solve..."
+              className={cn(inputClass, 'resize-none')}
+            />
+          </div>
+        </>
+      ) : (
+        <>
+          <div>
+            <label htmlFor="cf-compact-name" className={labelClass}>
+              Name <span className="text-red-500">*</span>
+            </label>
+            <input id="cf-compact-name" name="name" type="text" required autoComplete="name" placeholder="Jane Smith" className={inputClass} />
+          </div>
+          <div>
+            <label htmlFor="cf-compact-email" className={labelClass}>
+              Email <span className="text-red-500">*</span>
+            </label>
+            <input id="cf-compact-email" name="email" type="email" required autoComplete="email" placeholder="jane@company.com" className={inputClass} />
+          </div>
+          <div>
+            <label htmlFor="cf-compact-message" className={labelClass}>
+              Message <span className="text-red-500">*</span>
+            </label>
+            <textarea
+              id="cf-compact-message"
+              name="message"
+              rows={3}
+              required
+              placeholder="How can we help?"
+              className={cn(inputClass, 'resize-none')}
+            />
+          </div>
+        </>
+      )}
+
+      {status === 'error' && (
+        <div className="flex items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+          <AlertCircle className="h-4 w-4 shrink-0" />
+          {errorMsg}
+        </div>
+      )}
+
+      <div>
+        <button
+          type="submit"
+          disabled={status === 'submitting'}
+          className="btn-primary w-full gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+        >
+          {status === 'submitting' ? (
+            <>
+              <Loader2 className="h-4 w-4 animate-spin" />
+              Sending...
+            </>
+          ) : (
+            <>
+              Send Message
+              <Send className="h-4 w-4" />
+            </>
+          )}
+        </button>
+        <p className="microcopy text-center">No spam. We respond within 24 hours.</p>
+      </div>
+    </form>
+  )
+}

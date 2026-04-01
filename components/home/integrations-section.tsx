@@ -117,7 +117,7 @@ export function IntegrationsSection() {
         <FadeIn delay={400}>
           <div className="mt-10 text-center">
             <Link
-              href="/assessment"
+              href="/tools/ai-readiness-assessment"
               className="group inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
             >
               Get an Integration Assessment

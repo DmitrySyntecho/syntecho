@@ -1,0 +1,43 @@
+import { NextRequest, NextResponse } from 'next/server'
+
+export async function POST(request: NextRequest) {
+  try {
+    const formData = await request.json()
+
+    // Validate required fields
+    if (!formData.email || !formData.name) {
+      return NextResponse.json(
+        { error: 'Email and name are required' },
+        { status: 400 }
+      )
+    }
+
+    // Here you can integrate with:
+    // - Email service (send confirmation to user)
+    // - CRM (create lead in Salesforce, HubSpot, etc.)
+    // - Database (store form submission)
+    // - Webhook (send to external service)
+
+    console.log('[v0] Form submission received:', {
+      formType: formData.formType,
+      email: formData.email,
+      timestamp: new Date().toISOString(),
+    })
+
+    // Return success with next steps
+    return NextResponse.json({
+      success: true,
+      message: 'Form submitted successfully',
+      data: {
+        formType: formData.formType,
+        email: formData.email,
+      },
+    })
+  } catch (error) {
+    console.error('[v0] Form submission error:', error)
+    return NextResponse.json(
+      { error: 'Failed to process form submission' },
+      { status: 500 }
+    )
+  }
+}

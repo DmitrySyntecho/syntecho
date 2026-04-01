@@ -3,7 +3,45 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Light Mode (default) */
 :root {
+  --background: oklch(0.985 0.002 285);
+  --foreground: oklch(0.15 0.02 285);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.02 285);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.02 285);
+  --primary: #7C3AED;
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.005 285);
+  --secondary-foreground: oklch(0.25 0.02 285);
+  --muted: oklch(0.96 0.005 285);
+  --muted-foreground: oklch(0.45 0.015 285);
+  --accent: #7C3AED;
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: oklch(0.55 0.25 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.9 0.01 285);
+  --input: oklch(0.95 0.005 285);
+  --ring: #7C3AED;
+  --radius: 0.75rem;
+  --chart-1: #7C3AED;
+  --chart-2: oklch(0.65 0.18 195);
+  --chart-3: oklch(0.58 0.22 310);
+  --chart-4: oklch(0.62 0.2 250);
+  --chart-5: oklch(0.55 0.18 340);
+  --sidebar: oklch(0.98 0.003 285);
+  --sidebar-foreground: oklch(0.15 0.02 285);
+  --sidebar-primary: oklch(0.52 0.24 290);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.96 0.005 285);
+  --sidebar-accent-foreground: oklch(0.25 0.02 285);
+  --sidebar-border: oklch(0.9 0.01 285);
+  --sidebar-ring: oklch(0.52 0.24 290);
+}
+
+/* Dark Mode */
+.dark {
   --background: oklch(0.09 0.02 285);
   --foreground: oklch(0.97 0.005 260);
   --card: oklch(0.13 0.025 285);
@@ -23,7 +61,6 @@
   --border: oklch(0.22 0.04 285);
   --input: oklch(0.15 0.03 285);
   --ring: oklch(0.58 0.23 290);
-  --radius: 0.75rem;
   --chart-1: oklch(0.58 0.23 290);
   --chart-2: oklch(0.72 0.15 195);
   --chart-3: oklch(0.65 0.2 310);
@@ -85,7 +122,19 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground text-lg leading-relaxed;
+  }
+  h2 {
+    @apply text-3xl font-bold text-slate-900 mb-6;
+  }
+  h2.text-4xl {
+    @apply text-4xl;
+  }
+  h3 {
+    @apply text-2xl font-semibold text-slate-900 mb-4;
+  }
+  p {
+    @apply text-lg leading-relaxed text-slate-600 mb-6 max-w-3xl;
   }
   body::before {
     content: '';
@@ -94,13 +143,47 @@
     left: 0;
     right: 0;
     height: 2px;
-    background: linear-gradient(90deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310));
+    background: linear-gradient(90deg, oklch(0.65 0.18 195), oklch(0.52 0.24 290), oklch(0.58 0.22 310));
     z-index: 100;
     pointer-events: none;
+  }
+  .dark body::before {
+    background: linear-gradient(90deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310));
   }
 }
 
 @layer utilities {
+  /* CTA Button System */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-violet-600 text-white px-6 py-3 font-semibold hover:bg-violet-700 hover:-translate-y-0.5 transition-all;
+  }
+  .btn-primary-full {
+    @apply w-full rounded-full bg-violet-600 text-white px-6 py-3 font-semibold hover:bg-violet-700 hover:-translate-y-0.5 transition-all;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-violet-600 text-violet-600 px-6 py-3 font-semibold hover:bg-violet-50 transition-all;
+  }
+
+  /* Microcopy */
+  .microcopy {
+    @apply text-sm text-slate-500 mt-2;
+  }
+
+  /* Card Styles */
+  .card-standard {
+    @apply p-8 rounded-xl border border-slate-200 bg-white transition-all hover:border-violet-200 hover:shadow-lg;
+  }
+
+  /* Section Spacing */
+  .section-spacing {
+    @apply py-24 lg:py-32;
+  }
+
+  /* Typography Utilities */
+  .text-balance {
+    text-wrap: balance;
+  }
+
   .gradient-text {
     @apply bg-clip-text text-transparent;
     background-image: linear-gradient(135deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310));
@@ -117,9 +200,13 @@
   }
 
   .glass {
-    background: oklch(0.11 0.025 285 / 0.85);
+    background: oklch(0.98 0.002 285 / 0.85);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
+  }
+
+  .dark .glass {
+    background: oklch(0.11 0.025 285 / 0.85);
   }
 
   .glow-purple {
@@ -132,14 +219,24 @@
 
   .grid-pattern {
     background-image:
-      linear-gradient(to right, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px),
-      linear-gradient(to bottom, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px);
+      linear-gradient(to right, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px);
     background-size: 4rem 4rem;
   }
 
+  .dark .grid-pattern {
+    background-image:
+      linear-gradient(to right, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px);
+  }
+
   .dot-grid {
-    background-image: radial-gradient(circle, oklch(0.4 0.06 285 / 0.6) 1px, transparent 1px);
+    background-image: radial-gradient(circle, oklch(0.7 0.02 285 / 0.4) 1px, transparent 1px);
     background-size: 20px 20px;
+  }
+
+  .dark .dot-grid {
+    background-image: radial-gradient(circle, oklch(0.4 0.06 285 / 0.6) 1px, transparent 1px);
   }
 
   .vignette {

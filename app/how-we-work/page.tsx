@@ -4,7 +4,10 @@ import { ArrowRight, Route, Search, Rocket, Headphones } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'How We Work - Syntheco',
+  alternates: {
+    canonical: '/how-we-work',
+  },
+  title: 'How We Work | Syntecho',
   description: 'Our delivery model, discovery process, build methodology, and ongoing support. Transparent, structured, and built to reduce risk.',
 }
 
@@ -147,7 +150,7 @@ export default function HowWeWorkPage() {
                 Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="/assessment"
+                href="/tools/ai-readiness-assessment"
                 className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
               >
                 Get a Free Assessment

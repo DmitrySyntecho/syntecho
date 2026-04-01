@@ -40,12 +40,19 @@ export function ProblemSection() {
               What We Build
             </span>
             <h2 className="mt-4 text-3xl font-bold leading-tight md:text-4xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
-              We build systems, not just software
+              Your Business Is Running on Broken Systems
             </h2>
-            <p className="mt-4 leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-              Most companies don&apos;t need another app. They need their existing tools connected,
-              their workflows automated, and their data flowing in real time.
-            </p>
+            <div className="mt-6 space-y-3 text-left max-w-2xl mx-auto">
+              <p className="font-medium text-foreground/80">If you're like most companies we work with:</p>
+              <ul className="space-y-2 text-foreground/70">
+                <li>• Your data is spread across multiple tools</li>
+                <li>• Your team is doing manual work that should be automated</li>
+                <li>• Your reports are delayed, inaccurate, or incomplete</li>
+                <li>• Your sales and operations don't connect</li>
+                <li>• You're scaling… but your systems aren't</li>
+              </ul>
+              <p className="pt-2 text-foreground/60">This creates bottlenecks, missed opportunities, and constant operational friction.</p>
+            </div>
           </div>
         </FadeIn>
 
