@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development',
   },
-  title: 'Nearshore AI Software Development Company | Syntecho',
-  description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development capabilities for US businesses.',
+  title: 'Nearshore AI Development Company | Syntecho',
+  description: 'Syntecho is a trusted nearshore AI development company offering cost-effective AI and machine learning solutions with US-timezone teams.',
   keywords: 'nearshore AI development, nearshore software development, AI development company, software outsourcing',
   openGraph: {
-    title: 'Nearshore AI Software Development Company | Syntecho',
-    description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development capabilities for US businesses.',
+    title: 'Nearshore AI Development Company | Syntecho',
+    description: 'Syntecho is a trusted nearshore AI development company offering cost-effective AI and machine learning solutions with US-timezone teams.',
     type: 'website',
   },
 }

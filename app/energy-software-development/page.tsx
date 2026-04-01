@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/energy-software-development',
   },
-  title: 'Energy Management Software Development | Smart Grid Solutions | Syntecho',
-  description: 'Energy management software development for utilities and power companies. Build smart grid systems, demand forecasting, and renewable energy management.',
+  title: 'Energy Software Development Company | Syntecho',
+  description: 'Syntecho builds custom energy management platforms, smart grid solutions, and utility software for the energy sector.',
   keywords: 'energy management software, smart grid, renewable energy, power management, demand forecasting',
   openGraph: {
-    title: 'Energy Management Software Development | Smart Grid Solutions | Syntecho',
-    description: 'Enterprise energy management software for utilities and power operations.',
+    title: 'Energy Software Development Company | Syntecho',
+    description: 'Syntecho builds custom energy management platforms, smart grid solutions, and utility software for the energy sector.',
     type: 'website',
   },
 }

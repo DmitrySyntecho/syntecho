@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing',
   },
-  title: 'IT Outsourcing Company | IT Outsourcing Services | Syntecho',
-  description: 'Syntecho is a trusted IT outsourcing company providing IT outsourcing services to businesses looking to scale engineering teams efficiently.',
+  title: 'IT Outsourcing Company | Managed IT Services | Syntecho',
+  description: 'Syntecho provides expert IT outsourcing and managed IT services to help businesses reduce costs and scale technology efficiently.',
   keywords: 'IT outsourcing, IT staffing, software staff augmentation, dedicated developer teams, IT staffing companies',
   openGraph: {
-    title: 'IT Outsourcing Services | IT Staffing | Syntecho',
-    description: 'Access experienced IT talent through flexible outsourcing and staffing models.',
+    title: 'IT Outsourcing Company | Managed IT Services | Syntecho',
+    description: 'Syntecho provides expert IT outsourcing and managed IT services to help businesses reduce costs and scale technology efficiently.',
     type: 'website',
   },
 }

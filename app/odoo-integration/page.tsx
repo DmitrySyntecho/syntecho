@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration',
   },
-  title: 'Odoo Integration Services | Odoo ERP Integration | Syntecho',
-  description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.',
+  title: 'Odoo Integration Services | Syntecho',
+  description: 'Syntecho provides expert Odoo integration services connecting your ERP with Shopify, QuickBooks, HubSpot, SAP, and more.',
   keywords: 'Odoo integration, Odoo ERP integration, Odoo Shopify integration, Odoo API integration',
   openGraph: {
-    title: 'Odoo Integration Services | Odoo ERP Integration | Syntecho',
-    description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions.',
+    title: 'Odoo Integration Services | Syntecho',
+    description: 'Syntecho provides expert Odoo integration services connecting your ERP with Shopify, QuickBooks, HubSpot, SAP, and more.',
     type: 'website',
   },
 }

@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development',
   },
-  title: 'Telemedicine Software Development Company | Syntecho',
-  description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
+  title: 'Telemedicine Software Development | Syntecho',
+  description: 'Syntecho builds secure telemedicine platforms with video consultation, patient scheduling, and remote monitoring capabilities.',
   keywords: 'telemedicine software development, telehealth platform, remote care software, virtual healthcare',
   openGraph: {
-    title: 'Telemedicine Software Development Company | Syntecho',
-    description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
+    title: 'Telemedicine Software Development | Syntecho',
+    description: 'Syntecho builds secure telemedicine platforms with video consultation, patient scheduling, and remote monitoring capabilities.',
     type: 'website',
   },
 }

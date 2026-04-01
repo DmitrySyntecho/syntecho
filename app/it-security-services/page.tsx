@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services',
   },
-  title: 'IT Security Companies | IT Security Services | Syntecho',
-  description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+  title: 'IT Security Services Company | Syntecho',
+  description: 'Syntecho provides enterprise IT security services including penetration testing, compliance audits, and cybersecurity consulting.',
   keywords: 'IT security services, cybersecurity, security consulting, penetration testing, security audit',
   openGraph: {
-    title: 'IT Security Services | Cybersecurity Solutions | Syntecho',
-    description: 'Enterprise IT security services for threat protection and compliance.',
+    title: 'IT Security Services Company | Syntecho',
+    description: 'Syntecho provides enterprise IT security services including penetration testing, compliance audits, and cybersecurity consulting.',
     type: 'website',
   },
 }

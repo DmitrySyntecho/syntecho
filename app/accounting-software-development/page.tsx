@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/accounting-software-development',
   },
-  title: 'Custom Accounting Software Development | Syntecho',
-  description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+  title: 'Accounting Software Development Company | Syntecho',
+  description: 'Syntecho builds custom accounting software, financial management platforms, and bookkeeping solutions for businesses of all sizes.',
   keywords: 'accounting software development, financial management, bookkeeping software, accounting system',
   openGraph: {
-    title: 'Accounting Software Development | Financial Management Systems | Syntecho',
-    description: 'Enterprise accounting software for financial operations and reporting.',
+    title: 'Accounting Software Development Company | Syntecho',
+    description: 'Syntecho builds custom accounting software, financial management platforms, and bookkeeping solutions for businesses of all sizes.',
     type: 'website',
   },
 }

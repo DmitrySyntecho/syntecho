@@ -8,15 +8,15 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'SaaS Development Company | SaaS App Development | Syntecho',
-  description: 'Syntecho is a leading SaaS development company offering expert SaaS application development, SaaS software development, and hire SaaS developer services.',
+  title: 'SaaS Development Company | Syntecho',
+  description: 'Syntecho is a trusted SaaS development company building scalable cloud-based software products for startups and enterprises.',
   keywords: 'SaaS development, SaaS development company, SaaS application development, SaaS software development, cloud application development, hire SaaS developer',
   alternates: {
     canonical: '/saas-development',
   },
   openGraph: {
-    title: 'SaaS Development Company | SaaS App Development | Syntecho',
-    description: 'Syntecho is a leading SaaS development company offering expert SaaS application development, SaaS software development, and hire SaaS developer services.',
+    title: 'SaaS Development Company | Syntecho',
+    description: 'Syntecho is a trusted SaaS development company building scalable cloud-based software products for startups and enterprises.',
     type: 'website',
     url: 'https://syntecho.com/saas-development',
   },

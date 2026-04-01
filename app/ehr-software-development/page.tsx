@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ehr-software-development',
   },
-  title: 'EHR Software Development Company | Custom EHR | Syntecho',
-  description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.',
+  title: 'EHR Software Development Company | Syntecho',
+  description: 'Syntecho builds custom EHR software solutions that are HIPAA-compliant, interoperable, and designed for modern healthcare workflows.',
   keywords: 'EHR software development, EHR development company, electronic health records, EHR systems, healthcare software',
   openGraph: {
-    title: 'EHR Software Development Company | Custom EHR | Syntecho',
-    description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.',
+    title: 'EHR Software Development Company | Syntecho',
+    description: 'Syntecho builds custom EHR software solutions that are HIPAA-compliant, interoperable, and designed for modern healthcare workflows.',
     type: 'website',
   },
 }

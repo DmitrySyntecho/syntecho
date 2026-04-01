@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://syntecho.com/custom-software-development/west-palm-beach/',
   },
-  title: 'Custom Software Development Company in West Palm Beach | Syntecho',
-  description: 'Syntecho is a top-rated custom software development company in West Palm Beach, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+  title: 'Custom Software Development in West Palm Beach | Syntecho',
+  description: 'Syntecho provides custom software development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
   keywords: 'custom software development West Palm Beach, software development Boca Raton, app development Fort Lauderdale, software development South Florida, custom software development Florida',
   openGraph: {
-    title: 'Custom Software Development Company in West Palm Beach | Syntecho',
-    description: 'Syntecho is a top-rated custom software development company in West Palm Beach, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+    title: 'Custom Software Development in West Palm Beach | Syntecho',
+    description: 'Syntecho provides custom software development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
     type: 'website',
     url: 'https://syntecho.com/custom-software-development/west-palm-beach/',
   },

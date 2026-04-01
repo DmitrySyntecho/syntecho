@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/locations',
   },
-  title: 'Custom Software Development by Location | Syntecho',
-  description: 'Custom software development company in West Palm Beach, Florida, serving South Florida including Boca Raton, Fort Lauderdale, and Miami. Remote services available nationwide.',
+  title: 'Software Development Locations | Syntecho',
+  description: 'Syntecho provides software development services across the US. Find a city near you and get a free consultation with our local team.',
   keywords: 'custom software development locations, local software company West Palm Beach, software development South Florida, local software companies',
   openGraph: {
-    title: 'Custom Software Development Company in West Palm Beach, FL | Syntecho',
-    description: 'Local software development in West Palm Beach and South Florida. Remote services nationwide.',
+    title: 'Software Development Locations | Syntecho',
+    description: 'Syntecho provides software development services across the US. Find a city near you and get a free consultation with our local team.',
     type: 'website',
     url: 'https://syntecho.dev/locations',
   },

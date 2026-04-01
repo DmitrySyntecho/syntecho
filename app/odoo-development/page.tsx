@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-development',
   },
-  title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
-  description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.',
+  title: 'Odoo Development Company | Odoo ERP | Syntecho',
+  description: 'Syntecho is a trusted Odoo development company offering Odoo ERP implementation, customization, and integration services.',
   keywords: 'Odoo development, Odoo ERP development, Odoo integrator, Odoo customization, Odoo implementation',
   openGraph: {
-    title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
-    description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development.',
+    title: 'Odoo Development Company | Odoo ERP | Syntecho',
+    description: 'Syntecho is a trusted Odoo development company offering Odoo ERP implementation, customization, and integration services.',
     type: 'website',
   },
 }
