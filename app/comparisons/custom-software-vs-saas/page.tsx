@@ -65,6 +65,10 @@ export default function CustomSoftwareVsSaaS() {
           </FadeIn>
         </div>
       </section>
+
+      <section className="py-16">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
             <div className="overflow-x-auto">
               <table className="w-full">
                 <thead>
@@ -234,6 +238,11 @@ export default function CustomSoftwareVsSaaS() {
           </FadeIn>
         </div>
       </section>
+
+      <section className="py-16 border-t border-border/30">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-8">Related Services</h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="p-6 rounded-lg border border-border/50 bg-card/30">
                 <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
@@ -255,6 +264,11 @@ export default function CustomSoftwareVsSaaS() {
           </FadeIn>
         </div>
       </section>
+
+      <section className="py-16 border-t border-border/30">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeIn>
+            <h2 className="text-2xl font-bold text-foreground mb-4">Not Sure Which Path Is Right?</h2>
             <p className="text-foreground/70 mb-8">Our experts can help you evaluate options and design the right solution for your business.</p>
             <Link href="/contact" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:bg-primary/90 transition-colors">
               Schedule Strategy Session <ArrowRight size={16} />

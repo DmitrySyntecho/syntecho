@@ -117,7 +117,7 @@ const successStories = [
   },
   {
     firm: 'Strategy & Ops Consultancy',
-    challenge: 'Wanted to offer custom software to clients but didn't want to hire engineers.',
+    challenge: "Wanted to offer custom software to clients but didn't want to hire engineers.",
     solution: 'White-label co-delivery: Syntecho builds, their firm brands and owns client.',
     result: 'Launched new service line, 15+ annual engagements, 25% margin improvement.',
   },
@@ -418,7 +418,7 @@ export default function ForConsultingFirmsPage() {
               {
                 icon: Brain,
                 title: 'Strategic Alignment',
-                description: 'Partners whose service offerings and client base complement Syntecho's capabilities.',
+                description: "Partners whose service offerings and client base complement Syntecho's capabilities.",
               },
             ].map((item, index) => (
               <FadeIn key={index} delay={index * 80}>
