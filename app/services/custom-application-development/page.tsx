@@ -4,6 +4,9 @@ import { Code, ArrowRight, Database, Zap, TrendingUp, Shield, CheckCircle2, Aler
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/services/custom-application-development/',
+  },
   title: 'Custom Application Development Services | Syntecho',
   description: 'Syntecho provides custom application development services for businesses that need tailored web and business applications, workflow systems, internal tools, portals, and scalable operational software.',
   keywords: 'custom application development, custom application development company, custom application development services, custom application development solutions, custom application development company usa, custom application software development, application development services, business application development services, custom app development company',

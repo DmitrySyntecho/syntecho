@@ -4,6 +4,9 @@ import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Pl
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/services/',
+  },
   title: 'Software Development Services | Custom, AI, API, ERP | Syntecho',
   description: 'Professional software development services including custom applications, AI automation, API integration, ERP consulting, and business systems engineering. Get a free assessment.',
   keywords: 'software development services, custom software development, software consulting, web application development, SaaS development',

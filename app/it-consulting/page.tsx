@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/it-consulting/',
+  },
   title: 'IT Consulting Company | IT Support for Small Business | Syntecho',
   description: 'Syntecho delivers expert IT consulting and IT support for small companies. Our IT management company services help businesses scale securely and efficiently.',
   keywords: 'IT consulting, IT consulting company, IT support, IT support for small business, IT management company, IT consulting services, managed IT support',

@@ -4,6 +4,9 @@ import { Zap, Bot, TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Work
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/services/ai-automation-services/',
+  },
   title: 'AI Automation Services | Business Workflow Automation | Syntecho',
   description: 'Syntecho provides AI automation services for businesses that want to streamline workflows, reduce manual work, improve response times, connect systems, and build practical AI-driven operational processes.',
   keywords: 'ai automation services, ai automation company, ai automation agency, business process automation ai, ai workflow automation services, artificial intelligence automation services, ai business automation, ai automation solutions, ai automation consulting',

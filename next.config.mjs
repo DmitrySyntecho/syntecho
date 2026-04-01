@@ -81,6 +81,32 @@ const nextConfig = {
       destination: '/services/ai-automation-services',
       permanent: true,
     },
+    // City page redirects — old /locations/ URLs to new /custom-software-development/[city]/
+    {
+      source: '/locations/custom-software-development-west-palm-beach',
+      destination: '/custom-software-development/west-palm-beach/',
+      permanent: true,
+    },
+    {
+      source: '/locations/custom-software-development-orlando',
+      destination: '/custom-software-development/orlando/',
+      permanent: true,
+    },
+    {
+      source: '/locations/custom-software-development-tampa',
+      destination: '/custom-software-development/tampa/',
+      permanent: true,
+    },
+    {
+      source: '/locations/custom-software-development-raleigh',
+      destination: '/custom-software-development/raleigh/',
+      permanent: true,
+    },
+    {
+      source: '/locations/custom-software-development-nashville',
+      destination: '/custom-software-development/nashville/',
+      permanent: true,
+    },
     // Industry redirects
     {
       source: '/industries/healthcare',

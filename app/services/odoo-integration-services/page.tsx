@@ -4,6 +4,9 @@ import { Plug, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertC
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/services/odoo-integration-services/',
+  },
   title: 'Odoo Integration Services | ERP, CRM, Finance & Ecommerce | Syntecho',
   description: 'Syntecho provides Odoo integration services for businesses that need Odoo connected with CRM, finance, eCommerce, portals, reporting, and custom operational workflows.',
   keywords: 'odoo integration services, odoo integration, odoo integrations, odoo integrator, odoo api integration, connect odoo, odoo erp integration, odoo integration consultants',

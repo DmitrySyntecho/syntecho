@@ -4,11 +4,17 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: '/locations/custom-software-development-west-palm-beach',
+    canonical: 'https://syntecho.com/custom-software-development/west-palm-beach/',
   },
-  title: 'Custom Software Development West Palm Beach | Syntecho',
-  description: 'Custom software development services for West Palm Beach, Boca Raton, Fort Lauderdale, and South Florida. Building operational systems for growing businesses.',
+  title: 'Custom Software Development Company in West Palm Beach | Syntecho',
+  description: 'Syntecho is a top-rated custom software development company in West Palm Beach, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
   keywords: 'custom software development West Palm Beach, software development Boca Raton, app development Fort Lauderdale, software development South Florida, custom software development Florida',
+  openGraph: {
+    title: 'Custom Software Development Company in West Palm Beach | Syntecho',
+    description: 'Syntecho is a top-rated custom software development company in West Palm Beach, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+    type: 'website',
+    url: 'https://syntecho.com/custom-software-development/west-palm-beach/',
+  },
 }
 
 export default function WestPalmBeach() {
@@ -16,9 +22,9 @@ export default function WestPalmBeach() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Custom Software Development West Palm Beach, Florida</h1>
+          <h1 className="text-5xl font-bold mb-6">Custom Software Development Company in West Palm Beach</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides custom software development services for businesses in West Palm Beach, Boca Raton, Fort Lauderdale, and throughout South Florida. We build operational systems, platforms, and automation solutions for growing companies in the region.</p>
-          
+
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Custom Software Development Services in South Florida</h2>
@@ -49,62 +55,64 @@ export default function WestPalmBeach() {
 
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Custom Software Solutions for West Palm Beach Businesses</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">We build custom software for South Florida companies in these areas:</p>
               <ul className="list-disc pl-6 space-y-2 text-foreground/70">
                 <li>Custom operational platforms and business systems</li>
+                <li>Enterprise software and mobile app development</li>
+                <li>AI automation and intelligent workflow systems</li>
                 <li>Client portals and self-service platforms</li>
                 <li>Sales automation and revenue operations systems</li>
                 <li>Financial reporting and business intelligence dashboards</li>
                 <li>API integrations connecting your tech stack</li>
-                <li>Workflow automation and process optimization</li>
-                <li>AI-powered automation systems</li>
                 <li>ERP system implementation and Odoo integration</li>
               </ul>
             </section>
 
             <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">The Software Development Process</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">Our approach to custom software development for West Palm Beach companies:</p>
-              <ol className="list-decimal pl-6 space-y-2 text-foreground/70">
-                <li>Discovery and requirements gathering to understand your specific needs</li>
-                <li>System architecture design engineered around your workflows</li>
-                <li>Development with clean, maintainable code and modern architecture</li>
-                <li>Integration with your existing systems and tools</li>
-                <li>Testing and quality assurance</li>
-                <li>Training and onboarding for your team</li>
-                <li>Ongoing support and maintenance</li>
-              </ol>
-            </section>
-
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Frequently Asked Questions: Software Development in West Palm Beach</h2>
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-bold text-lg mb-2">How much does custom software development cost in West Palm Beach?</h3>
-                  <p className="text-foreground/70">Custom software development costs vary based on project complexity, features, integrations, and timeline. Small to mid-size systems typically range from $75K–$250K. Enterprise systems may range from $250K–$1M+. See our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">software development cost guide</Link> for detailed pricing information.</p>
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-2">How long does custom software development take?</h3>
-                  <p className="text-foreground/70">Typical custom software projects take 4–8 months from start to finish, depending on complexity and scope. We provide a detailed timeline during discovery and planning.</p>
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-2">Can Syntecho integrate with our existing systems?</h3>
-                  <p className="text-foreground/70">Yes. We integrate custom software with your existing CRM, ERP, accounting software, communication platforms, and other business tools. Integration ensures unified data flow across your operations.</p>
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-2">Do we own the software we commission?</h3>
-                  <p className="text-foreground/70">Yes. You own the code, architecture, and all intellectual property. You're not locked into licensing agreements or dependent on external platforms.</p>
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-2">What industries have you built software for in South Florida?</h3>
-                  <p className="text-foreground/70">We've built custom software for professional services firms, financial services companies, healthcare organizations, real estate teams, and various other industries in South Florida.</p>
-                </div>
+              <h2 className="text-3xl font-bold mt-8 mb-4">Other Services in West Palm Beach</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <Link href="/mobile-app-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">Mobile App Development</h3>
+                  <p className="text-sm text-foreground/60">iOS & Android apps for West Palm Beach businesses</p>
+                </Link>
+                <Link href="/ai-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">AI Software Development</h3>
+                  <p className="text-sm text-foreground/60">AI-powered automation and intelligent systems</p>
+                </Link>
+                <Link href="/web-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">Web Development</h3>
+                  <p className="text-sm text-foreground/60">Scalable web platforms and digital products</p>
+                </Link>
+                <Link href="/it-consulting" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">IT Consulting</h3>
+                  <p className="text-sm text-foreground/60">Strategic IT guidance for growing businesses</p>
+                </Link>
+                <Link href="/erp-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">ERP Software Development</h3>
+                  <p className="text-sm text-foreground/60">Business systems and ERP solutions</p>
+                </Link>
+                <Link href="/data-analytics" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">Data Analytics</h3>
+                  <p className="text-sm text-foreground/60">Business intelligence and reporting systems</p>
+                </Link>
               </div>
             </section>
 
             <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Ready to Build Custom Software for Your West Palm Beach Business?</h2>
-              <p className="text-foreground/70 leading-relaxed">If your West Palm Beach business is outgrowing generic software and needs custom systems engineered around your operations, let's talk. Start with a free assessment to understand your specific needs and opportunities.</p>
+              <h2 className="text-3xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-bold text-lg mb-2">How much does custom software development cost in West Palm Beach?</h3>
+                  <p className="text-foreground/70">Custom software development costs vary based on project complexity, features, integrations, and timeline. Small to mid-size systems typically range from $75K–$250K. See our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">software development cost guide</Link> for detailed pricing information.</p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-lg mb-2">How long does a custom software project take?</h3>
+                  <p className="text-foreground/70">Typical custom software projects take 4–8 months from start to finish, depending on complexity and scope. We provide a detailed timeline during discovery and planning.</p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-lg mb-2">Do we own the software you build?</h3>
+                  <p className="text-foreground/70">Yes. You own the code, architecture, and all intellectual property. No vendor lock-in, no licensing constraints.</p>
+                </div>
+              </div>
             </section>
           </div>
 
@@ -112,10 +120,7 @@ export default function WestPalmBeach() {
             <div className="p-6 rounded-lg border border-border">
               <MapPin className="w-8 h-8 text-primary mb-4" />
               <h3 className="font-bold mb-2">Office Location</h3>
-              <p className="text-foreground/60 text-sm">
-                700 S. Rosemary Ave, Suite 204<br/>
-                West Palm Beach, FL, US
-              </p>
+              <p className="text-foreground/60 text-sm">700 S. Rosemary Ave, Suite 204<br/>West Palm Beach, FL, US</p>
             </div>
             <div className="p-6 rounded-lg border border-border">
               <Phone className="w-8 h-8 text-primary mb-4" />
@@ -130,29 +135,12 @@ export default function WestPalmBeach() {
           </div>
 
           <div className="flex gap-4 mt-12">
-            <Link href="/tools/ai-readiness-assessment" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              Get Started <ArrowRight size={18} />
+            <Link href="/contact" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
+              Get a Free Consultation <ArrowRight size={18} />
             </Link>
-            <Link href="/contact" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
-              Contact Our West Palm Beach Team
+            <Link href="/custom-software-development" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
+              View All Services
             </Link>
-          </div>
-
-          <div className="mt-12 pt-8 border-t border-foreground/10">
-            <p className="text-sm text-foreground/60 mb-4">Related Services & Solutions:</p>
-            <div className="flex flex-wrap gap-2">
-              <Link href="/services/custom-software-development-services" className="text-primary hover:underline text-sm">Custom Software Development</Link>
-              <span className="text-foreground/40">•</span>
-              <Link href="/solutions/sales-automation-system" className="text-primary hover:underline text-sm">Sales Automation System</Link>
-              <span className="text-foreground/40">•</span>
-              <Link href="/solutions/operations-management-system" className="text-primary hover:underline text-sm">Operations Management</Link>
-              <span className="text-foreground/40">•</span>
-              <Link href="/services/api-integration-services" className="text-primary hover:underline text-sm">API Integration</Link>
-              <span className="text-foreground/40">•</span>
-              <Link href="/services/ai-automation-services" className="text-primary hover:underline text-sm">AI Automation</Link>
-              <span className="text-foreground/40">•</span>
-              <Link href="/services/portal-development-services" className="text-primary hover:underline text-sm">Portal Development</Link>
-            </div>
           </div>
         </div>
       </section>

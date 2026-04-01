@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://syntecho.com/offshore-software-development/',
+  },
   title: 'Offshore Software Development Company | Outsourcing | Syntecho',
   description: 'Syntecho is a trusted offshore software development company offering software development outsourcing, nearshore development, and offshore custom software development.',
   keywords: 'offshore software development, software outsourcing, offshore software development company, nearshore development, software development outsourcing, offshore developers',

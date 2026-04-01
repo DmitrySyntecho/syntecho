@@ -34,11 +34,11 @@ const footerColumns = {
     { name: 'Terms of Service', href: '/terms-of-service' },
   ],
   Locations: [
-    { name: 'Chicago', href: '/locations/chicago' },
-    { name: 'New York', href: '/locations/new-york' },
-    { name: 'Dallas', href: '/locations/dallas' },
-    { name: 'Houston', href: '/locations/houston' },
-    { name: 'Los Angeles', href: '/locations/los-angeles' },
+    { name: 'West Palm Beach', href: '/custom-software-development/west-palm-beach/' },
+    { name: 'Orlando', href: '/custom-software-development/orlando/' },
+    { name: 'Tampa', href: '/custom-software-development/tampa/' },
+    { name: 'Raleigh', href: '/custom-software-development/raleigh/' },
+    { name: 'Nashville', href: '/custom-software-development/nashville/' },
   ],
 }
 
