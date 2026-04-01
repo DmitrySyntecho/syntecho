@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/locations/dallas',
+  },
   title: 'Software Development Company in Dallas | Syntecho',
   description: 'Syntecho is a software development company serving Dallas and Texas with custom software solutions.',
 }

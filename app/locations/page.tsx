@@ -4,6 +4,9 @@ import { MapPin, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/locations',
+  },
   title: 'Custom Software Development by Location | Syntecho',
   description: 'Custom software development company in West Palm Beach, Florida, serving South Florida including Boca Raton, Fort Lauderdale, and Miami. Remote services available nationwide.',
   keywords: 'custom software development locations, local software company West Palm Beach, software development South Florida, local software companies',

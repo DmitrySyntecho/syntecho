@@ -59,7 +59,7 @@ const integrationsData: Record<string, IntegrationData> = {
     title: 'Odoo Integration Services',
     subtitle: 'Expert Odoo ERP/CRM implementation, customization, and integration',
     description: 'We provide comprehensive Odoo integration services including implementation, custom module development, third-party integrations, data migration, and ongoing support. Our certified team helps businesses leverage Odoo to streamline operations and drive growth.',
-    metaTitle: 'Odoo Integration Services | Odoo Implementation & Development | Syntheco',
+    metaTitle: 'Odoo Integration Services | Odoo Implementation & Development | Syntecho',
     metaDescription: 'Professional Odoo integration and implementation services. Custom Odoo development, third-party integrations, migration, and support for businesses of all sizes.',
     keywords: ['odoo integration', 'odoo implementation', 'odoo customization', 'odoo development', 'odoo erp', 'odoo crm', 'odoo consulting'],
     benefits: [
@@ -127,7 +127,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: integration.metaTitle,
       description: integration.metaDescription,
       type: 'website',
-      siteName: 'Syntheco',
+      siteName: 'Syntecho',
       url: `https://syntheco.dev/integrations/${slug}`,
     },
     twitter: {

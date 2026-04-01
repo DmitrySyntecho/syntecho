@@ -4,6 +4,9 @@ import { Database, Zap, TrendingUp, BarChart3, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/resources/what-is-erp-system',
+  },
   title: 'What is an ERP System? | Enterprise Resource Planning Definition | Syntecho',
   description: 'Understand what ERP systems are, how they work, and why businesses use them. Compare ERP, CRM, and accounting software.',
   keywords: 'what is erp, erp system, enterprise resource planning, erp definition, erp software, erp system definition',

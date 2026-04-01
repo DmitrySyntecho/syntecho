@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/education-software-development',
+  },
   title: 'Education Software Development | EdTech Solutions | Syntecho',
   description: 'Education software development for online learning. Build LMS platforms, student portals, and educational applications for schools and universities.',
   keywords: 'education software development, EdTech, learning management system, LMS, student portal, online learning',

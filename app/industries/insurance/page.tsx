@@ -4,6 +4,9 @@ import { Shield, TrendingUp, Zap, BarChart3, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/insurance',
+  },
   title: 'Insurance Software Development | Custom Insurance Solutions | Syntecho',
   description: 'Custom software for insurance companies. Policy management, claims processing, customer portals, underwriting workflows, and reporting systems.',
   keywords: 'insurance software, claims management, policy management, underwriting software, insurance portal, insurance automation',

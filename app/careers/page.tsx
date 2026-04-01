@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/careers',
+  },
   title: 'Careers | Syntecho',
   description: 'Join the Syntecho team and help build innovative software solutions.',
 }

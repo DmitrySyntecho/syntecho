@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/erp-software-development',
+  },
   title: 'Business Software Solutions | ERP Software Development | Syntecho',
   description: 'Syntecho is a leading business software and ERP software development company offering enterprise resource planning solutions and Odoo implementation services.',
   keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',

@@ -73,7 +73,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const data = phasesData[slug]
   if (!data) return { title: 'Not Found' }
   return {
-    title: `${data.title} - How We Work - Syntheco`,
+    title: `${data.title} - How We Work - Syntecho`,
     description: data.description,
   }
 }

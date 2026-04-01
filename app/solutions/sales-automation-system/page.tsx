@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/sales-automation-system',
+  },
   title: 'Sales Automation System | Revenue Operations Platform | Syntecho',
   description: 'Custom sales automation platform for pipeline management, revenue operations, and deal acceleration. Build your competitive advantage in sales execution.',
   keywords: 'sales automation system, sales automation platform, revenue operations, pipeline management, sales enablement, deal acceleration, sales efficiency',

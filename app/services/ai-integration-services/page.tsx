@@ -4,6 +4,9 @@ import { Bot, Zap, Brain, BarChart3, Workflow, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/services/ai-integration-services',
+  },
   title: 'AI Agent Development Services | Syntecho',
   description: 'AI agent development services to build intelligent systems that automate workflows and decision-making.',
   keywords: 'ai agent development, ai agents, intelligent agents, ai workflow automation, autonomous agents',

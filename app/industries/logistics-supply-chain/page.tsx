@@ -4,6 +4,9 @@ import { TrendingUp, Zap, BarChart3, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/logistics-supply-chain',
+  },
   title: 'Logistics & Supply Chain Software Development | Custom Solutions | Syntecho',
   description: 'Custom software development for logistics and supply chain companies. Route optimization, fleet management, shipment tracking, and operational automation.',
   keywords: 'logistics software, supply chain software, fleet management software, shipment tracking, route optimization, logistics automation',

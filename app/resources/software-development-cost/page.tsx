@@ -5,6 +5,9 @@ import { SoftwareProjectEstimator } from '@/components/estimator/software-projec
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/resources/software-development-cost',
+  },
   title: 'Software Development Cost Estimator | Free Project Calculator | Syntecho',
   description: 'Get an instant estimate for your custom software development project. Answer a few questions about scope, timeline, and requirements to see budget and timeline ranges.',
   keywords: [

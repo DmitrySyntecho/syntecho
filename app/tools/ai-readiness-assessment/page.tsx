@@ -3,6 +3,9 @@ import Link from 'next/link'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/tools/ai-readiness-assessment',
+  },
   title: 'AI Readiness Assessment | Evaluate Your Automation Potential | Syntecho',
   description: 'Free assessment tool to evaluate your business readiness for AI automation and identify opportunities to reduce manual work.',
 }

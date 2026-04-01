@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/real-estate-software-development',
+  },
   title: 'Real Estate Software Development Company | Syntecho',
   description: 'Syntecho is a leading real estate software development company offering custom real estate software development services, property management systems, and real estate platform development.',
   keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',

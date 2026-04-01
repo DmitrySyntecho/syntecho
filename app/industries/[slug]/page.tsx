@@ -285,7 +285,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const data = industriesData[slug]
   if (!data) return { title: 'Industry Not Found' }
   return {
-    title: `${data.title} Software Development - Syntheco`,
+    title: `${data.title} Software Development - Syntecho`,
     description: data.description,
   }
 }

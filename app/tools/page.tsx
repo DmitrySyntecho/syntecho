@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { Zap, BarChart3 } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/tools',
+  },
   title: 'Tools | Syntecho',
   description: 'Business tools and calculators to help you evaluate and plan your software and AI projects.',
 }

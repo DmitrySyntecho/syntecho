@@ -5,6 +5,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/embedded-software-development',
+  },
   title: 'Embedded Software Development Company | Syntecho',
   description: 'Syntecho is a trusted embedded software development company offering firmware, RTOS, and embedded software development consulting services.',
   keywords: 'embedded software development, firmware development, RTOS, embedded systems, IoT software',

@@ -4,6 +4,9 @@ import { Ticket, ArrowRight, CheckCircle2, Calendar, Users, Zap, TrendingUp, Ale
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/events-operations-software',
+  },
   title: 'Software Development for Events and Operations Businesses | Syntecho',
   description: 'Custom software development for event companies and operations businesses — ticketing systems, attendee management platforms, venue operations software, registration and check-in tools, and real-time event analytics.',
   keywords: 'software development for events, event management software, ticketing platform development, attendee management software, venue operations software, event registration software, event operations platform, event tech development',

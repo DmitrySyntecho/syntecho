@@ -4,6 +4,9 @@ import { Home, TrendingUp, Zap, BarChart3, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/real-estate',
+  },
   title: 'Real Estate Software Development | Property Management Solutions | Syntecho',
   description: 'Custom software for real estate companies. Property management, tenant portals, lease tracking, maintenance coordination, and financial reporting.',
   keywords: 'real estate software, property management software, real estate portal, tenant management, lease software, property tracking',

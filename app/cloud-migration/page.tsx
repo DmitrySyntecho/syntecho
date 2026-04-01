@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/cloud-migration',
+  },
   title: 'Cloud Migration Companies | Cloud Migration Services | Syntecho',
   description: 'Syntecho is a leading cloud migration company offering expert cloud migration services, cloud infrastructure strategy, and seamless cloud transformation solutions.',
   keywords: 'cloud migration, cloud migration company, cloud migration services, AWS migration, cloud infrastructure, cloud transformation, cloud strategy',

@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/ai-business-automation-system',
+  },
   title: 'AI Business Automation System | Syntecho',
   description: 'AI-powered workflow automation systems for intelligent business process automation.',
 }

@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/travel-software-development',
+  },
   title: 'Travel Software Development | Booking & Reservation Systems | Syntecho',
   description: 'Travel software development for tourism and hospitality. Build booking systems, reservation platforms, and travel management software.',
   keywords: 'travel software development, booking system, travel reservation, tourism software, hospitality platform',

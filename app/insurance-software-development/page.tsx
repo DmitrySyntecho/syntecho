@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/insurance-software-development',
+  },
   title: 'Insurance Software Development Company | Syntecho',
   description: 'Syntecho is a leading insurance software development company offering custom insurance software development services, policy management, and claims processing solutions.',
   keywords: 'insurance software development, insurance software development company, insurance platform, policy management, claims management, insurance technology',

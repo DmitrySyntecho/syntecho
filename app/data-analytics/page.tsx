@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/data-analytics',
+  },
   title: 'Data Analytics Companies | Data Analytics Services | Syntecho',
   description: 'Syntecho is among the top data analytics companies offering data analytics consulting, data analytics services, and big data solutions for enterprises.',
   keywords: 'data analytics companies, data analytics services, data analytics consulting, business analytics, business intelligence, big data analytics',

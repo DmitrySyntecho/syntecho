@@ -4,6 +4,9 @@ import { CheckCircle2, Database, Cog, BarChart3, Users, Zap, ArrowRight } from '
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/services/erp-implementation-services',
+  },
   title: 'ERP Implementation Services | Syntecho',
   description: 'End-to-end ERP implementation services to deploy, integrate, and scale business management systems.',
   keywords: 'erp implementation, erp implementation services, enterprise resource planning implementation, erp deployment',

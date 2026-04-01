@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/operations-management-system',
+  },
   title: 'Operations Management System | Syntecho',
   description: 'Custom operations management systems for order fulfillment, scheduling, and logistics automation.',
 }

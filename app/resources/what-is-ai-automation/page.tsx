@@ -4,6 +4,9 @@ import { Brain, Zap, Workflow, Bot, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/resources/what-is-ai-automation',
+  },
   title: 'What is AI Automation? | Definition & Business Applications | Syntecho',
   description: 'Understand AI automation: how it works, where it creates business value, and how to implement it in your operations without replacing existing systems.',
   keywords: 'ai automation, what is ai automation, business process automation, ai workflow automation, ai automation definition, business automation',

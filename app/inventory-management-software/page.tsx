@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/inventory-management-software',
+  },
   title: 'Inventory Management Software | Stock Tracking & Fulfillment | Syntecho',
   description: 'Inventory management software development for retail and warehouses. Build custom inventory systems with real-time tracking and fulfillment automation.',
   keywords: 'inventory management software, inventory tracking, warehouse management, stock management, fulfillment',

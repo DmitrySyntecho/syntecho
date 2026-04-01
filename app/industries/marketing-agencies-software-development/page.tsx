@@ -4,6 +4,9 @@ import { Megaphone, ArrowRight, CheckCircle2, Clock, Users, FileText, TrendingUp
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/marketing-agencies-software-development',
+  },
   title: 'Software Development for Marketing Agencies | Syntecho',
   description: 'Custom software development for marketing agencies — client reporting portals, campaign management systems, approval workflows, and operational platforms built for agency scale.',
   keywords: 'software development for marketing agencies, marketing agency software, agency management software, client reporting portal for agencies, campaign management software, agency operations software, custom software for marketing agencies',

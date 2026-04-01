@@ -4,6 +4,9 @@ import { TrendingUp, ArrowRight, CheckCircle2, Clock, Users, FileText, AlertCirc
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/finance-lending-operations-software',
+  },
   title: 'Software Development for Finance and Lending Operations | Syntecho',
   description: 'Custom software development for lenders, financial services firms, and fintech businesses — loan origination platforms, borrower portals, underwriting tools, compliance workflows, and operations software.',
   keywords: 'software development for finance, lending operations software, loan origination software development, borrower portal development, fintech software development, financial services software, custom lending software, underwriting software development',

@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/accounting-software-development',
+  },
   title: 'Accounting Software Development | Financial Management Systems | Syntecho',
   description: 'Accounting software development for businesses and accountants. Build custom accounting systems, financial reporting, and compliance management.',
   keywords: 'accounting software development, financial management, bookkeeping software, accounting system',

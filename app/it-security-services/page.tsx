@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/it-security-services',
+  },
   title: 'IT Security Services | Cybersecurity Solutions | Syntecho',
   description: 'IT security services for businesses. Build secure systems with threat detection, penetration testing, compliance, and security infrastructure.',
   keywords: 'IT security services, cybersecurity, security consulting, penetration testing, security audit',

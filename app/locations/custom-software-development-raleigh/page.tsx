@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/locations/custom-software-development-raleigh',
+  },
   title: 'Custom Software Development Raleigh | Syntecho',
   description: 'Custom software development services for Raleigh, Durham, and Research Triangle businesses.',
 }

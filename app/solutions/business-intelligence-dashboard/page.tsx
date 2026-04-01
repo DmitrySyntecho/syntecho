@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/business-intelligence-dashboard',
+  },
   title: 'Business Intelligence Dashboard | Syntecho',
   description: 'Custom financial reporting and business intelligence dashboards for data visualization and analytics.',
 }

@@ -4,6 +4,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ContactForm } from '@/components/contact-form'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/contact',
+  },
   title: 'Contact Us | Get a Free Consultation | Syntecho',
   description: 'Contact Syntecho to discuss your software development project. Call us, visit our West Palm Beach office, or send a message. We respond within 24 hours.',
 }

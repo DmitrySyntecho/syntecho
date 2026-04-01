@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/automotive-software-development',
+  },
   title: 'Automotive Software Development | Fleet & Connected Vehicle Solutions | Syntecho',
   description: 'Automotive software development for connected vehicles and fleet management. Build telematics, diagnostics, and mobility solutions.',
   keywords: 'automotive software development, connected vehicles, fleet management, telematics, vehicle diagnostics',

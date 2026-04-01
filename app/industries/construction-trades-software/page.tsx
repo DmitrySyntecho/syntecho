@@ -4,6 +4,9 @@ import { HardHat, ArrowRight, CheckCircle2, Clock, Users, FileText, TrendingUp, 
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/construction-trades-software',
+  },
   title: 'Software Development for Construction and Trades Businesses | Syntecho',
   description: 'Custom software development for construction and trade businesses — field operations software, project management tools, subcontractor portals, estimating systems, and job tracking platforms.',
   keywords: 'software development for construction, construction operations software, field operations software, subcontractor management software, construction project management software, job tracking software, trades business software, contractor software development',

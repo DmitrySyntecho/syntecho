@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/locations/custom-software-development-west-palm-beach',
+  },
   title: 'Custom Software Development West Palm Beach | Syntecho',
   description: 'Custom software development services for West Palm Beach, Boca Raton, Fort Lauderdale, and South Florida. Building operational systems for growing businesses.',
   keywords: 'custom software development West Palm Beach, software development Boca Raton, app development Fort Lauderdale, software development South Florida, custom software development Florida',

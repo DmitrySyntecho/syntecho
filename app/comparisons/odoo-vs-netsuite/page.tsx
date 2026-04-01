@@ -4,6 +4,9 @@ import { BarChart3, CheckCircle2, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/comparisons/odoo-vs-netsuite',
+  },
   title: 'Odoo vs NetSuite Comparison | Syntecho',
   description: 'Compare Odoo vs NetSuite features, pricing, and best use cases.',
   keywords: 'odoo vs netsuite, odoo netsuite comparison, erp comparison, odoo vs netsuite features',

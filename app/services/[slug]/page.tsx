@@ -571,7 +571,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = servicesData[slug]
   if (!service) return {}
   
-  const title = service.metaTitle || `${service.title} | Professional Services | Syntheco`
+  const title = service.metaTitle || `${service.title} | Professional Services | Syntecho`
   const description = service.metaDescription || service.description
   
   return {
@@ -582,7 +582,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title,
       description,
       type: 'website',
-      siteName: 'Syntheco',
+      siteName: 'Syntecho',
       url: `https://syntheco.dev/services/${slug}`,
     },
     twitter: {

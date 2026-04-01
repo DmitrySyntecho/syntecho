@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/saas-brand-identity',
+  },
   title: 'Who Develops Brand Identity for SaaS Companies | Syntecho',
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design for complex workflows.',
   keywords: 'SaaS brand identity, SaaS branding, SaaS UI/UX design, brand development',

@@ -5,6 +5,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/telemedicine-software-development',
+  },
   title: 'Telemedicine Software Development Company | Syntecho',
   description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
   keywords: 'telemedicine software development, telehealth platform, remote care software, virtual healthcare',

@@ -4,6 +4,9 @@ import { Plug, ArrowRight, Database, CreditCard, Users, BarChart3, ShoppingCart,
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/platforms',
+  },
   title: 'Enterprise Platform Integration | ERP, CRM & Business Systems | Syntecho',
   description: 'Enterprise integration for Odoo, NetSuite, Salesforce, HubSpot, Stripe, and QuickBooks. We implement, customize, and connect your business platforms.',
   keywords: 'platform integration, ERP implementation, CRM customization, Odoo, NetSuite, Salesforce, HubSpot, enterprise integration',

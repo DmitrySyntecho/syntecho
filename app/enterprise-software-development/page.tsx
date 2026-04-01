@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/enterprise-software-development',
+  },
   title: 'Enterprise Software Development Company | Top Software Dev | Syntecho',
   description: 'Syntecho is a leading enterprise software development company. Explore our top software development companies ranking and custom enterprise solutions for large businesses.',
   keywords: 'enterprise software development, top software development companies, enterprise software solutions, large-scale software development, mission-critical systems',

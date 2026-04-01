@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/it-outsourcing',
+  },
   title: 'IT Outsourcing Services | IT Staffing | Syntecho',
   description: 'IT outsourcing and staffing services for technical talent. Scale your team with experienced developers, architects, and IT professionals.',
   keywords: 'IT outsourcing, IT staffing, software staff augmentation, dedicated developer teams, IT staffing companies',

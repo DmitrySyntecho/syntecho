@@ -3,6 +3,9 @@ import Link from 'next/link'
 import { ArrowRight, Target, Zap, Users, Shield } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/about',
+  },
   title: 'About Us | Syntecho | Custom Software Development Company',
   description: 'Syntecho is a full-cycle software development company specializing in business systems engineering, AI automation, and ERP solutions for growing companies.',
 }
@@ -52,7 +55,7 @@ export default function AboutPage() {
           <div className="vignette absolute inset-0" />
         </div>
         <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntheco</span>
+          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
           <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
             Full-Cycle Software Development
           </h1>

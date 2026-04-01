@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/logistics-software-development',
+  },
   title: 'Logistics Software Development Company | Syntecho',
   description: 'Syntecho builds custom logistics software development solutions including transportation software, supply chain management, and logistics software for enterprises.',
   keywords: 'logistics software development, logistics software, supply chain software, fleet management, warehouse management, transportation software, logistics platform',

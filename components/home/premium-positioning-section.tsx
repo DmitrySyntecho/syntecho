@@ -58,7 +58,7 @@ export function PremiumPositioningSection() {
         <DecorativeBgDark variant="workflows" opacity={0.15} />
         <div className="relative mx-auto max-w-7xl px-6">
           <FadeIn className="text-center mb-16">
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Why Syntheco</span>
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Why Syntecho</span>
             <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance mb-6">
               Premium engineering for ambitious companies
             </h2>
@@ -191,7 +191,7 @@ export function PremiumPositioningSection() {
               For Consulting Firms
             </h2>
             <p className="mx-auto max-w-2xl text-foreground/60 text-lg mb-8">
-              Looking to expand your service portfolio? Partner with Syntheco to white-label software engineering
+              Looking to expand your service portfolio? Partner with Syntecho to white-label software engineering
               and AI automation, deepen client relationships, and unlock new revenue streams.
             </p>
             <Link

@@ -4,6 +4,9 @@ import { TrendingUp, BarChart3, DollarSign, Zap, Brain, ArrowRight, CheckCircle2
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/resources/ai-automation-cost',
+  },
   title: 'AI Automation Cost Guide | Implementation Pricing | Syntecho',
   description: 'AI automation cost breakdown and pricing guide for businesses looking to streamline operations with practical AI-driven automation.',
   keywords: 'ai automation cost, automation cost, ai automation pricing, automation implementation cost, workflow automation pricing',

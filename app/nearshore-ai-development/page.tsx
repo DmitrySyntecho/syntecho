@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/nearshore-ai-development',
+  },
   title: 'Nearshore AI Software Development Company | Syntecho',
   description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development capabilities for US businesses.',
   keywords: 'nearshore AI development, nearshore software development, AI development company, software outsourcing',

@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/data-analytics-consulting',
+  },
   title: 'Data Analytics Consulting Company | Syntecho',
   description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
   keywords: 'data analytics consulting, data analytics services, business intelligence consulting',

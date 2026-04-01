@@ -4,6 +4,9 @@ import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, 
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries',
+  },
   title: 'Industry-Specific Software Solutions | Healthcare, Finance, Construction | Syntecho',
   description: 'Syntecho provides industry-specific software solutions for professional services, marketing agencies, healthcare, finance, construction, events, logistics, real estate, and insurance.',
 }

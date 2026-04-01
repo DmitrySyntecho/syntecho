@@ -5,6 +5,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/ehr-software-development',
+  },
   title: 'EHR Software Development Company | Custom EHR | Syntecho',
   description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.',
   keywords: 'EHR software development, EHR development company, electronic health records, EHR systems, healthcare software',

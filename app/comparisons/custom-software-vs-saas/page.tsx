@@ -4,6 +4,9 @@ import { Code2, Zap, TrendingUp, CheckCircle2, AlertCircle, BarChart3, ArrowRigh
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/comparisons/custom-software-vs-saas',
+  },
   title: 'Custom Software vs SaaS | Which is Right for Your Business? | Syntecho',
   description: 'Compare custom software development vs SaaS solutions. Understand the tradeoffs in cost, flexibility, scalability, and control to make the right choice for your business needs.',
   keywords: 'custom software vs saas, custom software development, saas vs custom development, custom built software',

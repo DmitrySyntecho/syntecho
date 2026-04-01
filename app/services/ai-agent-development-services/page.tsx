@@ -4,6 +4,9 @@ import { Bot, Brain, Zap, TrendingUp, CheckCircle2, MessageSquare, Calendar, Set
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/services/ai-agent-development-services',
+  },
   title: 'AI Agent Development Services | Autonomous Business Agents | Syntecho',
   description: 'Develop autonomous AI agents that handle scheduling, triage, customer interactions, and operational tasks. Deploy intelligent bots that work 24/7 across your business.',
   keywords: 'ai agent development, autonomous agents, ai bots, chatbots, customer service agents, scheduling agents, ai agent services, intelligent automation',

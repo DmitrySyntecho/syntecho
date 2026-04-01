@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/fintech-software-development',
+  },
   title: 'Fintech Software Development Company | Banking Software | Syntecho',
   description: 'Syntecho is a leading fintech software development company offering financial software development, banking software development, and custom financial software solutions.',
   keywords: 'fintech software development, fintech development company, banking software development, financial software, payment systems, financial technology',

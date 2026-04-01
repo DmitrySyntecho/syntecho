@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/client-portal-system',
+  },
   title: 'Client Portal System | Syntecho',
   description: 'Custom client portal systems for customer dashboards, self-service, and engagement.',
 }

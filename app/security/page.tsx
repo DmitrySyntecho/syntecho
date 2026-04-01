@@ -3,8 +3,11 @@ import Link from 'next/link'
 import { ArrowRight, Shield, Lock, Eye, Server, FileCheck, RefreshCw } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Security & Compliance | Syntheco',
-  description: 'How Syntheco protects client data, ensures compliance, and maintains enterprise-grade security across all projects and platforms.',
+  alternates: {
+    canonical: '/security',
+  },
+  title: 'Security & Compliance | Syntecho',
+  description: 'How Syntecho protects client data, ensures compliance, and maintains enterprise-grade security across all projects and platforms.',
 }
 
 const practices = [

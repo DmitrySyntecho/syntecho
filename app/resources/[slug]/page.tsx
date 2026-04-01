@@ -61,7 +61,7 @@ function sanityPostToMeta(sanityPost: SanityPost) {
       ? formatDate(sanityPost.publishedAt)
       : (mockPost?.publishedAt ?? 'January 1, 2026'),
     updatedAt: mockPost?.updatedAt ?? (sanityPost.publishedAt ? formatDate(sanityPost.publishedAt) : 'January 1, 2026'),
-    author: mockPost?.author ?? 'Syntheco Engineering',
+    author: mockPost?.author ?? 'Syntecho Engineering',
     industry: mockPost?.industry ?? null,
     body: sanityPost.body,
   }
@@ -76,7 +76,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     if (sanityPost) {
       const seo = sanityPost.seo
       const meta = sanityPostToMeta(sanityPost)
-      const title = seo?.metaTitle || `${meta.title} | Syntheco Resources`
+      const title = seo?.metaTitle || `${meta.title} | Syntecho Resources`
       const description = seo?.metaDescription || meta.description
 
       const ogImage = seo?.openGraphImage
@@ -121,7 +121,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const mockPost = getMockPostBySlug(slug)
   if (!mockPost) return { title: 'Not Found' }
   return {
-    title: `${mockPost.title} | Syntheco Resources`,
+    title: `${mockPost.title} | Syntecho Resources`,
     description: mockPost.description,
   }
 }

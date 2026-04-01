@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/hr-management-software',
+  },
   title: 'HR Management Software | Human Resources System | Syntecho',
   description: 'HR management software development for businesses. Build HRIS platforms with payroll, benefits, employee management, and compliance automation.',
   keywords: 'HR management software, HRIS, payroll system, employee management, human resources platform',

@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/netsuite-development',
+  },
   title: 'NetSuite Developer | NetSuite Development Services | Syntecho',
   description: 'Syntecho provides expert NetSuite developer services including NetSuite development, NetSuite API development, and hire NetSuite developers for custom ERP solutions.',
   keywords: 'NetSuite developer, NetSuite development, NetSuite API development, NetSuite customization, ERP implementation',

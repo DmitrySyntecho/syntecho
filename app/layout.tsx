@@ -28,11 +28,20 @@ export const metadata: Metadata = {
     siteName: 'Syntecho',
     title: 'Software Development Company | Custom Software Development | Syntecho',
     description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+    images: [
+      {
+        url: 'https://syntecho.com/images/og-default.png',
+        width: 1200,
+        height: 630,
+        alt: 'Syntecho - Software Development Company',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Software Development Company | Custom Software Development | Syntecho',
     description: 'Syntecho is a leading software development company offering custom software development, software development services, and expert software development agency solutions.',
+    images: ['https://syntecho.com/images/og-default.png'],
   },
   icons: {
     icon: [

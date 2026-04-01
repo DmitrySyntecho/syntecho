@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { SoftwareProjectEstimator } from '@/components/estimator/software-project-estimator'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/tools/software-cost-calculator',
+  },
   title: 'Software Cost Calculator | Syntecho',
   description: 'Calculate the cost of your custom software development project with our interactive cost calculator.',
 }

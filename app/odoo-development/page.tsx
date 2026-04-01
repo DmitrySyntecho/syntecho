@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/odoo-development',
+  },
   title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
   description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.',
   keywords: 'Odoo development, Odoo ERP development, Odoo integrator, Odoo customization, Odoo implementation',

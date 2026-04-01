@@ -4,6 +4,9 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/odoo-integration',
+  },
   title: 'Odoo Integration Services | Odoo ERP Integration | Syntecho',
   description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.',
   keywords: 'Odoo integration, Odoo ERP integration, Odoo Shopify integration, Odoo API integration',

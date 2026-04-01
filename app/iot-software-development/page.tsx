@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/iot-software-development',
+  },
   title: 'IoT Software Development | IoT Solutions | Syntecho',
   description: 'IoT software development for connected devices and systems. Build scalable IoT platforms with sensor integration, analytics, and cloud connectivity.',
   keywords: 'IoT software development, Internet of Things, IoT applications, connected devices, IoT platforms',

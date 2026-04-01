@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/ecommerce-software-development',
+  },
   title: 'Ecommerce Software Development | Online Store Solutions | Syntecho',
   description: 'Ecommerce software development for online retail. Build scalable shopping platforms with payment integration, inventory management, and customer analytics.',
   keywords: 'ecommerce software development, online store, shopping cart, payment processing, inventory management',

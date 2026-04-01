@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/solutions/erp-system-implementation',
+  },
   title: 'ERP System Implementation | Syntecho',
   description: 'Enterprise resource planning system implementation and integration for large organizations.',
 }

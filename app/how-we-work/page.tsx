@@ -4,7 +4,10 @@ import { ArrowRight, Route, Search, Rocket, Headphones } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'How We Work - Syntheco',
+  alternates: {
+    canonical: '/how-we-work',
+  },
+  title: 'How We Work | Syntecho',
   description: 'Our delivery model, discovery process, build methodology, and ongoing support. Transparent, structured, and built to reduce risk.',
 }
 

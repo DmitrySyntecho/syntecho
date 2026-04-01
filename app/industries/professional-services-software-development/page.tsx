@@ -4,6 +4,9 @@ import { Briefcase, ArrowRight, CheckCircle2, Clock, Users, FileText, TrendingUp
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/industries/professional-services-software-development',
+  },
   title: 'Software Development for Professional Services Firms | Syntecho',
   description: 'Custom software development for professional services firms — law firms, consulting practices, staffing agencies, accounting firms, and advisory businesses. Build the operational systems your firm needs to scale.',
   keywords: 'software development for professional services, professional services software, law firm software development, consulting firm software, professional services operations software, custom software for professional services firms',

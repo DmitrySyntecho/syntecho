@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/comparisons',
+  },
   title: 'Product Comparisons | Syntecho',
   description: 'Compare different software solutions and platforms to understand what is best for your business.',
 }

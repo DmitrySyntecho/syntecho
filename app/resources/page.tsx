@@ -46,7 +46,7 @@ function sanityPostToBlogPost(sanityPost: SanityPost): BlogPost {
       ? formatDate(sanityPost.publishedAt)
       : (mockPost?.publishedAt ?? 'January 1, 2026'),
     updatedAt: mockPost?.updatedAt ?? (sanityPost.publishedAt ? formatDate(sanityPost.publishedAt) : 'January 1, 2026'),
-    author: mockPost?.author ?? 'Syntheco Engineering',
+    author: mockPost?.author ?? 'Syntecho Engineering',
     featured: mockPost?.featured ?? false,
     industry: mockPost?.industry ?? null,
     content: mockPost?.content ?? '',

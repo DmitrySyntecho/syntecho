@@ -4,6 +4,9 @@ import { TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, File
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/services/erp-consulting-services',
+  },
   title: 'ERP Consulting Services | System Implementation & Optimization | Syntecho',
   description: 'ERP consulting services for Odoo, NetSuite, SAP and custom ERP systems. We help businesses select, implement, integrate, and optimize their enterprise resource planning platforms.',
   keywords: 'erp consulting, erp consulting services, erp implementation consulting, enterprise resource planning consulting, odoo consulting, netsuite consulting',

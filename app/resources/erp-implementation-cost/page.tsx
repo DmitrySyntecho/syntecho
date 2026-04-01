@@ -4,6 +4,9 @@ import { DollarSign, TrendingUp, BarChart3, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/resources/erp-implementation-cost',
+  },
   title: 'ERP Implementation Cost Guide | ERP Pricing | Syntecho',
   description: 'ERP implementation cost breakdown. Understand pricing for Odoo, NetSuite, and custom ERP systems. See ROI potential and budget planning guide.',
   keywords: 'erp implementation cost, erp pricing, erp cost calculator, odoo implementation cost, erp system cost, enterprise resource planning cost',
