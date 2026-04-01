@@ -1,5 +1,6 @@
 'use client'
 
+import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { ArrowRight, Calendar, CheckCircle, Lock, Clock, DollarSign, TrendingUp } from 'lucide-react'
 import Link from 'next/link'
@@ -19,8 +20,8 @@ const formConfigs: { [key: string]: any } = {
     urgency: 'Your strategy call is available right now while your project details are still fresh. Choose a time now to continue.',
   },
   'custom-software-qualification': {
-    headline: 'Thanks — We're Ready to Design Your Solution',
-    message: 'Based on your requirements, our team is ready for a focused strategy call. We'll discuss your specific needs, system integration challenges, and chart the most practical path forward.',
+    headline: "Thanks — We're Ready to Design Your Solution",
+    message: "Based on your requirements, our team is ready for a focused strategy call. We'll discuss your specific needs, system integration challenges, and chart the most practical path forward.",
     bullets: [
       'Review your custom software requirements',
       'Discuss system architecture and integration strategy',
@@ -30,8 +31,8 @@ const formConfigs: { [key: string]: any } = {
     urgency: 'Your call slot is open now. Booking immediately ensures we dive deep while your requirements are top of mind.',
   },
   'odoo-integration-qualification': {
-    headline: 'Thanks — We're Ready to Plan Your Integration',
-    message: 'Your Odoo integration strategy call is next. We'll design how your systems connect, how data flows, and the most practical path to implementation.',
+    headline: "Thanks — We're Ready to Plan Your Integration",
+    message: "Your Odoo integration strategy call is next. We'll design how your systems connect, how data flows, and the most practical path to implementation.",
     bullets: [
       'Map clean data flow between Odoo and your systems',
       'Design your integration approach (APIs, middleware, custom)',
@@ -41,19 +42,19 @@ const formConfigs: { [key: string]: any } = {
     urgency: 'Your strategy session is available now. Scheduling today keeps momentum on your project.',
   },
   'ai-automation-qualification': {
-    headline: 'Thanks — We're Ready to Identify Your Automation Opportunities',
-    message: 'Your AI automation strategy call is ready. We'll pinpoint high-impact processes, discuss realistic benefits, and design your automation roadmap.',
+    headline: "Thanks — We're Ready to Identify Your Automation Opportunities",
+    message: "Your AI automation strategy call is ready. We'll pinpoint high-impact processes, discuss realistic benefits, and design your automation roadmap.",
     bullets: [
       'Identify high-impact processes to automate first',
       'Discuss realistic impact and time savings',
       'Plan integration with your existing systems',
       'Design implementation approach and investment',
     ],
-    urgency: 'Book your call now while your workflow challenges are clear. Let's move fast on automation opportunities.',
+    urgency: "Book your call now while your workflow challenges are clear. Let's move fast on automation opportunities.",
   },
   'api-integration-qualification': {
-    headline: 'Thanks — We're Ready to Connect Your Systems',
-    message: 'Your API integration strategy call is next. We'll design how your business systems connect, how data flows, and the most practical implementation approach.',
+    headline: "Thanks — We're Ready to Connect Your Systems",
+    message: "Your API integration strategy call is next. We'll design how your business systems connect, how data flows, and the most practical implementation approach.",
     bullets: [
       'Design clean data flow between your systems',
       'Plan automated workflows across platforms',
@@ -63,8 +64,8 @@ const formConfigs: { [key: string]: any } = {
     urgency: 'Your call slot is open now. Booking today ensures we solve your integration challenges quickly.',
   },
   'custom-application': {
-    headline: 'Thanks — Let's Design Your Custom Application',
-    message: 'Based on your workflow needs, our team is ready to design an application that works around how your business actually operates. We'll discuss requirements, scope, and the best implementation approach.',
+    headline: "Thanks — Let's Design Your Custom Application",
+    message: "Based on your workflow needs, our team is ready to design an application that works around how your business actually operates. We'll discuss requirements, scope, and the best implementation approach.",
     bullets: [
       'Map your workflow and operational requirements',
       'Define application scope and key features',
@@ -75,8 +76,8 @@ const formConfigs: { [key: string]: any } = {
     urgency: 'Your application strategy session is available now. Booking today keeps momentum while your needs are fresh.',
   },
   'portal-development': {
-    headline: 'Thanks — Let's Design Your Custom Portal',
-    message: 'Based on your user types and workflows, our team is ready to design a portal that centralizes communication, approvals, document management, and self-service access. We'll discuss your specific needs and implementation approach.',
+    headline: "Thanks — Let's Design Your Custom Portal",
+    message: "Based on your user types and workflows, our team is ready to design a portal that centralizes communication, approvals, document management, and self-service access. We'll discuss your specific needs and implementation approach.",
     bullets: [
       'Map your user types and portal workflows',
       'Define portal features and integrations',
@@ -84,11 +85,11 @@ const formConfigs: { [key: string]: any } = {
       'Outline implementation phases and timeline',
       'Discuss security, scalability, and user adoption',
     ],
-    urgency: 'Your portal strategy call is available now. Booking today ensures we capture all requirements while they're top of mind.',
+    urgency: "Your portal strategy call is available now. Booking today ensures we capture all requirements while they're top of mind.",
   },
   'ai-automation': {
-    headline: 'Thanks — Let's Identify Your Automation Opportunities',
-    message: 'Based on your workflow needs, our team is ready to design practical automation that reduces manual work, improves speed, and makes operations more consistent. We'll discuss real opportunities tied to your systems and business outcomes.',
+    headline: "Thanks — Let's Identify Your Automation Opportunities",
+    message: "Based on your workflow needs, our team is ready to design practical automation that reduces manual work, improves speed, and makes operations more consistent. We'll discuss real opportunities tied to your systems and business outcomes.",
     bullets: [
       'Map your current workflows and pain points',
       'Pinpoint high-impact automation opportunities',
@@ -100,7 +101,7 @@ const formConfigs: { [key: string]: any } = {
   },
 }
 
-export default function FormThankYou() {
+function FormThankYouInner() {
   const searchParams = useSearchParams()
   const formType = searchParams.get('type') || 'home-qualification'
   const email = searchParams.get('email') || ''
@@ -262,6 +263,14 @@ export default function FormThankYou() {
         <script async src="https://app.iclosed.io/assets/widget.js" />
       </div>
     </main>
+  )
+}
+
+export default function FormThankYou() {
+  return (
+    <Suspense>
+      <FormThankYouInner />
+    </Suspense>
   )
 }
 

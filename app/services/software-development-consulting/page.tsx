@@ -1,5 +1,3 @@
-'use client'
-
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, CheckCircle2, AlertCircle, Lightbulb, TrendingUp, Shield, Users, Zap, Clock, BarChart3, Code, Database } from 'lucide-react'

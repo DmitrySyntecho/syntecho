@@ -64,6 +64,7 @@ const postFields = `
 `
 
 export async function getAllPosts(): Promise<SanityPost[]> {
+  if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) return []
   return sanityClient.fetch(
     `*[_type == "post"] | order(publishedAt desc) { ${postFields} }`,
     {},
@@ -72,6 +73,7 @@ export async function getAllPosts(): Promise<SanityPost[]> {
 }
 
 export async function getPostBySlug(slug: string): Promise<SanityPost | null> {
+  if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) return null
   return sanityClient.fetch(
     `*[_type == "post" && slug.current == $slug][0] { ${postFields} }`,
     { slug },

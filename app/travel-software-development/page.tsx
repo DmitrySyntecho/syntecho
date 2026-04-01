@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { CheckCircle2, MapPin, Calendar, Users, BarChart3, Booking } from 'lucide-react'
+import { CheckCircle2, MapPin, Calendar, Users, BarChart3, BookOpen } from 'lucide-react'
 import Link from 'next/link'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
@@ -33,7 +33,7 @@ const servicesOffered = [
     description: 'Manage tours, attractions, and experiences.',
   },
   {
-    icon: Booking,
+    icon: BookOpen,
     title: 'Payment Processing',
     description: 'Secure multi-currency payments.',
   },

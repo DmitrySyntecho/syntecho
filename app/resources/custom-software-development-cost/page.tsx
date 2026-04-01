@@ -87,7 +87,7 @@ export default function SoftwareCost() {
               {[
                 'if SaaS already solves your problem',
                 'if your processes are not defined',
-                'if you don't have operational complexity',
+                "if you don't have operational complexity",
               ].map((item, i) => (
                 <div key={i} className="flex gap-3">
                   <AlertCircle size={20} className="text-destructive flex-shrink-0 mt-0.5" />
@@ -156,6 +156,9 @@ export default function SoftwareCost() {
           </FadeIn>
         </div>
       </section>
+
+      <section className="py-16 border-t border-border/30">
+        <div className="mx-auto max-w-4xl px-6">
           <FadeIn>
             <h2 className="text-2xl font-bold text-foreground mb-4">Ready to Start Your Project?</h2>
             <p className="text-foreground/70 mb-8">Let's discuss your software needs and create a customized proposal.</p>

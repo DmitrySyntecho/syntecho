@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { CheckCircle2, Zap, Gear, Smartphone, BarChart3, Shield } from 'lucide-react'
+import { CheckCircle2, Zap, Cog, Smartphone, BarChart3, Shield } from 'lucide-react'
 import Link from 'next/link'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
@@ -33,7 +33,7 @@ const servicesOffered = [
     description: 'Vehicle tracking, maintenance, and operations.',
   },
   {
-    icon: Gear,
+    icon: Cog,
     title: 'Diagnostics & Telemetry',
     description: 'Vehicle health monitoring and analytics.',
   },
