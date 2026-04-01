@@ -192,7 +192,7 @@ export default function AIAutomationServices() {
 
           <FadeIn delay={0.25}>
             <p className="text-sm text-foreground/60">
-              Serving businesses across South Florida and beyond. <Link href="/locations/custom-software-development-west-palm-beach" className="text-primary hover:underline">Learn more about our West Palm Beach office</Link>.
+              Serving businesses across South Florida and beyond. <Link href="/custom-software-development/west-palm-beach/" className="text-primary hover:underline">Learn more about our West Palm Beach office</Link>.
             </p>
           </FadeIn>
 

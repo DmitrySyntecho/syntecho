@@ -184,7 +184,7 @@ export default function CustomSoftwareDevelopment() {
             </FadeIn>
 
             <FadeIn delay={0.25} className="text-sm text-foreground/60">
-              Based in <Link href="/locations/custom-software-development-west-palm-beach" className="text-primary hover:underline">West Palm Beach</Link>, we serve businesses across South Florida and beyond.
+              Based in <Link href="/custom-software-development/west-palm-beach/" className="text-primary hover:underline">West Palm Beach</Link>, we serve businesses across South Florida and beyond.
             </FadeIn>
 
             <FadeIn delay={0.3}>

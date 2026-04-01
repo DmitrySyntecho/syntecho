@@ -63,7 +63,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Mobile App Development',
     description: 'Mobile apps for agents and renters.',
-    href: '/mobile-development/',
+    href: '/mobile-app-development/',
   },
   {
     title: 'Web Development',
