@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/contact',
   },
-  title: 'Contact Us | Syntecho',
-  description: 'Get in touch with Syntecho to discuss your next custom software development, AI, or IT consulting project.',
+  title: 'Contact Syntecho | Get a Free Consultation',
+  description: 'Get in touch with Syntecho for custom software development, IT consulting, and system integration. Book a free strategy call today.',
 }
 
 const faqs = [

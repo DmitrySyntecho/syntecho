@@ -12,12 +12,12 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: 'Custom Software Development Company | Syntecho',
-    template: '%s | Syntecho',
+    default: 'Software Development Company | Syntecho',
+    template: '%s',
   },
   description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
   generator: 'v0.app',
-  metadataBase: new URL('https://syntecho.com'),
+  metadataBase: new URL('https://www.syntecho.com'),
   alternates: {
     canonical: '/',
   },
@@ -26,11 +26,11 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://syntecho.com',
     siteName: 'Syntecho',
-    title: 'Custom Software Development Company | Syntecho',
+    title: 'Software Development Company | Syntecho',
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
     images: [
       {
-        url: 'https://syntecho.com/images/og-default.png',
+        url: 'https://www.syntecho.com/images/og-default.png',
         width: 1200,
         height: 630,
         alt: 'Syntecho - Software Development Company',
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Custom Software Development Company | Syntecho',
+    title: 'Software Development Company | Syntecho',
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-    images: ['https://syntecho.com/images/og-default.png'],
+    images: ['https://www.syntecho.com/images/og-default.png'],
   },
   icons: {
     icon: [

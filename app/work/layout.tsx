@@ -4,11 +4,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/work',
   },
-  title: 'Our Work | Case Studies & Projects | Syntecho',
-  description: 'Explore Syntecho project case studies and client success stories. See how we build custom software, AI automation systems, and enterprise solutions for growing businesses.',
+  title: 'Our Work | Custom Software Case Studies | Syntecho',
+  description: 'Explore Syntecho\'s portfolio of custom software development, ERP integrations, and IT consulting case studies.',
   openGraph: {
-    title: 'Our Work | Case Studies & Projects | Syntecho',
-    description: 'Explore Syntecho project case studies and client success stories.',
+    title: 'Our Work | Custom Software Case Studies | Syntecho',
+    description: 'Explore Syntecho\'s portfolio of custom software development, ERP integrations, and IT consulting case studies.',
     type: 'website',
   },
 }

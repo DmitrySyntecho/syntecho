@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/about',
   },
-  title: 'About Us | Syntecho Software Development Company',
-  description: 'Learn about Syntecho, a leading software development company dedicated to building scalable digital products and enterprise solutions.',
+  title: 'About Syntecho | Software Development Company',
+  description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
 }
 
 const values = [
