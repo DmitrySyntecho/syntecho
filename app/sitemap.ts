@@ -434,7 +434,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // ─── TIER 8: Locations (monthly, 0.8) ───
     {
-      url: `${baseUrl}/locations`,
+      url: `${baseUrl}/locations/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,

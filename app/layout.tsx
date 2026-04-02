@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
     images: [
       {
-        url: 'https://www.syntecho.com/images/og-default.png',
+        url: 'https://syntecho.com/syntecho_og_image.png',
         width: 1200,
         height: 630,
         alt: 'Syntecho - Software Development Company',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Software Development Company | Syntecho',
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-    images: ['https://www.syntecho.com/images/og-default.png'],
+    images: ['https://syntecho.com/syntecho_og_image.png'],
   },
   icons: {
     icon: [

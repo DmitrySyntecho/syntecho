@@ -4,159 +4,158 @@ import { MapPin, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  title: 'Locations We Serve | Syntecho',
+  description: 'View all locations served by Syntecho. We provide custom software development and enterprise IT solutions to businesses across the US.',
   alternates: {
-    canonical: '/locations',
+    canonical: 'https://syntecho.com/locations/',
   },
-  title: 'Software Development Locations | Syntecho',
-  description: 'Syntecho provides software development services across the US. Find a city near you and get a free consultation with our local team.',
-  keywords: 'custom software development locations, local software company West Palm Beach, software development South Florida, local software companies',
   openGraph: {
-    title: 'Software Development Locations | Syntecho',
-    description: 'Syntecho provides software development services across the US. Find a city near you and get a free consultation with our local team.',
+    title: 'Locations We Serve | Syntecho',
+    description: 'View all locations served by Syntecho. We provide custom software development and enterprise IT solutions to businesses across the US.',
     type: 'website',
-    url: 'https://syntecho.dev/locations',
+    url: 'https://syntecho.com/locations/',
   },
 }
 
-const locations = [
+const locationsByState = [
   {
-    city: 'West Palm Beach',
-    state: 'FL',
-    href: '/locations/west-palm-beach-fl',
-    type: 'primary',
-    industries: ['Financial Services', 'Real Estate', 'Healthcare', 'Hospitality'],
-    description: 'Our headquarters at 700 S. Rosemary Ave, Suite 204. Serving South Florida including Boca Raton, Fort Lauderdale, and Miami with on-site consultations and local team expertise.',
+    state: 'Florida',
+    abbreviation: 'FL',
+    cities: [
+      {
+        name: 'West Palm Beach',
+        href: '/custom-software-development/west-palm-beach/',
+        description: 'Headquarters — serving healthcare, finance, and real estate businesses.',
+        primary: true,
+      },
+      {
+        name: 'Orlando',
+        href: '/custom-software-development/orlando/',
+        description: 'Serving tourism, hospitality, and simulation technology businesses.',
+      },
+      {
+        name: 'Tampa',
+        href: '/custom-software-development/tampa/',
+        description: 'Serving finance, cybersecurity, and logistics businesses.',
+      },
+    ],
   },
   {
-    city: 'Orlando',
-    state: 'FL',
-    href: '/locations/orlando-fl',
-    type: 'remote',
-    industries: ['Hospitality & Tourism', 'Healthcare', 'Real Estate', 'Financial Services'],
-    description: 'Remote software development for Orlando businesses. Specialized expertise in hospitality, tourism, healthcare, and financial services.',
+    state: 'North Carolina',
+    abbreviation: 'NC',
+    cities: [
+      {
+        name: 'Raleigh',
+        href: '/custom-software-development/raleigh/',
+        description: 'Serving biotech, research, and enterprise technology businesses.',
+      },
+    ],
   },
   {
-    city: 'Tampa',
-    state: 'FL',
-    href: '/locations/tampa-fl',
-    type: 'remote',
-    industries: ['Insurance', 'Maritime & Logistics', 'Manufacturing', 'Business Services'],
-    description: 'Remote software development for Tampa companies. Expertise in insurance, maritime, manufacturing, and logistics industries.',
-  },
-  {
-    city: 'Raleigh',
-    state: 'NC',
-    href: '/locations/raleigh-nc',
-    type: 'remote',
-    industries: ['Technology', 'SaaS', 'Biotech', 'Life Sciences'],
-    description: 'Remote software development for Raleigh and Research Triangle tech companies. SaaS, biotech, and life sciences expertise.',
-  },
-  {
-    city: 'Nashville',
-    state: 'TN',
-    href: '/locations/nashville-tn',
-    type: 'remote',
-    industries: ['Entertainment', 'Music', 'Healthcare', 'Creative Services'],
-    description: 'Remote software development for Nashville entertainment and healthcare companies. Music industry and creative business expertise.',
-  },
-  {
-    city: 'Salt Lake City',
-    state: 'UT',
-    href: '/locations/salt-lake-city-ut',
-    type: 'remote',
-    industries: ['Finance', 'Technology', 'Outdoor Recreation', 'Manufacturing'],
-    description: 'Remote software development for Salt Lake City financial and tech companies. Finance and fintech expertise.',
+    state: 'Tennessee',
+    abbreviation: 'TN',
+    cities: [
+      {
+        name: 'Nashville',
+        href: '/custom-software-development/nashville/',
+        description: 'Serving healthcare IT, music tech, and logistics businesses.',
+      },
+    ],
   },
 ]
 
 export default function LocationsPage() {
-  const primaryLocation = locations.find(l => l.type === 'primary')
-  const remoteLocations = locations.filter(l => l.type === 'remote')
   return (
     <main className="bg-background">
       {/* Hero */}
-      <section className="py-24 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/5 via-background to-background">
+      <section className="py-24 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/5 via-background to-background border-b border-border/30">
         <div className="max-w-4xl mx-auto">
           <FadeIn>
             <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={20} />
+              <MapPin size={18} />
               <span className="text-sm font-semibold uppercase tracking-wider">Locations</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Custom Software Development Company in West Palm Beach
+              Locations We Serve
             </h1>
-            <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl">
-              We're based in West Palm Beach, Florida, serving South Florida and nationwide with remote development services. Choose your location to learn how we serve your market.
+            <p className="text-xl text-foreground/70 text-balance leading-relaxed max-w-2xl">
+              Syntecho provides custom software development, AI solutions, and enterprise IT services to businesses across the United States.
             </p>
           </FadeIn>
         </div>
       </section>
 
-      {/* Primary Location - West Palm Beach */}
-      <section className="py-12 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/10 via-primary/5 to-background">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl font-bold text-foreground mb-8">Our Office</h2>
+      {/* State Accordion */}
+      <section className="py-20 px-4 md:px-6 lg:px-8">
+        <div className="max-w-3xl mx-auto">
           <FadeIn>
-            {primaryLocation && (
-              <Link href={primaryLocation.href}>
-                <div className="p-8 rounded-lg border-2 border-primary bg-gradient-to-br from-primary/10 to-primary/5 hover:from-primary/15 hover:to-primary/10 transition-all duration-200 cursor-pointer group">
-                  <div className="flex items-start justify-between mb-6">
-                    <div>
-                      <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 border border-primary/40 rounded-full text-sm font-semibold text-primary mb-4">
-                        Local Presence
-                      </div>
-                      <h2 className="text-4xl font-bold text-foreground group-hover:text-primary transition-colors mb-2">
-                        {primaryLocation.city}, {primaryLocation.state}
-                      </h2>
-                      <p className="text-lg text-foreground/70">{primaryLocation.description}</p>
-                    </div>
-                    <ArrowRight size={28} className="text-primary/60 group-hover:text-primary transition-colors flex-shrink-0" />
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {primaryLocation.industries.map((industry) => (
-                      <span key={industry} className="px-3 py-1 bg-background/80 text-foreground/70 text-sm rounded-full">
-                        {industry}
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary mb-8">
+              Browse by State
+            </p>
+          </FadeIn>
+          <div className="space-y-4">
+            {locationsByState.map((stateData, i) => (
+              <FadeIn key={stateData.state} delay={i * 0.05}>
+                <details
+                  className="group rounded-xl border border-border/50 overflow-hidden"
+                  open={i === 0}
+                >
+                  <summary className="flex items-center justify-between p-6 bg-background hover:bg-primary/5 transition-colors cursor-pointer list-none">
+                    <div className="flex items-center gap-3">
+                      <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-primary/10 text-primary font-bold text-sm shrink-0">
+                        {stateData.abbreviation}
                       </span>
+                      <div>
+                        <h2 className="text-xl font-bold text-foreground">
+                          {stateData.state}
+                        </h2>
+                        <p className="text-sm text-muted-foreground">
+                          {stateData.cities.length} {stateData.cities.length === 1 ? 'city' : 'cities'}
+                        </p>
+                      </div>
+                    </div>
+                    <svg
+                      className="h-5 w-5 text-muted-foreground transition-transform duration-200 group-open:rotate-180"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d="m6 9 6 6 6-6" />
+                    </svg>
+                  </summary>
+
+                  <div className="border-t border-border/50 divide-y divide-border/30">
+                    {stateData.cities.map((city) => (
+                      <Link
+                        key={city.href}
+                        href={city.href}
+                        className="flex items-center justify-between p-5 pl-8 hover:bg-primary/5 transition-colors group/city"
+                      >
+                        <div className="flex items-start gap-3">
+                          <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                          <div>
+                            <div className="flex items-center gap-2">
+                              <span className="font-semibold text-foreground group-hover/city:text-primary transition-colors">
+                                {city.name}
+                              </span>
+                              {city.primary && (
+                                <span className="text-xs bg-primary/15 text-primary px-2 py-0.5 rounded-full font-medium">
+                                  HQ
+                                </span>
+                              )}
+                            </div>
+                            <p className="text-sm text-muted-foreground mt-0.5">{city.description}</p>
+                          </div>
+                        </div>
+                        <ArrowRight className="h-4 w-4 text-muted-foreground group-hover/city:text-primary transition-all group-hover/city:translate-x-1 shrink-0 ml-4" />
+                      </Link>
                     ))}
                   </div>
-                </div>
-              </Link>
-            )}
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Remote Locations */}
-      <section className="py-24 px-4 md:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl font-bold text-foreground mb-8">Serving Nationwide with Remote Development</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {remoteLocations.map((location, i) => (
-              <FadeIn key={i} delay={i * 50}>
-                <Link href={location.href}>
-                  <div className="h-full p-8 rounded-lg border border-border/50 hover:border-primary hover:bg-primary/5 transition-all duration-200 cursor-pointer group">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                        <h2 className="text-3xl font-bold text-foreground group-hover:text-primary transition-colors">
-                          {location.city}
-                        </h2>
-                        <p className="text-lg text-foreground/60">{location.state}</p>
-                      </div>
-                      <ArrowRight size={24} className="text-foreground/30 group-hover:text-primary transition-colors" />
-                    </div>
-                    <p className="text-foreground/70 mb-6 leading-relaxed">{location.description}</p>
-                    <div className="space-y-2">
-                      <p className="text-sm font-semibold uppercase tracking-wider text-foreground/60">Industries Served</p>
-                      <div className="flex flex-wrap gap-2">
-                        {location.industries.map((industry, j) => (
-                          <span key={j} className="text-xs bg-primary/10 text-primary px-3 py-1 rounded-full">
-                            {industry}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </Link>
+                </details>
               </FadeIn>
             ))}
           </div>
@@ -164,15 +163,20 @@ export default function LocationsPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/5 via-primary/2 to-background">
+      <section className="py-20 px-4 md:px-6 lg:px-8 border-t border-border/30 bg-gradient-to-br from-primary/5 via-background to-background">
         <div className="max-w-4xl mx-auto text-center">
           <FadeIn>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6 text-balance">Ready to Get Started?</h2>
-            <p className="text-xl text-foreground/70 mb-8 text-balance max-w-2xl mx-auto">
-              Choose your location above to learn more, or schedule a free consultation with our team.
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-balance">
+              Don&apos;t See Your City?
+            </h2>
+            <p className="text-lg text-foreground/70 mb-8 max-w-xl mx-auto">
+              We serve businesses nationwide with remote software development services. Get in touch and we&apos;ll discuss how we can help your business.
             </p>
-            <Link href="/qualify?type=location-inquiry" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-              Schedule Free Consultation <ArrowRight size={20} />
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-xl hover:bg-primary/90 transition-all duration-200 hover:shadow-lg hover:shadow-primary/25"
+            >
+              Get a Free Consultation <ArrowRight size={18} />
             </Link>
           </FadeIn>
         </div>
