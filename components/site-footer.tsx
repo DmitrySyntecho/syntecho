@@ -11,6 +11,7 @@ const footerColumns = {
     { name: 'IT Services', href: '/it-services' },
     { name: 'IT Consulting', href: '/it-consulting' },
     { name: 'ERP Software Development', href: '/erp-software-development' },
+    
   ],
   Industries: [
     { name: 'Healthcare Software', href: '/healthcare-software-development' },
