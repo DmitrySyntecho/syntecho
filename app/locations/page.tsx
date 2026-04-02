@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 }
 
 const locationsByState = [
+  
   {
     state: 'Florida',
     abbreviation: 'FL',
