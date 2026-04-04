@@ -78,6 +78,7 @@ export default function HRSoftwarePage() {
       <HeroWithAnimation
         title="Human Resource Management System Software for Automated Workforce Operations"
         description="Syntecho builds HRIS platforms for human resources. From payroll to benefits, we deliver HR software that streamlines operations and improves compliance."
+        bullets={['Employee records, onboarding, and offboarding automation', 'Time tracking, PTO management, and payroll integrations', 'Performance reviews, goals, and 360-degree feedback tools', 'Self-service portals that reduce HR admin workload']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

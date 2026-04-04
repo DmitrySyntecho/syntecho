@@ -30,6 +30,7 @@ export default function EmbeddedSoftwareDevPage() {
       <HeroWithAnimation
         title="Embedded Software Development Company for Firmware & IoT Systems"
         description="Syntecho develops low-level firmware, real-time operating systems, and embedded software for connected devices, microcontrollers, and IoT applications."
+        bullets={['Firmware development for microcontrollers and SoC platforms', 'Real-time operating systems (RTOS) and bare-metal programming', 'Hardware-software integration and BSP development', 'Device communication protocols: UART, SPI, I2C, CAN']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

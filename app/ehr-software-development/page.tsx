@@ -30,6 +30,7 @@ export default function EHRSoftwareDevPage() {
       <HeroWithAnimation
         title="EHR Software Development Company for Seamless Clinical Records"
         description="Syntecho develops custom EHR systems that streamline clinical workflows, improve patient care coordination, and ensure regulatory compliance."
+        bullets={['Custom EHR development with HIPAA-compliant architecture', 'Patient intake, clinical documentation, and care workflows', 'HL7 FHIR and interoperability with existing health systems', 'Secure patient portal with appointment and record access']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="health"

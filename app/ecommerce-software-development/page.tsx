@@ -78,6 +78,12 @@ export default function EcommerceSoftwarePage() {
       <HeroWithAnimation
         title="Ecommerce Software Development Company for Retail & Online Growth"
         description="Syntecho builds powerful online stores with secure payments, inventory management, and sales analytics. Scale your retail business with a custom ecommerce platform."
+        bullets={[
+          'Custom storefronts with fast checkout and high conversion rates',
+          'Secure payment processing with Stripe, PayPal, and more',
+          'Real-time inventory, order management, and fulfillment automation',
+          'Multi-channel selling across web, mobile, and marketplaces',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="web"

@@ -78,6 +78,12 @@ export default function LogisticsSoftwareDevPage() {
       <HeroWithAnimation
         title="Logistics Software Development for Supply Chain Automation"
         description="Syntecho builds logistics software that optimizes your supply chain. From fleet tracking to warehouse management, we deliver systems that reduce costs and improve efficiency."
+        bullets={[
+          'Real-time fleet tracking and route optimization',
+          'Warehouse management with barcode and RFID scanning',
+          'Automated dispatch, delivery scheduling, and proof of delivery',
+          'Integration with TMS, WMS, and ERP systems',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

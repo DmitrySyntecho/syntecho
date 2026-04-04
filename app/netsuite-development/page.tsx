@@ -29,6 +29,7 @@ export default function NetsuiteDeveloperPage() {
       <HeroWithAnimation
         title="NetSuite Developer Services for Custom ERP Integrations"
         description="Syntecho provides expert NetSuite development and customization services to maximize your ERP investment and streamline business operations."
+        bullets={['NetSuite SuiteScript customization and SuiteFlow automation', 'Custom NetSuite modules, dashboards, and saved searches', 'Integration with Shopify, Salesforce, and third-party tools', 'NetSuite data migration and system health optimization']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

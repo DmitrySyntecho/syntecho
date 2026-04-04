@@ -29,6 +29,7 @@ export default function OooDevelopmentPage() {
       <HeroWithAnimation
         title="Odoo Development Company for Seamless Business Operations"
         description="Syntecho develops and customizes Odoo ERP solutions to automate your business processes, integrate systems, and scale operations efficiently."
+        bullets={['Custom Odoo module development for any business process', 'Odoo implementation from planning to go-live', 'UI/UX customization and white-label Odoo solutions', 'Integration with external systems via REST and XML-RPC']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

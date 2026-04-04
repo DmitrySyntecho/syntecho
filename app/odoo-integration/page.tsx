@@ -29,6 +29,7 @@ export default function OdooIntegrationPage() {
       <HeroWithAnimation
         title="Odoo Integration Services for Connected Workflows"
         description="Syntecho connects Odoo with your existing business systems to create seamless workflows, eliminate data silos, and automate operations."
+        bullets={['Odoo integration with CRM, billing, and third-party APIs', 'Custom module development for unique workflow requirements', 'Data migration from legacy systems with zero data loss', 'Ongoing Odoo support, upgrades, and performance tuning']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

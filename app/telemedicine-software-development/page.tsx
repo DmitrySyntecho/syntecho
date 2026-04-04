@@ -30,6 +30,7 @@ export default function TelemedicineSoftwareDevPage() {
       <HeroWithAnimation
         title="Telemedicine Software Development Company for Remote Patient Care"
         description="Syntecho builds HIPAA-compliant telemedicine platforms that enable secure video consultations, patient monitoring, and remote healthcare delivery."
+        bullets={['HIPAA-compliant video consultations and patient portals', 'Appointment scheduling and automated reminders', 'EHR integration and secure medical record access', 'Prescription management and e-prescribing workflows']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="health"

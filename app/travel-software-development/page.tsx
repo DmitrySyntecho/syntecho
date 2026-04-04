@@ -78,6 +78,7 @@ export default function TravelSoftwarePage() {
       <HeroWithAnimation
         title="Travel Software Development Company for Booking & Portal Solutions"
         description="Syntecho builds travel software platforms for tourism and hospitality. From booking systems to destination management, we deliver travel solutions that drive revenue."
+        bullets={['Booking engines with real-time availability and pricing', 'GDS integration with Amadeus, Sabre, and Travelport', 'Itinerary management, notifications, and traveler portals', 'Loyalty programs and dynamic pricing automation']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="web"

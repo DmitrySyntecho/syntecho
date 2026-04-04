@@ -78,6 +78,7 @@ export default function EnergySoftwarePage() {
       <HeroWithAnimation
         title="Energy Management Software for Smart Grids"
         description="Syntecho builds energy management platforms for utilities and power companies. From smart grids to demand forecasting, we deliver software that optimizes power operations."
+        bullets={['Smart grid management and energy monitoring dashboards', 'SCADA integration and industrial IoT data pipelines', 'Billing, metering, and customer portal solutions', 'Compliance tracking for energy regulatory standards']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="data"

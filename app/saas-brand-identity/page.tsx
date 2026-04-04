@@ -29,6 +29,12 @@ export default function SaasBrandIdentityPage() {
       <HeroWithAnimation
         title="Who Develops Brand Identity for SaaS Companies — A Complete Guide"
         description="Syntecho develops compelling brand identities and intuitive UX/UI designs for SaaS companies, creating differentiation and user trust in competitive markets."
+        bullets={[
+          'Visual identity systems tailored to SaaS product positioning',
+          'UI/UX design that improves onboarding and user retention',
+          'Design systems and component libraries for consistent branding',
+          'Brand strategy aligned with your growth and target market',
+        ]}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

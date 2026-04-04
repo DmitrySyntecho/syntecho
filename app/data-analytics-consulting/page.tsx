@@ -29,6 +29,7 @@ export default function DataAnalyticsConsultingPage() {
       <HeroWithAnimation
         title="Data Analytics Consulting Company for Actionable Business Insights"
         description="Syntecho delivers data analytics consulting that transforms raw data into strategic business intelligence, driving informed decisions and competitive advantage."
+        bullets={['Data strategy and roadmap aligned to business goals', 'BI tool selection, implementation, and training', 'Data governance, quality, and pipeline architecture', 'Ongoing analytics consulting and reporting optimization']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

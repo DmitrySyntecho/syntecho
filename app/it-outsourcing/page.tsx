@@ -78,6 +78,7 @@ export default function ITOutsourcingPage() {
       <HeroWithAnimation
         title="IT Outsourcing Company for Scalable Engineering Teams"
         description="Syntecho provides IT outsourcing and staffing services with experienced developers and architects. Scale your team cost-effectively with expert talent."
+        bullets={['Dedicated offshore teams that work in your timezone', 'Full development lifecycle from design to deployment', 'Transparent reporting with weekly sprints and demos', 'Scale up or down without long-term hiring commitments']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

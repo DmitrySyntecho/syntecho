@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
 import { useEffect, useState, useCallback } from "react";
 import { QuoteFormModal } from "@/components/quote-form-modal";
@@ -212,18 +212,34 @@ export function HeroSection() {
             </FadeIn>
 
             <FadeIn delay={100}>
-              <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl xl:text-[3.4rem]">
+              <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-4xl lg:text-5xl xl:text-[3.2rem]">
                 Software Development Company Built for Business Growth
               </h1>
             </FadeIn>
 
             <FadeIn delay={200}>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/70">
-                We don't just build software — we design and implement systems that automate operations, connect your tools, and give you full control over your business.
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-foreground/70">
+                We design and implement systems that automate operations, connect your tools, and give you full control over your business.
               </p>
             </FadeIn>
 
-            <FadeIn delay={300}>
+            <FadeIn delay={260}>
+              <ul className="mt-5 space-y-2.5">
+                {[
+                  'Custom software built for your exact workflows',
+                  'AI automation that eliminates repetitive manual tasks',
+                  'ERP & CRM integrations that connect all your tools',
+                  'Systems designed to scale as your business grows',
+                ].map((item) => (
+                  <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </FadeIn>
+
+            <FadeIn delay={340}>
               <div className="mt-8">
                 <button
                   onClick={() => setModalOpen(true)}

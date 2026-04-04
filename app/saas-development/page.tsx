@@ -79,6 +79,12 @@ export default function SaaSDevelopmentPage() {
       <HeroWithAnimation
         title="SaaS Development Company for Scalable Cloud Products"
         description="Syntecho builds cloud-native SaaS platforms that scale. From MVP to millions of users, we handle architecture, security, compliance, and growth infrastructure."
+        bullets={[
+          'Multi-tenant architecture built for high-volume scale',
+          'Subscription billing, usage metering, and plan management',
+          'SOC 2 compliance, RBAC, and enterprise security standards',
+          'CI/CD pipelines for fast, reliable continuous deployment',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'View Portfolio', href: '/work' }}
         animationType="cloud"

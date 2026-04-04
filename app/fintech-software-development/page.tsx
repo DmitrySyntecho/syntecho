@@ -78,6 +78,12 @@ export default function FintechSoftwareDevPage() {
       <HeroWithAnimation
         title="Fintech Software Development Company for Banks & Startups"
         description="Syntecho builds secure, compliant fintech solutions for payments, banking, and investments. From payment processors to investment platforms, we deliver technology that powers financial services."
+        bullets={[
+          'PCI-DSS compliant payment processing and gateway integrations',
+          'Fraud detection and real-time transaction monitoring',
+          'Open banking and financial data API integrations',
+          'Regulatory compliance for SOX, PCI, and financial standards',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

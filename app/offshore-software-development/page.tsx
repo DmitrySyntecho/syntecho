@@ -78,6 +78,7 @@ export default function OffshoreSoftwareDevelopmentPage() {
       <HeroWithAnimation
         title="Offshore Software Development Company with Onshore Quality"
         description="Syntecho provides offshore software development with the quality and oversight of an onshore team. Cost-effective access to global talent without compromising on excellence."
+        bullets={['Experienced offshore engineers with proven delivery track record', 'Cost savings of 40–60% vs. local hiring without quality trade-offs', 'Dedicated team model with daily standups and Slack communication', 'Flexible engagement models: project-based or time-and-materials']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

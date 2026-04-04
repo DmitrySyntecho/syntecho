@@ -79,6 +79,12 @@ export default function AISoftwareDevelopmentPage() {
       <HeroWithAnimation
         title="AI Software Development Company for Intelligent Automation"
         description="Syntecho builds custom AI and machine learning solutions that automate workflows, improve decisions, and create competitive advantages. From strategy to deployment, we deliver AI that works."
+        bullets={[
+          'Custom AI models trained on your specific business data',
+          'Intelligent process automation to eliminate manual work',
+          'Natural language processing and document extraction',
+          'Seamless integration with your existing software stack',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Explore AI Strategy', href: '/it-consulting/' }}
         animationType="ai"

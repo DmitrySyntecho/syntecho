@@ -79,6 +79,12 @@ export default function WebDevelopmentPage() {
       <HeroWithAnimation
         title="Web Development Company for Scalable Digital Products"
         description="Syntecho builds custom web applications that scale with your business. From responsive websites to complex web platforms, we deliver solutions that work."
+        bullets={[
+          'Custom web apps built with modern React and Next.js stacks',
+          'Mobile-first, responsive design on every device',
+          'Performance-optimized for speed and Core Web Vitals',
+          'Seamless integration with your existing tools and APIs',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'View Portfolio', href: '/work' }}
         animationType="web"

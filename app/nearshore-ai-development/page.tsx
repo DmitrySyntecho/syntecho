@@ -29,6 +29,7 @@ export default function NearshoreAIDevelopmentPage() {
       <HeroWithAnimation
         title="Nearshore AI Software Development Company for US Businesses"
         description="Syntecho delivers nearshore AI development with US-based oversight, combining cost efficiency with quality assurance for your AI projects."
+        bullets={['Top AI engineers available in your timezone', 'Dedicated team model with full-time commitment', 'English-fluent teams with strong technical expertise', 'Cost-effective rates without sacrificing quality']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

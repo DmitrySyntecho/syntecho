@@ -78,6 +78,12 @@ export default function EnterpriseSoftwareDevelopmentPage() {
       <HeroWithAnimation
         title="Enterprise Software Development Company for Complex Systems"
         description="Syntecho builds enterprise-grade software for large organizations. Mission-critical systems with advanced security, compliance, and reliability."
+        bullets={[
+          'Mission-critical systems built with 99.9% uptime architecture',
+          'Role-based access, audit trails, and enterprise SSO support',
+          'Legacy system modernization and API-first integrations',
+          'Dedicated delivery team with defined SLAs and milestones',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

@@ -78,6 +78,7 @@ export default function RealEstateSoftwareDevPage() {
       <HeroWithAnimation
         title="Real Estate Software Development Company for Property & CRM Platforms"
         description="Syntecho builds real estate software that streamlines operations and improves customer experience. From property management to marketplaces, we deliver solutions that scale your business."
+        bullets={['Property listing management with MLS and IDX integration', 'CRM tools for lead tracking and agent productivity', 'Transaction management, e-signature, and document workflows', 'Rental management portals for landlords and tenants']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

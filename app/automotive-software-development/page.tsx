@@ -78,6 +78,7 @@ export default function AutomotiveSoftwarePage() {
       <HeroWithAnimation
         title="Automotive Software Development Company for Connected Vehicles"
         description="Syntecho builds fleet management and connected vehicle platforms. From telematics to diagnostics, we deliver scalable automotive software solutions."
+        bullets={['Dealer management systems and inventory tracking platforms', 'Fleet management with GPS tracking and maintenance scheduling', 'Connected car and telematics data integration', 'EV charging management and energy monitoring systems']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

@@ -79,6 +79,12 @@ export default function ITServicesPage() {
       <HeroWithAnimation
         title="IT Company Delivering Managed Services & Strategic Consulting"
         description="Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services. Scale your operations with enterprise-grade technology solutions."
+        bullets={[
+          'Managed IT support with guaranteed SLA response times',
+          'Proactive monitoring to prevent issues before they happen',
+          'Help desk and on-site support for your entire team',
+          'IT strategy consulting to guide your technology decisions',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

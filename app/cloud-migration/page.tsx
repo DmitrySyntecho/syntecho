@@ -78,6 +78,12 @@ export default function CloudMigrationPage() {
       <HeroWithAnimation
         title="Cloud Migration Company for Secure Infrastructure Transitions"
         description="Syntecho manages your migration to the cloud with zero downtime. From planning to execution, we handle the complexity while you focus on business."
+        bullets={[
+          'Zero-downtime migration with full rollback planning',
+          'AWS, Azure & Google Cloud certified architecture',
+          'Security hardening and compliance configuration',
+          'Cost optimization and right-sizing for your workloads',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn Strategy', href: '/it-consulting/' }}
         animationType="cloud"

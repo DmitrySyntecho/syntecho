@@ -78,6 +78,12 @@ export default function DataAnalyticsPage() {
       <HeroWithAnimation
         title="Data Analytics Company Turning Data into Business Intelligence"
         description="Syntecho builds custom data analytics platforms that transform raw data into actionable insights. From data warehouses to dashboards, we deliver analytics that drive decisions."
+        bullets={[
+          'Real-time dashboards with live business metrics',
+          'Predictive analytics to forecast trends and demand',
+          'Custom KPI reporting for every department',
+          'Data warehouse setup and ETL pipeline management',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="data"

@@ -78,6 +78,7 @@ export default function AccountingSoftwarePage() {
       <HeroWithAnimation
         title="Custom Accounting Software Development for Finance Teams & SMBs"
         description="Syntecho builds custom accounting systems for businesses and accountants. From invoicing to reporting, we deliver financial management software that scales."
+        bullets={['Custom invoicing, expense tracking, and financial reporting', 'Multi-currency support and automated tax calculations', 'Integration with banks, payment gateways, and payroll systems', 'Audit trails, role-based access, and compliance controls']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="data"

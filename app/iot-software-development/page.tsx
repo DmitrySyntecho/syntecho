@@ -78,6 +78,7 @@ export default function IoTSoftwareDevPage() {
       <HeroWithAnimation
         title="IoT Software Development Company for Connected Devices & Systems"
         description="Syntecho builds IoT platforms that connect devices and systems. From sensors to cloud analytics, we deliver scalable solutions for smart operations."
+        bullets={['IoT device management and remote monitoring dashboards', 'Edge computing and real-time sensor data processing', 'MQTT, REST, and cloud platform integrations (AWS, Azure)', 'Predictive maintenance alerts and anomaly detection']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

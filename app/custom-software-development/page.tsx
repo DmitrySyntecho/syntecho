@@ -125,6 +125,12 @@ export default function CustomSoftwareDevelopmentPage() {
       <HeroWithAnimation
         title="Custom Software Development Company for Enterprise Solutions"
         description="Syntecho builds strategic custom software that gives you competitive advantage. From operational platforms to specialized business systems, we deliver solutions exactly tailored to your needs."
+        bullets={[
+          'Software designed around your exact business processes',
+          'Scalable architecture that grows with your organization',
+          'Full-stack development from database to user interface',
+          'Ongoing support, maintenance, and iterative improvements',
+        ]}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'See Case Studies', href: '/work' }}
         animationType="code"

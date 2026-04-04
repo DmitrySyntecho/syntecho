@@ -78,6 +78,7 @@ export default function InsuranceSoftwareDevPage() {
       <HeroWithAnimation
         title="Insurance Software Development Company for Carriers & Insurtechs"
         description="Syntecho builds insurance software that automates operations and improves customer experience. From policies to claims, we deliver secure, compliant solutions for insurers."
+        bullets={['Policy management, quoting, and underwriting platforms', 'Claims processing automation with fraud detection', 'Agent portals and customer self-service applications', 'Regulatory compliance and data security built-in']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

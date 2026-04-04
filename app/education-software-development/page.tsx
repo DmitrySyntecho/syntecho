@@ -78,6 +78,7 @@ export default function EducationSoftwarePage() {
       <HeroWithAnimation
         title="Education Software Development Company for Modern eLearning"
         description="Syntecho builds LMS platforms and EdTech solutions that transform education. From student portals to learning analytics, we deliver scalable education software."
+        bullets={['Learning management systems (LMS) with course and content tools', 'Student portals, grading, and progress tracking dashboards', 'Video streaming, quizzes, and interactive learning modules', 'Integration with SIS, payment gateways, and SSO providers']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="web"

@@ -78,6 +78,7 @@ export default function SoftwareConsultingPage() {
       <HeroWithAnimation
         title="Software Consulting Services for Technology Strategy"
         description="Syntecho provides strategic software consulting that aligns technology with business goals. Expert guidance on architecture, transformation, and digital initiatives."
+        bullets={['Technology assessments and architectural recommendations', 'Build-vs-buy analysis and vendor evaluation support', 'Code quality audits and technical debt remediation', 'Agile coaching and software delivery process improvement']}
         primaryCTA={{ text: 'Get a Consultation', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"

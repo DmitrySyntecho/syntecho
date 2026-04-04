@@ -79,6 +79,12 @@ export default function MobileAppDevelopmentPage() {
       <HeroWithAnimation
         title="Mobile App Development Company for iOS & Android Experiences"
         description="Syntecho builds native and cross-platform mobile applications that engage users and drive business results. From concept to App Store, we handle everything."
+        bullets={[
+          'Native iOS and Android apps with exceptional performance',
+          'Cross-platform development with React Native and Flutter',
+          'UX-first design that drives user engagement and retention',
+          'API integrations, push notifications, and offline support',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'See Our Work', href: '/work' }}
         animationType="mobile"

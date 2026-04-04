@@ -78,6 +78,12 @@ export default function ITConsultingPage() {
       <HeroWithAnimation
         title="IT Consulting & Managed Support for Growing Businesses"
         description="Strategic IT consulting that aligns technology with your business goals. We help you navigate digital transformation, optimize costs, and build resilient infrastructure."
+        bullets={[
+          'Technology roadmaps aligned with your business objectives',
+          'Digital transformation strategy and execution planning',
+          'IT infrastructure audits and cost optimization',
+          'Vendor selection, procurement, and implementation support',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="code"

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { QuoteFormModal } from '@/components/quote-form-modal'
 
@@ -10,6 +10,7 @@ type AnimationType = 'code' | 'ai' | 'mobile' | 'cloud' | 'data' | 'erp' | 'web'
 interface HeroWithAnimationProps {
   title: string
   description: string
+  bullets?: string[]
   primaryCTA?: {
     text: string
     href?: string
@@ -25,36 +26,62 @@ interface HeroWithAnimationProps {
 export function HeroWithAnimation({
   title,
   description,
+  bullets,
   primaryCTA = { text: 'Get a Free Consultation' },
   animationType,
 }: HeroWithAnimationProps) {
   const [modalOpen, setModalOpen] = useState(false)
 
   return (
-    <section className="relative min-h-screen overflow-hidden py-20">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
+      <div className="pointer-events-none absolute inset-0">
+        <div className="grid-pattern absolute inset-0" />
+        <div
+          className="absolute inset-0"
+          style={{
+            background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+          }}
+        />
+      </div>
+      <div className="relative mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
           {/* Left: Copy */}
-          <FadeIn className="flex flex-col gap-6">
-            <div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground text-balance leading-tight">
+          <div className="flex flex-col gap-5">
+            <FadeIn>
+              <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
                 {title}
               </h1>
-            </div>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-              {description}
-            </p>
-            <div className="pt-4">
-              <button
-                onClick={() => setModalOpen(true)}
-                className="btn-primary gap-2"
-              >
-                {primaryCTA.text}
-                <ArrowRight className="h-5 w-5" />
-              </button>
-              <p className="microcopy">No credit card required. Free consultation.</p>
-            </div>
-          </FadeIn>
+            </FadeIn>
+            <FadeIn delay={100}>
+              <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                {description}
+              </p>
+            </FadeIn>
+            {bullets && bullets.length > 0 && (
+              <FadeIn delay={180}>
+                <ul className="space-y-2.5">
+                  {bullets.map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+            )}
+            <FadeIn delay={bullets && bullets.length > 0 ? 260 : 180}>
+              <div className="pt-2">
+                <button
+                  onClick={() => setModalOpen(true)}
+                  className="btn-primary gap-2"
+                >
+                  {primaryCTA.text}
+                  <ArrowRight className="h-5 w-5" />
+                </button>
+                <p className="microcopy">No credit card required. Free consultation.</p>
+              </div>
+            </FadeIn>
+          </div>
 
           {/* Right: Animation */}
           <FadeIn delay={0.2} className="relative flex items-center justify-center">

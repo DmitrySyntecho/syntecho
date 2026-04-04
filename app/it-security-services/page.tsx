@@ -78,6 +78,12 @@ export default function ITSecurityPage() {
       <HeroWithAnimation
         title="IT Security Company Protecting Your Business from Cyber Threats"
         description="Syntecho provides IT security services to protect your business from cyber threats. From security audits to threat monitoring, we deliver comprehensive security solutions."
+        bullets={[
+          'Vulnerability assessments and penetration testing',
+          '24/7 security monitoring and incident response',
+          'SOC 2, HIPAA, and ISO 27001 compliance support',
+          'Endpoint protection and identity access management',
+        ]}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
         animationType="system"
