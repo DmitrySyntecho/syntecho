@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Plug, ArrowRight, Database, CreditCard, Users, BarChart3, ShoppingCart, Calculator } from 'lucide-react'
+import { Plug, ArrowRight, CheckCircle2, Database, CreditCard, Users, BarChart3, ShoppingCart, Calculator } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
@@ -79,20 +79,78 @@ export default function PlatformsPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       {/* Hero */}
-      <section className="py-24 px-4 md:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto text-center">
-          <FadeIn>
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full text-sm font-semibold text-primary mb-6">
-              <Plug size={16} />
-              Platform Integrations
+      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
+        <div className="pointer-events-none absolute inset-0">
+          <div className="grid-pattern absolute inset-0" />
+          <div className="absolute inset-0" style={{ background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)' }} />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+            {/* Left */}
+            <div className="flex flex-col gap-5">
+              <FadeIn>
+                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Platform Integrations</span>
+              </FadeIn>
+              <FadeIn delay={100}>
+                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
+                  Connect Your Enterprise Platforms
+                </h1>
+              </FadeIn>
+              <FadeIn delay={180}>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                  We implement, customize, and integrate Odoo, NetSuite, Salesforce, HubSpot, Stripe, and QuickBooks — so your platforms work as one unified system.
+                </p>
+              </FadeIn>
+              <FadeIn delay={250}>
+                <ul className="space-y-2.5">
+                  {[
+                    'ERP and CRM implementation with custom configuration',
+                    'Third-party API integrations and data synchronization',
+                    'Custom modules and workflow automation per platform',
+                    'Ongoing support and optimization post-launch',
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+              <FadeIn delay={330}>
+                <div className="pt-2 flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Discuss Your Integration <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <Link
+                    href="/tools/ai-readiness-assessment"
+                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+                  >
+                    Get an Assessment
+                  </Link>
+                </div>
+              </FadeIn>
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Connect Enterprise Platforms
-            </h1>
-            <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl mx-auto">
-              We implement, customize, and integrate leading ERP, CRM, and business platforms. Your platforms work as one unified system.
-            </p>
-          </FadeIn>
+            {/* Right: platform highlights */}
+            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
+              {[
+                { name: 'Odoo', desc: 'ERP & CRM', available: true },
+                { name: 'NetSuite', desc: 'Cloud ERP', available: false },
+                { name: 'Salesforce', desc: 'CRM Platform', available: false },
+                { name: 'HubSpot', desc: 'Marketing CRM', available: false },
+              ].map((p) => (
+                <div key={p.name} className="rounded-xl border border-border/50 bg-card/60 p-5 backdrop-blur-sm">
+                  <div className="gradient-text-bright text-2xl font-bold">{p.name}</div>
+                  <div className="mt-1 text-sm font-semibold text-foreground">{p.desc}</div>
+                  <div className={`mt-2 text-xs font-medium ${p.available ? 'text-green-500' : 'text-amber-500'}`}>
+                    {p.available ? '✓ Available' : 'Coming Soon'}
+                  </div>
+                </div>
+              ))}
+            </FadeIn>
+          </div>
         </div>
       </section>
 
