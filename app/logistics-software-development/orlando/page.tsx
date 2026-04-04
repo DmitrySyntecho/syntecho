@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function LogisticsSoftwareDevelopmentOrlandoPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Logistics Software Development"
+        serviceSlug="logistics-software-development"
+        city="Orlando"
+        citySlug="orlando"
+        state="Florida"
+        region="Central Florida"
+        description="Syntecho provides logistics software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Real-time fleet tracking and route optimization',
+          'Warehouse management and fulfillment automation',
+          'Automated dispatch and carrier selection tools',
+          'Integration with TMS, WMS, and ERP platforms',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Logistics Software Development Company for Supply Chain Innovation in Orlando</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides logistics software development services for businesses in Orlando, Kissimmee, and Central Florida. Orlando is one of Florida's fastest-growing tech and business hubs, home to companies across tourism, hospitality, healthcare, logistics, and professional services. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Logistics Software Development Services in Orlando, Florida</h2>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function SoftwareProductDevelopmentTampaPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Software Product Development"
+        serviceSlug="software-product-development"
+        city="Tampa"
+        citySlug="tampa"
+        state="Florida"
+        region="the Tampa Bay Area"
+        description="Syntecho provides software product development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Product strategy, UX design, and technical architecture',
+          'Agile development with regular sprint demos',
+          'Scalable cloud-native architecture from day one',
+          'Launch support, monitoring, and post-release iteration',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Software Product Development Company for End-to-End Engineering in Tampa</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides software product development services for businesses in Tampa, St. Petersburg, and the Tampa Bay Area. Tampa is a rapidly growing business center in Florida, with a strong presence in finance, healthcare, logistics, and technology sectors. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Software Product Development Services in Tampa, Florida</h2>

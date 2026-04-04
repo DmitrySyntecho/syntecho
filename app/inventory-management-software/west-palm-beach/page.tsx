@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function InventoryManagementSoftwareWestPalmBeachPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Inventory Management Software"
+        serviceSlug="inventory-management-software"
+        city="West Palm Beach"
+        citySlug="west-palm-beach"
+        state="Florida"
+        region="South Florida"
+        description="Syntecho provides inventory management software services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Real-time stock tracking across locations and channels',
+          'Automated reorder triggers and low-stock alerts',
+          'Barcode and RFID scanning integration',
+          'Integration with Shopify, Amazon, and ERP systems',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Inventory Software Management for Real-Time Stock Control & Automation in West Palm Beach</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides inventory management software services for businesses in West Palm Beach, Boca Raton, and South Florida. West Palm Beach is a thriving business hub in South Florida, home to a growing technology sector and diverse industries including finance, healthcare, and real estate. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Inventory Management Software Services in West Palm Beach, Florida</h2>
