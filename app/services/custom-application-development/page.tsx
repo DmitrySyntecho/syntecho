@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Code, ArrowRight, Database, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -155,50 +156,19 @@ export default function CustomApplicationDevelopment() {
         })}
       </script>
 
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        {/* Hero Section */}
-        <section className="relative pt-32 pb-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-                Custom Application Development Services for Tailored Business Software
-              </h1>
-            </FadeIn>
-
-            <FadeIn delay={0.1}>
-              <p className="text-xl text-foreground/70 max-w-3xl mb-8 text-balance leading-relaxed">
-                We design and build custom applications that help businesses streamline operations, replace manual workflows, connect systems, and support growth with software built around how the business actually works.
-              </p>
-            </FadeIn>
-
-            <FadeIn delay={0.2} className="flex flex-col sm:flex-row gap-4 mb-12">
-              <Link href="/qualify?type=custom-application" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book a Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-              <Link href="#form" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
-                Discuss Your Application
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {[
-                  'Built around your workflows and team needs',
-                  'Replace spreadsheets and disconnected processes',
-                  'Connect data, users, and approvals in one system',
-                  'Create scalable web-based business applications',
-                  'Improve visibility, control, and efficiency',
-                ].map((point, i) => (
-                  <div key={i} className="flex items-start gap-3 text-sm">
-                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/80">{point}</span>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+        <HeroWithAnimation
+          title="Custom Application Development Services for Tailored Business Software"
+          description="We design and build custom applications that help businesses streamline operations, replace manual workflows, connect systems, and support growth with software built around how the business actually works."
+          bullets={[
+            'Custom applications built around your exact business logic',
+            'Full-stack development from database to user interface',
+            'Seamless integration with existing tools and platforms',
+            'Ongoing support, maintenance, and feature expansion',
+          ]}
+          primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
+          animationType="code"
+        />
 
         {/* Why Custom Applications Section */}
         <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-t border-border/50">

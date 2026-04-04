@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Cog, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database, Code } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -153,50 +154,19 @@ export default function OdooConsulting() {
           },
         })}
       </script>
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        {/* Hero Section */}
-        <section className="relative pt-32 pb-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-                Odoo Consulting Services for Successful ERP Implementation
-              </h1>
-            </FadeIn>
-
-            <FadeIn delay={0.1}>
-              <p className="text-xl text-foreground/70 max-w-3xl mb-8 text-balance leading-relaxed">
-                Strategic Odoo consulting that helps you implement, optimize, and integrate Odoo as your operational hub. From module configuration to system integration, we help you get the ROI you expect from Odoo.
-              </p>
-            </FadeIn>
-
-            <FadeIn delay={0.2} className="flex flex-col sm:flex-row gap-4 mb-12">
-              <Link href="/qualify?type=software-consulting" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book a Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-              <Link href="#form" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
-                Discuss Your Odoo Needs
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {[
-                  'Strategic Odoo implementation planning',
-                  'Module configuration aligned with operations',
-                  'Data migration and system transition',
-                  'Integration with CRM, eCommerce, accounting',
-                  'Performance optimization and adoption support',
-                ].map((point, i) => (
-                  <div key={i} className="flex items-start gap-3 text-sm">
-                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/80">{point}</span>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+        <HeroWithAnimation
+          title="Odoo Consulting Services for Successful ERP Implementation"
+          description="Strategic Odoo consulting that helps you implement, optimize, and integrate Odoo as your operational hub. From module configuration to system integration, we help you get the ROI you expect from Odoo."
+          bullets={[
+            'Strategic Odoo implementation planning and roadmap',
+            'Module configuration aligned with your operations',
+            'Data migration and system transition management',
+            'Integration with CRM, eCommerce, and accounting tools',
+          ]}
+          primaryCTA={{ text: 'Book a Strategy Call', href: '/qualify?type=software-consulting' }}
+          animationType="erp"
+        />
 
         {/* Problems Solved Section */}
         <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">

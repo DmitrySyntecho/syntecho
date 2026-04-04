@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, CheckCircle2, AlertCircle, Lightbulb, TrendingUp, Shield, Users, Zap, Clock, BarChart3, Code, Database } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -163,44 +164,19 @@ const faqs = [
 
 export default function SoftwareDevelopmentConsultingPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      {/* Hero Section */}
-      <section className="relative py-20 px-4 sm:py-32">
-        <div className="max-w-4xl mx-auto text-center">
-          <FadeIn>
-            <h1 className="text-5xl sm:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Software Development Consulting Services for Better Technical Decisions
-            </h1>
-            <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed">
-              We help businesses plan, evaluate, and structure software initiatives with clearer scope, stronger system thinking, and practical execution guidance.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-              <Link
-                href="/qualify?type=software-consulting"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all active:scale-95"
-              >
-                Book a Strategy Call <ArrowRight size={20} />
-              </Link>
-              <Link
-                href="#approach"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all"
-              >
-                Learn Our Approach
-              </Link>
-            </div>
-
-            {/* Hero Support Points */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm text-foreground/70">
-              {['Clarify what to build and why', 'Evaluate systems, vendors, and architecture', 'Reduce project risk before development starts', 'Improve execution on software, ERP, and integration projects', 'Align business goals with technical decisions'].map((point) => (
-                <div key={point} className="flex items-center gap-2">
-                  <CheckCircle2 size={16} className="text-primary flex-shrink-0" />
-                  <span>{point}</span>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+    <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <HeroWithAnimation
+        title="Software Development Consulting Services for Better Technical Decisions"
+        description="We help businesses plan, evaluate, and structure software initiatives with clearer scope, stronger system thinking, and practical execution guidance."
+        bullets={[
+          'Technology assessments and architectural recommendations',
+          'Build-vs-buy analysis and vendor evaluation support',
+          'Code quality audits and technical debt remediation',
+          'Agile coaching and software delivery process improvement',
+        ]}
+        primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
+        animationType="code"
+      />
 
       {/* Why Consulting Matters */}
       <section className="py-20 px-4">

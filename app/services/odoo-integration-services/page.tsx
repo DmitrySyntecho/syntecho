@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Plug, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database, Code } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -154,50 +155,19 @@ export default function OdooIntegrationServices() {
         })}
       </script>
 
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        {/* Hero Section */}
-        <section className="relative pt-32 pb-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-                Odoo Integration Services for Connected Business Operations
-              </h1>
-            </FadeIn>
-
-            <FadeIn delay={0.1}>
-              <p className="text-xl text-foreground/70 max-w-3xl mb-8 text-balance leading-relaxed">
-                We help businesses connect Odoo with CRM, finance, eCommerce, portals, reporting, and custom operational workflows. Transform Odoo into your operational hub with data and workflows that move cleanly across your entire system.
-              </p>
-            </FadeIn>
-
-            <FadeIn delay={0.2} className="flex flex-col sm:flex-row gap-4 mb-12">
-              <Link href="/qualify?type=api-integration-qualification" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book a Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-              <Link href="#form" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
-                Discuss Your Integration
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {[
-                  'Connect Odoo with CRM, finance, eCommerce, and portals',
-                  'Eliminate manual data entry and exports',
-                  'Automate workflows across systems',
-                  'Create unified operational dashboards',
-                  'Scale integrations as your business grows',
-                ].map((point, i) => (
-                  <div key={i} className="flex items-start gap-3 text-sm">
-                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/80">{point}</span>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+        <HeroWithAnimation
+          title="Odoo Integration Services for Connected Business Operations"
+          description="We help businesses connect Odoo with CRM, finance, eCommerce, portals, reporting, and custom operational workflows. Transform Odoo into your operational hub with data and workflows that move cleanly across your entire system."
+          bullets={[
+            'Odoo integration with CRM, billing, and third-party APIs',
+            'Custom module development for unique workflow requirements',
+            'Data migration from legacy systems with zero data loss',
+            'Ongoing Odoo support, upgrades, and performance tuning',
+          ]}
+          primaryCTA={{ text: 'Book a Strategy Call', href: '/qualify?type=odoo-integration' }}
+          animationType="erp"
+        />
 
         {/* Problems Solved Section */}
         <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">

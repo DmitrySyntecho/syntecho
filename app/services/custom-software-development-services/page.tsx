@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { Code, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -157,54 +158,19 @@ export default function CustomSoftwareDevelopment() {
         })}
       </script>
 
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        {/* Hero Section */}
-        <section className="relative pt-32 pb-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-                Custom Software Development Services for Enterprise Growth
-              </h1>
-            </FadeIn>
-
-            <FadeIn delay={0.1}>
-              <p className="text-xl text-foreground/70 max-w-3xl mb-8 text-balance leading-relaxed">
-                Strategic custom software systems engineered around your business model, operations, and competitive needs. Build the technology foundation that powers your growth.
-              </p>
-            </FadeIn>
-
-            <FadeIn delay={0.2} className="flex flex-col sm:flex-row gap-4 mb-12">
-              <Link href="/qualify?type=software-consulting" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book a Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-              <Link href="#form" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
-                Discuss Your Needs
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.25} className="text-sm text-foreground/60">
-              Based in <Link href="/custom-software-development/west-palm-beach/" className="text-primary hover:underline">West Palm Beach</Link>, we serve businesses across South Florida and beyond.
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {[
-                  'Strategic technology that powers competitive advantage',
-                  'Operational systems built around your business model',
-                  'Full ownership and control of your technology',
-                  'Scalable architecture for sustainable growth',
-                  'Seamless integration across your entire tech stack',
-                ].map((point, i) => (
-                  <div key={i} className="flex items-start gap-3 text-sm">
-                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/80">{point}</span>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+        <HeroWithAnimation
+          title="Custom Software Development Services for Enterprise Growth"
+          description="Strategic custom software systems engineered around your business model, operations, and competitive needs. Build the technology foundation that powers your growth."
+          bullets={[
+            'Software designed around your exact business processes',
+            'Scalable architecture that grows with your organization',
+            'Full-stack development from database to user interface',
+            'Ongoing support, maintenance, and iterative improvements',
+          ]}
+          primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}
+          animationType="code"
+        />
 
         {/* Problems Solved Section */}
         <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">

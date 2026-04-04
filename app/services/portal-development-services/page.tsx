@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { LogIn, Users, FileText, Zap, Shield, TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, Lock, Code, Database, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -148,61 +149,19 @@ const faqs = [
 
 export default function PortalDevelopmentPage() {
   return (
-    <main className="min-h-screen bg-background">
-      {/* Hero Section */}
-      <section className="relative pt-24 pb-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Portal Development Services for Custom Business Portals
-            </h1>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <p className="text-xl text-foreground/70 mb-8 text-balance leading-relaxed">
-              We design and build custom portals for clients, vendors, partners, employees, and operations teams so businesses can centralize communication, workflows, records, approvals, and self-service access in one secure system.
-            </p>
-          </FadeIn>
-
-          {/* Hero Support Points */}
-          <FadeIn delay={0.2}>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
-              {[
-                'Secure portal access by user type',
-                'Centralize communication, documents, and requests',
-                'Build custom workflows, dashboards, and approvals',
-                'Connect portals to ERP, CRM, and other systems',
-                'Reduce manual coordination and operational friction',
-              ].map((point) => (
-                <div key={point} className="flex gap-3 items-start">
-                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{point}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-
-          {/* CTAs */}
-          <FadeIn delay={0.3}>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link
-                href="/qualify?type=portal-development"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-colors duration-200"
-              >
-                <Zap size={18} />
-                Book a Strategy Call
-              </Link>
-              <Link
-                href="/qualify?type=portal-development"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-border text-foreground font-semibold rounded-lg hover:bg-background/50 transition-colors duration-200"
-              >
-                Discuss Your Portal Project
-                <ArrowRight size={18} />
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+    <main className="bg-background">
+      <HeroWithAnimation
+        title="Portal Development Services for Custom Business Portals"
+        description="We design and build custom portals for clients, vendors, partners, employees, and operations teams so businesses can centralize communication, workflows, records, approvals, and self-service access in one secure system."
+        bullets={[
+          'Secure role-based access by user type and permission level',
+          'Centralize communication, documents, and approval workflows',
+          'Custom dashboards, reports, and self-service tools',
+          'Integrated with your ERP, CRM, and backend systems',
+        ]}
+        primaryCTA={{ text: 'Book a Strategy Call', href: '/qualify?type=portal-development' }}
+        animationType="web"
+      />
 
       {/* Section: Real Workflows */}
       <section className="py-16 px-4 bg-card/30">

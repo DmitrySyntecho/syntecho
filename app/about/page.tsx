@@ -1,38 +1,39 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Target, Zap, Users, Shield } from 'lucide-react'
+import { ArrowRight, Target, Zap, Users, Shield, CheckCircle2 } from 'lucide-react'
+import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   alternates: {
     canonical: '/about',
   },
-  title: 'About Syntecho | Software Development Company',
-  description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
+  title: 'About Syntecho | Custom Software & AI Automation Company',
+  description: 'Syntecho is a custom software development company that builds business systems, AI automation, and ERP integrations for growing companies across the US.',
 }
 
 const values = [
   {
     icon: Target,
     title: 'Systems Thinking',
-    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.'t build features in isolation. Every solution is designed to connect, automate, and scale within your broader business infrastructure.',
+    description: "We don't build features in isolation. Every solution is designed to connect, automate, and scale within your broader business infrastructure — not just solve today's problem.",
     color: 'oklch(0.72 0.15 195)',
   },
   {
     icon: Zap,
     title: 'Velocity Without Shortcuts',
-    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
+    description: 'We move fast without cutting corners. Sprint-based delivery with continuous demo cycles means faster time to value — without the technical debt that slows you down later.',
     color: 'oklch(0.58 0.23 290)',
   },
   {
     icon: Users,
     title: 'Partnership Over Projects',
-    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
+    description: "We operate as an embedded partner, not an outside contractor. We're invested in your outcomes beyond the delivery milestone — and measure success the same way you do.",
     color: 'oklch(0.72 0.19 145)',
   },
   {
     icon: Shield,
     title: 'Transparency & Ownership',
-    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
+    description: 'You own the code, the data, and the roadmap. No vendor lock-in, no black boxes, no surprises. Full intellectual property transfer on every engagement.',
     color: 'oklch(0.75 0.18 60)',
   },
 ]
@@ -48,22 +49,76 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
+      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/4 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/20 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+            }}
+          />
         </div>
-        <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
-          <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-            About Syntecho
-          </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-foreground/70">
-            We engineer the systems that power growing businesses -- from initial architecture
-            through production deployment to ongoing support. Custom software, AI automation,
-            and platform integrations built to last.
-          </p>
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+            {/* Left */}
+            <div className="flex flex-col gap-5">
+              <FadeIn>
+                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
+              </FadeIn>
+              <FadeIn delay={100}>
+                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
+                  Building the Systems That Power Business Growth
+                </h1>
+              </FadeIn>
+              <FadeIn delay={180}>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                  We engineer the systems that power growing businesses — from initial architecture through production deployment and ongoing support. Custom software, AI automation, and platform integrations built to last.
+                </p>
+              </FadeIn>
+              <FadeIn delay={250}>
+                <ul className="space-y-2.5">
+                  {[
+                    'Custom software built for your exact business processes',
+                    'AI automation that eliminates manual, repetitive work',
+                    'ERP & CRM integrations that unify your operations',
+                    'Full code ownership — no vendor lock-in, ever',
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+              <FadeIn delay={330}>
+                <div className="pt-2 flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Start a Conversation <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <Link
+                    href="/work"
+                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+                  >
+                    View Our Work
+                  </Link>
+                </div>
+              </FadeIn>
+            </div>
+
+            {/* Right: Stats */}
+            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
+              {stats.map((s) => (
+                <div key={s.label} className="rounded-xl border border-border/50 bg-card/60 p-6 backdrop-blur-sm">
+                  <div className="gradient-text-bright text-3xl font-bold">{s.value}</div>
+                  <div className="mt-1 text-sm font-semibold text-foreground">{s.label}</div>
+                </div>
+              ))}
+            </FadeIn>
+          </div>
         </div>
       </section>
 

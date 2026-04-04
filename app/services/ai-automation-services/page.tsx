@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Zap, Bot, TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, FileText, Send, Database, Brain, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -157,63 +158,19 @@ const goodFitExamples = [
 
 export default function AIAutomationServices() {
   return (
-    <main className="min-h-screen bg-background">
-      {/* Hero */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <FadeIn>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              AI Automation That Actually Replaces Manual Work
-            </h1>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <p className="text-lg md:text-xl text-foreground/70 mb-8 text-balance leading-relaxed max-w-2xl mx-auto">
-              We design AI-powered systems that automate workflows, process data, and support decisions — so your team can focus on what matters.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-              <Link
-                href={`/qualify?type=ai-automation`}
-                className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-colors duration-200"
-              >
-                Book a Strategy Call
-              </Link>
-              <Link
-                href={`/qualify?type=ai-automation`}
-                className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-colors duration-200"
-              >
-                Discuss Your Automation Goals
-              </Link>
-            </div>
-          </FadeIn>
-
-          <FadeIn delay={0.25}>
-            <p className="text-sm text-foreground/60">
-              Serving businesses across South Florida and beyond. <Link href="/custom-software-development/west-palm-beach/" className="text-primary hover:underline">Learn more about our West Palm Beach office</Link>.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.3}>
-            <div className="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
-              {[
-                'Automate repetitive workflows and admin-heavy tasks',
-                'Improve lead handling, routing, and follow-up speed',
-                'Connect AI with ERP, CRM, portals, and internal systems',
-                'Streamline document, communication, and approval processes',
-                'Build practical automation around real operational needs',
-              ].map((point, i) => (
-                <div key={i} className="flex gap-3 text-left text-foreground/70 text-sm">
-                  <CheckCircle2 size={18} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>{point}</span>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+    <main className="bg-background">
+      <HeroWithAnimation
+        title="AI Automation That Actually Replaces Manual Work"
+        description="We design AI-powered systems that automate workflows, process data, and support decisions — so your team can focus on what matters most."
+        bullets={[
+          'Automate repetitive workflows and admin-heavy tasks',
+          'AI integrated with your ERP, CRM, and internal systems',
+          'Document processing, routing, and approval automation',
+          'Practical automation built around real operational needs',
+        ]}
+        primaryCTA={{ text: 'Book a Strategy Call', href: '/qualify?type=ai-automation' }}
+        animationType="ai"
+      />
 
       {/* Section: What AI Automation Actually Does */}
       <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
