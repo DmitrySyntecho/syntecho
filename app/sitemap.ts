@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://syntecho.com'
+  const baseUrl = 'https://www.syntecho.com'
 
   return [
     // ─── TIER 1: Core Services (weekly, 1.0 / 0.9) ───
@@ -434,37 +434,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // ─── TIER 8: Locations (monthly, 0.8) ───
     {
-      url: `${baseUrl}/locations/`,
+      url: `${baseUrl}/locations`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/custom-software-development/west-palm-beach/`,
+      url: `${baseUrl}/custom-software-development/west-palm-beach`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/custom-software-development/orlando/`,
+      url: `${baseUrl}/custom-software-development/orlando`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/custom-software-development/tampa/`,
+      url: `${baseUrl}/custom-software-development/tampa`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/custom-software-development/raleigh/`,
+      url: `${baseUrl}/custom-software-development/raleigh`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/custom-software-development/nashville/`,
+      url: `${baseUrl}/custom-software-development/nashville`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
