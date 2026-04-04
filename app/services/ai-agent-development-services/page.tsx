@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/services/ai-agent-development-services',
   },
-  title: 'AI Agent Development Services | Autonomous Business Agents | Syntecho',
-  description: 'Develop autonomous AI agents that handle scheduling, triage, customer interactions, and operational tasks. Deploy intelligent bots that work 24/7 across your business.',
+  title: 'AI Agent Development Services | Syntecho',
+  description: 'Build autonomous AI agents that handle scheduling, triage, customer interactions, and operational tasks — running 24/7 across your business systems.',
   keywords: 'ai agent development, autonomous agents, ai bots, chatbots, customer service agents, scheduling agents, ai agent services, intelligent automation',
   openGraph: {
     title: 'AI Agent Development | Autonomous Business Agents | Syntecho',

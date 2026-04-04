@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/resources/custom-software-development-cost',
   },
   title: 'How Much Does Custom Software Development Cost? | Syntecho',
-  description: 'Custom software development costs range from $25K to $500K+ depending on scope, complexity, timeline, and team location. Use our calculator to get a personalized estimate for your project.',
+  description: 'Custom software development costs range from $25K to $500K+ depending on scope and complexity. Use our free calculator to get a personalized project estimate.',
   keywords: 'custom software development cost, software development costs, software development pricing, how much does custom software cost',
   openGraph: {
     title: 'Custom Software Development Cost Calculator | Syntecho',

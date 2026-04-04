@@ -5,10 +5,10 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/odoo-consulting/',
+    canonical: '/services/odoo-consulting',
   },
-  title: 'Odoo Consulting Services | ERP Implementation & Optimization | Syntecho',
-  description: 'Syntecho provides Odoo consulting services including ERP implementation, system optimization, module configuration, and strategy for businesses using or planning to implement Odoo.',
+  title: 'Odoo Consulting Services | Syntecho',
+  description: 'Syntecho provides Odoo consulting services for ERP implementation, system optimization, module configuration, and strategy for businesses adopting Odoo.',
   keywords: 'odoo consulting, odoo consultant, odoo implementation, odoo erp implementation, odoo erp consulting, odoo services, odoo configuration, odoo optimization',
   openGraph: {
     title: 'Odoo Consulting Services for ERP Implementation | Syntecho',

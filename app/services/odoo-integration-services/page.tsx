@@ -5,10 +5,10 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/odoo-integration-services/',
+    canonical: '/services/odoo-integration-services',
   },
   title: 'Odoo Integration Services | ERP, CRM, Finance & Ecommerce | Syntecho',
-  description: 'Syntecho provides Odoo integration services for businesses that need Odoo connected with CRM, finance, eCommerce, portals, reporting, and custom operational workflows.',
+  description: 'Syntecho connects Odoo with CRM, finance, eCommerce, portals, reporting, and custom operational workflows for fully integrated business operations.',
   keywords: 'odoo integration services, odoo integration, odoo integrations, odoo integrator, odoo api integration, connect odoo, odoo erp integration, odoo integration consultants',
   openGraph: {
     title: 'Odoo Integration Services for Connected Operations | Syntecho',

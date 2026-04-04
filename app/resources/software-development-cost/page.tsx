@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/resources/software-development-cost',
   },
-  title: 'Software Development Cost Estimator | Free Project Calculator | Syntecho',
+  title: 'Software Development Cost Estimator | Syntecho',
   description: 'Get an instant estimate for your custom software development project. Answer a few questions about scope, timeline, and requirements to see budget and timeline ranges.',
   keywords: [
     'software development cost',

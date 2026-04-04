@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/tools/ai-readiness-assessment',
   },
-  title: 'AI Readiness Assessment | Evaluate Your Automation Potential | Syntecho',
+  title: 'AI Readiness Assessment | Syntecho',
   description: 'Free assessment tool to evaluate your business readiness for AI automation and identify opportunities to reduce manual work.',
 }
 

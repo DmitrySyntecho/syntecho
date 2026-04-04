@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/industries',
   },
-  title: 'Industry-Specific Software Solutions | Healthcare, Finance, Construction | Syntecho',
+  title: 'Industry-Specific Software Solutions | Syntecho',
   description: 'Syntecho provides industry-specific software solutions for professional services, marketing agencies, healthcare, finance, construction, events, logistics, real estate, and insurance.',
 }
 

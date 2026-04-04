@@ -6,10 +6,10 @@ import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/custom-software-development-services/',
+    canonical: '/services/custom-software-development-services',
   },
-  title: 'Custom Software Development Services | Enterprise Solutions | Syntecho',
-  description: 'Strategic custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms that work exactly how your business works.',
+  title: 'Custom Software Development Services | Syntecho',
+  description: 'Custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms built around your business.',
   keywords: 'custom software development, custom software development services, custom software development company, bespoke software development, enterprise software development, business software development, custom business software, software development services',
   openGraph: {
     title: 'Custom Software Development Services for Enterprise Growth | Syntecho',

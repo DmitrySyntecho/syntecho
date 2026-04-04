@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/solutions',
   },
-  title: 'Business System Solutions | Sales, Operations, ERP, AI Automation | Syntecho',
+  title: 'Business System Solutions | Syntecho',
   description: 'Enterprise business system solutions from Syntecho: Sales Automation, Operations Management, ERP Implementation, Client Portals, Business Intelligence, and AI Business Automation.',
 }
 

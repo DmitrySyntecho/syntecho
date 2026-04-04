@@ -4,6 +4,9 @@ import { ArrowRight, CheckCircle2, AlertCircle, Lightbulb, TrendingUp, Shield, U
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: '/services/software-development-consulting',
+  },
   title: 'Software Development Consulting Services | Syntecho',
   description: 'Syntecho provides software development consulting services for businesses that need technical direction, project planning, system evaluation, architecture guidance, and practical execution strategy.',
   keywords: 'software development consulting, software development consultant, software development consulting services, software development consultants, custom software consulting, software consulting services, software development consulting company, application development consulting, software strategy consulting',

@@ -5,10 +5,10 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/portal-development-services/',
+    canonical: '/services/portal-development-services',
   },
   title: 'Portal Development Services | Custom Business Portals | Syntecho',
-  description: 'Syntecho provides portal development services for businesses that need custom client, vendor, partner, employee, and operational portals with workflows, integrations, dashboards, and secure user access.',
+  description: 'Syntecho builds custom client, vendor, partner, and employee portals with integrated workflows, dashboards, and secure role-based user access.',
   keywords: 'portal development services, portal development company, custom portal development, portal development solutions, web portal development services, custom portal development company, enterprise portal development, portal software development, portal application development',
   openGraph: {
     title: 'Portal Development Services for Custom Business Portals | Syntecho',

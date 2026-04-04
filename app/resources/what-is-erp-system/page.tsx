@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/resources/what-is-erp-system',
   },
-  title: 'What is an ERP System? | Enterprise Resource Planning Definition | Syntecho',
+  title: 'What Is an ERP System? | Syntecho',
   description: 'Understand what ERP systems are, how they work, and why businesses use them. Compare ERP, CRM, and accounting software.',
   keywords: 'what is erp, erp system, enterprise resource planning, erp definition, erp software, erp system definition',
 }

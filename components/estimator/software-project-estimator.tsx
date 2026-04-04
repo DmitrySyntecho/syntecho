@@ -239,9 +239,9 @@ export function SoftwareProjectEstimator({
     <div className={`w-full ${mode === 'modal' ? 'px-4 py-6' : 'max-w-2xl mx-auto px-4 py-8'} ${className}`}>
       {/* Header */}
       <div className="mb-10">
-        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-balance">
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-balance">
           Software Project Cost Estimator
-        </h1>
+        </h2>
         <p className="text-lg text-foreground/60">
           Get an instant project estimate in under 2 minutes
         </p>

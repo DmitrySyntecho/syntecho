@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/industries/marketing-agencies-software-development',
   },
   title: 'Software Development for Marketing Agencies | Syntecho',
-  description: 'Custom software development for marketing agencies — client reporting portals, campaign management systems, approval workflows, and operational platforms built for agency scale.',
+  description: 'Custom software for marketing agencies — client reporting portals, campaign management systems, approval workflows, and operational platforms built for agency scale.',
   keywords: 'software development for marketing agencies, marketing agency software, agency management software, client reporting portal for agencies, campaign management software, agency operations software, custom software for marketing agencies',
   openGraph: {
     title: 'Software Development for Marketing Agencies | Syntecho',

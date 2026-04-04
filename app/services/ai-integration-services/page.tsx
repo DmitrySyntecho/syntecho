@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/services/ai-integration-services',
   },
-  title: 'AI Agent Development Services | Syntecho',
-  description: 'AI agent development services to build intelligent systems that automate workflows and decision-making.',
-  keywords: 'ai agent development, ai agents, intelligent agents, ai workflow automation, autonomous agents',
+  title: 'AI Integration Services | Connect AI to Your Business Systems | Syntecho',
+  description: 'Syntecho provides AI integration services that connect AI tools, models, and automation into your existing business systems, workflows, and applications.',
+  keywords: 'ai integration services, ai integration company, integrate ai into business, ai system integration, business ai integration, ai api integration, ai workflow integration',
 }
 
 export default function AIAgentDevelopmentServices() {
@@ -35,7 +35,7 @@ export default function AIAgentDevelopmentServices() {
             </FadeIn>
             <FadeIn delay={100}>
               <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
-                AI Agent Development Services
+                AI Integration Services for Connected Business Systems
               </h1>
             </FadeIn>
             <FadeIn delay={200}>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/industries/finance-lending-operations-software',
   },
   title: 'Software Development for Finance and Lending Operations | Syntecho',
-  description: 'Custom software development for lenders, financial services firms, and fintech businesses — loan origination platforms, borrower portals, underwriting tools, compliance workflows, and operations software.',
+  description: 'Custom software for lenders and financial services firms — loan origination platforms, borrower portals, underwriting tools, and compliance workflow automation.',
   keywords: 'software development for finance, lending operations software, loan origination software development, borrower portal development, fintech software development, financial services software, custom lending software, underwriting software development',
   openGraph: {
     title: 'Software Development for Finance and Lending Operations | Syntecho',

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/industries/construction-trades-software',
   },
   title: 'Software Development for Construction and Trades Businesses | Syntecho',
-  description: 'Custom software development for construction and trade businesses — field operations software, project management tools, subcontractor portals, estimating systems, and job tracking platforms.',
+  description: 'Custom software for construction and trade businesses — field operations, project management, subcontractor portals, estimating systems, and job tracking platforms.',
   keywords: 'software development for construction, construction operations software, field operations software, subcontractor management software, construction project management software, job tracking software, trades business software, contractor software development',
   openGraph: {
     title: 'Software Development for Construction and Trades Businesses | Syntecho',

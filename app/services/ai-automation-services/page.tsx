@@ -5,10 +5,10 @@ import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/ai-automation-services/',
+    canonical: '/services/ai-automation-services',
   },
   title: 'AI Automation Services | Business Workflow Automation | Syntecho',
-  description: 'Syntecho provides AI automation services for businesses that want to streamline workflows, reduce manual work, improve response times, connect systems, and build practical AI-driven operational processes.',
+  description: 'Syntecho provides AI automation services to streamline workflows, reduce manual work, connect systems, and build practical AI-driven operational processes for growing businesses.',
   keywords: 'ai automation services, ai automation company, ai automation agency, business process automation ai, ai workflow automation services, artificial intelligence automation services, ai business automation, ai automation solutions, ai automation consulting',
   openGraph: {
     title: 'AI Automation Services for Smarter Business Workflows | Syntecho',

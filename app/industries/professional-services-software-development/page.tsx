@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/industries/professional-services-software-development',
   },
   title: 'Software Development for Professional Services Firms | Syntecho',
-  description: 'Custom software development for professional services firms — law firms, consulting practices, staffing agencies, accounting firms, and advisory businesses. Build the operational systems your firm needs to scale.',
+  description: 'Custom software for professional services firms — law firms, consulting practices, staffing agencies, and advisory businesses that need scalable operational systems.',
   keywords: 'software development for professional services, professional services software, law firm software development, consulting firm software, professional services operations software, custom software for professional services firms',
   openGraph: {
     title: 'Software Development for Professional Services Firms | Syntecho',

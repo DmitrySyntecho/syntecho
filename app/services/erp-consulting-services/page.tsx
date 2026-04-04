@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/services/erp-consulting-services',
   },
-  title: 'ERP Consulting Services | System Implementation & Optimization | Syntecho',
-  description: 'ERP consulting services for Odoo, NetSuite, SAP and custom ERP systems. We help businesses select, implement, integrate, and optimize their enterprise resource planning platforms.',
+  title: 'ERP Consulting Services | Syntecho',
+  description: 'ERP consulting for Odoo, NetSuite, SAP and custom ERP systems — helping businesses select, implement, integrate, and optimize their ERP platform.',
   keywords: 'erp consulting, erp consulting services, erp implementation consulting, enterprise resource planning consulting, odoo consulting, netsuite consulting',
   openGraph: {
     title: 'ERP Consulting Services for Enterprise Systems | Syntecho',

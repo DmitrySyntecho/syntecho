@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/industries/events-operations-software',
   },
   title: 'Software Development for Events and Operations Businesses | Syntecho',
-  description: 'Custom software development for event companies and operations businesses — ticketing systems, attendee management platforms, venue operations software, registration and check-in tools, and real-time event analytics.',
+  description: 'Custom software for event companies — ticketing systems, attendee management, venue operations, registration and check-in tools, and real-time event analytics.',
   keywords: 'software development for events, event management software, ticketing platform development, attendee management software, venue operations software, event registration software, event operations platform, event tech development',
   openGraph: {
     title: 'Software Development for Events and Operations Businesses | Syntecho',

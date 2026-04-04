@@ -54,6 +54,8 @@ const servicesData: Record<string, ServiceData> = {
   'business-systems-engineering': {
     icon: Cog,
     title: 'Business Systems Engineering',
+    metaTitle: 'Business Systems Engineering | Syntecho',
+    metaDescription: 'We audit your systems, design the ideal architecture, and connect your CRM, billing, and operations into a unified platform — no more data silos.',
     subtitle: 'Architect and connect your entire business stack',
     description: 'We audit your existing systems, design the ideal architecture, and connect your CRM, billing, operations, and communications into a unified platform. No more duct-tape integrations or data silos.',
     benefits: [
@@ -583,7 +585,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description,
       type: 'website',
       siteName: 'Syntecho',
-      url: `https://syntheco.dev/services/${slug}`,
+      url: `https://www.syntecho.com/services/${slug}`,
     },
     twitter: {
       card: 'summary_large_image',
@@ -591,7 +593,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description,
     },
     alternates: {
-      canonical: `https://syntheco.dev/services/${slug}`,
+      canonical: `/services/${slug}`,
     },
   }
 }

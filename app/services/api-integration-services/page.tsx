@@ -4,7 +4,10 @@ import { Plug, ArrowRight, Database, Zap, TrendingUp, Shield, CheckCircle2, Aler
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'API Integration Services for Connected Business Systems | Syntecho',
+  alternates: {
+    canonical: '/services/api-integration-services',
+  },
+  title: 'API Integration Services | Syntecho',
   description: 'Syntecho provides API integration services that help businesses connect software, automate data flow, reduce manual work, and improve how systems work together across operations.',
   keywords: 'api integration services, api integration company, api integration solutions, business api integration, custom api integration, system integration services, software api integration, enterprise api integration',
   openGraph: {
