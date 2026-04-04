@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function RealEstateSoftwareDevelopmentRaleighPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Real Estate Software Development"
+        serviceSlug="real-estate-software-development"
+        city="Raleigh"
+        citySlug="raleigh"
+        state="North Carolina"
+        region="the Research Triangle"
+        description="Syntecho provides real estate software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Property listing platforms with MLS and IDX integration',
+          'CRM for lead tracking and agent management',
+          'Transaction management and e-signature workflows',
+          'Rental management portals and tenant self-service',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Real Estate Software Development Company for Property & CRM Platforms in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides real estate software development services for businesses in Raleigh, Durham, and the Research Triangle. Raleigh is at the heart of the Research Triangle, one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Real Estate Software Development Services in Raleigh, North Carolina</h2>

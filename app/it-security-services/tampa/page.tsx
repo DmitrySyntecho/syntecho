@@ -21,11 +21,23 @@ export const metadata: Metadata = {
 export default function ITSecurityServicesTampaPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="IT Security Services"
+        serviceSlug="it-security-services"
+        city="Tampa"
+        citySlug="tampa"
+        state="Florida"
+        region="the Tampa Bay Area"
+        description="Syntecho provides IT security services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Vulnerability assessments and penetration testing',
+          '24/7 security monitoring and incident response',
+          'SOC 2, HIPAA, and ISO 27001 compliance support',
+          'Endpoint protection and network security',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">IT Security Services Company in Tampa</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides IT security services for businesses in Tampa and throughout the Tampa Bay area. We work with finance, cybersecurity, and logistics businesses to build scalable technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">IT Security Services for Tampa Businesses</h2>

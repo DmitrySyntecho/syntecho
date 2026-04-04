@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug, Zap } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug, Zap, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ServiceFAQ } from '@/components/service-faq'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
@@ -608,28 +608,103 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
+      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+            }}
+          />
         </div>
         <div className="relative mx-auto max-w-7xl px-6">
           <FadeIn>
             <Breadcrumb service={service.title} />
-            <div className="flex items-start gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-primary/10 ring-1 ring-primary/20">
-                <Icon className="h-8 w-8 text-primary" />
-              </div>
-              <div>
-                <h1 className="text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
+          </FadeIn>
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+            {/* Left */}
+            <div className="flex flex-col gap-5">
+              <FadeIn delay={50}>
+                <div className="inline-flex items-center gap-3">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                    <Icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <span className="text-sm font-medium text-primary">{service.subtitle}</span>
+                </div>
+              </FadeIn>
+              <FadeIn delay={100}>
+                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
                   {service.title}
                 </h1>
-                <p className="mt-2 text-lg text-primary">{service.subtitle}</p>
-                <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">{service.description}</p>
-              </div>
+              </FadeIn>
+              <FadeIn delay={180}>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                  {service.description}
+                </p>
+              </FadeIn>
+              <FadeIn delay={250}>
+                <ul className="space-y-2.5">
+                  {service.benefits.slice(0, 4).map((benefit) => (
+                    <li key={benefit} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {benefit}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+              <FadeIn delay={330}>
+                <div className="pt-2 flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Get a Free Consultation <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <Link
+                    href="/services"
+                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+                  >
+                    All Services
+                  </Link>
+                </div>
+                <p className="mt-3 text-xs text-muted-foreground">No credit card required. Free 30-min call.</p>
+              </FadeIn>
             </div>
-          </FadeIn>
+
+            {/* Right: stats + process preview */}
+            <FadeIn delay={200} className="hidden lg:block">
+              <div className="rounded-2xl border border-border/50 bg-card/60 p-8 backdrop-blur-sm space-y-6">
+                <div className="grid grid-cols-2 gap-3">
+                  {[
+                    { value: '50+', label: 'Projects delivered' },
+                    { value: '99%', label: 'Client satisfaction' },
+                    { value: '4–8mo', label: 'Avg. time to launch' },
+                    { value: '24/7', label: 'Support coverage' },
+                  ].map((s) => (
+                    <div key={s.label} className="rounded-xl border border-border/40 bg-background/50 p-4">
+                      <div className="gradient-text-bright text-2xl font-bold">{s.value}</div>
+                      <div className="mt-0.5 text-xs text-muted-foreground">{s.label}</div>
+                    </div>
+                  ))}
+                </div>
+                <div className="border-t border-border/40 pt-5 space-y-3">
+                  <p className="text-xs font-medium uppercase tracking-[0.15em] text-primary">Our Process</p>
+                  {service.process.slice(0, 3).map((step, idx) => (
+                    <div key={step.step} className="flex items-start gap-3">
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/15 text-[10px] font-bold text-primary">
+                        {idx + 1}
+                      </span>
+                      <div>
+                        <p className="text-sm font-medium text-foreground">{step.step}</p>
+                        <p className="text-xs text-muted-foreground">{step.description}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </FadeIn>
+          </div>
         </div>
       </section>
 
