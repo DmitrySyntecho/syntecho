@@ -76,7 +76,7 @@ export default function ERPSoftwareDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Business Software Solutions & Custom ERP Systems"
+        title="ERP Software Development Company for Custom Business Systems"
         description="Syntecho implements and customizes ERP systems that unify your operations. From Odoo to custom solutions, we build systems that work exactly how your business works."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn About Odoo', href: '#services' }}

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/how-we-work',
   },
-  title: 'How We Work | Syntecho',
+  title: 'How We Work | Our Software Development Process | Syntecho',
   description: 'Our delivery model, discovery process, build methodology, and ongoing support. Transparent, structured, and built to reduce risk.',
 }
 

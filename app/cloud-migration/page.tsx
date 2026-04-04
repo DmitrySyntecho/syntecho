@@ -76,7 +76,7 @@ export default function CloudMigrationPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Cloud Migration Companies for Secure Infrastructure Transitions"
+        title="Cloud Migration Company for Secure Infrastructure Transitions"
         description="Syntecho manages your migration to the cloud with zero downtime. From planning to execution, we handle the complexity while you focus on business."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn Strategy', href: '/it-consulting/' }}

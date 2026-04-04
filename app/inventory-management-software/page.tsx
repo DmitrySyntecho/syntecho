@@ -76,7 +76,7 @@ export default function InventorySoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Inventory Software Management for Real-Time Stock Control & Automation"
+        title="Inventory Management Software for Real-Time Stock Control & Automation"
         description="Syntecho builds inventory management systems for retail and warehouses. From real-time tracking to fulfillment automation, we deliver supply chain software."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}

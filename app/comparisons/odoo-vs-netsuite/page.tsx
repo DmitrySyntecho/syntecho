@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/comparisons/odoo-vs-netsuite',
   },
   title: 'Odoo vs NetSuite Comparison | Syntecho',
-  description: 'Compare Odoo vs NetSuite features, pricing, and best use cases.',
+  description: 'Compare Odoo vs NetSuite on features, pricing, ease of use, customization, and best use cases to choose the right ERP for your business.',
   keywords: 'odoo vs netsuite, odoo netsuite comparison, erp comparison, odoo vs netsuite features',
 }
 

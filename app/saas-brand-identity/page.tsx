@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity',
   },
-  title: 'Who Develops Brand Identity for SaaS Companies | Syntecho',
-  description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services.',
+  title: 'SaaS Brand Identity Development | UI/UX Design | Syntecho',
+  description: 'Syntecho helps SaaS companies build a strong brand identity through UI/UX design, visual systems, and product design services tailored for software products.',
   keywords: 'SaaS brand identity, SaaS branding, SaaS UI/UX design, brand development',
   openGraph: {
     title: 'Who Develops Brand Identity for SaaS Companies | Syntecho',

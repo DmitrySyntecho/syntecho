@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/it-security-services',
   },
   title: 'IT Security Services Company | Syntecho',
-  description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+  description: 'Syntecho provides enterprise IT security services including risk assessments, compliance, endpoint protection, and cybersecurity strategy for growing businesses.',
   keywords: 'IT security services, cybersecurity, security consulting, penetration testing, security audit',
   openGraph: {
-    title: 'IT Security Companies | IT Security Services | Syntecho',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    title: 'IT Security Services Company | Syntecho',
+    description: 'Enterprise IT security services including risk assessments, compliance, endpoint protection, and cybersecurity strategy.',
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function ITSecurityPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="IT Security Companies Protecting Your Business from Cyber Threats"
+        title="IT Security Company Protecting Your Business from Cyber Threats"
         description="Syntecho provides IT security services to protect your business from cyber threats. From security audits to threat monitoring, we deliver comprehensive security solutions."
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
         secondaryCTA={{ text: 'Learn More', href: '#services' }}
