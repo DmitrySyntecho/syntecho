@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {

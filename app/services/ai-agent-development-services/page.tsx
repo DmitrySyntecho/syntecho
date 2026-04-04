@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Bot, Brain, Zap, TrendingUp, CheckCircle2, MessageSquare, Calendar, Settings, AlertCircle, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -93,38 +94,19 @@ export default function AIAgentDevelopment() {
           },
         })}
       </script>
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        {/* Hero */}
-        <section className="relative py-20 md:py-32 overflow-hidden">
-          <div className="mx-auto max-w-5xl px-6">
-            <FadeIn>
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
-                <div className="h-1.5 w-1.5 bg-green-500 rounded-full" />
-                <span className="text-xs font-medium uppercase tracking-wider text-primary">AI Services</span>
-              </div>
-            </FadeIn>
-            <FadeIn delay={100}>
-              <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
-                AI Agent Development Services
-              </h1>
-            </FadeIn>
-            <FadeIn delay={200}>
-              <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-                Deploy autonomous AI agents that handle customer interactions, scheduling, triage, and operational workflows. Available 24/7, consistent, and integrated with your systems.
-              </p>
-            </FadeIn>
-            <FadeIn delay={300}>
-              <div className="flex flex-wrap gap-3">
-                <Link href="/qualify" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-                  Discuss Your Agent Project <ArrowRight size={18} />
-                </Link>
-                <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
-                  Ask Questions
-                </Link>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <HeroWithAnimation
+        title="AI Agent Development Services for Autonomous Business Automation"
+        description="Deploy autonomous AI agents that handle customer interactions, scheduling, triage, and operational workflows — available 24/7 and integrated with your existing systems."
+        bullets={[
+          'Customer service, scheduling, and triage agents built to spec',
+          'Agents integrated with your CRM, ERP, and communication tools',
+          'Human escalation paths with full context handoff',
+          'Available 24/7 with consistent, reliable execution every time',
+        ]}
+        primaryCTA={{ text: 'Discuss Your Agent Project', href: '/contact' }}
+        animationType="ai"
+      />
+      <main className="bg-gradient-to-b from-background via-background/95 to-background">
 
         {/* Agent Types */}
         <section className="py-16 px-6">

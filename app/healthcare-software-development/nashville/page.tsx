@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function HealthcareSoftwareDevelopmentNashvillePage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Healthcare Software Development"
+        serviceSlug="healthcare-software-development"
+        city="Nashville"
+        citySlug="nashville"
+        state="Tennessee"
+        region="Middle Tennessee"
+        description="Syntecho provides healthcare software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'HIPAA-compliant architecture with encrypted data',
+          'Custom EHR, patient portal, and scheduling solutions',
+          'Telemedicine and remote patient monitoring platforms',
+          'HL7 FHIR integrations with existing healthcare systems',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Healthcare Software Development Company for Digital Health Solutions in Nashville</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides healthcare software development services for businesses in Nashville, Brentwood, and Middle Tennessee. Nashville is one of the South's fastest-growing cities, with a booming healthcare IT sector, logistics industry, and a thriving entrepreneurial ecosystem. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Healthcare Software Development Services in Nashville, Tennessee</h2>

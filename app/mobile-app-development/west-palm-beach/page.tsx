@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function MobileAppDevelopmentWestPalmBeachPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Mobile App Development"
+        serviceSlug="mobile-app-development"
+        city="West Palm Beach"
+        citySlug="west-palm-beach"
+        state="Florida"
+        region="South Florida"
+        description="Syntecho provides mobile app development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Native iOS and Android apps with exceptional performance',
+          'Cross-platform development with React Native and Flutter',
+          'UX-first design that drives user engagement and retention',
+          'Push notifications, offline support, and API integrations',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Mobile App Development Company in West Palm Beach</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides mobile app development services for businesses in West Palm Beach, Boca Raton, Fort Lauderdale, and throughout South Florida. We serve growing companies in healthcare, finance, and real estate across the region.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Mobile App Development Services in South Florida</h2>

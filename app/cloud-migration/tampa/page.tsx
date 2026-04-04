@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function CloudMigrationTampaPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Cloud Migration"
+        serviceSlug="cloud-migration"
+        city="Tampa"
+        citySlug="tampa"
+        state="Florida"
+        region="the Tampa Bay Area"
+        description="Syntecho provides cloud migration services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Zero-downtime migration with full rollback planning',
+          'AWS, Azure & Google Cloud certified architecture',
+          'Security hardening and compliance configuration',
+          'Cost optimization and right-sizing for your workloads',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Cloud Migration Company in Tampa</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides cloud migration services for businesses in Tampa and throughout the Tampa Bay area. We work with finance, cybersecurity, and logistics businesses to build scalable technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Cloud Migration Services for Tampa Businesses</h2>

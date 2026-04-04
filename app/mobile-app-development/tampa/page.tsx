@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function MobileAppDevelopmentTampaPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Mobile App Development"
+        serviceSlug="mobile-app-development"
+        city="Tampa"
+        citySlug="tampa"
+        state="Florida"
+        region="the Tampa Bay Area"
+        description="Syntecho provides mobile app development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Native iOS and Android apps with exceptional performance',
+          'Cross-platform development with React Native and Flutter',
+          'UX-first design that drives user engagement and retention',
+          'Push notifications, offline support, and API integrations',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Mobile App Development Company in Tampa</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides mobile app development services for businesses in Tampa and throughout the Tampa Bay area. We work with finance, cybersecurity, and logistics businesses to build scalable technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Mobile App Development Services for Tampa Businesses</h2>

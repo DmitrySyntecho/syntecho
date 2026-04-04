@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function Nashville() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Custom Software Development"
+        serviceSlug="custom-software-development"
+        city="Nashville"
+        citySlug="nashville"
+        state="Tennessee"
+        region="Middle Tennessee"
+        description="Syntecho provides custom software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Software engineered around your exact business processes',
+          'Full code ownership — no vendor lock-in or licensing fees',
+          'Scalable architecture built to grow with your business',
+          'Experienced team with enterprise delivery track record',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Custom Software Development Company in Nashville</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides custom software development services for businesses in Nashville, Tennessee and surrounding areas. We build scalable enterprise software, mobile apps, and AI-powered solutions for growing companies across the region.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Custom Software Development Services in Nashville</h2>

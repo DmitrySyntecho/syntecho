@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function DedicatedDevelopmentTeamRaleighPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Dedicated Development Team"
+        serviceSlug="dedicated-development-team"
+        city="Raleigh"
+        citySlug="raleigh"
+        state="North Carolina"
+        region="the Research Triangle"
+        description="Syntecho provides dedicated development team services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Senior engineers embedded in your team from day one',
+          'Full-stack development across web, mobile, and cloud',
+          'Flexible team scaling up or down as your needs change',
+          'No recruiting overhead — we handle hiring and management',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Dedicated Development Team for Scalable Software Projects in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides dedicated development team services for businesses in Raleigh, Durham, and the Research Triangle. Raleigh is at the heart of the Research Triangle, one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Dedicated Development Team Services in Raleigh, North Carolina</h2>

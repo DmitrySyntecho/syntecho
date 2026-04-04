@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function DataAnalyticsRaleighPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Data Analytics"
+        serviceSlug="data-analytics"
+        city="Raleigh"
+        citySlug="raleigh"
+        state="North Carolina"
+        region="the Research Triangle"
+        description="Syntecho provides data analytics services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Real-time dashboards with live business metrics',
+          'Predictive analytics to forecast trends and demand',
+          'Custom KPI reporting for every department',
+          'Data warehouse setup and ETL pipeline management',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Data Analytics Company in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides data analytics services for businesses in Raleigh, Durham, Chapel Hill, and throughout the Research Triangle. We help biotech firms, research institutions, and enterprise technology companies transform raw data into actionable insights that drive better decisions and faster growth.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Data Analytics Services for Raleigh Businesses</h2>

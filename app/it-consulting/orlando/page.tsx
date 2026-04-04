@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function ITConsultingOrlandoPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="IT Consulting"
+        serviceSlug="it-consulting"
+        city="Orlando"
+        citySlug="orlando"
+        state="Florida"
+        region="Central Florida"
+        description="Syntecho provides IT consulting services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Technology roadmaps aligned with your business objectives',
+          'Digital transformation strategy and execution planning',
+          'IT infrastructure audits and cost optimization',
+          'Vendor selection, procurement, and implementation support',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">IT Consulting Company in Orlando</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides IT consulting services for businesses in Orlando and throughout Central Florida. We work with tourism, hospitality, and simulation technology businesses to build scalable technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">IT Consulting Services for Orlando Businesses</h2>

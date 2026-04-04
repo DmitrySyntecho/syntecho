@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { CityServiceHero } from '@/components/city/city-service-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,11 +21,23 @@ export const metadata: Metadata = {
 export default function NetsuiteDevelopmentWestPalmBeachPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="NetSuite Development"
+        serviceSlug="netsuite-development"
+        city="West Palm Beach"
+        citySlug="west-palm-beach"
+        state="Florida"
+        region="South Florida"
+        description="Syntecho provides NetSuite development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Custom NetSuite SuiteScript development and automation',
+          'Custom modules, dashboards, and saved searches',
+          'Integration with Shopify, Salesforce, and third-party APIs',
+          'NetSuite migration, cleanup, and optimization',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">NetSuite Developer Services for Custom ERP Integrations in West Palm Beach</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides netsuite development services for businesses in West Palm Beach, Boca Raton, and South Florida. West Palm Beach is a thriving business hub in South Florida, home to a growing technology sector and diverse industries including finance, healthcare, and real estate. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">NetSuite Development Services in West Palm Beach, Florida</h2>

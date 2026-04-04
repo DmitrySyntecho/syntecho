@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, FileText, ArrowRight, Database, Layers } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { HeroWithAnimation } from '@/components/hero-with-animation'
 
 export const metadata: Metadata = {
   alternates: {
@@ -19,31 +20,20 @@ export const metadata: Metadata = {
 
 export default function ERPConsulting() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      <section className="py-20 md:py-32">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <div className="mb-6 flex items-center gap-2">
-              <div className="h-1 w-12 bg-primary" />
-              <span className="text-sm font-medium uppercase tracking-wider text-primary">ERP Systems</span>
-            </div>
-            <h1 className="text-4xl font-bold leading-tight md:text-5xl text-foreground">
-              ERP Consulting Services
-            </h1>
-            <p className="mt-6 text-lg text-foreground/70 max-w-2xl leading-relaxed">
-              Strategic ERP consulting for business-critical system selection, implementation, integration, and optimization. We work with Odoo, NetSuite, SAP, and custom ERP platforms to streamline operations and maximize ROI.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/contact" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:bg-primary/90 transition-colors">
-                Start ERP Project <ArrowRight size={16} />
-              </Link>
-              <Link href="/tools/software-cost-calculator" className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-6 py-3 font-medium hover:bg-card/50 transition-colors">
-                Get ERP Cost Estimate
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+    <>
+      <HeroWithAnimation
+        title="ERP Consulting Services for Odoo, NetSuite, SAP & Custom Platforms"
+        description="Strategic ERP consulting for system selection, implementation, integration, and optimization. We help businesses get more from their ERP platform and build systems that scale."
+        bullets={[
+          'ERP platform selection and implementation roadmap planning',
+          'Odoo, NetSuite, SAP, and custom ERP implementation',
+          'Integration with CRM, billing, and third-party business tools',
+          'Ongoing optimization, upgrades, and post-launch support',
+        ]}
+        primaryCTA={{ text: 'Start Your ERP Project', href: '/contact' }}
+        animationType="erp"
+      />
+      <main>
 
       <section className="py-16 border-t border-border/30">
         <div className="mx-auto max-w-4xl px-6">
@@ -79,5 +69,6 @@ export default function ERPConsulting() {
         </div>
       </section>
     </main>
+    </>
   )
 }

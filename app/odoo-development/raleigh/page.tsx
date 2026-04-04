@@ -20,11 +20,23 @@ export const metadata: Metadata = {
 export default function OdooDevelopmentRaleighPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <CityServiceHero
+        service="Odoo Development"
+        serviceSlug="odoo-development"
+        city="Raleigh"
+        citySlug="raleigh"
+        state="North Carolina"
+        region="the Research Triangle"
+        description="Syntecho provides Odoo development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
+        bullets={[
+          'Custom Odoo module development for any business process',
+          'Odoo implementation from planning through go-live',
+          'UI/UX customization and white-label Odoo solutions',
+          'Integration with external systems via REST and XML-RPC',
+        ]}
+      />
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Odoo Development Company for Seamless Business Operations in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-8">Syntecho provides odoo development services for businesses in Raleigh, Durham, and the Research Triangle. Raleigh is at the heart of the Research Triangle, one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
-
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Odoo Development Services in Raleigh, North Carolina</h2>
