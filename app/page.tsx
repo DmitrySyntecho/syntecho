@@ -11,12 +11,12 @@ import { FAQSection } from '@/components/home/faq-section'
 import { CTASection } from '@/components/home/cta-section'
 
 export const metadata = {
-  title: { absolute: 'Software Development Company | Syntecho' },
-  description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-  keywords: 'software development company, custom software development, software development services, software development agency, software development firms, business software solutions',
+  title: { absolute: 'Custom Software Development Company | Syntecho' },
+  description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
+  keywords: 'custom software development company, software development company, custom software development, software development services, software development agency',
   openGraph: {
-    title: 'Software Development Company | Syntecho',
-    description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
+    title: 'Custom Software Development Company | Syntecho',
+    description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
     type: 'website',
   },
 }

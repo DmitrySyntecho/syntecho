@@ -1,0 +1,109 @@
+import Link from 'next/link'
+import type { Metadata } from 'next'
+import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/saas-brand-identity/orlando',
+  },
+  title: 'Who Develops Brand Identity for SaaS C in Orlando | Syntecho',
+  description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services Serving Orlando, Florida.',
+  keywords: 'who develops brand identity for saas c in orlando, who develops brand identity for saas c in orlando orlando, software development orlando',
+  openGraph: {
+    title: 'Who Develops Brand Identity for SaaS C in Orlando | Syntecho',
+    description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services Serving Orlando, Florida.',
+    type: 'website',
+    url: 'https://www.syntecho.com/saas-brand-identity/orlando',
+  },
+}
+
+export default function SaasBrandIdentityOrlandoPage() {
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+      <section className="py-24 px-4">
+        <div className="max-w-4xl mx-auto">
+          <h1 className="text-5xl font-bold mb-6">SaaS Brand Identity Development for Software Companies in Orlando</h1>
+          <p className="text-xl text-foreground/70 mb-8">Syntecho provides saas brand identity services for businesses in Orlando, Kissimmee, and Central Florida. Orlando is one of Florida's fastest-growing tech and business hubs, home to companies across tourism, hospitality, healthcare, logistics, and professional services. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
+
+          <div className="prose prose-invert max-w-none mb-12 space-y-8">
+            <section>
+              <h2 className="text-3xl font-bold mt-8 mb-4">SaaS Brand Identity Services in Orlando, Florida</h2>
+              <p className="text-foreground/70 leading-relaxed mb-4">Businesses in Central Florida face unique challenges and opportunities. Syntecho's saas brand identity services are designed to help local companies automate workflows, scale operations, and gain competitive advantage through technology built specifically for your needs.</p>
+            </section>
+
+            <section>
+              <h2 className="text-3xl font-bold mt-8 mb-4">Why Orlando Businesses Choose Syntecho</h2>
+              <ul className="list-disc pl-6 space-y-2 text-foreground/70">
+                <li><strong>Local Market Understanding:</strong> We understand the Central Florida business landscape and the industries that drive it.</li>
+                <li><strong>Enterprise-Grade Quality:</strong> Software built to scale with your business, not limit it.</li>
+                <li><strong>Full Code Ownership:</strong> You own everything we build. No vendor lock-in, ever.</li>
+                <li><strong>Transparent Process:</strong> Regular updates, clear timelines, and predictable delivery.</li>
+                <li><strong>Ongoing Support:</strong> We don't disappear after launch — we grow with you.</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2 className="text-3xl font-bold mt-8 mb-4">Industries We Serve in Orlando</h2>
+              <ul className="list-disc pl-6 space-y-3 text-foreground/70">
+                                <li><strong>Hospitality & Tourism:</strong> Custom saas brand identity solutions tailored for hospitality & tourism companies in Orlando.</li>
+                <li><strong>Healthcare:</strong> Custom saas brand identity solutions tailored for healthcare companies in Orlando.</li>
+                <li><strong>Logistics:</strong> Custom saas brand identity solutions tailored for logistics companies in Orlando.</li>
+                <li><strong>Professional Services:</strong> Custom saas brand identity solutions tailored for professional services companies in Orlando.</li>
+                <li><strong>Real Estate:</strong> Custom saas brand identity solutions tailored for real estate companies in Orlando.</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2 className="text-3xl font-bold mt-8 mb-4">Related Services in Orlando</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <Link href="/custom-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">Custom Software Development</h3>
+                  <p className="text-sm text-foreground/60">Enterprise software built for your business</p>
+                </Link>
+                <Link href="/web-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">Web Development</h3>
+                  <p className="text-sm text-foreground/60">Scalable web platforms and applications</p>
+                </Link>
+                <Link href="/ai-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">AI Software Development</h3>
+                  <p className="text-sm text-foreground/60">Intelligent automation and AI-powered systems</p>
+                </Link>
+                <Link href="/it-consulting" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                  <h3 className="font-bold mb-1">IT Consulting</h3>
+                  <p className="text-sm text-foreground/60">Strategic technology guidance for growth</p>
+                </Link>
+              </div>
+            </section>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div className="p-6 rounded-lg border border-border">
+              <MapPin className="w-8 h-8 text-primary mb-4" />
+              <h3 className="font-bold mb-2">Serving Orlando</h3>
+              <p className="text-foreground/60 text-sm">Orlando, Kissimmee, and Central Florida</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border">
+              <Phone className="w-8 h-8 text-primary mb-4" />
+              <h3 className="font-bold mb-2">Dedicated Support</h3>
+              <p className="text-foreground/60 text-sm">Direct access to your project team</p>
+            </div>
+            <div className="p-6 rounded-lg border border-border">
+              <Mail className="w-8 h-8 text-primary mb-4" />
+              <h3 className="font-bold mb-2">Quick Response</h3>
+              <p className="text-foreground/60 text-sm">Fast turnaround on all inquiries</p>
+            </div>
+          </div>
+
+          <div className="flex gap-4 mt-12">
+            <Link href="/contact" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
+              Get a Free Consultation <ArrowRight size={18} />
+            </Link>
+            <Link href="/saas-brand-identity" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
+              View SaaS Brand Identity
+            </Link>
+          </div>
+        </div>
+      </section>
+    </main>
+  )
+}
