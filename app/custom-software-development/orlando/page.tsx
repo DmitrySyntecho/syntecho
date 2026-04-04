@@ -4,16 +4,16 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/custom-software-development/orlando/',
+    canonical: '/custom-software-development/orlando',
   },
   title: 'Custom Software Development Company in Orlando | Syntecho',
-  description: 'Syntecho is a top-rated custom software development company in Orlando, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+  description: 'Syntecho is a trusted custom software development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Orlando, software development Orlando FL, app development Orlando, custom software Orlando, software company Orlando',
   openGraph: {
     title: 'Custom Software Development Company in Orlando | Syntecho',
-    description: 'Syntecho is a top-rated custom software development company in Orlando, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+    description: 'Syntecho is a trusted custom software development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development/orlando/',
+    url: 'https://www.syntecho.com/custom-software-development/orlando',
   },
 }
 

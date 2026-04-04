@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     canonical: '/nearshore-ai-development',
   },
   title: 'Nearshore AI Development Company | Syntecho',
-  description: 'Syntecho is a trusted nearshore AI development company offering cost-effective AI and machine learning solutions with US-timezone teams.',
+  description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
   keywords: 'nearshore AI development, nearshore software development, AI development company, software outsourcing',
   openGraph: {
-    title: 'Nearshore AI Development Company | Syntecho',
-    description: 'Syntecho is a trusted nearshore AI development company offering cost-effective AI and machine learning solutions with US-timezone teams.',
+    title: 'Nearshore AI Software Development Company | Syntecho',
+    description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'AI Software Development', description: 'Custom AI/ML solutions', href: '/ai-software-development/' },
-  { title: 'Offshore Software Development', description: 'Outsourcing services', href: '/offshore-software-development/' },
-  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
+  { title: 'AI Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/ai-software-development/' },
+  { title: 'Offshore Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/offshore-software-development/' },
+  { title: 'Custom Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/custom-software-development/' },
 ]
 
 export default function NearshoreAIDevelopmentPage() {

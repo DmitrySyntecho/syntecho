@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/web-development/west-palm-beach/',
   },
   title: 'Web Development Company in West Palm Beach | Syntecho',
-  description: 'Syntecho provides web development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted web development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'web development West Palm Beach, web development South Florida, web development Boca Raton, web development Fort Lauderdale',
   openGraph: {
     title: 'Web Development Company in West Palm Beach | Syntecho',
-    description: 'Syntecho provides web development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted web development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/web-development/west-palm-beach/',
+    url: 'https://www.syntecho.com/web-development/west-palm-beach',
   },
 }
 

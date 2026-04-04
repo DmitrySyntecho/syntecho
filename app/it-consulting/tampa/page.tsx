@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-consulting/tampa/',
   },
   title: 'IT Consulting Company in Tampa | Syntecho',
-  description: 'Syntecho provides it consulting in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it consulting company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'it consulting Tampa, it consulting FL, software development Tampa',
   openGraph: {
     title: 'IT Consulting Company in Tampa | Syntecho',
-    description: 'Syntecho provides it consulting in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it consulting company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-consulting/tampa/',
+    url: 'https://www.syntecho.com/it-consulting/tampa',
   },
 }
 

@@ -4,16 +4,16 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/custom-software-development/raleigh/',
+    canonical: '/custom-software-development/raleigh',
   },
   title: 'Custom Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a top-rated custom software development company in Raleigh, NC. We build scalable enterprise software, mobile apps, and AI solutions.',
+  description: 'Syntecho is a trusted custom software development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Raleigh, software development Raleigh NC, app development Raleigh, custom software Durham, software company Research Triangle',
   openGraph: {
     title: 'Custom Software Development Company in Raleigh | Syntecho',
-    description: 'Syntecho is a top-rated custom software development company in Raleigh, NC. We build scalable enterprise software, mobile apps, and AI solutions.',
+    description: 'Syntecho is a trusted custom software development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development/raleigh/',
+    url: 'https://www.syntecho.com/custom-software-development/raleigh',
   },
 }
 

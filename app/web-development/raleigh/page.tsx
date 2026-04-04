@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/web-development/raleigh/',
   },
   title: 'Web Development Company in Raleigh | Syntecho',
-  description: 'Syntecho provides web development in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted web development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'web development Raleigh, web development North Carolina, web development Research Triangle, software development Raleigh',
   openGraph: {
     title: 'Web Development Company in Raleigh | Syntecho',
-    description: 'Syntecho provides web development in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted web development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/web-development/raleigh/',
+    url: 'https://www.syntecho.com/web-development/raleigh',
   },
 }
 

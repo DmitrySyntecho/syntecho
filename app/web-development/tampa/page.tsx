@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/web-development/tampa/',
   },
   title: 'Web Development Company in Tampa | Syntecho',
-  description: 'Syntecho provides web development in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted web development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'web development Tampa, web development FL, software development Tampa',
   openGraph: {
     title: 'Web Development Company in Tampa | Syntecho',
-    description: 'Syntecho provides web development in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted web development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/web-development/tampa/',
+    url: 'https://www.syntecho.com/web-development/tampa',
   },
 }
 

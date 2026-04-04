@@ -4,16 +4,16 @@ import { MapPin, ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Locations We Serve | Syntecho',
-  description: 'View all locations served by Syntecho. We provide custom software development and enterprise IT solutions to businesses across the US.',
+  title: 'Locations | Software Development Company | Syntecho',
+  description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
   alternates: {
-    canonical: 'https://syntecho.com/locations/',
+    canonical: '/locations',
   },
   openGraph: {
-    title: 'Locations We Serve | Syntecho',
-    description: 'View all locations served by Syntecho. We provide custom software development and enterprise IT solutions to businesses across the US.',
+    title: 'Locations | Software Development Company | Syntecho',
+    description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
     type: 'website',
-    url: 'https://syntecho.com/locations/',
+    url: 'https://www.syntecho.com/locations',
   },
 }
 
@@ -26,18 +26,18 @@ const locationsByState = [
       {
         name: 'West Palm Beach',
         href: '/custom-software-development/west-palm-beach/',
-        description: 'Headquarters — serving healthcare, finance, and real estate businesses.',
+        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
         primary: true,
       },
       {
         name: 'Orlando',
         href: '/custom-software-development/orlando/',
-        description: 'Serving tourism, hospitality, and simulation technology businesses.',
+        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
       },
       {
         name: 'Tampa',
         href: '/custom-software-development/tampa/',
-        description: 'Serving finance, cybersecurity, and logistics businesses.',
+        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
       },
     ],
   },
@@ -48,7 +48,7 @@ const locationsByState = [
       {
         name: 'Raleigh',
         href: '/custom-software-development/raleigh/',
-        description: 'Serving biotech, research, and enterprise technology businesses.',
+        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
       },
     ],
   },
@@ -59,7 +59,7 @@ const locationsByState = [
       {
         name: 'Nashville',
         href: '/custom-software-development/nashville/',
-        description: 'Serving healthcare IT, music tech, and logistics businesses.',
+        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
       },
     ],
   },

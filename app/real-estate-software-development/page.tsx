@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/real-estate-software-development',
   },
   title: 'Real Estate Software Development Company | Syntecho',
-  description: 'Syntecho builds real estate software for property management, CRM, MLS integrations, and marketplace platforms for brokerages and PropTech companies.',
+  description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',
   openGraph: {
     title: 'Real Estate Software Development Company | Syntecho',
-    description: 'Real estate software for property management, tenant relations, and marketplace success.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Building2,
     title: 'Property Management Systems',
-    description: 'Complete platforms for managing properties, tenants, and maintenance.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
   {
     icon: Users,
     title: 'Real Estate CRM',
-    description: 'Lead management, client relations, and deal tracking systems.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
   {
     icon: MapPin,
     title: 'Property Marketplace',
-    description: 'Listing platforms, search, and transaction management.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
   {
     icon: BarChart3,
     title: 'Rental Management',
-    description: 'Tenant applications, lease management, and rent collection.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
   {
     icon: TrendingUp,
     title: 'Real Estate Analytics',
-    description: 'Market insights, valuation models, and investment analysis.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
   {
     icon: CheckCircle2,
     title: 'Virtual Tours & 3D',
-    description: 'Interactive property visualization and virtual staging.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized real estate applications.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Mobile apps for agents and renters.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Web Development',
-    description: 'Real estate websites and portals.',
+    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
     href: '/web-development/',
   },
 ]

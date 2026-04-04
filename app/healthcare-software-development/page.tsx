@@ -9,16 +9,16 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Healthcare Software Development Company | Syntecho',
-  description: 'Syntecho builds HIPAA-compliant healthcare software — EHR systems, patient portals, telehealth platforms, and clinical data management tools.',
+  description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   keywords: 'healthcare software development, healthcare software development company, medical software development, EHR development, HIPAA compliance, healthcare IT',
   alternates: {
     canonical: '/healthcare-software-development',
   },
   openGraph: {
     title: 'Healthcare Software Development Company | Syntecho',
-    description: 'Syntecho is a leading healthcare software development company offering custom healthcare software development services, EHR solutions, and medical software development.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
     type: 'website',
-    url: 'https://syntecho.com/healthcare-software-development',
+    url: 'https://www.syntecho.com/healthcare-software-development',
   },
 }
 
@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: ShieldCheck,
     title: 'HIPAA-Compliant Systems',
-    description: 'Secure systems meeting all healthcare privacy and security regulations.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
   {
     icon: Database,
     title: 'EHR/EMR Development',
-    description: 'Electronic health record systems for clinical documentation and management.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
   {
     icon: Users,
     title: 'Telemedicine Platforms',
-    description: 'Virtual care solutions connecting patients and providers remotely.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
   {
     icon: Zap,
     title: 'Clinical Management',
-    description: 'Appointment scheduling, patient management, and operations systems.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
   {
     icon: TrendingUp,
     title: 'Healthcare Analytics',
-    description: 'Patient outcome tracking and healthcare business intelligence.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
   {
     icon: CheckCircle2,
     title: 'Interoperability & Integration',
-    description: 'HL7/FHIR integration with healthcare systems and providers.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized healthcare applications.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Healthcare data analytics and outcomes.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Secure cloud infrastructure for healthcare.',
+    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
     href: '/cloud-migration/',
   },
 ]

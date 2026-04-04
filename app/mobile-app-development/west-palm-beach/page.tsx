@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development/west-palm-beach/',
   },
   title: 'Mobile App Development Company in West Palm Beach | Syntecho',
-  description: 'Syntecho provides mobile app development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted mobile app development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'mobile app development West Palm Beach, mobile app development South Florida, mobile app development Boca Raton, mobile app development Fort Lauderdale',
   openGraph: {
     title: 'Mobile App Development Company in West Palm Beach | Syntecho',
-    description: 'Syntecho provides mobile app development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted mobile app development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development/west-palm-beach/',
+    url: 'https://www.syntecho.com/mobile-app-development/west-palm-beach',
   },
 }
 

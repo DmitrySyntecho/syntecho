@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/cloud-migration',
   },
   title: 'Cloud Migration Services Company | Syntecho',
-  description: 'Syntecho delivers cloud migration services for AWS, Azure, and GCP — zero-downtime transitions with full security and compliance planning.',
+  description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   keywords: 'cloud migration, cloud migration company, cloud migration services, AWS migration, cloud infrastructure, cloud transformation, cloud strategy',
   openGraph: {
     title: 'Cloud Migration Services Company | Syntecho',
-    description: 'Expert cloud migration with zero downtime. Secure, planned transitions to cloud infrastructure.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Cloud,
     title: 'Cloud Strategy Planning',
-    description: 'Develop comprehensive cloud migration strategy aligned with your goals.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
   {
     icon: Database,
     title: 'Data Migration',
-    description: 'Safely migrate data with zero downtime and data integrity verification.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
   {
     icon: Shield,
     title: 'Security & Compliance',
-    description: 'Ensure security and regulatory compliance throughout migration.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
   {
     icon: Zap,
     title: 'Application Refactoring',
-    description: 'Modernize applications for cloud-native architectures.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
   {
     icon: TrendingUp,
     title: 'Performance Optimization',
-    description: 'Optimize cloud resources for cost and performance.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
   {
     icon: CheckCircle2,
     title: 'Post-Migration Support',
-    description: 'Ongoing support to ensure smooth cloud operations.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Managed cloud infrastructure and support.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
     href: '/it-services/',
   },
   {
     title: 'IT Consulting',
-    description: 'Cloud strategy and planning.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
     href: '/it-consulting/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Build cloud-native applications.',
+    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
     href: '/custom-software-development/',
   },
 ]

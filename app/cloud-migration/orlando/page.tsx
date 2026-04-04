@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/cloud-migration/orlando/',
   },
   title: 'Cloud Migration Company in Orlando | Syntecho',
-  description: 'Syntecho provides cloud migration in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted cloud migration company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'cloud migration Orlando, cloud migration FL, software development Orlando',
   openGraph: {
     title: 'Cloud Migration Company in Orlando | Syntecho',
-    description: 'Syntecho provides cloud migration in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted cloud migration company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/cloud-migration/orlando/',
+    url: 'https://www.syntecho.com/cloud-migration/orlando',
   },
 }
 

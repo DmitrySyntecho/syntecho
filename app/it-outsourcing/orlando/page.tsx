@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-outsourcing/orlando/',
   },
   title: 'IT Outsourcing Company in Orlando | Syntecho',
-  description: 'Syntecho provides it outsourcing in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it outsourcing company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'it outsourcing Orlando, it outsourcing FL, software development Orlando',
   openGraph: {
     title: 'IT Outsourcing Company in Orlando | Syntecho',
-    description: 'Syntecho provides it outsourcing in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it outsourcing company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-outsourcing/orlando/',
+    url: 'https://www.syntecho.com/it-outsourcing/orlando',
   },
 }
 

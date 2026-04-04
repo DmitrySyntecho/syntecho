@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development/nashville/',
   },
   title: 'Mobile App Development Company in Nashville | Syntecho',
-  description: 'Syntecho provides mobile app development in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted mobile app development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
   keywords: 'mobile app development Nashville, app development Tennessee, iOS Android Nashville, software development Nashville',
   openGraph: {
     title: 'Mobile App Development Company in Nashville | Syntecho',
-    description: 'Syntecho provides mobile app development in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted mobile app development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development/nashville/',
+    url: 'https://www.syntecho.com/mobile-app-development/nashville',
   },
 }
 

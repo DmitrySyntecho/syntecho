@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/logistics-software-development',
   },
   title: 'Logistics Software Development Company | Syntecho',
-  description: 'Syntecho builds logistics software for fleet management, route optimization, warehouse operations, and supply chain visibility.',
+  description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   keywords: 'logistics software development, logistics software, supply chain software, fleet management, warehouse management, transportation software, logistics platform',
   openGraph: {
     title: 'Logistics Software Development Company | Syntecho',
-    description: 'End-to-end logistics software for supply chain optimization and operational efficiency.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Truck,
     title: 'Fleet Management Systems',
-    description: 'Real-time tracking, route optimization, and driver management.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
   {
     icon: MapPin,
     title: 'GPS Tracking & Optimization',
-    description: 'Location tracking and intelligent route planning for efficiency.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
   {
     icon: BarChart3,
     title: 'Warehouse Management',
-    description: 'Inventory management, picking, packing, and fulfillment systems.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
   {
     icon: Users,
     title: 'Last-Mile Delivery',
-    description: 'Consumer-facing apps and dispatch systems for final delivery.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
   {
     icon: TrendingUp,
     title: 'Logistics Analytics',
-    description: 'Performance metrics, cost analysis, and optimization insights.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
   {
     icon: CheckCircle2,
     title: 'Supply Chain Integration',
-    description: 'Integration with ERP, EDI, and supply chain systems.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized logistics applications.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Driver and customer apps.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Logistics and supply chain analytics.',
+    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
     href: '/data-analytics/',
   },
 ]

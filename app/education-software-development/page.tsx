@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/education-software-development',
   },
   title: 'Education Software Development Company | Syntecho',
-  description: 'Syntecho builds custom education software — LMS platforms, student portals, and e-learning tools for schools, universities, and EdTech startups.',
+  description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   keywords: 'education software development, EdTech, learning management system, LMS, student portal, online learning',
   openGraph: {
     title: 'Education Software Development Company | Syntecho',
-    description: 'Enterprise education software for digital learning transformation.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: BookOpen,
     title: 'Learning Management Systems',
-    description: 'Build LMS platforms for course delivery.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
   {
     icon: Users,
     title: 'Student Portals',
-    description: 'Student dashboards and progress tracking.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Learning analytics and performance insights.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
   {
     icon: Smartphone,
     title: 'Mobile Learning Apps',
-    description: 'Native mobile apps for on-the-go learning.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
   {
     icon: Lock,
     title: 'Secure Architecture',
-    description: 'FERPA-compliant and secure platforms.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration Services',
-    description: 'Connect with existing educational systems.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Mobile App Development',
-    description: 'Native education apps for iOS and Android.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Web Development',
-    description: 'Custom learning portals and interfaces.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
     href: '/web-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Learning analytics and insights.',
+    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
     href: '/data-analytics/',
   },
 ]

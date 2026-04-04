@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development/tampa/',
   },
   title: 'Mobile App Development Company in Tampa | Syntecho',
-  description: 'Syntecho provides mobile app development in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted mobile app development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'mobile app development Tampa, mobile app development FL, software development Tampa',
   openGraph: {
     title: 'Mobile App Development Company in Tampa | Syntecho',
-    description: 'Syntecho provides mobile app development in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted mobile app development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development/tampa/',
+    url: 'https://www.syntecho.com/mobile-app-development/tampa',
   },
 }
 

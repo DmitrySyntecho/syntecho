@@ -12,15 +12,15 @@ export const metadata: Metadata = {
   keywords: 'data analytics consulting, data analytics services, business intelligence consulting',
   openGraph: {
     title: 'Data Analytics Consulting Company | Syntecho',
-    description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and professional analytics consulting.',
+    description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Data Analytics', description: 'Analytics services and solutions', href: '/data-analytics/' },
-  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
-  { title: 'Enterprise Software Development', description: 'Large-scale systems', href: '/enterprise-software-development/' },
+  { title: 'Data Analytics', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/data-analytics/' },
+  { title: 'Custom Software Development', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/custom-software-development/' },
+  { title: 'Enterprise Software Development', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/enterprise-software-development/' },
 ]
 
 export default function DataAnalyticsConsultingPage() {

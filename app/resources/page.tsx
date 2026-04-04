@@ -5,16 +5,16 @@ import { ResourcesContent } from './resources-content'
 import { type BlogPost, posts as mockPosts } from '@/lib/blog-data'
 
 export const metadata: Metadata = {
-  title: 'Resources & Blog | Software Development Insights | Syntecho',
-  description: 'Explore Syntecho\'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
+  title: 'Resources & Insights | Software Development Blog | Syntecho',
+  description: 'Read the latest insights on custom software development, IT consulting, AI, and digital transformation from the experts at Syntecho.'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
   alternates: {
     canonical: '/resources',
   },
   openGraph: {
-    title: 'Resources & Blog | Software Development Insights | Syntecho',
-    description: 'Explore Syntecho\'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
+    title: 'Resources & Insights | Software Development Blog | Syntecho',
+    description: 'Read the latest insights on custom software development, IT consulting, AI, and digital transformation from the experts at Syntecho.'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
     type: 'website',
-    url: 'https://syntecho.com/resources',
+    url: 'https://www.syntecho.com/resources',
   },
 }
 

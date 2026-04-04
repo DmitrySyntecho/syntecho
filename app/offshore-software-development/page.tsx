@@ -9,14 +9,14 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/offshore-software-development/',
+    canonical: '/offshore-software-development',
   },
   title: 'Offshore Software Development Company | Syntecho',
-  description: 'Syntecho provides offshore software development services with dedicated teams, transparent delivery, and onshore-quality engineering standards.',
+  description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   keywords: 'offshore software development, software outsourcing, offshore software development company, nearshore development, software development outsourcing, offshore developers',
   openGraph: {
     title: 'Offshore Software Development Company | Syntecho',
-    description: 'Offshore development teams with onshore oversight. Cost-effective, quality solutions.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Users,
     title: 'Dedicated Development Teams',
-    description: 'Dedicated offshore teams working exclusively on your projects.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
   {
     icon: Globe,
     title: 'Global Talent Access',
-    description: 'Access to world-class developers across multiple time zones.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
   {
     icon: DollarSign,
     title: 'Cost Optimization',
-    description: 'Significant cost savings while maintaining quality standards.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
   {
     icon: TrendingUp,
     title: 'Scalable Teams',
-    description: 'Quickly scale your development team up or down as needed.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
   {
     icon: Zap,
     title: 'Project-Based Development',
-    description: 'Offshore teams for specific projects with clear timelines.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
   {
     icon: CheckCircle2,
     title: 'Quality Assurance',
-    description: 'Rigorous QA processes ensuring enterprise-grade results.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Full-cycle development with offshore teams.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
     href: '/custom-software-development/',
   },
   {
     title: 'IT Services',
-    description: 'Managed IT services for offshore operations.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
     href: '/it-services/',
   },
   {
     title: 'IT Consulting',
-    description: 'Strategy for offshore development partnerships.',
+    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
     href: '/it-consulting/',
   },
 ]

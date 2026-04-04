@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/iot-software-development',
   },
   title: 'IoT Software Development Company | Syntecho',
-  description: 'Syntecho builds custom IoT software for connected devices, sensors, and real-time data systems across industrial and commercial applications.',
+  description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   keywords: 'IoT software development, Internet of Things, IoT applications, connected devices, IoT platforms',
   openGraph: {
     title: 'IoT Software Development Company | Syntecho',
-    description: 'Enterprise IoT solutions for connected operations and real-time insights.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Zap,
     title: 'IoT Platform Development',
-    description: 'Build scalable platforms for managing connected devices.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
   {
     icon: Wifi,
     title: 'Device Connectivity',
-    description: 'Communication protocols and device management systems.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
   {
     icon: Building2,
     title: 'Smart Infrastructure',
-    description: 'Building management and facility automation.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
   {
     icon: Home,
     title: 'Smart Home/Building',
-    description: 'Consumer and enterprise IoT solutions.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
   {
     icon: TrendingUp,
     title: 'IoT Analytics',
-    description: 'Real-time data collection and predictive analytics.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
   {
     icon: CheckCircle2,
     title: 'Security & Edge Computing',
-    description: 'Secure device networks and edge processing.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized IoT applications.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'IoT data analytics and insights.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Cloud infrastructure for IoT systems.',
+    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
     href: '/cloud-migration/',
   },
 ]

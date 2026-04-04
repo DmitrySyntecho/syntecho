@@ -9,14 +9,14 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/it-consulting/',
+    canonical: '/it-consulting',
   },
   title: 'IT Consulting Company for Small Business | Syntecho',
-  description: 'Syntecho provides IT consulting and managed IT support for small and mid-size businesses — strategy, security, and infrastructure guidance.',
+  description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   keywords: 'IT consulting, IT consulting company, IT support, IT support for small business, IT management company, IT consulting services, managed IT support',
   openGraph: {
     title: 'IT Consulting Company for Small Business | Syntecho',
-    description: 'Syntecho delivers expert IT consulting and IT support for small companies. Our IT management company services help businesses scale securely and efficiently.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Target,
     title: 'Technology Strategy',
-    description: 'Develop a clear IT roadmap aligned with your business objectives.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
   {
     icon: TrendingUp,
     title: 'Digital Transformation',
-    description: 'Modernize your operations with new technologies and processes.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
   {
     icon: Users,
     title: 'IT Assessments',
-    description: 'Comprehensive evaluation of your current technology infrastructure.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
   {
     icon: Zap,
     title: 'Cloud Strategy',
-    description: 'Plan and execute your migration to cloud-based infrastructure.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
   {
     icon: BarChart3,
     title: 'Cost Optimization',
-    description: 'Reduce IT spending while improving performance and security.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
   {
     icon: CheckCircle2,
     title: 'Change Management',
-    description: 'Guide your organization through technology transitions smoothly.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Managed IT services and ongoing support.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
     href: '/it-services/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Build systems aligned with your IT strategy.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
     href: '/custom-software-development/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Expert guidance for cloud infrastructure transitions.',
+    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
     href: '/cloud-migration/',
   },
 ]

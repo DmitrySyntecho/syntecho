@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/web-development/orlando/',
   },
   title: 'Web Development Company in Orlando | Syntecho',
-  description: 'Syntecho provides web development in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted web development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'web development Orlando, web development FL, software development Orlando',
   openGraph: {
     title: 'Web Development Company in Orlando | Syntecho',
-    description: 'Syntecho provides web development in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted web development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/web-development/orlando/',
+    url: 'https://www.syntecho.com/web-development/orlando',
   },
 }
 

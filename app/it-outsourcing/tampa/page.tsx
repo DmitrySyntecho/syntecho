@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-outsourcing/tampa/',
   },
   title: 'IT Outsourcing Company in Tampa | Syntecho',
-  description: 'Syntecho provides it outsourcing in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it outsourcing company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'it outsourcing Tampa, it outsourcing FL, software development Tampa',
   openGraph: {
     title: 'IT Outsourcing Company in Tampa | Syntecho',
-    description: 'Syntecho provides it outsourcing in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it outsourcing company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-outsourcing/tampa/',
+    url: 'https://www.syntecho.com/it-outsourcing/tampa',
   },
 }
 

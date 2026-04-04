@@ -9,16 +9,16 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Mobile App Development Company | Syntecho',
-  description: 'Syntecho builds native iOS and Android apps plus cross-platform mobile solutions for startups and enterprise companies across every industry.',
+  description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
   alternates: {
     canonical: '/mobile-app-development',
   },
   openGraph: {
     title: 'Mobile App Development Company | Syntecho',
-    description: 'Syntecho is a leading mobile app development company offering expert mobile software development and mobile app development agency services. Build your app today.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development',
+    url: 'https://www.syntecho.com/mobile-app-development',
   },
 }
 
@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Smartphone,
     title: 'Native iOS Development',
-    description: 'High-performance iOS apps built with Swift and best native practices.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
   {
     icon: Smartphone,
     title: 'Native Android Development',
-    description: 'Robust Android apps optimized for the Android ecosystem.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
   {
     icon: Watch,
     title: 'Cross-Platform Apps',
-    description: 'Single codebase for iOS and Android using React Native or Flutter.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
   {
     icon: Zap,
     title: 'App Performance Optimization',
-    description: 'Fast, smooth apps that handle high user load and data.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Monetization',
-    description: 'Track user behavior and implement revenue strategies.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
   {
     icon: Users,
     title: 'User Experience Design',
-    description: 'Intuitive interfaces that users love and keep coming back to.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Companion web apps and responsive web platforms.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
     href: '/web-development/',
   },
   {
     title: 'API Development',
-    description: 'Robust backend APIs for your mobile applications.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
     href: '/it-services/',
   },
   {
     title: 'Custom Software Development',
-    description: 'End-to-end software solutions including mobile.',
+    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
     href: '/custom-software-development/',
   },
 ]

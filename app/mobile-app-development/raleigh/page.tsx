@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development/raleigh/',
   },
   title: 'Mobile App Development Company in Raleigh | Syntecho',
-  description: 'Syntecho provides mobile app development in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted mobile app development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'mobile app development Raleigh, mobile app development North Carolina, app development Research Triangle, software development Raleigh',
   openGraph: {
     title: 'Mobile App Development Company in Raleigh | Syntecho',
-    description: 'Syntecho provides mobile app development in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted mobile app development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development/raleigh/',
+    url: 'https://www.syntecho.com/mobile-app-development/raleigh',
   },
 }
 

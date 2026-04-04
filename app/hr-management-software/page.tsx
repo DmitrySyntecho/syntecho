@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/hr-management-software',
   },
   title: 'HR Management Software Development | Syntecho',
-  description: 'Syntecho builds custom HR management software for payroll automation, employee management, and workforce analytics for growing businesses.',
+  description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   keywords: 'HR management software, HRIS, payroll system, employee management, human resources platform',
   openGraph: {
     title: 'HR Management Software Development | Syntecho',
-    description: 'Enterprise HR management software for employee and payroll operations.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Users,
     title: 'Employee Management',
-    description: 'Centralized employee records and profiles.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
   {
     icon: Calendar,
     title: 'Time & Attendance',
-    description: 'Attendance tracking and leave management.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
   {
     icon: DollarSign,
     title: 'Payroll Processing',
-    description: 'Automated payroll and wage management.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
   {
     icon: Zap,
     title: 'Benefits Administration',
-    description: 'Employee benefits and enrollment.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
   {
     icon: BarChart3,
     title: 'HR Analytics',
-    description: 'Workforce analytics and reporting.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
   {
     icon: CheckCircle2,
     title: 'Compliance',
-    description: 'Regulatory compliance and audit trails.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized HR features.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Workforce analytics and insights.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Migrate HR systems to cloud.',
+    description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
     href: '/cloud-migration/',
   },
 ]

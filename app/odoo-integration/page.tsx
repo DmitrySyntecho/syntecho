@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     canonical: '/odoo-integration',
   },
   title: 'Odoo Integration Services | Syntecho',
-  description: 'Syntecho provides expert Odoo integration services connecting your ERP with Shopify, QuickBooks, HubSpot, SAP, and more.',
+  description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.',
   keywords: 'Odoo integration, Odoo ERP integration, Odoo Shopify integration, Odoo API integration',
   openGraph: {
-    title: 'Odoo Integration Services | Syntecho',
-    description: 'Syntecho provides expert Odoo integration services connecting your ERP with Shopify, QuickBooks, HubSpot, SAP, and more.',
+    title: 'Odoo Integration Services | Odoo ERP Integration | Syntecho',
+    description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Odoo Development', description: 'Custom Odoo ERP development', href: '/odoo-development/' },
-  { title: 'API Integration Services', description: 'Seamless API integrations', href: '/services/api-integration-services/' },
-  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
+  { title: 'Odoo Development', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/odoo-development/' },
+  { title: 'API Integration Services', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/services/api-integration-services/' },
+  { title: 'Custom Software Development', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/custom-software-development/' },
 ]
 
 export default function OdooIntegrationPage() {

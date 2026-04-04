@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/accounting-software-development',
   },
   title: 'Accounting Software Development Company | Syntecho',
-  description: 'Syntecho builds custom accounting software, financial management platforms, and bookkeeping solutions for businesses of all sizes.',
+  description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   keywords: 'accounting software development, financial management, bookkeeping software, accounting system',
   openGraph: {
-    title: 'Accounting Software Development Company | Syntecho',
-    description: 'Syntecho builds custom accounting software, financial management platforms, and bookkeeping solutions for businesses of all sizes.',
+    title: 'Custom Accounting Software Development | Syntecho',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: BarChart3,
     title: 'Financial Management',
-    description: 'Build core accounting systems.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
   {
     icon: DollarSign,
     title: 'Invoicing & Billing',
-    description: 'Automated invoicing and payment processing.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
   {
     icon: FileText,
     title: 'Financial Reporting',
-    description: 'Automated reports and compliance.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
   {
     icon: Users,
     title: 'Multi-entity Accounting',
-    description: 'Multi-company and consolidation support.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
   {
     icon: Lock,
     title: 'Audit & Compliance',
-    description: 'Audit trails and compliance management.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration',
-    description: 'Connect with banks and payroll systems.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized accounting features.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Financial analytics and insights.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Migrate to cloud-based accounting.',
+    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
     href: '/cloud-migration/',
   },
 ]

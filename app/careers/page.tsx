@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     canonical: '/careers',
   },
   title: 'Careers at Syntecho | Software Development Jobs',
-  description: 'Join the Syntecho team. We are hiring talented software developers, designers, and project managers. View open positions today.',
+  description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants.',
 }
 
 export default function CareersPage() {

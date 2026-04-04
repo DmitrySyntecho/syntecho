@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/cloud-migration/raleigh/',
   },
   title: 'Cloud Migration Company in Raleigh | Syntecho',
-  description: 'Syntecho provides cloud migration in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted cloud migration company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'cloud migration Raleigh, cloud adoption North Carolina, AWS migration Raleigh, software development Raleigh',
   openGraph: {
     title: 'Cloud Migration Company in Raleigh | Syntecho',
-    description: 'Syntecho provides cloud migration in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted cloud migration company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/cloud-migration/raleigh/',
+    url: 'https://www.syntecho.com/cloud-migration/raleigh',
   },
 }
 

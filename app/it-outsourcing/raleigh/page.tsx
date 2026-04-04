@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-outsourcing/raleigh/',
   },
   title: 'IT Outsourcing Company in Raleigh | Syntecho',
-  description: 'Syntecho provides it outsourcing in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it outsourcing company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'IT outsourcing Raleigh, technology outsourcing North Carolina, software outsourcing Raleigh, software development Raleigh',
   openGraph: {
     title: 'IT Outsourcing Company in Raleigh | Syntecho',
-    description: 'Syntecho provides it outsourcing in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it outsourcing company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-outsourcing/raleigh/',
+    url: 'https://www.syntecho.com/it-outsourcing/raleigh',
   },
 }
 

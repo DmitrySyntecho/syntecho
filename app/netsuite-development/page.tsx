@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development',
   },
   title: 'NetSuite Development Services | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services — custom scripts, workflows, integrations, and module builds for NetSuite ERP environments.',
+  description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.',
   keywords: 'NetSuite developer, NetSuite development, NetSuite API development, NetSuite customization, ERP implementation',
   openGraph: {
     title: 'NetSuite Development Services | Syntecho',
-    description: 'Syntecho provides expert NetSuite developer services including NetSuite development, NetSuite API development, and hire NetSuite developers.',
+    description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'ERP Software Development', description: 'Custom ERP systems', href: '/erp-software-development/' },
-  { title: 'Odoo Development', description: 'Open-source ERP development', href: '/odoo-development/' },
-  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
+  { title: 'ERP Software Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/erp-software-development/' },
+  { title: 'Odoo Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/odoo-development/' },
+  { title: 'Custom Software Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/custom-software-development/' },
 ]
 
 export default function NetsuiteDeveloperPage() {

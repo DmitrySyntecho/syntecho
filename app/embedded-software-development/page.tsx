@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'IoT Software Development', description: 'Connected device solutions', href: '/iot-software-development/' },
-  { title: 'Custom Software Development', description: 'Specialized software systems', href: '/custom-software-development/' },
-  { title: 'Data Analytics', description: 'IoT data analytics', href: '/data-analytics/' },
+  { title: 'IoT Software Development', description: 'Syntecho is a trusted embedded software development company offering firmware, RTOS, and embedded software development consulting services.', href: '/iot-software-development/' },
+  { title: 'Custom Software Development', description: 'Syntecho is a trusted embedded software development company offering firmware, RTOS, and embedded software development consulting services.', href: '/custom-software-development/' },
+  { title: 'Data Analytics', description: 'Syntecho is a trusted embedded software development company offering firmware, RTOS, and embedded software development consulting services.', href: '/data-analytics/' },
 ]
 
 export default function EmbeddedSoftwareDevPage() {

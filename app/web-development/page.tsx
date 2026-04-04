@@ -9,16 +9,16 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Web Development Company | Web Design | Syntecho',
-  description: 'Syntecho is a web development company building scalable web apps, SaaS platforms, and custom websites with modern frameworks and clean architecture.',
+  description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   keywords: 'web development, web development company, web design, web design and development, website development, web development services',
   alternates: {
     canonical: '/web-development',
   },
   openGraph: {
     title: 'Web Development Company | Web Design | Syntecho',
-    description: 'Syntecho is a top-rated web development company delivering expert web design and development services and website development solutions. Build your digital presence today.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
     type: 'website',
-    url: 'https://syntecho.com/web-development',
+    url: 'https://www.syntecho.com/web-development',
   },
 }
 
@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Code,
     title: 'Custom Web Applications',
-    description: 'Full-stack web apps built with modern frameworks and technologies.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
   {
     icon: Palette,
     title: 'Responsive Web Design',
-    description: 'Beautiful, mobile-first designs that work perfectly on all devices.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
   {
     icon: Zap,
     title: 'Progressive Web Apps',
-    description: 'App-like web experiences with offline capabilities and fast performance.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
   {
     icon: BarChart3,
     title: 'E-Commerce Platforms',
-    description: 'Complete online stores with payments, inventory, and fulfillment integration.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
   {
     icon: Smartphone,
     title: 'API Development',
-    description: 'RESTful and GraphQL APIs powering your web and mobile applications.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
   {
     icon: CheckCircle2,
     title: 'Web Performance',
-    description: 'Lightning-fast load times through optimization and best practices.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Full-stack business applications beyond web.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
     href: '/custom-software-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Native and cross-platform mobile applications.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
     href: '/mobile-app-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Connect your applications with third-party systems.',
+    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
     href: '/it-services/',
   },
 ]

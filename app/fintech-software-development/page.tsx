@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/fintech-software-development',
   },
   title: 'Fintech Software Development Company | Syntecho',
-  description: 'Syntecho builds custom fintech software for payments, lending, banking, and financial compliance — secure, scalable, and regulation-ready.',
+  description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   keywords: 'fintech software development, fintech development company, banking software development, financial software, payment systems, financial technology',
   openGraph: {
     title: 'Fintech Software Development Company | Syntecho',
-    description: 'Secure fintech solutions for payments, banking, and financial services with regulatory compliance built-in.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Lock,
     title: 'Secure Payment Systems',
-    description: 'PCI-DSS compliant payment processing and transaction platforms.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
   {
     icon: TrendingUp,
     title: 'Investment Platforms',
-    description: 'Portfolio management, trading, and investment analytics systems.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
   {
     icon: BarChart3,
     title: 'Banking & Lending',
-    description: 'Core banking systems, lending platforms, and loan management.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
   {
     icon: Users,
     title: 'Digital Wallets & Payments',
-    description: 'Mobile payment solutions and digital wallet infrastructure.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
   {
     icon: Zap,
     title: 'Regulatory Compliance',
-    description: 'Built-in compliance with PCI, SOX, AML, KYC requirements.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
   {
     icon: CheckCircle2,
     title: 'Financial Integration',
-    description: 'Integration with banking networks, payment gateways, and exchanges.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build specialized fintech applications.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Connect to financial systems.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
     href: '/it-services/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Secure cloud infrastructure for fintech.',
+    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
     href: '/cloud-migration/',
   },
 ]

@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/erp-software-development',
   },
   title: 'ERP Software Development Company | Syntecho',
-  description: 'Syntecho builds custom ERP systems and implements leading platforms like NetSuite and Odoo for growing mid-market and enterprise companies.',
+  description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',
   openGraph: {
     title: 'ERP Software Development Company | Syntecho',
-    description: 'ERP and business software solutions for operational excellence. Implementation, customization, and integration.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Cog,
     title: 'ERP Implementation',
-    description: 'Full lifecycle ERP implementation from planning to go-live.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
   {
     icon: Database,
     title: 'Custom ERP Development',
-    description: 'Build or customize ERP systems tailored to your operations.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
   {
     icon: Users,
     title: 'Odoo Development & Integration',
-    description: 'Odoo ERP customization, implementation, and integration.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
   {
     icon: BarChart3,
     title: 'ERP Reporting & Analytics',
-    description: 'Custom dashboards and analytics for business intelligence.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
   {
     icon: Zap,
     title: 'Process Automation',
-    description: 'Automate workflows and integrate with your ERP system.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
   {
     icon: CheckCircle2,
     title: 'Data Migration',
-    description: 'Seamless migration of historical data to your new ERP.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build systems beyond ERP.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
     href: '/custom-software-development/',
   },
   {
     title: 'Business Intelligence',
-    description: 'Advanced analytics and reporting.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
     href: '/data-analytics/',
   },
   {
     title: 'API Integration Services',
-    description: 'Connect ERP with other business systems.',
+    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
     href: '/it-services/',
   },
 ]

@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-outsourcing/nashville/',
   },
   title: 'IT Outsourcing Company in Nashville | Syntecho',
-  description: 'Syntecho provides it outsourcing in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it outsourcing company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
   keywords: 'IT outsourcing Nashville, technology outsourcing Tennessee, software outsourcing Nashville, software development Nashville',
   openGraph: {
     title: 'IT Outsourcing Company in Nashville | Syntecho',
-    description: 'Syntecho provides it outsourcing in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it outsourcing company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-outsourcing/nashville/',
+    url: 'https://www.syntecho.com/it-outsourcing/nashville',
   },
 }
 

@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/it-security-services',
   },
   title: 'IT Security Services Company | Syntecho',
-  description: 'Syntecho provides enterprise IT security services including penetration testing, compliance audits, and cybersecurity consulting.',
+  description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   keywords: 'IT security services, cybersecurity, security consulting, penetration testing, security audit',
   openGraph: {
-    title: 'IT Security Services Company | Syntecho',
-    description: 'Syntecho provides enterprise IT security services including penetration testing, compliance audits, and cybersecurity consulting.',
+    title: 'IT Security Companies | IT Security Services | Syntecho',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Shield,
     title: 'Security Architecture',
-    description: 'Design secure system architecture.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
   {
     icon: AlertTriangle,
     title: 'Threat Assessment',
-    description: 'Identify vulnerabilities and risks.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
   {
     icon: Lock,
     title: 'Penetration Testing',
-    description: 'Security testing and simulations.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
   {
     icon: Users,
     title: 'Access Management',
-    description: 'Identity and access control systems.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
   {
     icon: BarChart3,
     title: 'Monitoring & Response',
-    description: 'Real-time threat monitoring.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
   {
     icon: CheckCircle2,
     title: 'Compliance',
-    description: 'Security compliance and audits.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Managed security services.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
     href: '/it-services/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Secure cloud infrastructure.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
     href: '/cloud-migration/',
   },
   {
     title: 'IT Consulting',
-    description: 'Security strategy consulting.',
+    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
     href: '/it-consulting/',
   },
 ]

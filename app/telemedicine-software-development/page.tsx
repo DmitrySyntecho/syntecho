@@ -9,19 +9,19 @@ export const metadata: Metadata = {
     canonical: '/telemedicine-software-development',
   },
   title: 'Telemedicine Software Development | Syntecho',
-  description: 'Syntecho builds secure telemedicine platforms with video consultation, patient scheduling, and remote monitoring capabilities.',
+  description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
   keywords: 'telemedicine software development, telehealth platform, remote care software, virtual healthcare',
   openGraph: {
-    title: 'Telemedicine Software Development | Syntecho',
-    description: 'Syntecho builds secure telemedicine platforms with video consultation, patient scheduling, and remote monitoring capabilities.',
+    title: 'Telemedicine Software Development Company | Syntecho',
+    description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Healthcare Software Development', description: 'HIPAA-compliant healthcare systems', href: '/healthcare-software-development/' },
-  { title: 'EHR Software Development', description: 'Electronic health records systems', href: '/ehr-software-development/' },
-  { title: 'Cloud Migration', description: 'Secure healthcare cloud infrastructure', href: '/cloud-migration/' },
+  { title: 'Healthcare Software Development', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/healthcare-software-development/' },
+  { title: 'EHR Software Development', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/ehr-software-development/' },
+  { title: 'Cloud Migration', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/cloud-migration/' },
 ]
 
 export default function TelemedicineSoftwareDevPage() {

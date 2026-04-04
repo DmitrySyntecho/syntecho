@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-consulting/orlando/',
   },
   title: 'IT Consulting Company in Orlando | Syntecho',
-  description: 'Syntecho provides it consulting in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it consulting company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'it consulting Orlando, it consulting FL, software development Orlando',
   openGraph: {
     title: 'IT Consulting Company in Orlando | Syntecho',
-    description: 'Syntecho provides it consulting in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it consulting company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-consulting/orlando/',
+    url: 'https://www.syntecho.com/it-consulting/orlando',
   },
 }
 

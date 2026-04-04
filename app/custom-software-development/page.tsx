@@ -11,16 +11,16 @@ import { ServiceSchema } from '@/components/service-schema'
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Company | Syntecho',
-  description: 'Syntecho is a custom software development company building scalable, enterprise-grade software for growing businesses across the United States.',
+  description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   keywords: 'custom software development, custom software development company, custom software development services, custom software developer, enterprise software development, bespoke software',
   alternates: {
     canonical: '/custom-software-development',
   },
   openGraph: {
     title: 'Custom Software Development Company | Syntecho',
-    description: 'Syntecho is a trusted custom software development company in the USA. We deliver custom software development services, custom software developers, and enterprise solutions.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development',
+    url: 'https://www.syntecho.com/custom-software-development',
   },
 }
 
@@ -28,32 +28,32 @@ const problemsSolved = [
   {
     icon: AlertCircle,
     title: 'Off-the-Shelf Tools Don\'t Fit Your Operations',
-    description: 'Generic platforms force compromises. You either bend your business to fit the software or accept manual workarounds.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Users,
     title: 'Fragmented System Architecture',
-    description: 'Your tech stack is a collection of disconnected tools. Data silos, manual handoffs, and no unified operational visibility.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Database,
     title: 'Data and Workflow Chaos',
-    description: 'Information lives in multiple systems with inconsistent versions. Teams work around disconnects with spreadsheets and email.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Clock,
     title: 'Scaling Hits a Ceiling',
-    description: 'Manual processes break as you grow. Generic platforms become liabilities rather than assets.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: TrendingUp,
     title: 'Competitive Disadvantage',
-    description: 'Competitors running on optimized custom systems move faster than you on generic platforms.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: BarChart3,
     title: 'Limited Visibility and Control',
-    description: 'You lack unified dashboards, operational control, and real-time visibility into what\'s happening across your business.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.'s happening across your business.',
   },
 ]
 
@@ -61,49 +61,49 @@ const softwareTypes = [
   {
     icon: Workflow,
     title: 'Operational Platform Architecture',
-    description: 'Strategic custom software systems that serve as your operational hub. Multiple teams, connected workflows, unified data model.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: CheckCircle2,
     title: 'Enterprise Workflow Systems',
-    description: 'Complex software managing multiple departments, workflows, approvals, and integrations across your entire organization.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Users,
     title: 'Multi-Tenant Business Applications',
-    description: 'Scalable platforms serving your internal teams, customers, vendors, and partners. Security, role management, and customization built in.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Database,
     title: 'Data Management Platforms',
-    description: 'Systems for data ingestion, transformation, storage, and reporting. Real-time synchronization and unified data access.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: BarChart3,
     title: 'Executive and Operational Dashboards',
-    description: 'Strategic reporting and analytics platforms pulling from multiple systems. KPI tracking, forecasting, and real-time business intelligence.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
   {
     icon: Code,
     title: 'API and Integration Platforms',
-    description: 'Middleware solutions connecting your entire technology stack. APIs, webhooks, and real-time data synchronization.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Build customer-facing web applications.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
     href: '/web-development/',
   },
   {
     title: 'AI Software Development',
-    description: 'Add AI and automation to your systems.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
     href: '/ai-software-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Connect your custom systems with others.',
+    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
     href: '/it-services/',
   },
 ]

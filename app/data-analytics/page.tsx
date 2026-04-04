@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/data-analytics',
   },
   title: 'Data Analytics Services Company | Syntecho',
-  description: 'Syntecho builds custom data analytics platforms, BI dashboards, and reporting systems to turn business data into actionable intelligence.',
+  description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   keywords: 'data analytics companies, data analytics services, data analytics consulting, business analytics, business intelligence, big data analytics',
   openGraph: {
     title: 'Data Analytics Services Company | Syntecho',
-    description: 'Turn data into competitive advantage. Custom analytics platforms and business intelligence solutions.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Database,
     title: 'Data Warehousing',
-    description: 'Build data warehouses and data lakes for centralized analytics.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
   {
     icon: BarChart3,
     title: 'Analytics Dashboards',
-    description: 'Custom dashboards for real-time business metrics and KPIs.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
   {
     icon: TrendingUp,
     title: 'Predictive Analytics',
-    description: 'Forecast trends and outcomes using machine learning models.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
   {
     icon: Brain,
     title: 'Advanced Analytics',
-    description: 'Statistical analysis, segmentation, and advanced modeling.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
   {
     icon: Zap,
     title: 'Data Visualization',
-    description: 'Beautiful, interactive visualizations that tell your data story.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
   {
     icon: CheckCircle2,
     title: 'BI Integration',
-    description: 'Connect and integrate with business intelligence tools.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build complete analytics platforms.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
     href: '/custom-software-development/',
   },
   {
     title: 'AI Software Development',
-    description: 'AI-powered analytics and predictions.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
     href: '/ai-software-development/',
   },
   {
     title: 'ERP Software Development',
-    description: 'ERP analytics and reporting.',
+    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
     href: '/erp-software-development/',
   },
 ]

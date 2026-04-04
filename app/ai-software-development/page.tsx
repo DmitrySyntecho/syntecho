@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: 'AI Software Development Company | Syntecho',
     description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
     type: 'website',
-    url: 'https://syntecho.com/ai-software-development',
+    url: 'https://www.syntecho.com/ai-software-development',
   },
 }
 
@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Brain,
     title: 'AI/ML Model Development',
-    description: 'Build and train custom AI models for your specific business challenges.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
   {
     icon: Workflow,
     title: 'Intelligent Workflow Automation',
-    description: 'Automate complex workflows using AI to replace manual processes.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
   {
     icon: BarChart3,
     title: 'Predictive Analytics',
-    description: 'Forecast trends and make data-driven decisions with AI-powered insights.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
   {
     icon: Zap,
     title: 'AI Chatbots & Assistants',
-    description: 'Intelligent conversational interfaces for customer service and support.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
   {
     icon: Lightbulb,
     title: 'Computer Vision Solutions',
-    description: 'Visual intelligence for image recognition, detection, and analysis.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
   {
     icon: TrendingUp,
     title: 'AI Strategy & Consulting',
-    description: 'Identify AI opportunities and develop implementation roadmaps.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build complete systems with AI integration.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Leverage data for AI-powered insights.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
     href: '/data-analytics/',
   },
   {
     title: 'IT Consulting',
-    description: 'AI strategy and implementation planning.',
+    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
     href: '/it-consulting/',
   },
 ]

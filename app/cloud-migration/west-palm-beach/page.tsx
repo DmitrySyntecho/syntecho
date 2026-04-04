@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/cloud-migration/west-palm-beach/',
   },
   title: 'Cloud Migration Company in West Palm Beach | Syntecho',
-  description: 'Syntecho provides cloud migration in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted cloud migration company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'cloud migration West Palm Beach, cloud migration South Florida, cloud migration Boca Raton, cloud migration Fort Lauderdale',
   openGraph: {
     title: 'Cloud Migration Company in West Palm Beach | Syntecho',
-    description: 'Syntecho provides cloud migration in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted cloud migration company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/cloud-migration/west-palm-beach/',
+    url: 'https://www.syntecho.com/cloud-migration/west-palm-beach',
   },
 }
 

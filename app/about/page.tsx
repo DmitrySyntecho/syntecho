@@ -14,25 +14,25 @@ const values = [
   {
     icon: Target,
     title: 'Systems Thinking',
-    description: 'We don\'t build features in isolation. Every solution is designed to connect, automate, and scale within your broader business infrastructure.',
+    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.'t build features in isolation. Every solution is designed to connect, automate, and scale within your broader business infrastructure.',
     color: 'oklch(0.72 0.15 195)',
   },
   {
     icon: Zap,
     title: 'Velocity Without Shortcuts',
-    description: 'Speed matters, but not at the expense of reliability. We ship fast with clean architecture, automated testing, and production-grade standards from day one.',
+    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
     color: 'oklch(0.58 0.23 290)',
   },
   {
     icon: Users,
     title: 'Partnership Over Projects',
-    description: 'We embed with your team, learn your business, and build relationships that outlast any single engagement. Your success is our metric.',
+    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
     color: 'oklch(0.72 0.19 145)',
   },
   {
     icon: Shield,
     title: 'Transparency & Ownership',
-    description: 'You own everything we build. No vendor lock-in, no black boxes. Full documentation, clean handoffs, and clear communication at every step.',
+    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
     color: 'oklch(0.75 0.18 60)',
   },
 ]

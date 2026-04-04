@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/it-consulting/west-palm-beach/',
   },
   title: 'IT Consulting Company in West Palm Beach | Syntecho',
-  description: 'Syntecho provides it consulting in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted it consulting company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'it consulting West Palm Beach, it consulting South Florida, it consulting Boca Raton, it consulting Fort Lauderdale',
   openGraph: {
     title: 'IT Consulting Company in West Palm Beach | Syntecho',
-    description: 'Syntecho provides it consulting in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted it consulting company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/it-consulting/west-palm-beach/',
+    url: 'https://www.syntecho.com/it-consulting/west-palm-beach',
   },
 }
 

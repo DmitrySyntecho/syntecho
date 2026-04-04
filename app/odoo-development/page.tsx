@@ -8,19 +8,19 @@ export const metadata: Metadata = {
     canonical: '/odoo-development',
   },
   title: 'Odoo Development Company | Odoo ERP | Syntecho',
-  description: 'Syntecho is a trusted Odoo development company offering Odoo ERP implementation, customization, and integration services.',
+  description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.',
   keywords: 'Odoo development, Odoo ERP development, Odoo integrator, Odoo customization, Odoo implementation',
   openGraph: {
-    title: 'Odoo Development Company | Odoo ERP | Syntecho',
-    description: 'Syntecho is a trusted Odoo development company offering Odoo ERP implementation, customization, and integration services.',
+    title: 'Odoo Development Company | Odoo ERP Development | Syntecho',
+    description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Odoo Integration', description: 'Connect Odoo with your tools', href: '/odoo-integration/' },
-  { title: 'ERP Software Development', description: 'Custom ERP systems', href: '/erp-software-development/' },
-  { title: 'Custom Software Development', description: 'Business software solutions', href: '/custom-software-development/' },
+  { title: 'Odoo Integration', description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.', href: '/odoo-integration/' },
+  { title: 'ERP Software Development', description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.', href: '/erp-software-development/' },
+  { title: 'Custom Software Development', description: 'Syntecho is a trusted Odoo development company offering Odoo ERP development, Odoo integrator services, and custom Odoo software development in the USA.', href: '/custom-software-development/' },
 ]
 
 export default function OooDevelopmentPage() {

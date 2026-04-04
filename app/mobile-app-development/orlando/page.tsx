@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development/orlando/',
   },
   title: 'Mobile App Development Company in Orlando | Syntecho',
-  description: 'Syntecho provides mobile app development in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted mobile app development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'mobile app development Orlando, mobile app development FL, software development Orlando',
   openGraph: {
     title: 'Mobile App Development Company in Orlando | Syntecho',
-    description: 'Syntecho provides mobile app development in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    description: 'Syntecho is a trusted mobile app development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/mobile-app-development/orlando/',
+    url: 'https://www.syntecho.com/mobile-app-development/orlando',
   },
 }
 

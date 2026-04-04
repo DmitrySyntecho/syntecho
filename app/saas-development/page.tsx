@@ -9,16 +9,16 @@ import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'SaaS Development Company | Syntecho',
-  description: 'Syntecho is a trusted SaaS development company building scalable cloud-based software products for startups and enterprises.',
+  description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   keywords: 'SaaS development, SaaS development company, SaaS application development, SaaS software development, cloud application development, hire SaaS developer',
   alternates: {
     canonical: '/saas-development',
   },
   openGraph: {
     title: 'SaaS Development Company | Syntecho',
-    description: 'Syntecho is a trusted SaaS development company building scalable cloud-based software products for startups and enterprises.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
     type: 'website',
-    url: 'https://syntecho.com/saas-development',
+    url: 'https://www.syntecho.com/saas-development',
   },
 }
 
@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Cloud,
     title: 'SaaS Architecture Design',
-    description: 'Build scalable, multi-tenant SaaS platforms from the ground up.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
   {
     icon: Zap,
     title: 'SaaS MVP Development',
-    description: 'Rapid development of minimum viable products to test market fit.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
   {
     icon: Users,
     title: 'Multi-Tenant Infrastructure',
-    description: 'Secure, isolated environments for multiple customers on one platform.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
   {
     icon: Lock,
     title: 'Security & Compliance',
-    description: 'SOC 2, GDPR, and other compliance standards built-in from day one.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Billing',
-    description: 'Usage tracking, metering, and recurring billing infrastructure.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
   {
     icon: TrendingUp,
     title: 'Growth & Scaling',
-    description: 'Infrastructure and systems to scale from thousands to millions of users.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Build custom business applications.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
     href: '/custom-software-development/',
   },
   {
     title: 'Web Development',
-    description: 'Frontend and full-stack web development.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
     href: '/web-development/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Migrate your infrastructure to the cloud.',
+    description: 'Syntecho is a trusted SaaS development company building scalable, secure, and high-performance software as a service platforms.',
     href: '/cloud-migration/',
   },
 ]

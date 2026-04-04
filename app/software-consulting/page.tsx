@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/software-consulting',
   },
   title: 'Software Consulting Company | Software Development Consultant | Syntecho',
-  description: 'Syntecho is a trusted software consulting company offering expert software development consulting services to guide your product strategy and architecture.',
+  description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   keywords: 'software consulting, software development consulting, technology consulting, software architecture, digital transformation consulting',
   openGraph: {
-    title: 'Software Consulting Company | Software Development Consultant | Syntecho',
-    description: 'Syntecho is a trusted software consulting company offering expert software development consulting services to guide your product strategy and architecture.',
+    title: 'Software Consulting Company | Syntecho',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Lightbulb,
     title: 'Technology Strategy',
-    description: 'Develop technology roadmaps aligned with business goals.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
   {
     icon: Zap,
     title: 'Software Architecture',
-    description: 'Design scalable, maintainable software systems.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
   {
     icon: TrendingUp,
     title: 'Digital Transformation',
-    description: 'Guide your organization through technology change.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
   {
     icon: Users,
     title: 'Team Assessment',
-    description: 'Evaluate and optimize your development team.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
   {
     icon: BarChart3,
     title: 'Process Optimization',
-    description: 'Improve software development workflows and practices.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
   {
     icon: CheckCircle2,
     title: 'Technology Selection',
-    description: 'Choose the right tools and platforms for your needs.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Consulting',
-    description: 'Strategic IT and infrastructure consulting.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
     href: '/it-consulting/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Implement consulting recommendations.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
     href: '/custom-software-development/',
   },
   {
     title: 'IT Services',
-    description: 'Ongoing IT support and management.',
+    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
     href: '/it-services/',
   },
 ]

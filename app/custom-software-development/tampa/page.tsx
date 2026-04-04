@@ -4,16 +4,16 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/custom-software-development/tampa/',
+    canonical: '/custom-software-development/tampa',
   },
   title: 'Custom Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a top-rated custom software development company in Tampa, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+  description: 'Syntecho is a trusted custom software development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Tampa, software development Tampa FL, app development Tampa, custom software Tampa, software company Tampa Bay',
   openGraph: {
     title: 'Custom Software Development Company in Tampa | Syntecho',
-    description: 'Syntecho is a top-rated custom software development company in Tampa, FL. We build scalable enterprise software, mobile apps, and AI solutions.',
+    description: 'Syntecho is a trusted custom software development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development/tampa/',
+    url: 'https://www.syntecho.com/custom-software-development/tampa',
   },
 }
 

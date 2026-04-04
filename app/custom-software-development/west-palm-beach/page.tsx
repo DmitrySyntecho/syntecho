@@ -4,16 +4,16 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/custom-software-development/west-palm-beach/',
+    canonical: '/custom-software-development/west-palm-beach',
   },
   title: 'Custom Software Development in West Palm Beach | Syntecho',
-  description: 'Syntecho provides custom software development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+  description: 'Syntecho is a trusted custom software development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development West Palm Beach, software development Boca Raton, app development Fort Lauderdale, software development South Florida, custom software development Florida',
   openGraph: {
-    title: 'Custom Software Development in West Palm Beach | Syntecho',
-    description: 'Syntecho provides custom software development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    title: 'Custom SW Dev Company in West Palm Beach | Syntecho',
+    description: 'Syntecho is a trusted custom software development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development/west-palm-beach/',
+    url: 'https://www.syntecho.com/custom-software-development/west-palm-beach',
   },
 }
 

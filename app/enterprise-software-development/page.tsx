@@ -12,11 +12,11 @@ export const metadata: Metadata = {
     canonical: '/enterprise-software-development',
   },
   title: 'Enterprise Software Development Company | Syntecho',
-  description: 'Syntecho builds enterprise software for large organizations — ERP systems, AI platforms, and mission-critical infrastructure with full scalability.',
+  description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   keywords: 'enterprise software development, top software development companies, enterprise software solutions, large-scale software development, mission-critical systems',
   openGraph: {
     title: 'Enterprise Software Development Company | Syntecho',
-    description: 'Build enterprise-grade systems for large organizations. Scale, security, and reliability built-in.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Layers,
     title: 'Enterprise Architecture',
-    description: 'Complex multi-layer systems designed for enterprise scale and reliability.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
   {
     icon: Database,
     title: 'Mission-Critical Systems',
-    description: 'High-availability, fault-tolerant systems with 99.9%+ uptime SLAs.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
   {
     icon: Lock,
     title: 'Enterprise Security',
-    description: 'Advanced security, compliance, and data protection for regulated industries.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
   {
     icon: Users,
     title: 'Large Team Coordination',
-    description: 'Systems designed for thousands of concurrent users and departments.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
   {
     icon: BarChart3,
     title: 'Business Intelligence',
-    description: 'Enterprise analytics and reporting platforms for strategic decisions.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
   {
     icon: TrendingUp,
     title: 'Legacy System Modernization',
-    description: 'Modernize and integrate existing enterprise systems.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Tailored software for your enterprise needs.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
     href: '/custom-software-development/',
   },
   {
     title: 'ERP Software Development',
-    description: 'Enterprise resource planning systems.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
     href: '/erp-software-development/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Migrate enterprise systems to the cloud.',
+    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
     href: '/cloud-migration/',
   },
 ]

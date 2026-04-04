@@ -4,16 +4,16 @@ import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/custom-software-development/nashville/',
+    canonical: '/custom-software-development/nashville',
   },
   title: 'Custom Software Development Company in Nashville | Syntecho',
-  description: 'Syntecho is a top-rated custom software development company in Nashville, TN. We build scalable enterprise software, mobile apps, and AI solutions.',
+  description: 'Syntecho is a trusted custom software development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Nashville, software development Nashville TN, app development Nashville, custom software Tennessee, software company Nashville',
   openGraph: {
     title: 'Custom Software Development Company in Nashville | Syntecho',
-    description: 'Syntecho is a top-rated custom software development company in Nashville, TN. We build scalable enterprise software, mobile apps, and AI solutions.',
+    description: 'Syntecho is a trusted custom software development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
     type: 'website',
-    url: 'https://syntecho.com/custom-software-development/nashville/',
+    url: 'https://www.syntecho.com/custom-software-development/nashville',
   },
 }
 

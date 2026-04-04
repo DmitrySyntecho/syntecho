@@ -9,19 +9,19 @@ export const metadata: Metadata = {
     canonical: '/ehr-software-development',
   },
   title: 'EHR Software Development Company | Syntecho',
-  description: 'Syntecho builds custom EHR software solutions that are HIPAA-compliant, interoperable, and designed for modern healthcare workflows.',
+  description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.',
   keywords: 'EHR software development, EHR development company, electronic health records, EHR systems, healthcare software',
   openGraph: {
-    title: 'EHR Software Development Company | Syntecho',
-    description: 'Syntecho builds custom EHR software solutions that are HIPAA-compliant, interoperable, and designed for modern healthcare workflows.',
+    title: 'EHR Software Development Company | Custom EHR | Syntecho',
+    description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.',
     type: 'website',
   },
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Healthcare Software Development', description: 'HIPAA-compliant healthcare systems', href: '/healthcare-software-development/' },
-  { title: 'Telemedicine Software Development', description: 'Remote care platforms', href: '/telemedicine-software-development/' },
-  { title: 'Cloud Migration', description: 'Secure healthcare cloud infrastructure', href: '/cloud-migration/' },
+  { title: 'Healthcare Software Development', description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.', href: '/healthcare-software-development/' },
+  { title: 'Telemedicine Software Development', description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.', href: '/telemedicine-software-development/' },
+  { title: 'Cloud Migration', description: 'Syntecho builds custom EHR software development solutions for healthcare providers. Trusted EHR software development company with deep healthcare IT expertise.', href: '/cloud-migration/' },
 ]
 
 export default function EHRSoftwareDevPage() {

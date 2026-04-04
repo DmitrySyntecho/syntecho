@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   keywords: 'automotive software development, connected vehicles, fleet management, telematics, vehicle diagnostics',
   openGraph: {
-    title: 'Automotive Software Development | Fleet & Connected Vehicle Solutions | Syntecho',
-    description: 'Enterprise automotive software for fleet and connected vehicle management.',
+    title: 'Automotive Software Development Company | Syntecho',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
     type: 'website',
   },
 }
@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Zap,
     title: 'Connected Vehicle Platforms',
-    description: 'Telematics and real-time vehicle connectivity.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
   {
     icon: Smartphone,
     title: 'Fleet Management Software',
-    description: 'Vehicle tracking, maintenance, and operations.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
   {
     icon: Cog,
     title: 'Diagnostics & Telemetry',
-    description: 'Vehicle health monitoring and analytics.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Fleet performance and driver insights.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
   {
     icon: Shield,
     title: 'Security Solutions',
-    description: 'Vehicle cybersecurity and data protection.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
   {
     icon: CheckCircle2,
     title: 'Mobile Apps',
-    description: 'Driver apps and customer portals.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Mobile App Development',
-    description: 'Driver and customer mobile applications.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
     href: '/mobile-app-development/',
   },
   {
     title: 'IoT Software Development',
-    description: 'Vehicle sensors and connectivity.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
     href: '/iot-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Fleet and vehicle analytics.',
+    description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
     href: '/data-analytics/',
   },
 ]
