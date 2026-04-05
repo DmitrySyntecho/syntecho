@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Odoo Development', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/odoo-development/' },
-  { title: 'API Integration Services', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/services/api-integration-services/' },
-  { title: 'Custom Software Development', description: 'Syntecho provides expert Odoo integration services including Odoo ERP integration, Odoo Shopify integration, and custom Odoo integration solutions in the USA.', href: '/custom-software-development/' },
+  { title: 'Odoo Development', description: 'Build custom Odoo modules, automate business workflows, and extend Odoo functionality to match your unique operational requirements.', href: '/odoo-development/' },
+  { title: 'API Integration Services', description: 'Connect your business applications through secure, reliable API integrations that enable real-time data exchange across platforms.', href: '/services/api-integration-services/' },
+  { title: 'Custom Software Development', description: 'Get tailor-made software solutions designed around your specific business processes, built to scale as your organization grows.', href: '/custom-software-development/' },
 ]
 
 export default function OdooIntegrationPage() {

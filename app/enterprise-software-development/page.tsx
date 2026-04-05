@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Layers,
     title: 'Enterprise Architecture',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Design modular, API-first system architectures that support thousands of concurrent users, complex integrations, and multi-team development at scale.',
   },
   {
     icon: Database,
     title: 'Mission-Critical Systems',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Build high-availability platforms with redundancy, failover, and 99.9% uptime SLAs for processes where downtime directly impacts business continuity.',
   },
   {
     icon: Lock,
     title: 'Enterprise Security',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Implement role-based access control, SSO, audit logging, and compliance controls aligned with SOC 2, ISO 27001, HIPAA, and other regulatory frameworks.',
   },
   {
     icon: Users,
     title: 'Large Team Coordination',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Structure engineering workflows, branching strategies, and release pipelines that enable distributed teams to ship reliably without coordination bottlenecks.',
   },
   {
     icon: BarChart3,
     title: 'Business Intelligence',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Aggregate data from across your organization into centralized dashboards and reporting tools that surface actionable metrics for leadership and operations.',
   },
   {
     icon: TrendingUp,
     title: 'Legacy System Modernization',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Re-platform outdated systems with phased migration strategies that preserve business logic while incrementally replacing brittle infrastructure with modern technology.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Commission purpose-built software that fits your exact workflows, integrates with your existing stack, and scales as your organization expands.',
     href: '/custom-software-development/',
   },
   {
     title: 'ERP Software Development',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Implement or extend ERP platforms to unify finance, HR, supply chain, and operations data across your entire enterprise.',
     href: '/erp-software-development/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho delivers scalable, secure enterprise software solutions for large organizations. Build high-performance systems with our expert team.',
+    description: 'Move legacy workloads to cloud infrastructure with minimal disruption, improved resilience, and optimized costs at enterprise scale.',
     href: '/cloud-migration/',
   },
 ]

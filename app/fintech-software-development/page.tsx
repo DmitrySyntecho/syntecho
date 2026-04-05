@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Lock,
     title: 'Secure Payment Systems',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Build PCI-DSS compliant payment processing systems, gateway integrations, and real-time transaction pipelines with full fraud detection hooks.',
   },
   {
     icon: TrendingUp,
     title: 'Investment Platforms',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Develop portfolio management, trading, and robo-advisory applications with real-time market data feeds and regulatory-compliant transaction records.',
   },
   {
     icon: BarChart3,
     title: 'Banking & Lending',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Architect core banking modules, loan origination systems, and underwriting workflows built for regulatory compliance and high transaction volumes.',
   },
   {
     icon: Users,
     title: 'Digital Wallets & Payments',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Create mobile and web wallet experiences with P2P transfers, QR payments, and virtual card issuance integrated with payment rails.',
   },
   {
     icon: Zap,
     title: 'Regulatory Compliance',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Embed KYC/AML checks, audit trails, and compliance reporting directly into your financial platform architecture from day one.',
   },
   {
     icon: CheckCircle2,
     title: 'Financial Integration',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Connect your fintech platform to banking APIs, accounting systems, and payment networks via secure, well-monitored API integrations.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Enterprise-grade platforms built to your exact specifications when off-the-shelf tools fall short.',
     href: '/custom-software-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Connect payment gateways, banking APIs, and financial data providers into a unified system.',
     href: '/it-services/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho builds secure banking software, payment platforms, and financial technology solutions for modern fintech businesses.',
+    description: 'Move financial infrastructure to compliant cloud environments with zero downtime and full data integrity.',
     href: '/cloud-migration/',
   },
 ]

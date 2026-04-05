@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: ShieldCheck,
     title: 'HIPAA-Compliant Systems',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Design and audit software architectures with HIPAA safeguards built in — encrypted data at rest and in transit, access controls, and breach notification workflows.',
   },
   {
     icon: Database,
     title: 'EHR/EMR Development',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Build custom electronic health record and electronic medical record systems with structured clinical data, progress notes, and full audit logging.',
   },
   {
     icon: Users,
     title: 'Telemedicine Platforms',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Launch HIPAA-compliant video consultation, remote monitoring, and asynchronous messaging platforms for patients and care teams.',
   },
   {
     icon: Zap,
     title: 'Clinical Management',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Streamline appointment scheduling, clinical workflows, staff rostering, and billing processes through purpose-built clinical management software.',
   },
   {
     icon: TrendingUp,
     title: 'Healthcare Analytics',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Turn clinical and operational data into actionable insights with dashboards covering patient outcomes, readmission rates, and resource utilization.',
   },
   {
     icon: CheckCircle2,
     title: 'Interoperability & Integration',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Connect disparate healthcare systems using HL7 FHIR and HL7 v2 standards, enabling seamless data exchange between EHRs, labs, pharmacies, and payers.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Bespoke healthcare applications built around your clinical workflows when generic platforms cannot meet your requirements.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Turn patient and operational data into actionable intelligence with HIPAA-compliant analytics pipelines and dashboards.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    description: 'Migrate healthcare workloads to HIPAA-eligible cloud infrastructure with encrypted storage, audit logging, and zero data loss.',
     href: '/cloud-migration/',
   },
 ]

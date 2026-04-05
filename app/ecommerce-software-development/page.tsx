@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: ShoppingCart,
     title: 'Custom Store Development',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Launch a fully branded storefront with conversion-optimized product pages, fast checkout flows, and a seamless browsing experience on any device.',
   },
   {
     icon: CreditCard,
     title: 'Payment Integration',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Accept payments worldwide with integrations for Stripe, PayPal, and regional gateways, backed by PCI-compliant, fraud-resistant checkout infrastructure.',
   },
   {
     icon: Warehouse,
     title: 'Inventory Management',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Automate stock tracking, low-inventory alerts, and multi-warehouse fulfillment so your operations stay accurate and orders ship on time.',
   },
   {
     icon: Users,
     title: 'Customer Experience',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Personalize shopping journeys with smart recommendations, account portals, loyalty programs, and streamlined returns that keep buyers coming back.',
   },
   {
     icon: TrendingUp,
     title: 'Sales Analytics',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Gain real-time visibility into revenue, conversion rates, cart abandonment, and customer lifetime value through intuitive dashboards and reports.',
   },
   {
     icon: CheckCircle2,
     title: 'Multi-channel Selling',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Sell seamlessly across your website, mobile app, and third-party marketplaces with centralized catalog management and synchronized inventory.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Build high-performance web applications and storefronts that are optimized for speed, SEO, and user engagement across devices.',
     href: '/web-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Turn raw commerce data into actionable insights with dashboards and reporting that drive smarter merchandising and marketing decisions.',
     href: '/data-analytics/',
   },
   {
     title: 'API Integration',
-    description: 'Syntecho builds custom retail platforms, online stores, and digital commerce solutions for B2B and B2C ecommerce businesses.',
+    description: 'Connect your store with shipping providers, ERP systems, and third-party tools through robust, maintainable API integrations.',
     href: '/custom-software-development/',
   },
 ]

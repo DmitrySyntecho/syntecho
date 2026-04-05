@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Lightbulb,
     title: 'Technology Strategy',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Develop a multi-year technology roadmap that aligns software investments with your business objectives, growth targets, and competitive landscape.',
   },
   {
     icon: Zap,
     title: 'Software Architecture',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Design scalable, maintainable system architectures with clear component boundaries, integration patterns, and documented decision rationale.',
   },
   {
     icon: TrendingUp,
     title: 'Digital Transformation',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Guide your organization through adopting modern platforms, automating manual workflows, and building the digital capabilities needed to stay competitive.',
   },
   {
     icon: Users,
     title: 'Team Assessment',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Evaluate your engineering team\'s skills, processes, and tooling to identify capability gaps and build a concrete plan for improvement.',
   },
   {
     icon: BarChart3,
     title: 'Process Optimization',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Streamline software delivery by refining agile practices, CI/CD pipelines, sprint planning, and cross-team communication to ship faster with fewer defects.',
   },
   {
     icon: CheckCircle2,
     title: 'Technology Selection',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Get vendor-agnostic recommendations on frameworks, cloud providers, and third-party tools based on your requirements, team skills, and long-term cost of ownership.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Consulting',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Receive strategic guidance on IT infrastructure, vendor management, and technology investments that reduce risk and improve operational efficiency.',
     href: '/it-consulting/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Turn your consulting strategy into working software with an experienced engineering team that handles design, development, and delivery end to end.',
     href: '/custom-software-development/',
   },
   {
     title: 'IT Services',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    description: 'Supplement your in-house capabilities with managed IT services covering support, monitoring, and ongoing maintenance of your technology stack.',
     href: '/it-services/',
   },
 ]

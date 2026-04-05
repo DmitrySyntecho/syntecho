@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Users,
     title: 'Dedicated Development Teams',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Get a fully managed, long-term engineering team embedded in your workflows that operates on your tools, attends your standups, and delivers like an in-house unit.',
   },
   {
     icon: DollarSign,
     title: 'Staff Augmentation',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Extend your existing team with vetted engineers and specialists who slot into your current processes and fill skill gaps without the overhead of permanent hiring.',
   },
   {
     icon: TrendingUp,
     title: 'Flexible Scaling',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Ramp resources up during peak development phases and scale back during quieter periods, with no long-term contracts locking you into headcount you don\'t need.',
   },
   {
     icon: Globe,
     title: 'Global Talent Network',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Access senior engineers across a wide range of technology stacks and domains, sourced from a pre-vetted global pool and matched to your specific requirements.',
   },
   {
     icon: Zap,
     title: 'Project-Based Outsourcing',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Hand off a defined project scope to a dedicated team that handles architecture, development, testing, and delivery against agreed milestones and timelines.',
   },
   {
     icon: CheckCircle2,
     title: 'Quality Assurance',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Embed QA engineers into your delivery pipeline to cover manual testing, automated test suites, and release validation so defects are caught before they reach production.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Build bespoke software solutions with an outsourced team that takes full ownership of design, development, and delivery from day one.',
     href: '/custom-software-development/',
   },
   {
     title: 'Offshore Software Development',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Reduce development costs and access specialized expertise by partnering with offshore engineers who operate transparently in your time zone.',
     href: '/offshore-software-development/',
   },
   {
     title: 'IT Services',
-    description: 'Syntecho is a reliable IT outsourcing company providing dedicated teams and managed IT services for growing businesses.',
+    description: 'Outsource ongoing IT operations including infrastructure management, monitoring, and helpdesk support to keep your systems running reliably.',
     href: '/it-services/',
   },
 ]

@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Truck,
     title: 'Fleet Management Systems',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Monitor and manage your entire vehicle fleet in real time — track maintenance schedules, driver behaviour, fuel consumption, and utilisation across every asset.',
   },
   {
     icon: MapPin,
     title: 'GPS Tracking & Optimization',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Reduce fuel costs and delivery times with real-time GPS tracking, dynamic route optimization, and automated re-routing based on traffic and load conditions.',
   },
   {
     icon: BarChart3,
     title: 'Warehouse Management',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Automate inbound receipts, bin locations, pick-and-pack workflows, and inventory counts using barcode and RFID scanning integrated with your WMS.',
   },
   {
     icon: Users,
     title: 'Last-Mile Delivery',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Equip drivers with mobile dispatch apps featuring proof-of-delivery capture, customer notifications, electronic signatures, and live ETA updates.',
   },
   {
     icon: TrendingUp,
     title: 'Logistics Analytics',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Visualize on-time delivery rates, carrier performance, cost-per-shipment, and demand forecasts through configurable analytics dashboards.',
   },
   {
     icon: CheckCircle2,
     title: 'Supply Chain Integration',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Connect your TMS, WMS, ERP, and supplier portals through standardized EDI and API integrations to achieve end-to-end supply chain visibility.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Purpose-built logistics platforms engineered to your operational requirements, integration landscape, and scaling needs.',
     href: '/custom-software-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Native and cross-platform mobile apps for drivers, dispatchers, and warehouse staff with offline support and real-time sync.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    description: 'Aggregate shipment, carrier, and warehouse data into dashboards that drive smarter routing, stocking, and cost decisions.',
     href: '/data-analytics/',
   },
 ]

@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'ERP Software Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/erp-software-development/' },
-  { title: 'Odoo Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/odoo-development/' },
-  { title: 'Custom Software Development', description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.', href: '/custom-software-development/' },
+  { title: 'ERP Software Development', description: 'End-to-end ERP system implementation including Odoo, SAP, and custom-built platforms.', href: '/erp-software-development/' },
+  { title: 'Odoo Development', description: 'Open-source ERP customization and module development for businesses standardizing on Odoo.', href: '/odoo-development/' },
+  { title: 'Custom Software Development', description: 'Bespoke business software built around your exact workflows and integration requirements.', href: '/custom-software-development/' },
 ]
 
 export default function NetsuiteDeveloperPage() {
