@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Code,
     title: 'Custom Web Applications',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Full-stack web apps built to your exact specifications — from internal tools and portals to customer-facing platforms that scale under real-world load.',
   },
   {
     icon: Palette,
     title: 'Responsive Web Design',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Pixel-perfect interfaces designed mobile-first, ensuring a consistent and polished experience across every screen size and device.',
   },
   {
     icon: Zap,
     title: 'Progressive Web Apps',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Web applications that install like native apps, work offline, and deliver fast, app-like experiences without requiring users to visit an app store.',
   },
   {
     icon: BarChart3,
     title: 'E-Commerce Platforms',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Custom storefronts and shopping experiences built for conversion — product catalogues, checkout flows, payment integration, and order management.',
   },
   {
     icon: Smartphone,
     title: 'API Development',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'RESTful and GraphQL APIs designed for reliability and developer experience — connecting your web application to internal services, data sources, and third-party tools.',
   },
   {
     icon: CheckCircle2,
     title: 'Web Performance',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Audits and targeted optimizations to improve Core Web Vitals, cut load times, and raise Lighthouse scores — directly impacting SEO and user retention.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Scalable enterprise software built around your exact business processes and workflows.',
     href: '/custom-software-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Native and cross-platform mobile apps for iOS and Android, designed for performance and usability.',
     href: '/mobile-app-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    description: 'Connect your web platform with third-party services, data pipelines, and internal systems through robust API integrations.',
     href: '/it-services/',
   },
 ]

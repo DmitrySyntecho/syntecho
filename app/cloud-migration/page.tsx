@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Cloud,
     title: 'Cloud Strategy Planning',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'We assess your current infrastructure, define the right cloud architecture, and produce a phased migration roadmap with clear timelines, risk mitigations, and cost projections.',
   },
   {
     icon: Database,
     title: 'Data Migration',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Databases, object stores, and file systems are transferred to cloud-native equivalents with integrity validation at every stage to ensure zero data loss.',
   },
   {
     icon: Shield,
     title: 'Security & Compliance',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'IAM policies, encryption, network segmentation, and audit logging are configured from day one so your cloud environment meets SOC 2, HIPAA, PCI, or industry-specific mandates.',
   },
   {
     icon: Zap,
     title: 'Application Refactoring',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Legacy monoliths are re-architected into cloud-native services — containerized, serverless, or microservice-based — to unlock elasticity and reduce long-term infrastructure costs.',
   },
   {
     icon: TrendingUp,
     title: 'Performance Optimization',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Right-sizing compute, enabling auto-scaling, and tuning networking reduces latency and eliminates over-provisioning, cutting cloud spend without sacrificing reliability.',
   },
   {
     icon: CheckCircle2,
     title: 'Post-Migration Support',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'After go-live, we monitor your environment, respond to incidents, and iteratively optimize workloads so performance and costs stay on target as your usage evolves.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Managed IT support covering infrastructure, helpdesk, monitoring, and vendor coordination so your team stays focused on the business.',
     href: '/it-services/',
   },
   {
     title: 'IT Consulting',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Technology strategy and architecture advisory that aligns your IT investments with business objectives and long-term growth plans.',
     href: '/it-consulting/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Syntecho offers end-to-end cloud migration services to help businesses move securely to AWS, Azure, or Google Cloud.',
+    description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.',
     href: '/custom-software-development/',
   },
 ]

@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Target,
     title: 'Technology Strategy',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'We build multi-year technology roadmaps that align your IT investments with business goals, helping you prioritize initiatives and avoid costly missteps.',
   },
   {
     icon: TrendingUp,
     title: 'Digital Transformation',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'We guide organizations through modernizing legacy systems, automating manual processes, and adopting new technologies without disrupting day-to-day operations.',
   },
   {
     icon: Users,
     title: 'IT Assessments',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'Comprehensive audits of your existing infrastructure, security posture, and software stack — with a clear report on gaps, risks, and improvement priorities.',
   },
   {
     icon: Zap,
     title: 'Cloud Strategy',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'We evaluate your workloads and design a cloud adoption plan that balances performance, cost, and security across AWS, Azure, or Google Cloud.',
   },
   {
     icon: BarChart3,
     title: 'Cost Optimization',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'Identify overspend in licensing, infrastructure, and vendor contracts, then implement changes that reduce IT costs without sacrificing capability or reliability.',
   },
   {
     icon: CheckCircle2,
     title: 'Change Management',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'Structured plans to manage the people side of technology change — including training, communication, and adoption strategies that make transitions stick.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'Ongoing managed IT support covering helpdesk, network monitoring, device management, and proactive maintenance for your entire team.',
     href: '/it-services/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'Purpose-built web and backend applications designed around your workflows — from internal tools to customer-facing platforms.',
     href: '/custom-software-development/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    description: 'End-to-end migration of on-premise servers, databases, and applications to the cloud with minimal downtime and a validated cutover plan.',
     href: '/cloud-migration/',
   },
 ]

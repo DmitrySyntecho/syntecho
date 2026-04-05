@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Database,
     title: 'Data Warehousing',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'We design and build centralized data warehouses that consolidate data from disparate sources into a single, query-optimized repository. ETL pipelines keep your warehouse current and audit-ready.',
   },
   {
     icon: BarChart3,
     title: 'Analytics Dashboards',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Interactive dashboards surface live KPIs, trend lines, and drill-down reports tailored to each team. Built on tools like Tableau, Power BI, or Looker, they give every stakeholder instant visibility.',
   },
   {
     icon: TrendingUp,
     title: 'Predictive Analytics',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Statistical and machine-learning models trained on your historical data forecast demand, churn, revenue, and risk before they materialize. Outputs are delivered as actionable scores and alerts.',
   },
   {
     icon: Brain,
     title: 'Advanced Analytics',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Beyond standard reporting, we apply clustering, anomaly detection, and causal inference to uncover hidden patterns and root causes in complex datasets.',
   },
   {
     icon: Zap,
     title: 'Data Visualization',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Raw numbers become compelling charts, heatmaps, and interactive stories that communicate findings to both technical and executive audiences without ambiguity.',
   },
   {
     icon: CheckCircle2,
     title: 'BI Integration',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'We connect your existing BI tools to CRMs, ERPs, data lakes, and third-party APIs so your reports always reflect a complete, real-time picture of the business.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.',
     href: '/custom-software-development/',
   },
   {
     title: 'AI Software Development',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Custom AI models, NLP pipelines, and intelligent automation embedded directly into your products and internal tools.',
     href: '/ai-software-development/',
   },
   {
     title: 'ERP Software Development',
-    description: 'Syntecho offers advanced data analytics services, BI dashboards, and predictive insights to drive smarter business decisions.',
+    description: 'Tailored ERP platforms that unify finance, operations, and supply chain data into one governed system of record.',
     href: '/erp-software-development/',
   },
 ]

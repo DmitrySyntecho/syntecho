@@ -26,49 +26,49 @@ const servicesOffered = [
   {
     icon: Smartphone,
     title: 'Native iOS Development',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Swift-based iPhone and iPad apps built to Apple platform standards, with full access to native APIs, smooth animations, and seamless App Store submission.',
   },
   {
     icon: Smartphone,
     title: 'Native Android Development',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Kotlin-powered Android applications optimized across device sizes and OS versions, with deep integration into Google services and the Play Store ecosystem.',
   },
   {
     icon: Watch,
     title: 'Cross-Platform Apps',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'React Native and Flutter development that shares a single codebase across iOS and Android, cutting delivery time while maintaining near-native performance.',
   },
   {
     icon: Zap,
     title: 'App Performance Optimization',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Profiling and refactoring existing mobile apps to reduce load times, eliminate crashes, lower battery usage, and improve overall responsiveness.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Monetization',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Integration of in-app purchases, subscription billing, ad networks, and event tracking so you can measure engagement and grow revenue from day one.',
   },
   {
     icon: Users,
     title: 'User Experience Design',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Mobile-first UX research, wireframing, and interface design that prioritizes intuitive navigation, accessibility, and high user retention.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Responsive web applications and marketing sites built with modern frameworks, designed to complement and extend your mobile product.',
     href: '/web-development/',
   },
   {
     title: 'API Development',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'RESTful and GraphQL APIs that power your mobile app with secure data access, third-party integrations, and reliable backend logic.',
     href: '/it-services/',
   },
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    description: 'Bespoke software solutions — from admin dashboards to internal tools — that tie together your mobile app with the rest of your business systems.',
     href: '/custom-software-development/',
   },
 ]

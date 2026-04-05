@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Data Analytics', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/data-analytics/' },
-  { title: 'Custom Software Development', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/custom-software-development/' },
-  { title: 'Enterprise Software Development', description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.', href: '/enterprise-software-development/' },
+  { title: 'Data Analytics', description: 'End-to-end analytics engineering covering data warehouses, ETL pipelines, dashboards, and predictive models built on your actual data.', href: '/data-analytics/' },
+  { title: 'Custom Software Development', description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.', href: '/custom-software-development/' },
+  { title: 'Enterprise Software Development', description: 'Large-scale, high-availability software engineered for complex organizational structures, compliance requirements, and multi-system integration.', href: '/enterprise-software-development/' },
 ]
 
 export default function DataAnalyticsConsultingPage() {

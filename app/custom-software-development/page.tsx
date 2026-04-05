@@ -28,32 +28,32 @@ const problemsSolved = [
   {
     icon: AlertCircle,
     title: 'Off-the-Shelf Tools Don\'t Fit Your Operations',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Generic software forces teams to work around the tool instead of through it — creating manual workarounds, data silos, and compounding inefficiencies.',
   },
   {
     icon: Users,
     title: 'Fragmented System Architecture',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Disconnected point solutions that don\'t talk to each other create duplicate data entry, reconciliation overhead, and gaps in operational visibility.',
   },
   {
     icon: Database,
     title: 'Data and Workflow Chaos',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'When data lives in spreadsheets, inboxes, and siloed apps, critical processes break down — and teams waste time hunting for information instead of acting on it.',
   },
   {
     icon: Clock,
     title: 'Scaling Hits a Ceiling',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Software that worked at 10 employees buckles at 100. Without architecture built for growth, scaling means adding headcount to patch around system limitations.',
   },
   {
     icon: TrendingUp,
     title: 'Competitive Disadvantage',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Competitors with purpose-built systems move faster, serve customers better, and operate leaner — widening the gap every quarter you stay on generic tooling.',
   },
   {
     icon: BarChart3,
     title: 'Limited Visibility and Control',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.'s happening across your business.',
+    description: 'Without a unified system, leadership can\'t see what\'s happening across the business in real time — decisions are made on stale exports and gut instinct.',
   },
 ]
 
@@ -61,49 +61,49 @@ const softwareTypes = [
   {
     icon: Workflow,
     title: 'Operational Platform Architecture',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Core business platforms that replace a patchwork of tools with a single, purpose-built system designed around how your operations actually run.',
   },
   {
     icon: CheckCircle2,
     title: 'Enterprise Workflow Systems',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Structured approval chains, task routing, and process orchestration that enforce consistency and accountability across departments at scale.',
   },
   {
     icon: Users,
     title: 'Multi-Tenant Business Applications',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'SaaS-style platforms with isolated tenant environments, role-based access, and shared infrastructure — built for businesses serving multiple clients or divisions.',
   },
   {
     icon: Database,
     title: 'Data Management Platforms',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Centralized systems for ingesting, storing, validating, and exposing business data — replacing fragmented spreadsheets and manual data handling.',
   },
   {
     icon: BarChart3,
     title: 'Executive and Operational Dashboards',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Real-time visibility into KPIs, pipeline health, and operational metrics — giving leadership and teams the context to make faster, better-informed decisions.',
   },
   {
     icon: Code,
     title: 'API and Integration Platforms',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Custom middleware and integration layers that connect disparate systems, automate data sync, and make your software stack behave as a coherent whole.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Customer-facing web applications and portals built to complement your internal systems and serve users at scale.',
     href: '/web-development/',
   },
   {
     title: 'AI Software Development',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Embed intelligence into your custom software — from predictive features and automation to LLM-powered workflows.',
     href: '/ai-software-development/',
   },
   {
     title: 'API Integration Services',
-    description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
+    description: 'Connect your custom platform to third-party tools, payment processors, and external data sources via robust API integrations.',
     href: '/it-services/',
   },
 ]
