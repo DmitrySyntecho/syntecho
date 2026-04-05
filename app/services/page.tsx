@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Plug } from 'lucide-react'
+import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Plug, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
@@ -90,24 +90,78 @@ export default function ServicesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
+      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
         <div className="pointer-events-none absolute inset-0">
           <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+            }}
+          />
         </div>
-        <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Services</span>
-            <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              Everything you need to{' '}
-              <span className="gradient-text">build, connect, and scale</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              From systems architecture to AI automation, we deliver the full spectrum of
-              software engineering services for growing businesses.
-            </p>
-          </FadeIn>
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+            <div className="flex flex-col gap-5">
+              <FadeIn>
+                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Services</span>
+              </FadeIn>
+              <FadeIn delay={100}>
+                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
+                  Full-Cycle Software Engineering Services
+                </h1>
+              </FadeIn>
+              <FadeIn delay={180}>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                  From custom software and AI automation to ERP implementation and platform integrations — we build the systems that power business operations.
+                </p>
+              </FadeIn>
+              <FadeIn delay={250}>
+                <ul className="space-y-2.5">
+                  {[
+                    'Custom software, SaaS, and internal tools built to spec',
+                    'AI automation and intelligent workflow systems',
+                    'ERP implementation and business platform integrations',
+                    'Dedicated engineering teams and fractional CTO services',
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+              <FadeIn delay={330}>
+                <div className="pt-2 flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Start a Project <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <Link
+                    href="/tools/ai-readiness-assessment"
+                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
+                  >
+                    Free Assessment
+                  </Link>
+                </div>
+              </FadeIn>
+            </div>
+            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
+              {[
+                { value: '50+', label: 'Projects' },
+                { value: '99%', label: 'Retention' },
+                { value: '4-8mo', label: 'Time to Launch' },
+                { value: '24/7', label: 'Support' },
+              ].map((s) => (
+                <div key={s.label} className="rounded-xl border border-border/50 bg-card/60 p-6 backdrop-blur-sm">
+                  <div className="gradient-text-bright text-3xl font-bold">{s.value}</div>
+                  <div className="mt-1 text-sm font-semibold text-foreground">{s.label}</div>
+                </div>
+              ))}
+            </FadeIn>
+          </div>
         </div>
       </section>
 

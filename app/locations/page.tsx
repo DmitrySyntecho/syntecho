@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { MapPin, ArrowRight } from 'lucide-react'
+import { MapPin, ArrowRight, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
@@ -26,18 +26,18 @@ const locationsByState = [
       {
         name: 'West Palm Beach',
         href: '/custom-software-development/west-palm-beach/',
-        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
+        description: 'Our headquarters — we partner closely with South Florida businesses on software, AI, and ERP systems.',
         primary: true,
       },
       {
         name: 'Orlando',
         href: '/custom-software-development/orlando/',
-        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
+        description: 'Serving Orlando\'s tourism, tech, and healthcare sectors with custom software and AI automation.',
       },
       {
         name: 'Tampa',
         href: '/custom-software-development/tampa/',
-        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
+        description: 'Supporting Tampa Bay\'s finance, logistics, and SaaS companies with scalable business systems.',
       },
     ],
   },
@@ -48,7 +48,7 @@ const locationsByState = [
       {
         name: 'Raleigh',
         href: '/custom-software-development/raleigh/',
-        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
+        description: 'Serving Research Triangle businesses across life sciences, tech, and professional services.',
       },
     ],
   },
@@ -59,7 +59,7 @@ const locationsByState = [
       {
         name: 'Nashville',
         href: '/custom-software-development/nashville/',
-        description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
+        description: 'Partnering with Nashville\'s fast-growing healthcare, hospitality, and logistics companies.',
       },
     ],
   },
@@ -69,20 +69,77 @@ export default function LocationsPage() {
   return (
     <main className="bg-background">
       {/* Hero */}
-      <section className="py-24 px-4 md:px-6 lg:px-8 bg-gradient-to-br from-primary/5 via-background to-background border-b border-border/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <div className="flex items-center gap-2 mb-4 text-primary">
-              <MapPin size={18} />
-              <span className="text-sm font-semibold uppercase tracking-wider">Locations</span>
+      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
+        <div className="pointer-events-none absolute inset-0">
+          <div className="grid-pattern absolute inset-0" />
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+            }}
+          />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+            {/* Left */}
+            <div className="flex flex-col gap-5">
+              <FadeIn>
+                <div className="flex items-center gap-2 text-primary">
+                  <MapPin size={16} />
+                  <span className="text-sm font-medium uppercase tracking-[0.2em]">Locations</span>
+                </div>
+              </FadeIn>
+              <FadeIn delay={100}>
+                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
+                  Serving Businesses Across the US
+                </h1>
+              </FadeIn>
+              <FadeIn delay={180}>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+                  Syntecho provides custom software development, AI solutions, and enterprise IT services to businesses nationwide — with deep roots in Florida, the Carolinas, and Tennessee.
+                </p>
+              </FadeIn>
+              <FadeIn delay={250}>
+                <ul className="space-y-2.5">
+                  {[
+                    'Remote-first team serving clients in all 50 states',
+                    'Headquarters in West Palm Beach, Florida',
+                    'Sprint-based delivery with weekly client updates',
+                    'Full code and data ownership — no vendor lock-in',
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+              <FadeIn delay={330}>
+                <div className="pt-2 flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
+                  >
+                    Book a Consultation <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              </FadeIn>
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6 text-balance leading-tight">
-              Locations We Serve
-            </h1>
-            <p className="text-xl text-foreground/70 text-balance leading-relaxed max-w-2xl">
-              Syntecho provides custom software development, AI solutions, and enterprise IT services to businesses across the United States.
-            </p>
-          </FadeIn>
+            {/* Right: stat cards */}
+            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
+              {[
+                { value: '5', label: 'Cities Served' },
+                { value: 'US-Wide', label: 'Remote Coverage' },
+                { value: 'FL HQ', label: 'West Palm Beach' },
+                { value: '50+', label: 'Projects Delivered' },
+              ].map((s) => (
+                <div key={s.label} className="rounded-xl border border-border/50 bg-card/60 p-6 backdrop-blur-sm">
+                  <div className="gradient-text-bright text-3xl font-bold">{s.value}</div>
+                  <div className="mt-1 text-sm font-semibold text-foreground">{s.label}</div>
+                </div>
+              ))}
+            </FadeIn>
+          </div>
         </div>
       </section>
 

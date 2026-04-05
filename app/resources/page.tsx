@@ -6,13 +6,13 @@ import { type BlogPost, posts as mockPosts } from '@/lib/blog-data'
 
 export const metadata: Metadata = {
   title: 'Resources & Insights | Software Development Blog | Syntecho',
-  description: 'Read the latest insights on custom software development, IT consulting, AI, and digital transformation from the experts at Syntecho.'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
+  description: 'Read the latest insights on custom software development, IT consulting, AI automation, and digital transformation from the Syntecho team.',
   alternates: {
     canonical: '/resources',
   },
   openGraph: {
     title: 'Resources & Insights | Software Development Blog | Syntecho',
-    description: 'Read the latest insights on custom software development, IT consulting, AI, and digital transformation from the experts at Syntecho.'s blog for expert insights on software development, AI, cloud migration, and digital transformation strategies.',
+    description: 'Read the latest insights on custom software development, IT consulting, AI automation, and digital transformation from the Syntecho team.',
     type: 'website',
     url: 'https://www.syntecho.com/resources',
   },
