@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: BookOpen,
     title: 'Learning Management Systems',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'We build feature-complete LMS platforms with course authoring, content delivery, progress tracking, and certification management. Designed to scale from small training programs to institutions with hundreds of thousands of learners.',
   },
   {
     icon: Users,
     title: 'Student Portals',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'Our student portals give learners a unified hub for schedules, grades, assignments, and communications. Role-based access ensures students, teachers, and administrators each see the relevant information they need.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'We develop learning analytics dashboards that track completion rates, assessment scores, and engagement metrics at both individual and cohort levels. Institutions use these insights to improve curriculum and identify at-risk learners early.',
   },
   {
     icon: Smartphone,
     title: 'Mobile Learning Apps',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'We create native iOS and Android learning apps with offline content access, push notifications, and adaptive interfaces for on-the-go study. Synced with the core LMS, learners stay current across all devices.',
   },
   {
     icon: Lock,
     title: 'Secure Architecture',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'We architect education platforms with FERPA and COPPA compliance, encrypted data storage, and SSO integration from the ground up. Regular penetration testing and role-based access controls protect sensitive student data.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration Services',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'We connect education platforms to SIS, payment gateways, video conferencing tools, and identity providers through standard APIs and LTI connectors. Seamless integrations eliminate manual data entry and keep all systems in sync.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Mobile App Development',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'Native and cross-platform mobile apps that bring learning experiences to iOS and Android with offline support and smooth performance.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Web Development',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'Responsive, accessible web platforms built for education, from student-facing portals to administrative dashboards and content delivery systems.',
     href: '/web-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom eLearning platforms, LMS solutions, and digital education tools for schools and enterprises.',
+    description: 'Transform learner activity and assessment data into actionable insights that help educators improve outcomes and retention.',
     href: '/data-analytics/',
   },
 ]

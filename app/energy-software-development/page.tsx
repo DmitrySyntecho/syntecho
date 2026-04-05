@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Zap,
     title: 'Smart Grid Systems',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'We develop SCADA-integrated smart grid platforms that provide real-time visibility and control across distributed energy assets. Our solutions handle advanced metering infrastructure, demand response, and grid balancing at scale.',
   },
   {
     icon: Gauge,
     title: 'Demand Forecasting',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'Our machine learning-driven forecasting tools predict energy consumption and generation with high accuracy across time horizons. Utilities and grid operators use these insights to optimize dispatch and reduce balancing costs.',
   },
   {
     icon: AlertTriangle,
     title: 'Monitoring & Alerts',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'We build real-time monitoring dashboards that track equipment health, outages, and anomalies across generation and distribution assets. Configurable alerting rules ensure operators respond to critical events before they escalate.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'Our analytics platforms consolidate operational and financial energy data into interactive reports and KPI dashboards. Custom data pipelines make regulatory reporting, efficiency audits, and executive reviews faster and more accurate.',
   },
   {
     icon: Lock,
     title: 'Cybersecurity',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'We implement defense-in-depth security architectures for critical energy infrastructure, including OT/IT network segmentation and threat detection. Our hardened systems meet NERC CIP and IEC 62443 compliance requirements.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'We connect energy management platforms with existing ERP, billing, GIS, and field service systems through robust API and middleware layers. Seamless data exchange across disparate tools eliminates silos and manual reconciliation.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IoT Software Development',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'Connect and manage fleets of energy sensors, meters, and edge devices with scalable IoT platforms built for industrial reliability.',
     href: '/iot-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'Turn high-volume energy telemetry into actionable intelligence with real-time dashboards, predictive models, and automated reporting.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho builds custom energy management software development solutions for utilities, oil & gas, and renewable energy companies.',
+    description: 'Modernize on-premise energy management systems by migrating them to secure, scalable cloud infrastructure with minimal operational disruption.',
     href: '/cloud-migration/',
   },
 ]

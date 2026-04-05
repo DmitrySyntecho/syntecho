@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Shield,
     title: 'Policy Management Systems',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'We build end-to-end policy lifecycle platforms covering quoting, binding, endorsements, and renewals. Custom-tailored for carriers and MGAs to automate workflows and reduce manual processing.',
   },
   {
     icon: BarChart3,
     title: 'Claims Processing',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'Our claims management systems streamline first notice of loss, adjudication, and settlement workflows. Built-in fraud detection and automation accelerate resolution times and cut operational costs.',
   },
   {
     icon: Zap,
     title: 'Underwriting Platforms',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'We develop intelligent underwriting tools that automate risk scoring, appetite rules, and pricing models. Configurable rule engines let underwriters move faster while maintaining consistent risk selection.',
   },
   {
     icon: Users,
     title: 'Customer Portals',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'We create self-service portals that let policyholders view coverage, file claims, make payments, and manage documents. Intuitive UX and real-time data access improve retention and reduce support load.',
   },
   {
     icon: TrendingUp,
     title: 'Insurance Analytics',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'Our analytics platforms surface loss ratios, combined ratios, and portfolio risk trends in real time. Predictive models help underwriters and executives make data-driven decisions faster.',
   },
   {
     icon: CheckCircle2,
     title: 'Regulatory Compliance',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'We architect insurance systems with state filing requirements, GDPR, and SOC 2 controls built in from day one. Automated compliance tracking reduces audit burden and minimizes regulatory exposure.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'Bespoke software engineered to your exact business requirements, with scalable architecture and full code ownership.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'Turn raw insurance data into actionable insights with dashboards, predictive models, and business intelligence pipelines.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho is a trusted insurance software development company delivering custom insurance software solutions for carriers, brokers, and insurtechs.',
+    description: 'Migrate legacy insurance systems to modern cloud infrastructure with zero data loss and minimal downtime.',
     href: '/cloud-migration/',
   },
 ]
