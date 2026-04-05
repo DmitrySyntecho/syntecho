@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Users,
     title: 'Dedicated Development Teams',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'We assemble long-term offshore teams that integrate directly into your workflows with daily standups, shared tools, and full transparency.',
   },
   {
     icon: Globe,
     title: 'Global Talent Access',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'Tap into a worldwide pool of vetted engineers, architects, and QA specialists to fill skill gaps that are hard to source locally.',
   },
   {
     icon: DollarSign,
     title: 'Cost Optimization',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'Reduce development costs by 40–60% compared to onshore hiring while maintaining the same quality standards and delivery pace.',
   },
   {
     icon: TrendingUp,
     title: 'Scalable Teams',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'Ramp your offshore team up or down as project demands change, without the overhead of recruitment, onboarding, or severance.',
   },
   {
     icon: Zap,
     title: 'Project-Based Development',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'For defined scopes, our offshore teams deliver end-to-end on a fixed timeline and budget with clear milestones and deliverables.',
   },
   {
     icon: CheckCircle2,
     title: 'Quality Assurance',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'Every engagement includes dedicated QA engineers who enforce automated testing, code reviews, and release standards throughout the project.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'We build fully tailored software from scratch, designed around your business processes and integrated with your existing systems.',
     href: '/custom-software-development/',
   },
   {
     title: 'IT Services',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'From infrastructure management to helpdesk support, our IT services keep your technology running reliably and securely.',
     href: '/it-services/',
   },
   {
     title: 'IT Consulting',
-    description: 'Syntecho is a trusted offshore software development company offering cost-effective outsourcing with dedicated teams for startups and enterprises.',
+    description: 'Our consultants assess your technology landscape and deliver strategic roadmaps to align your IT investments with business goals.',
     href: '/it-consulting/',
   },
 ]

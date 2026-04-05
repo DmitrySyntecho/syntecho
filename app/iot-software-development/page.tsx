@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Zap,
     title: 'IoT Platform Development',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We design and build scalable IoT platforms that unify device management, data ingestion, and cloud connectivity in a single system.',
   },
   {
     icon: Wifi,
     title: 'Device Connectivity',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We integrate hardware sensors and edge devices using MQTT, CoAP, and REST protocols to ensure reliable, low-latency communication.',
   },
   {
     icon: Building2,
     title: 'Smart Infrastructure',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We deliver IoT solutions for industrial and commercial facilities, enabling automated monitoring and control of critical infrastructure assets.',
   },
   {
     icon: Home,
     title: 'Smart Home/Building',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We build connected home and building automation systems that let users control lighting, climate, security, and energy from a single interface.',
   },
   {
     icon: TrendingUp,
     title: 'IoT Analytics',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We transform raw sensor streams into actionable dashboards, predictive maintenance alerts, and operational insights using real-time data pipelines.',
   },
   {
     icon: CheckCircle2,
     title: 'Security & Edge Computing',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We harden IoT deployments with device authentication, encrypted communications, and edge processing to reduce exposure and latency.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We build fully tailored software solutions from the ground up, designed to fit your exact business processes and technical requirements.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We help organizations turn raw data into strategic insights through dashboards, reporting pipelines, and predictive analytics platforms.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
+    description: 'We migrate your applications and infrastructure to the cloud with minimal downtime, optimizing for performance, cost, and scalability.',
     href: '/cloud-migration/',
   },
 ]

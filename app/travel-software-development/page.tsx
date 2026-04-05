@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Calendar,
     title: 'Booking Systems',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We build real-time booking engines with live availability, dynamic pricing, and instant confirmation across flights, hotels, and tours.',
   },
   {
     icon: MapPin,
     title: 'Destination Management',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We create destination management platforms that let operators curate packages, manage inventory, and distribute offers across multiple channels.',
   },
   {
     icon: BookOpen,
     title: 'Payment Processing',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We integrate secure multi-currency payment gateways, split payments, and refund workflows tailored to the complexity of travel transactions.',
   },
   {
     icon: Users,
     title: 'Customer Portals',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We develop self-service traveler portals where customers can manage bookings, view itineraries, and communicate with support in one place.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We deliver revenue dashboards and occupancy reports that give travel businesses clear visibility into performance and demand trends.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We connect your platform with GDS providers such as Amadeus, Sabre, and Travelport, as well as OTAs, payment processors, and CRMs.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Web Development',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We build fast, scalable web applications and portals with modern frameworks, tailored to your brand and conversion goals.',
     href: '/web-development/',
   },
   {
     title: 'Mobile App Development',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We create native and cross-platform mobile apps that let travelers book, manage trips, and stay connected while on the go.',
     href: '/mobile-app-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    description: 'We build analytics pipelines and dashboards that surface demand patterns, booking trends, and revenue insights for travel businesses.',
     href: '/data-analytics/',
   },
 ]

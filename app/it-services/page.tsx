@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Shield,
     title: 'Managed IT Services',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'We take full ownership of your IT environment—handling maintenance, patching, and monitoring—so your team can focus on business goals instead of technical issues.',
   },
   {
     icon: Zap,
     title: 'Cloud Infrastructure',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'We design, deploy, and manage scalable cloud environments on AWS, Azure, and GCP, helping you cut costs and improve reliability as your workloads grow.',
   },
   {
     icon: Lock,
     title: 'IT Security',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'We protect your business with endpoint security, threat monitoring, and compliance controls that guard against breaches and keep sensitive data secure.',
   },
   {
     icon: Users,
     title: 'IT Staffing',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'We provide vetted IT professionals on a contract or permanent basis, giving you immediate access to the specialized skills your projects require.',
   },
   {
     icon: Headphones,
     title: '24/7 IT Support',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'Our help desk is available around the clock to resolve technical issues quickly, with guaranteed SLA response times and on-site support when needed.',
   },
   {
     icon: BarChart3,
     title: 'IT Strategy & Planning',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'We work alongside your leadership to build a technology roadmap aligned with your business objectives, ensuring every IT investment drives measurable value.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Consulting',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'Expert technology advisors who assess your current environment and build a strategic roadmap to reduce costs, improve performance, and support growth.',
     href: '/it-consulting/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'Planned, low-risk migration of your workloads to the cloud with architecture design, data transfer, and post-migration optimization included.',
     href: '/cloud-migration/',
   },
   {
     title: 'Software Development',
-    description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
+    description: 'Custom software built to your specifications—from internal tools and integrations to full-scale web and mobile applications.',
     href: '/custom-software-development/',
   },
 ]

@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Shield,
     title: 'Security Architecture',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'We design layered security frameworks tailored to your infrastructure, ensuring every network segment, application, and endpoint is protected against modern threats.',
   },
   {
     icon: AlertTriangle,
     title: 'Threat Assessment',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'Our experts conduct in-depth vulnerability scans and risk analyses to identify weaknesses before attackers do, delivering a prioritized remediation roadmap.',
   },
   {
     icon: Lock,
     title: 'Penetration Testing',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'We simulate real-world cyberattacks against your systems to uncover exploitable vulnerabilities and validate the effectiveness of your existing defenses.',
   },
   {
     icon: Users,
     title: 'Access Management',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'We implement identity and access management solutions—including MFA and least-privilege policies—to ensure only authorized users can reach sensitive resources.',
   },
   {
     icon: BarChart3,
     title: 'Monitoring & Response',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'Our 24/7 security operations center continuously monitors your environment for anomalies and responds to incidents in real time to minimize damage and downtime.',
   },
   {
     icon: CheckCircle2,
     title: 'Compliance',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'We guide your organization through SOC 2, HIPAA, ISO 27001, and other regulatory frameworks, delivering the documentation and controls needed to pass audits.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'IT Services',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'End-to-end managed IT services including infrastructure support, help desk, and proactive monitoring to keep your business running smoothly.',
     href: '/it-services/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'Secure, structured migration of your on-premises workloads to AWS, Azure, or GCP with minimal disruption and built-in security controls.',
     href: '/cloud-migration/',
   },
   {
     title: 'IT Consulting',
-    description: 'Syntecho is among the top IT security companies offering IT security services and cybersecurity IT company solutions for enterprise and SMB clients.',
+    description: 'Strategic technology advisory services that align your IT investments with business goals and help you navigate complex infrastructure decisions.',
     href: '/it-consulting/',
   },
 ]

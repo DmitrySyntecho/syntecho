@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: Package,
     title: 'Inventory Tracking',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'We build real-time tracking systems that give you a single, accurate view of stock levels across every warehouse, store, and fulfillment center at all times.',
   },
   {
     icon: Barcode,
     title: 'SKU Management',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'Our platforms handle complex product catalogs with variant support, barcode and RFID scanning, and bulk-edit tools to keep your SKU data clean and consistent.',
   },
   {
     icon: Truck,
     title: 'Fulfillment Automation',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'We automate pick-pack-ship workflows with rules-based routing, carrier integrations, and shipping label generation to accelerate order fulfillment and reduce errors.',
   },
   {
     icon: RefreshCw,
     title: 'Reorder Automation',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'Our demand-driven reorder engines trigger purchase orders automatically when stock hits configurable thresholds, preventing stockouts without overstocking.',
   },
   {
     icon: BarChart3,
     title: 'Analytics & Reporting',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'We deliver dashboards that surface sell-through rates, carrying costs, and demand forecasts so you can make data-backed decisions about purchasing and pricing.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'We connect your inventory system to Shopify, Amazon, ERPs, and accounting platforms, eliminating data silos and ensuring every channel stays in sync.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'Bespoke software solutions designed around your operations, from supply chain tooling to customer portals and internal business applications.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'Advanced analytics and reporting platforms that transform your inventory and sales data into actionable forecasts and business intelligence.',
     href: '/data-analytics/',
   },
   {
     title: 'ERP Software Development',
-    description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
+    description: 'End-to-end ERP systems that unify inventory, procurement, finance, and operations into a single platform for complete business visibility.',
     href: '/erp-software-development/',
   },
 ]

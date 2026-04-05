@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'SaaS Development', description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services.', href: '/saas-development/' },
-  { title: 'Web Development', description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services.', href: '/web-development/' },
-  { title: 'Custom Software Development', description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services.', href: '/custom-software-development/' },
+  { title: 'SaaS Development', description: 'We build scalable, multi-tenant SaaS platforms with robust architecture, seamless integrations, and subscription-ready infrastructure.', href: '/saas-development/' },
+  { title: 'Web Development', description: 'Our team creates performant, accessible web applications with polished UIs that reinforce your brand across every touchpoint.', href: '/web-development/' },
+  { title: 'Custom Software Development', description: 'We design and develop tailor-made software solutions built around your unique workflows, goals, and technical requirements.', href: '/custom-software-development/' },
 ]
 
 export default function SaasBrandIdentityPage() {

@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'Healthcare Software Development', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/healthcare-software-development/' },
-  { title: 'EHR Software Development', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/ehr-software-development/' },
-  { title: 'Cloud Migration', description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.', href: '/cloud-migration/' },
+  { title: 'Healthcare Software Development', description: 'We build HIPAA-compliant digital health solutions — from patient portals to clinical workflow tools — tailored to healthcare providers of all sizes.', href: '/healthcare-software-development/' },
+  { title: 'EHR Software Development', description: 'We develop and integrate electronic health record systems that streamline clinical documentation, data sharing, and regulatory compliance.', href: '/ehr-software-development/' },
+  { title: 'Cloud Migration', description: 'We migrate healthcare applications to secure, scalable cloud infrastructure while maintaining strict data privacy and uptime requirements.', href: '/cloud-migration/' },
 ]
 
 export default function TelemedicineSoftwareDevPage() {

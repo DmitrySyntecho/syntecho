@@ -25,49 +25,49 @@ const servicesOffered = [
   {
     icon: BarChart3,
     title: 'Financial Management',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We build general ledger systems, budget tracking tools, and financial dashboards that give finance teams a complete picture of company finances.',
   },
   {
     icon: DollarSign,
     title: 'Invoicing & Billing',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We automate invoice generation, recurring billing cycles, and payment collection to reduce manual work and accelerate cash flow.',
   },
   {
     icon: FileText,
     title: 'Financial Reporting',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We develop customizable reporting modules that produce P&L statements, balance sheets, and cash flow reports in real time.',
   },
   {
     icon: Users,
     title: 'Multi-entity Accounting',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We build accounting systems that handle multiple legal entities, currencies, and cost centers under a consolidated view for group finance teams.',
   },
   {
     icon: Lock,
     title: 'Audit & Compliance',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We implement immutable audit trails, role-based access controls, and compliance workflows aligned with GAAP, IFRS, and local tax regulations.',
   },
   {
     icon: CheckCircle2,
     title: 'Integration',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We connect your accounting platform with banks, payroll systems, ERP tools, and payment gateways for seamless data flow across your finance stack.',
   },
 ]
 
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We design and develop bespoke software solutions built around your exact workflows, replacing off-the-shelf tools that no longer fit.',
     href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We build financial analytics dashboards and reporting pipelines that turn transactional data into strategic business intelligence.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    description: 'We move your accounting systems and financial data to the cloud securely, ensuring compliance, availability, and reduced infrastructure costs.',
     href: '/cloud-migration/',
   },
 ]

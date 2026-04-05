@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 }
 
 const relatedServices: RelatedItem[] = [
-  { title: 'AI Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/ai-software-development/' },
-  { title: 'Offshore Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/offshore-software-development/' },
-  { title: 'Custom Software Development', description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.', href: '/custom-software-development/' },
+  { title: 'AI Software Development', description: 'We build intelligent AI-powered applications using machine learning, NLP, and automation to solve complex business problems.', href: '/ai-software-development/' },
+  { title: 'Offshore Software Development', description: 'Scale your engineering capacity with cost-effective offshore teams delivering high-quality software across time zones.', href: '/offshore-software-development/' },
+  { title: 'Custom Software Development', description: 'We design and develop tailor-made software solutions built around your unique workflows, goals, and technical requirements.', href: '/custom-software-development/' },
 ]
 
 export default function NearshoreAIDevelopmentPage() {
