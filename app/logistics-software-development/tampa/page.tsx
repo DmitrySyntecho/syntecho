@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/logistics-software-development/tampa',
   },
   title: 'Logistics Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is Tampa's a leading logistics software development company offering custom fleet management, route optimization, and supply chain software solutions.',
+  description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and supply chain software solutions.',
   keywords: 'logistics software development company in tampa, logistics software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'Logistics Software Development Company in Tampa | Syntecho',
-    description: 'Syntecho is Tampa's a leading logistics software development company offering custom fleet management, route optimization, and supply chain software solutions.',
+    description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and supply chain software solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/logistics-software-development/tampa',
   },

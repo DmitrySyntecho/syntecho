@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/fintech-software-development/nashville',
   },
   title: 'Fintech Software Development Company in Nashville | Syntecho',
-  description: 'Syntecho is Nashville's a leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
+  description: 'Syntecho is a leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
   keywords: 'fintech software development company in nashville, fintech software development company in nashville nashville, software development nashville',
   openGraph: {
     title: 'Fintech Software Development Company in Nashville | Syntecho',
-    description: 'Syntecho is Nashville's a leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
+    description: 'Syntecho is a leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/fintech-software-development/nashville',
   },

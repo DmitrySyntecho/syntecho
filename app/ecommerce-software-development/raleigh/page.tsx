@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/ecommerce-software-development/raleigh',
   },
   title: 'E-commerce Software Development Compan in Raleigh | Syntecho',
-  description: 'Syntecho is Raleigh's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
   keywords: 'e-commerce software development compan in raleigh, e-commerce software development compan in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'E-commerce Software Development Compan in Raleigh | Syntecho',
-    description: 'Syntecho is Raleigh's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+    description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/ecommerce-software-development/raleigh',
   },

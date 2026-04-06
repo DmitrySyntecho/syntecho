@@ -7,11 +7,11 @@ export const metadata: Metadata = {
     canonical: '/work/west-palm-beach',
   },
   title: 'Custom Software Case Studies in West Palm Beach | Syntecho',
-  description: 'Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving West Palm Beach, Florida.',
+  description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving West Palm Beach, Florida.',
   keywords: 'custom software case studies in west palm beach, custom software case studies in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Custom Software Case Studies in West Palm Beach | Syntecho',
-    description: 'Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving West Palm Beach, Florida.',
+    description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving West Palm Beach, Florida.',
     type: 'website',
     url: 'https://www.syntecho.com/work/west-palm-beach',
   },
@@ -23,7 +23,7 @@ export default function WorkWestPalmBeachPage() {
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl font-bold mb-6">Our Work: Proven Software Solutions in West Palm Beach</h1>
-          <p className="text-xl text-foreground/70 mb-12">Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving West Palm Beach, Florida.</p>
+          <p className="text-xl text-foreground/70 mb-12">Custom software development, ERP integrations, and IT consulting for growing businesses. Serving West Palm Beach, Florida.</p>
           <div className="flex gap-4">
             <Link href="/work" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
               View Work <ArrowRight size={18} />

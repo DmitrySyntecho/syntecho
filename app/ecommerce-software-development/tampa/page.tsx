@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/ecommerce-software-development/tampa',
   },
   title: 'E-commerce Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is Tampa's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
   keywords: 'e-commerce software development company in tampa, e-commerce software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'E-commerce Software Development Company in Tampa | Syntecho',
-    description: 'Syntecho is Tampa's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+    description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/ecommerce-software-development/tampa',
   },

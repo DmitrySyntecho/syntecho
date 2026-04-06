@@ -7,11 +7,11 @@ export const metadata: Metadata = {
     canonical: '/iot-software-development/tampa',
   },
   title: 'IoT Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is Tampa's a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
+  description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
   keywords: 'iot software development company in tampa, iot software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'IoT Software Development Company in Tampa | Syntecho',
-    description: 'Syntecho is Tampa's a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
+    description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/iot-software-development/tampa',
   },

@@ -7,11 +7,11 @@ export const metadata: Metadata = {
     canonical: '/work/raleigh',
   },
   title: 'Custom Software Case Studies in Raleigh | Syntecho',
-  description: 'Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving Raleigh, North Carolina.',
+  description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving Raleigh, North Carolina.',
   keywords: 'custom software case studies in raleigh, custom software case studies in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Custom Software Case Studies in Raleigh | Syntecho',
-    description: 'Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving Raleigh, North Carolina.',
+    description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving Raleigh, North Carolina.',
     type: 'website',
     url: 'https://www.syntecho.com/work/raleigh',
   },
@@ -23,7 +23,7 @@ export default function WorkRaleighPage() {
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl font-bold mb-6">Our Work: Proven Software Solutions in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-12">Explore Syntecho's portfolio of custom software development, ERP integrations, and IT consulting case studies. Serving Raleigh, North Carolina.</p>
+          <p className="text-xl text-foreground/70 mb-12">Custom software development, ERP integrations, and IT consulting for growing businesses. Serving Raleigh, North Carolina.</p>
           <div className="flex gap-4">
             <Link href="/work" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
               View Work <ArrowRight size={18} />

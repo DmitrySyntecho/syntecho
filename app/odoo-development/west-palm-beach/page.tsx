@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/odoo-development/west-palm-beach',
   },
   title: 'Odoo ERP Development in West Palm Beach | Syntecho',
-  description: 'Syntecho is West Palm Beach's a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
+  description: 'Syntecho is a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
   keywords: 'odoo erp development in west palm beach, odoo erp development in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Odoo ERP Development in West Palm Beach | Syntecho',
-    description: 'Syntecho is West Palm Beach's a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
+    description: 'Syntecho is a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
     type: 'website',
     url: 'https://www.syntecho.com/odoo-development/west-palm-beach',
   },

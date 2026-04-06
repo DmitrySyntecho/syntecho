@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/edtech-software-development/orlando',
   },
   title: 'EdTech Software Development Company in Orlando | Syntecho',
-  description: 'Syntecho is Orlando's a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+  description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
   keywords: 'edtech software development company in orlando, edtech software development company in orlando orlando, software development orlando',
   openGraph: {
     title: 'EdTech Software Development Company in Orlando | Syntecho',
-    description: 'Syntecho is Orlando's a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+    description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/edtech-software-development/orlando',
   },

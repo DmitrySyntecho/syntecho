@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/healthcare-software-development/west-palm-beach',
   },
   title: 'Healthcare Software Development Com in West Palm Beach | Syntecho',
-  description: 'Syntecho is West Palm Beach's a trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+  description: 'Syntecho is a trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
   keywords: 'healthcare software development com in west palm beach, healthcare software development com in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Healthcare Software Development Com in West Palm Beach | Syntecho',
-    description: 'Syntecho is West Palm Beach's a trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+    description: 'Syntecho is a trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/healthcare-software-development/west-palm-beach',
   },

@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/ecommerce-software-development/orlando',
   },
   title: 'E-commerce Software Development Compan in Orlando | Syntecho',
-  description: 'Syntecho is Orlando's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
   keywords: 'e-commerce software development compan in orlando, e-commerce software development compan in orlando orlando, software development orlando',
   openGraph: {
     title: 'E-commerce Software Development Compan in Orlando | Syntecho',
-    description: 'Syntecho is Orlando's a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+    description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
     type: 'website',
     url: 'https://www.syntecho.com/ecommerce-software-development/orlando',
   },
