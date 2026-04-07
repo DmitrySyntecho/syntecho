@@ -18,7 +18,6 @@ export const metadata: Metadata = {
 }
 
 const locationsByState = [
-  
   {
     state: 'Florida',
     abbreviation: 'FL',
@@ -42,6 +41,28 @@ const locationsByState = [
     ],
   },
   {
+    state: 'Illinois',
+    abbreviation: 'IL',
+    cities: [
+      {
+        name: 'Chicago',
+        href: '/locations/chicago/',
+        description: 'Serving Chicago enterprises across finance, logistics, healthcare, and manufacturing with custom software and AI solutions.',
+      },
+    ],
+  },
+  {
+    state: 'New York',
+    abbreviation: 'NY',
+    cities: [
+      {
+        name: 'New York City',
+        href: '/locations/new-york/',
+        description: 'Partnering with NYC fintech, media, and enterprise companies on scalable software systems and AI automation.',
+      },
+    ],
+  },
+  {
     state: 'North Carolina',
     abbreviation: 'NC',
     cities: [
@@ -60,6 +81,33 @@ const locationsByState = [
         name: 'Nashville',
         href: '/custom-software-development/nashville/',
         description: 'Partnering with Nashville\'s fast-growing healthcare, hospitality, and logistics companies.',
+      },
+    ],
+  },
+  {
+    state: 'Texas',
+    abbreviation: 'TX',
+    cities: [
+      {
+        name: 'Dallas',
+        href: '/locations/dallas/',
+        description: 'Helping Dallas enterprises in finance, real estate, and retail modernize with custom software and ERP solutions.',
+      },
+      {
+        name: 'Houston',
+        href: '/locations/houston/',
+        description: 'Supporting Houston energy, healthcare, and logistics companies with enterprise software and AI-driven automation.',
+      },
+    ],
+  },
+  {
+    state: 'California',
+    abbreviation: 'CA',
+    cities: [
+      {
+        name: 'Los Angeles',
+        href: '/locations/los-angeles/',
+        description: 'Building custom software for LA media, entertainment, e-commerce, and tech companies at scale.',
       },
     ],
   },
@@ -128,7 +176,7 @@ export default function LocationsPage() {
             {/* Right: stat cards */}
             <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
               {[
-                { value: '5', label: 'Cities Served' },
+                { value: '10', label: 'Cities Served' },
                 { value: 'US-Wide', label: 'Remote Coverage' },
                 { value: 'FL HQ', label: 'West Palm Beach' },
                 { value: '50+', label: 'Projects Delivered' },
