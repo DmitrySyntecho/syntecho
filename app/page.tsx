@@ -14,10 +14,14 @@ export const metadata = {
   title: { absolute: 'Custom Software Development Company | Syntecho' },
   description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
   keywords: 'custom software development company, software development company, custom software development, software development services, software development agency',
+  alternates: {
+    canonical: 'https://www.syntecho.com',
+  },
   openGraph: {
     title: 'Custom Software Development Company | Syntecho',
     description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
     type: 'website',
+    url: 'https://www.syntecho.com',
   },
 }
 
