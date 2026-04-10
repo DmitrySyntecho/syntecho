@@ -112,6 +112,24 @@ const nextConfig = {
       destination: '/iot-software-development/',
       permanent: true,
     },
+    // Old city homepages (SEO Core) → new city location pages
+    { source: '/dallas', destination: '/locations/dallas', permanent: true },
+    { source: '/new-york', destination: '/locations/new-york', permanent: true },
+    { source: '/chicago', destination: '/locations/chicago', permanent: true },
+    { source: '/houston', destination: '/locations/houston', permanent: true },
+    { source: '/cleveland', destination: '/', permanent: true },
+    // Old service+city pages for retired cities → city location page
+    { source: '/:service/new-york', destination: '/locations/new-york', permanent: true },
+    { source: '/:service/chicago', destination: '/locations/chicago', permanent: true },
+    { source: '/:service/houston', destination: '/locations/houston', permanent: true },
+    { source: '/:service/dallas', destination: '/locations/dallas', permanent: true },
+    { source: '/:service/cleveland', destination: '/:service', permanent: true },
+    // /custom-software-development/city → root city hub pages
+    { source: '/custom-software-development/west-palm-beach', destination: '/west-palm-beach', permanent: true },
+    { source: '/custom-software-development/orlando', destination: '/orlando', permanent: true },
+    { source: '/custom-software-development/tampa', destination: '/tampa', permanent: true },
+    { source: '/custom-software-development/raleigh', destination: '/raleigh', permanent: true },
+    { source: '/custom-software-development/nashville', destination: '/nashville', permanent: true },
   ],
 }
 

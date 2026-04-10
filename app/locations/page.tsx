@@ -24,18 +24,18 @@ const locationsByState = [
     cities: [
       {
         name: 'West Palm Beach',
-        href: '/custom-software-development/west-palm-beach/',
+        href: '/west-palm-beach/',
         description: 'Our headquarters — we partner closely with South Florida businesses on software, AI, and ERP systems.',
         primary: true,
       },
       {
         name: 'Orlando',
-        href: '/custom-software-development/orlando/',
+        href: '/orlando/',
         description: 'Serving Orlando\'s tourism, tech, and healthcare sectors with custom software and AI automation.',
       },
       {
         name: 'Tampa',
-        href: '/custom-software-development/tampa/',
+        href: '/tampa/',
         description: 'Supporting Tampa Bay\'s finance, logistics, and SaaS companies with scalable business systems.',
       },
     ],
@@ -68,7 +68,7 @@ const locationsByState = [
     cities: [
       {
         name: 'Raleigh',
-        href: '/custom-software-development/raleigh/',
+        href: '/raleigh/',
         description: 'Serving Research Triangle businesses across life sciences, tech, and professional services.',
       },
     ],
@@ -79,7 +79,7 @@ const locationsByState = [
     cities: [
       {
         name: 'Nashville',
-        href: '/custom-software-development/nashville/',
+        href: '/nashville/',
         description: 'Partnering with Nashville\'s fast-growing healthcare, hospitality, and logistics companies.',
       },
     ],
