@@ -13,6 +13,8 @@ const nextConfig = {
     ],
   },
   redirects: async () => [
+    // /sitemap → /sitemap-page (HTML sitemap)
+    { source: '/sitemap', destination: '/sitemap-page', permanent: false },
     // Service page redirects for consistency
     {
       source: '/services/custom-software-development',
