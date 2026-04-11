@@ -36,11 +36,11 @@ const footerColumns = {
     { name: 'Terms of Service', href: '/terms-of-service' },
   ],
   Locations: [
-    { name: 'West Palm Beach', href: '/custom-software-development/west-palm-beach/' },
-    { name: 'Orlando', href: '/custom-software-development/orlando/' },
-    { name: 'Tampa', href: '/custom-software-development/tampa/' },
-    { name: 'Raleigh', href: '/custom-software-development/raleigh/' },
-    { name: 'Nashville', href: '/custom-software-development/nashville/' },
+    { name: 'West Palm Beach', href: '/west-palm-beach' },
+    { name: 'Orlando', href: '/orlando' },
+    { name: 'Tampa', href: '/tampa' },
+    { name: 'Raleigh', href: '/raleigh' },
+    { name: 'Nashville', href: '/nashville' },
   ],
 }
 
@@ -230,6 +230,10 @@ export function SiteFooter() {
             <span className="text-foreground/20">|</span>
             <Link href="/terms-of-service" className="text-foreground/40 transition-colors hover:text-primary">
               Terms of Service
+            </Link>
+            <span className="text-foreground/20">|</span>
+            <Link href="/sitemap-page" className="text-foreground/40 transition-colors hover:text-primary">
+              Sitemap
             </Link>
           </div>
         </div>

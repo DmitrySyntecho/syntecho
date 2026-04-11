@@ -1,0 +1,176 @@
+import Link from 'next/link'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Sitemap | Syntecho',
+  description: 'A complete list of all pages on Syntecho.com — custom software development, AI solutions, ERP services, and more.',
+  alternates: { canonical: '/sitemap-page' },
+}
+
+const sections = [
+  {
+    title: 'Services',
+    links: [
+      { name: 'Custom Software Development', href: '/custom-software-development' },
+      { name: 'Web Development', href: '/web-development' },
+      { name: 'Mobile App Development', href: '/mobile-app-development' },
+      { name: 'AI Software Development', href: '/ai-software-development' },
+      { name: 'IT Consulting', href: '/it-consulting' },
+      { name: 'IT Services', href: '/it-services' },
+      { name: 'ERP Software Development', href: '/erp-software-development' },
+      { name: 'SaaS Development', href: '/saas-development' },
+      { name: 'Cloud Migration', href: '/cloud-migration' },
+      { name: 'Data Analytics', href: '/data-analytics' },
+      { name: 'Data Analytics Consulting', href: '/data-analytics-consulting' },
+      { name: 'Software Consulting', href: '/software-consulting' },
+      { name: 'Software Product Development', href: '/software-product-development' },
+      { name: 'IT Outsourcing', href: '/it-outsourcing' },
+      { name: 'Staff Augmentation', href: '/staff-augmentation' },
+      { name: 'Dedicated Development Team', href: '/dedicated-development-team' },
+      { name: 'Offshore Software Development', href: '/offshore-software-development' },
+      { name: 'Nearshore AI Development', href: '/nearshore-ai-development' },
+    ],
+  },
+  {
+    title: 'Industries',
+    links: [
+      { name: 'Healthcare Software Development', href: '/healthcare-software-development' },
+      { name: 'Fintech Software Development', href: '/fintech-software-development' },
+      { name: 'Logistics Software Development', href: '/logistics-software-development' },
+      { name: 'Ecommerce Software Development', href: '/ecommerce-software-development' },
+      { name: 'Real Estate Software Development', href: '/real-estate-software-development' },
+      { name: 'Insurance Software Development', href: '/insurance-software-development' },
+      { name: 'IoT Software Development', href: '/iot-software-development' },
+      { name: 'Edtech Software Development', href: '/edtech-software-development' },
+      { name: 'Telemedicine Software Development', href: '/telemedicine-software-development' },
+      { name: 'Travel Software Development', href: '/travel-software-development' },
+      { name: 'Enterprise Software Development', href: '/enterprise-software-development' },
+      { name: 'Accounting Software Development', href: '/accounting-software-development' },
+      { name: 'Automotive Software Development', href: '/automotive-software-development' },
+      { name: 'Education Software Development', href: '/education-software-development' },
+      { name: 'EHR Software Development', href: '/ehr-software-development' },
+      { name: 'Energy Software Development', href: '/energy-software-development' },
+      { name: 'Embedded Software Development', href: '/embedded-software-development' },
+    ],
+  },
+  {
+    title: 'ERP & Integrations',
+    links: [
+      { name: 'Odoo Development', href: '/odoo-development' },
+      { name: 'NetSuite Development', href: '/netsuite-development' },
+      { name: 'Odoo Integration', href: '/odoo-integration' },
+      { name: 'Odoo + Shopify', href: '/odoo-integration/shopify' },
+      { name: 'Odoo + QuickBooks', href: '/odoo-integration/quickbooks' },
+      { name: 'Odoo + HubSpot', href: '/odoo-integration/hubspot' },
+      { name: 'Odoo + Magento', href: '/odoo-integration/magento' },
+      { name: 'Odoo + WooCommerce', href: '/odoo-integration/woocommerce' },
+      { name: 'Odoo + SAP', href: '/odoo-integration/sap' },
+      { name: 'Odoo + Microsoft 365', href: '/odoo-integration/microsoft-365' },
+      { name: 'Odoo + Slack', href: '/odoo-integration/slack' },
+      { name: 'Odoo + Freshdesk', href: '/odoo-integration/freshdesk' },
+      { name: 'Odoo + Klaviyo', href: '/odoo-integration/klaviyo' },
+    ],
+  },
+  {
+    title: 'Solutions',
+    links: [
+      { name: 'All Solutions', href: '/solutions' },
+      { name: 'AI Business Automation System', href: '/solutions/ai-business-automation-system' },
+      { name: 'Business Intelligence Dashboard', href: '/solutions/business-intelligence-dashboard' },
+      { name: 'Client Portal System', href: '/solutions/client-portal-system' },
+      { name: 'ERP System Implementation', href: '/solutions/erp-system-implementation' },
+      { name: 'Operations Management System', href: '/solutions/operations-management-system' },
+      { name: 'Sales Automation System', href: '/solutions/sales-automation-system' },
+      { name: 'HR Management Software', href: '/hr-management-software' },
+      { name: 'Inventory Management Software', href: '/inventory-management-software' },
+      { name: 'IT Security Services', href: '/it-security-services' },
+      { name: 'SaaS Brand Identity', href: '/saas-brand-identity' },
+    ],
+  },
+  {
+    title: 'Locations',
+    links: [
+      { name: 'All Locations', href: '/locations' },
+      { name: 'West Palm Beach, FL (HQ)', href: '/west-palm-beach' },
+      { name: 'Orlando, FL', href: '/orlando' },
+      { name: 'Tampa, FL', href: '/tampa' },
+      { name: 'Raleigh, NC', href: '/raleigh' },
+      { name: 'Nashville, TN', href: '/nashville' },
+      { name: 'Chicago, IL', href: '/locations/chicago' },
+      { name: 'Dallas, TX', href: '/locations/dallas' },
+      { name: 'Houston, TX', href: '/locations/houston' },
+      { name: 'Los Angeles, CA', href: '/locations/los-angeles' },
+      { name: 'New York City, NY', href: '/locations/new-york' },
+    ],
+  },
+  {
+    title: 'Company',
+    links: [
+      { name: 'About', href: '/about' },
+      { name: 'How We Work', href: '/how-we-work' },
+      { name: 'Platforms', href: '/platforms' },
+      { name: 'Careers', href: '/careers' },
+      { name: 'Contact', href: '/contact' },
+      { name: 'Case Studies', href: '/work' },
+    ],
+  },
+  {
+    title: 'Resources',
+    links: [
+      { name: 'Blog', href: '/resources' },
+      { name: 'Tools', href: '/tools' },
+      { name: 'Comparisons', href: '/comparisons' },
+      { name: 'Software Cost Calculator', href: '/tools/software-cost-calculator' },
+      { name: 'What Is AI Automation?', href: '/resources/what-is-ai-automation' },
+      { name: 'What Is an ERP System?', href: '/resources/what-is-erp-system' },
+      { name: 'Custom Software Development Cost', href: '/resources/custom-software-development-cost' },
+      { name: 'ERP Implementation Cost', href: '/resources/erp-implementation-cost' },
+      { name: 'AI Automation Cost', href: '/resources/ai-automation-cost' },
+    ],
+  },
+  {
+    title: 'Legal',
+    links: [
+      { name: 'Privacy Policy', href: '/privacy-policy' },
+      { name: 'Terms of Service', href: '/terms-of-service' },
+    ],
+  },
+]
+
+export default function SitemapPage() {
+  return (
+    <main className="bg-background pt-28 pb-20">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="mb-12">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary mb-3">Sitemap</p>
+          <h1 className="text-4xl font-bold text-foreground">All Pages</h1>
+          <p className="mt-3 text-muted-foreground max-w-xl">
+            A complete directory of all pages on Syntecho.com.
+          </p>
+        </div>
+
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          {sections.map((section) => (
+            <div key={section.title}>
+              <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-foreground mb-4 pb-2 border-b border-border/50">
+                {section.title}
+              </h2>
+              <ul className="space-y-2">
+                {section.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                    >
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </main>
+  )
+}
