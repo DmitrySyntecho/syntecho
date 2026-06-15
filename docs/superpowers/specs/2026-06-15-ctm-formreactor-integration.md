@@ -22,10 +22,16 @@ GA4 Activity Log.
 4. **US default** — `country_code = "1"`, phone stripped to digits (server-side).
 
 ## Env vars
-- `NEXT_PUBLIC_CTM_ACCOUNT_ID` — public; tracker script `//{id}.tctm.co/t.js`
-  (also powers number swap). Not a secret.
+- `NEXT_PUBLIC_GTM_ID` — public; Google Tag Manager container. The CTM tracker
+  (and GA4/Ads) is configured as a TAG INSIDE GTM, not in code.
 - `CTM_FORM_REACTOR_ID` — server-only (no NEXT_PUBLIC). FormReactor id.
 - `CTM_API_KEY` — server-only. FormReactor key, never sent to the browser.
+
+## Tracking loaded via GTM
+All client-side tracking goes through one GTM container (user's choice). The CTM
+tracker `t.js` is a GTM tag set to fire on **Consent Initialization / All Pages**
+so `window.__ctm.config.sid` / cookie `__ctmid` exist before any form submit.
+`getCtmVisitorSid()` reads that sid regardless of how the tracker was loaded.
 
 ## Components
 
@@ -47,10 +53,10 @@ GA4 Activity Log.
 - Called from the 3 API routes AFTER their validation/anti-spam passes, so CTM
   only ever receives legit leads.
 
-### app/layout.tsx — tracker script
-`next/script` with `strategy="beforeInteractive"` loading
-`https://{NEXT_PUBLIC_CTM_ACCOUNT_ID}.tctm.co/t.js`, rendered only when the
-account id is set. Earliest load so fast submits have a session (per spec).
+### app/layout.tsx — GTM container
+`next/script` (afterInteractive) loads the GTM container + `<noscript>` iframe in
+the body, rendered only when `NEXT_PUBLIC_GTM_ID` is set. CTM/GA4/Ads tags are
+configured inside GTM — no per-tool script in this codebase.
 
 ### Form wiring (client builds `ctm`, includes it in the existing API POST)
 | Form | File → route | Maps to CTM |
