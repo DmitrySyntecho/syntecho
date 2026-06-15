@@ -115,8 +115,9 @@ const nextConfig = {
       permanent: true,
     },
     {
+      // iot-software-development is retired (see netlify.toml) → send to home.
       source: '/industries/iot',
-      destination: '/iot-software-development/',
+      destination: '/',
       permanent: true,
     },
     // Old city homepages (SEO Core) → new city location pages
@@ -133,12 +134,8 @@ const nextConfig = {
     { source: '/:service((?!locations)[^/]+)/houston', destination: '/locations/houston', permanent: true },
     { source: '/:service((?!locations)[^/]+)/dallas', destination: '/locations/dallas', permanent: true },
     { source: '/:service((?!locations)[^/]+)/cleveland', destination: '/:service', permanent: true },
-    // /custom-software-development/city → root city hub pages
-    { source: '/custom-software-development/west-palm-beach', destination: '/west-palm-beach', permanent: true },
-    { source: '/custom-software-development/orlando', destination: '/orlando', permanent: true },
-    { source: '/custom-software-development/tampa', destination: '/tampa', permanent: true },
-    { source: '/custom-software-development/raleigh', destination: '/raleigh', permanent: true },
-    { source: '/custom-software-development/nashville', destination: '/nashville', permanent: true },
+    // NOTE: /custom-software-development/{primary-city} → /{city} and all other
+    // page-retirement 301s now live in netlify.toml (literal 301 at the edge).
   ],
 }
 
