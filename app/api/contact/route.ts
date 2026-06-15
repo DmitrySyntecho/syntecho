@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { sendToCtm } from '@/lib/ctm-server'
 
 // Simple in-memory rate limiter (resets on cold start, fine for edge cases)
 const rateLimitMap = new Map<string, { count: number; resetAt: number }>()
@@ -97,6 +98,9 @@ export async function POST(req: NextRequest) {
     if (containsSpam(fullText)) {
       return NextResponse.json({ success: true }) // silent reject
     }
+
+    // Forward to CTM FormReactor (only legit submissions reach here).
+    await sendToCtm(body.ctm)
 
     // -------------------------------------------------------
     // Deliver the submission — integrate your CRM/email here

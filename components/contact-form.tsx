@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { submitToCtm } from '@/lib/ctm'
+import { getCtmVisitorSid } from '@/lib/ctm-client'
 
 interface ContactFormProps {
   /** 'full' shows all fields; 'compact' shows name/email/message only */
@@ -35,17 +35,15 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       message:     fd.get('message') as string,
       honeypot:    fd.get('website_url') as string, // hidden bait field
       submittedAt: startTimeRef.current,
-    }
-
-    // Forward to CTM FormReactor (skip obvious bots that tripped the honeypot).
-    if (!payload.honeypot) {
-      void submitToCtm({
-        caller_name: payload.name,
-        phone_number: payload.phone,
-        email: payload.email,
-        message: payload.message,
-        custom: { company: payload.company, source: 'contact-form' },
-      })
+      // Forwarded to CTM FormReactor server-side, after anti-spam checks pass.
+      ctm: {
+        caller_name: fd.get('name') as string,
+        phone_number: fd.get('phone') as string,
+        email: fd.get('email') as string,
+        message: fd.get('message') as string,
+        custom: { company: fd.get('company') as string, source: 'contact-form' },
+        visitor_sid: getCtmVisitorSid(),
+      },
     }
 
     try {

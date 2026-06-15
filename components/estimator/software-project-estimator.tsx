@@ -5,7 +5,7 @@ import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
-import { submitToCtm } from '@/lib/ctm'
+import { getCtmVisitorSid, type CtmSubmission } from '@/lib/ctm-client'
 
 type EstimatorMode = 'full' | 'modal' | 'embedded'
 
@@ -173,8 +173,8 @@ export function SoftwareProjectEstimator({
     const budgetEstimate = getBudgetEstimate(score.complexity)
     const timelineEstimate = getTimelineEstimate(score.complexity)
 
-    // Forward to CTM FormReactor with the estimate context.
-    void submitToCtm({
+    // Forwarded to CTM FormReactor server-side with the estimate context.
+    const ctm: CtmSubmission = {
       email: formData.email,
       phone_number: formData.phone,
       message:
@@ -194,7 +194,8 @@ export function SoftwareProjectEstimator({
         complexity_level: score.complexity,
         estimated_range: `$${budgetEstimate.min}-$${budgetEstimate.max}`,
       },
-    })
+      visitor_sid: getCtmVisitorSid(),
+    }
 
     try {
       // Submit to API with score data
@@ -208,6 +209,7 @@ export function SoftwareProjectEstimator({
           budgetMin: budgetEstimate.min,
           budgetMax: budgetEstimate.max,
           timelineWeeks: timelineEstimate.max,
+          ctm,
         }),
       })
 

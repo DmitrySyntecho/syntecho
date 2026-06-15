@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { calculateEstimatorScore, getBudgetEstimate, getTimelineEstimate, getComplexityLabel } from '@/lib/estimator-scoring'
+import { sendToCtm } from '@/lib/ctm-server'
+import type { CtmSubmission } from '@/lib/ctm-client'
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -15,6 +17,9 @@ export interface EstimatorPayload {
   timeline?: string
   budgetRange?: string
   integrationsNeeded?: string[]
+
+  // Built client-side, forwarded to CTM FormReactor server-side.
+  ctm?: CtmSubmission
 }
 
 export interface LeadRecord {
@@ -117,6 +122,9 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       )
     }
+
+    // Forward to CTM FormReactor.
+    await sendToCtm(payload.ctm)
 
     // ── Compute scoring ──────────────────────────────────────────────────────
     const score = calculateEstimatorScore({

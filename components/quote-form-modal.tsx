@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
-import { submitToCtm } from '@/lib/ctm'
+import { getCtmVisitorSid } from '@/lib/ctm-client'
 
 interface QuoteFormModalProps {
   isOpen: boolean
@@ -110,32 +110,32 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
     setSubmitting(true)
     const summary = `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`
     try {
-      await Promise.allSettled([
-        fetch('/api/contact', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            name: formData.name,
-            email: formData.email,
-            phone: formData.phone,
-            message: summary,
-            source: 'quote-form',
-          }),
-        }),
-        submitToCtm({
-          caller_name: formData.name,
-          phone_number: formData.phone,
+      await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: formData.name,
           email: formData.email,
+          phone: formData.phone,
           message: summary,
-          custom: {
-            project_type: formData.projectType,
-            industry: formData.industry,
-            budget: formData.budget,
-            timeline: formData.timeline,
-            source: 'quote-form',
+          source: 'quote-form',
+          // Forwarded to CTM FormReactor server-side (key stays secret).
+          ctm: {
+            caller_name: formData.name,
+            phone_number: formData.phone,
+            email: formData.email,
+            message: summary,
+            custom: {
+              project_type: formData.projectType,
+              industry: formData.industry,
+              budget: formData.budget,
+              timeline: formData.timeline,
+              source: 'quote-form',
+            },
+            visitor_sid: getCtmVisitorSid(),
           },
         }),
-      ])
+      })
       setSubmitted(true)
     } catch {
       setSubmitted(true) // Show success even on network error
