@@ -11,6 +11,26 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
+# Lighthouse audit after each deploy (report-only — does not fail the build).
+# Audits a representative set of page types. Add `[plugins.inputs.thresholds]`
+# (e.g. performance = 0.8) later to gate deploys on scores.
+[[plugins]]
+  package = "@netlify/plugin-lighthouse"
+
+  [plugins.inputs]
+    fail_deploy_on_score_thresholds = "false"
+
+  [[plugins.inputs.audits]]
+    path = "/"
+  [[plugins.inputs.audits]]
+    path = "web-development"
+  [[plugins.inputs.audits]]
+    path = "nashville"
+  [[plugins.inputs.audits]]
+    path = "web-development/nashville"
+  [[plugins.inputs.audits]]
+    path = "sitemap-page"
+
 # ─────────────────────────────────────────────────────────────────────────────
 # SEO redirects (Netlify edge, run before the Next handler).
 # force = true is REQUIRED: the retired page folders still exist in the build,
