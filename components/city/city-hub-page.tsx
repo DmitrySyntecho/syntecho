@@ -9,6 +9,7 @@ import {
 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { QuoteFormModal } from '@/components/quote-form-modal'
+import { Breadcrumbs } from '@/components/breadcrumbs'
 
 const services = [
   {
@@ -119,6 +120,11 @@ export function CityHubPage({ city, state, region, slug, description }: CityHubP
         </div>
 
         <div className="relative mx-auto max-w-7xl px-6">
+          {/* Breadcrumb: Syntecho > City */}
+          <FadeIn>
+            <Breadcrumbs items={[{ label: 'Syntecho', href: '/' }, { label: city }]} />
+          </FadeIn>
+
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
             {/* Left: Copy */}
             <div className="flex flex-col gap-5">
