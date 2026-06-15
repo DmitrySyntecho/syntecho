@@ -5,6 +5,7 @@ import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
+import { submitToCtm } from '@/lib/ctm'
 
 type EstimatorMode = 'full' | 'modal' | 'embedded'
 
@@ -171,7 +172,30 @@ export function SoftwareProjectEstimator({
     const score = calculateEstimatorScore(formData)
     const budgetEstimate = getBudgetEstimate(score.complexity)
     const timelineEstimate = getTimelineEstimate(score.complexity)
-    
+
+    // Forward to CTM FormReactor with the estimate context.
+    void submitToCtm({
+      email: formData.email,
+      phone_number: formData.phone,
+      message:
+        `Cost estimate request — ${getComplexityLabel(score.complexity)} complexity.\n` +
+        `Project: ${formData.projectType || '—'}, Company: ${formData.companySize || '—'}, ` +
+        `Timeline: ${formData.timeline || '—'}, Budget: ${formData.budgetRange || '—'}\n` +
+        `Estimated range: $${budgetEstimate.min.toLocaleString()}–$${budgetEstimate.max.toLocaleString()}`,
+      custom: {
+        source: 'cost-estimator',
+        project_type: formData.projectType,
+        company_size: formData.companySize,
+        features: (formData.featuresRequired || []).join(', '),
+        timeline: formData.timeline,
+        budget: formData.budgetRange,
+        integrations: (formData.integrationsNeeded || []).join(', '),
+        complexity_score: score.total,
+        complexity_level: score.complexity,
+        estimated_range: `$${budgetEstimate.min}-$${budgetEstimate.max}`,
+      },
+    })
+
     try {
       // Submit to API with score data
       const response = await fetch('/api/estimator/submit', {

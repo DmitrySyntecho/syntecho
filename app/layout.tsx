@@ -1,5 +1,6 @@
 import React from "react"
 import type { Metadata, Viewport } from 'next'
+import Script from 'next/script'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 import { SiteHeader } from '@/components/site-header'
@@ -138,9 +139,20 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const ctmAccountId = process.env.NEXT_PUBLIC_CTM_ACCOUNT_ID
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* CallTrackingMetrics tracker — loaded as early as possible so fast
+            form submits already have a visitor session (visitor_sid). */}
+        {ctmAccountId && (
+          <Script
+            id="ctm-tracker"
+            src={`https://${ctmAccountId}.tctm.co/t.js`}
+            strategy="beforeInteractive"
+          />
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
