@@ -22,7 +22,6 @@ import { findCity, regionAwareHref, type City } from '@/lib/locations'
    ──────────────────────────────────────────── */
 
 const servicesItemsColumn1 = [
-  { name: 'Custom Software Development', href: '/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Web Development', href: '/web-development', icon: Code, color: 'oklch(0.7 0.18 250)' },
   { name: 'Mobile App Development', href: '/mobile-app-development', icon: Zap, color: 'oklch(0.72 0.15 195)' },
   { name: 'AI Software Development', href: '/ai-software-development', icon: Brain, color: 'oklch(0.72 0.19 145)' },
@@ -48,7 +47,6 @@ const industriesItemsColumn1 = [
   { name: 'Healthcare Software', href: '/healthcare-software-development', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
   { name: 'Fintech Software', href: '/fintech-software-development', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
   { name: 'Logistics Software', href: '/logistics-software-development', icon: Route, color: 'oklch(0.75 0.18 60)' },
-  { name: 'IoT Software', href: '/iot-software-development', icon: Plug, color: 'oklch(0.58 0.23 290)' },
   { name: 'Energy Management Software', href: '/energy-software-development', icon: Zap, color: 'oklch(0.7 0.18 250)' },
   { name: 'Accounting Software', href: '/accounting-software-development', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
 ]

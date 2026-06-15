@@ -4,7 +4,7 @@ import { ContactForm } from '@/components/contact-form'
 
 const footerColumns = {
   Services: [
-    { name: 'Custom Software Development', href: '/custom-software-development' },
+    { name: 'Custom Software Development', href: '/' },
     { name: 'Web Development', href: '/web-development' },
     { name: 'Mobile App Development', href: '/mobile-app-development' },
     { name: 'AI Software Development', href: '/ai-software-development' },

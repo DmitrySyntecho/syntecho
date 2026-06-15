@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Tailored real estate platforms built around your brokerage, property management, or investment workflows from the ground up.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Mobile App Development',

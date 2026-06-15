@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'We design and develop bespoke software solutions built around your exact workflows, replacing off-the-shelf tools that no longer fit.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Data Analytics',

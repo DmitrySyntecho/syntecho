@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const relatedServices: RelatedItem[] = [
   { title: 'Odoo Integration', description: 'Connect Odoo to third-party platforms including Shopify, Stripe, Salesforce, and custom APIs.', href: '/odoo-integration/' },
   { title: 'ERP Software Development', description: 'Full-cycle ERP implementation for Odoo, NetSuite, SAP, and custom enterprise systems.', href: '/erp-software-development/' },
-  { title: 'Custom Software Development', description: 'Bespoke software for businesses that need beyond what Odoo or any off-the-shelf tool provides.', href: '/custom-software-development/' },
+  { title: 'Custom Software Development', description: 'Bespoke software for businesses that need beyond what Odoo or any off-the-shelf tool provides.', href: '/' },
 ]
 
 export default function OooDevelopmentPage() {

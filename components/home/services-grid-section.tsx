@@ -33,7 +33,7 @@ const services = [
     icon: Code2,
     title: 'Custom Software',
     description: 'Enterprise-grade custom software systems',
-    href: '/custom-software-development',
+    href: '/',
   },
   {
     icon: Database,

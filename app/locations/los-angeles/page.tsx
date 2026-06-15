@@ -57,7 +57,7 @@ export default function LosAngelesPage() {
                   <Link href="/contact" className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90">
                     Get a Free Consultation <ArrowRight className="h-4 w-4" />
                   </Link>
-                  <Link href="/custom-software-development" className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10">
+                  <Link href="/" className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10">
                     Our Services
                   </Link>
                 </div>
@@ -89,7 +89,7 @@ export default function LosAngelesPage() {
           </FadeIn>
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[
-              { title: 'Custom Software Development', href: '/custom-software-development', desc: 'Bespoke web apps, SaaS platforms, and internal tools built for your exact workflows.' },
+              { title: 'Custom Software Development', href: '/', desc: 'Bespoke web apps, SaaS platforms, and internal tools built for your exact workflows.' },
               { title: 'AI Automation', href: '/services/ai-automation-services', desc: 'Intelligent process automation, document extraction, and AI-powered workflows.' },
               { title: 'ERP Implementation', href: '/erp-software-development', desc: 'Odoo and custom ERP systems to unify operations, inventory, and finance.' },
               { title: 'Web Development', href: '/web-development', desc: 'Scalable web applications and digital platforms built with modern frameworks.' },

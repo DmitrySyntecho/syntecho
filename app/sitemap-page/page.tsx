@@ -11,7 +11,6 @@ const sections = [
   {
     title: 'Services',
     links: [
-      { name: 'Custom Software Development', href: '/custom-software-development' },
       { name: 'Web Development', href: '/web-development' },
       { name: 'Mobile App Development', href: '/mobile-app-development' },
       { name: 'AI Software Development', href: '/ai-software-development' },
@@ -23,12 +22,8 @@ const sections = [
       { name: 'Data Analytics', href: '/data-analytics' },
       { name: 'Data Analytics Consulting', href: '/data-analytics-consulting' },
       { name: 'Software Consulting', href: '/software-consulting' },
-      { name: 'Software Product Development', href: '/software-product-development' },
       { name: 'IT Outsourcing', href: '/it-outsourcing' },
-      { name: 'Staff Augmentation', href: '/staff-augmentation' },
-      { name: 'Dedicated Development Team', href: '/dedicated-development-team' },
       { name: 'Offshore Software Development', href: '/offshore-software-development' },
-      { name: 'Nearshore AI Development', href: '/nearshore-ai-development' },
     ],
   },
   {
@@ -40,7 +35,6 @@ const sections = [
       { name: 'Ecommerce Software Development', href: '/ecommerce-software-development' },
       { name: 'Real Estate Software Development', href: '/real-estate-software-development' },
       { name: 'Insurance Software Development', href: '/insurance-software-development' },
-      { name: 'IoT Software Development', href: '/iot-software-development' },
       { name: 'Edtech Software Development', href: '/edtech-software-development' },
       { name: 'Telemedicine Software Development', href: '/telemedicine-software-development' },
       { name: 'Travel Software Development', href: '/travel-software-development' },
@@ -81,10 +75,7 @@ const sections = [
       { name: 'ERP System Implementation', href: '/solutions/erp-system-implementation' },
       { name: 'Operations Management System', href: '/solutions/operations-management-system' },
       { name: 'Sales Automation System', href: '/solutions/sales-automation-system' },
-      { name: 'HR Management Software', href: '/hr-management-software' },
-      { name: 'Inventory Management Software', href: '/inventory-management-software' },
       { name: 'IT Security Services', href: '/it-security-services' },
-      { name: 'SaaS Brand Identity', href: '/saas-brand-identity' },
     ],
   },
   {

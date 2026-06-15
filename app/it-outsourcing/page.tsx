@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Build bespoke software solutions with an outsourced team that takes full ownership of design, development, and delivery from day one.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Offshore Software Development',

@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Purpose-built software for business operations when standard platforms fall short.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Business Intelligence',

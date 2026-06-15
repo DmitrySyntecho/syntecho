@@ -69,7 +69,7 @@ export default function HealthcareSoftwareDevelopmentOrlandoPage() {
             <section>
               <h2 className="text-3xl font-bold mt-8 mb-4">Related Services in Orlando</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <Link href="/custom-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
+                <Link href="/" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
                   <h3 className="font-bold mb-1">Custom Software Development</h3>
                   <p className="text-sm text-foreground/60">Enterprise software built for your business</p>
                 </Link>

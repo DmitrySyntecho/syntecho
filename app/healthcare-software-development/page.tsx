@@ -59,7 +59,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Bespoke healthcare applications built around your clinical workflows when generic platforms cannot meet your requirements.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Data Analytics',
