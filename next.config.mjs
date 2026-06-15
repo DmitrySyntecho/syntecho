@@ -9,7 +9,9 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   images: {
-    unoptimized: true,
+    // Optimization is handled by @netlify/plugin-nextjs (Netlify Image CDN).
+    // Serve modern formats and a sensible breakpoint set for responsive srcsets.
+    formats: ['image/avif', 'image/webp'],
     remotePatterns: [
       {
         protocol: 'https',
