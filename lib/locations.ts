@@ -43,6 +43,22 @@ export const REGION_SERVICES: Record<string, string> = {
   'odoo-development': 'Odoo Development',
 }
 
+// Acronyms / brand words that should not be naively title-cased.
+const ACRONYMS: Record<string, string> = {
+  ai: 'AI', it: 'IT', hr: 'HR', erp: 'ERP', crm: 'CRM', api: 'API',
+  saas: 'SaaS', iot: 'IoT', ehr: 'EHR', ux: 'UX', ui: 'UI',
+  netsuite: 'NetSuite', odoo: 'Odoo', edtech: 'EdTech', sap: 'SAP',
+}
+
+/** Turn a URL slug into a human label, e.g. "ai-software-development" -> "AI Software Development". */
+export function slugToLabel(slug: string): string {
+  if (REGION_SERVICES[slug]) return REGION_SERVICES[slug]
+  return slug
+    .split('-')
+    .map((w) => ACRONYMS[w] ?? w.charAt(0).toUpperCase() + w.slice(1))
+    .join(' ')
+}
+
 /** Detect the active city anywhere in the pathname (e.g. /nashville or /web-development/nashville). */
 export function findCity(pathname: string): City | null {
   const segs = pathname.split('/').filter(Boolean)
