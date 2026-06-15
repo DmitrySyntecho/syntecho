@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Pin the workspace root to this project so Next doesn't pick up an
+  // unrelated lockfile higher up the tree (e.g. ~/package-lock.json).
+  turbopack: {
+    root: import.meta.dirname,
+  },
   typescript: {
     ignoreBuildErrors: true,
   },
@@ -121,11 +126,13 @@ const nextConfig = {
     { source: '/houston', destination: '/locations/houston', permanent: true },
     { source: '/cleveland', destination: '/', permanent: true },
     // Old service+city pages for retired cities → city location page
-    { source: '/:service/new-york', destination: '/locations/new-york', permanent: true },
-    { source: '/:service/chicago', destination: '/locations/chicago', permanent: true },
-    { source: '/:service/houston', destination: '/locations/houston', permanent: true },
-    { source: '/:service/dallas', destination: '/locations/dallas', permanent: true },
-    { source: '/:service/cleveland', destination: '/:service', permanent: true },
+    // NOTE: exclude `locations` from :service so we don't redirect the real
+    // /locations/<city> pages onto themselves (infinite 308 loop).
+    { source: '/:service((?!locations)[^/]+)/new-york', destination: '/locations/new-york', permanent: true },
+    { source: '/:service((?!locations)[^/]+)/chicago', destination: '/locations/chicago', permanent: true },
+    { source: '/:service((?!locations)[^/]+)/houston', destination: '/locations/houston', permanent: true },
+    { source: '/:service((?!locations)[^/]+)/dallas', destination: '/locations/dallas', permanent: true },
+    { source: '/:service((?!locations)[^/]+)/cleveland', destination: '/:service', permanent: true },
     // /custom-software-development/city → root city hub pages
     { source: '/custom-software-development/west-palm-beach', destination: '/west-palm-beach', permanent: true },
     { source: '/custom-software-development/orlando', destination: '/orlando', permanent: true },

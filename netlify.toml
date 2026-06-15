@@ -1,0 +1,12 @@
+[build]
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  # LTS Node supported by Netlify; project uses pnpm (pnpm-lock.yaml).
+  NODE_VERSION = "22"
+  PNPM_VERSION = "9.15.4"
+
+# Official Next.js runtime — handles SSR, ISR, image optimization, redirects.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
