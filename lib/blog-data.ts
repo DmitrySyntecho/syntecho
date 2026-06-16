@@ -34,7 +34,7 @@ export const posts: BlogPost[] = [
     readTime: '8 min read',
     publishedAt: 'January 15, 2026',
     updatedAt: 'January 28, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: true,
     industry: 'Professional Services',
     relatedSlugs: [
@@ -91,7 +91,7 @@ The first 90 days after go-live are when most ERPs either take root or get aband
 - A backlog process for feature requests
 - Performance monitoring and optimization
 
-## The Syntheco Approach
+## The Syntecho Approach
 
 We've built our ERP implementation methodology around preventing these five mistakes. Every engagement starts with a deep systems audit, follows a phased rollout plan, includes thorough data migration, invests heavily in training, and includes 90 days of post-launch support.
 
@@ -110,7 +110,7 @@ If you're planning an ERP implementation or recovering from a failed one, we can
     readTime: '5 min read',
     publishedAt: 'January 8, 2026',
     updatedAt: 'January 8, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: true,
     industry: 'Marketing Agencies',
     relatedSlugs: [
@@ -174,7 +174,7 @@ Reporting automation isn't just about saving time. It's about making your data i
     readTime: '12 min read',
     publishedAt: 'December 20, 2025',
     updatedAt: 'January 5, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: true,
     industry: null,
     relatedSlugs: [
@@ -187,7 +187,7 @@ Reporting automation isn't just about saving time. It's about making your data i
 
 Before you can fix your systems, you need to understand them. A systems audit maps your entire operational infrastructure: what tools you use, how data flows between them, where manual work happens, and where the bottlenecks are.
 
-This checklist is the same framework we use at Syntheco when we start a new engagement. Work through it section by section, and by the end you'll have a clear picture of your systems landscape and a prioritized list of opportunities.
+This checklist is the same framework we use at Syntecho when we start a new engagement. Work through it section by section, and by the end you'll have a clear picture of your systems landscape and a prioritized list of opportunities.
 
 ## Section 1: Tool Inventory
 
@@ -259,7 +259,7 @@ Once you've completed this audit, you'll have everything you need to create a sy
     readTime: '10 min read',
     publishedAt: 'January 22, 2026',
     updatedAt: 'February 1, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: [
@@ -320,7 +320,7 @@ The companies winning with AI aren't the ones deploying the most models. They're
     readTime: '6 min read',
     publishedAt: 'December 10, 2025',
     updatedAt: 'December 10, 2025',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: 'Finance',
     relatedSlugs: [
@@ -373,7 +373,7 @@ The system doesn't replace loan officers. It handles the tedious verification wo
     readTime: '7 min read',
     publishedAt: 'January 3, 2026',
     updatedAt: 'January 20, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: [
@@ -448,7 +448,7 @@ Either way, the implementation matters more than the platform choice. A well-imp
     readTime: '15 min read',
     publishedAt: 'November 28, 2025',
     updatedAt: 'December 15, 2025',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: [
@@ -523,7 +523,7 @@ Software isn't done when it ships. Plan for:
     readTime: '6 min read',
     publishedAt: 'December 1, 2025',
     updatedAt: 'December 18, 2025',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: [
@@ -584,7 +584,7 @@ The first step is understanding what you're currently paying. Use our Business S
     readTime: '5 min read',
     publishedAt: 'November 15, 2025',
     updatedAt: 'November 15, 2025',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: 'Construction',
     relatedSlugs: [
@@ -646,7 +646,7 @@ Construction companies don't need enterprise software designed for Fortune 500 f
     readTime: '10 min read',
     publishedAt: 'February 1, 2026',
     updatedAt: 'February 1, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: ['custom-vs-saas', 'choosing-software-partner'],
@@ -760,7 +760,7 @@ Custom software isn't for everyone, but it's the right choice when your business
     readTime: '8 min read',
     publishedAt: 'February 3, 2026',
     updatedAt: 'February 3, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: ['what-is-custom-software', 'choosing-software-partner'],
@@ -857,7 +857,7 @@ Most custom software pays for itself within 12-24 months.
     readTime: '7 min read',
     publishedAt: 'February 5, 2026',
     updatedAt: 'February 5, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: ['what-is-custom-software', 'custom-software-development-costs'],
@@ -948,7 +948,7 @@ Price should be one factor, but not the deciding one. The cheapest firm often be
     readTime: '9 min read',
     publishedAt: 'February 7, 2026',
     updatedAt: 'February 7, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: ['marketing-agency-automated-client-reporting', 'construction-job-management'],
@@ -1068,7 +1068,7 @@ AI for business operations isn't about replacing humans - it's about giving them
     readTime: '10 min read',
     publishedAt: 'February 9, 2026',
     updatedAt: 'February 9, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: true,
     industry: null,
     relatedSlugs: ['odoo-vs-sap', 'custom-vs-saas'],
@@ -1182,7 +1182,7 @@ The best approach: do a proper requirements assessment and get proposals from bo
     readTime: '9 min read',
     publishedAt: 'February 11, 2026',
     updatedAt: 'February 11, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: false,
     industry: null,
     relatedSlugs: ['odoo-vs-netsuite', 'custom-vs-saas'],
@@ -1248,7 +1248,7 @@ Odoo is genuinely competitive with SAP for mid-market companies. The choice come
     readTime: '8 min read',
     publishedAt: 'February 13, 2026',
     updatedAt: 'February 13, 2026',
-    author: 'Syntheco Engineering',
+    author: 'Syntecho Engineering',
     featured: true,
     industry: null,
     relatedSlugs: ['what-is-custom-software', 'custom-software-development-costs'],

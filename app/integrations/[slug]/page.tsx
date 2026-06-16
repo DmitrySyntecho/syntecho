@@ -128,7 +128,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: integration.metaDescription,
       type: 'website',
       siteName: 'Syntecho',
-      url: `https://syntheco.dev/integrations/${slug}`,
+      url: `https://www.syntecho.com/integrations/${slug}`,
     },
     twitter: {
       card: 'summary_large_image',
@@ -136,7 +136,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: integration.metaDescription,
     },
     alternates: {
-      canonical: `https://syntheco.dev/integrations/${slug}`,
+      canonical: `https://www.syntecho.com/integrations/${slug}`,
     },
   }
 }

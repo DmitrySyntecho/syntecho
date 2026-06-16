@@ -15,7 +15,7 @@ export function generatePageMetadata(params: {
     image = '/og-image.png',
   } = params
 
-  const url = `https://syntheco.dev${path}`
+  const url = `https://www.syntecho.com${path}`
 
   return {
     title,
@@ -31,10 +31,10 @@ export function generatePageMetadata(params: {
           url: image,
           width: 1200,
           height: 630,
-          alt: 'Syntheco - Business Systems & Software Development',
+          alt: 'Syntecho - Business Systems & Software Development',
         },
       ],
-      siteName: 'Syntheco',
+      siteName: 'Syntecho',
     },
     twitter: {
       card: 'summary_large_image',
