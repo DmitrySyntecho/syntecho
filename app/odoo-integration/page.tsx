@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const relatedServices: RelatedItem[] = [
   { title: 'Odoo Development', description: 'Build custom Odoo modules, automate business workflows, and extend Odoo functionality to match your unique operational requirements.', href: '/odoo-development/' },
   { title: 'API Integration Services', description: 'Connect your business applications through secure, reliable API integrations that enable real-time data exchange across platforms.', href: '/services/api-integration-services/' },
-  { title: 'Custom Software Development', description: 'Get tailor-made software solutions designed around your specific business processes, built to scale as your organization grows.', href: '/custom-software-development/' },
+  { title: 'Custom Software Development', description: 'Get tailor-made software solutions designed around your specific business processes, built to scale as your organization grows.', href: '/' },
 ]
 
 export default function OdooIntegrationPage() {

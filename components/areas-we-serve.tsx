@@ -57,9 +57,9 @@ export function AreasWeServe({
 }
 
 const defaultLocations: AreaLocation[] = [
-  { name: 'West Palm Beach', href: '/custom-software-development/west-palm-beach/' },
-  { name: 'Orlando', href: '/custom-software-development/orlando/' },
-  { name: 'Tampa', href: '/custom-software-development/tampa/' },
-  { name: 'Raleigh', href: '/custom-software-development/raleigh/' },
-  { name: 'Nashville', href: '/custom-software-development/nashville/' },
+  { name: 'West Palm Beach', href: '/west-palm-beach' },
+  { name: 'Orlando', href: '/orlando' },
+  { name: 'Tampa', href: '/tampa' },
+  { name: 'Raleigh', href: '/raleigh' },
+  { name: 'Nashville', href: '/nashville' },
 ]

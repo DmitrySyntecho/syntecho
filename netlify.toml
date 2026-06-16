@@ -1,0 +1,168 @@
+[build]
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  # LTS Node supported by Netlify; project uses pnpm (pnpm-lock.yaml).
+  NODE_VERSION = "22"
+  PNPM_VERSION = "9.15.4"
+
+# Official Next.js runtime — handles SSR, ISR, image optimization, redirects.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Lighthouse audit after each deploy (report-only — does not fail the build).
+# Audits a representative set of page types. Add `[plugins.inputs.thresholds]`
+# (e.g. performance = 0.8) later to gate deploys on scores.
+[[plugins]]
+  package = "@netlify/plugin-lighthouse"
+
+  [plugins.inputs]
+    fail_deploy_on_score_thresholds = "false"
+
+  [[plugins.inputs.audits]]
+    path = "/"
+  [[plugins.inputs.audits]]
+    path = "web-development"
+  [[plugins.inputs.audits]]
+    path = "nashville"
+  [[plugins.inputs.audits]]
+    path = "web-development/nashville"
+  [[plugins.inputs.audits]]
+    path = "sitemap-page"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SEO redirects (Netlify edge, run before the Next handler).
+# force = true is REQUIRED: the retired page folders still exist in the build,
+# so without force Netlify would serve the stale page instead of redirecting.
+# :city is a single-segment placeholder; these folders only contain the 5 city
+# subdirs (nashville/orlando/tampa/raleigh/west-palm-beach), so it is safe.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Canonical host: apex -> www (permanent, method-preserving)
+[[redirects]]
+  from = "https://syntecho.com/*"
+  to = "https://www.syntecho.com/:splat"
+  status = 308
+  force = true
+
+# ---- Retired service+city combos: /{service}/:city -> /:city ----
+[[redirects]]
+  from = "/custom-software-development/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/software-product-development/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/dedicated-development-team/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/staff-augmentation/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/nearshore-ai-development/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/iot-software-development/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hr-management-software/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/inventory-management-software/:city"
+  to = "/:city"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/saas-brand-identity/:city"
+  to = "/:city"
+  status = 301
+  force = true
+
+# ---- Retired service roots -> / ----
+[[redirects]]
+  from = "/custom-software-development"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/software-product-development"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/dedicated-development-team"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/staff-augmentation"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/nearshore-ai-development"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/iot-software-development"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hr-management-software"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/inventory-management-software"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/saas-brand-identity"
+  to = "/"
+  status = 301
+  force = true
+
+# ---- Secondary sections + city -> section root ----
+[[redirects]]
+  from = "/about/:city"
+  to = "/about"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/contact/:city"
+  to = "/contact"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/work/:city"
+  to = "/work"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/careers/:city"
+  to = "/careers"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/resources/:city"
+  to = "/resources"
+  status = 301
+  force = true

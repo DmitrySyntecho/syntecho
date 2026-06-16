@@ -69,7 +69,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Bespoke software solutions — from admin dashboards to internal tools — that tie together your mobile app with the rest of your business systems.',
-    href: '/custom-software-development/',
+    href: '/',
   },
 ]
 

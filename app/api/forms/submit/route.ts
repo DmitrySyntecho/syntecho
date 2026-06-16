@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { sendToCtm } from '@/lib/ctm-server'
 
 export async function POST(request: NextRequest) {
   try {
@@ -11,6 +12,9 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       )
     }
+
+    // Forward to CTM FormReactor.
+    await sendToCtm(formData.ctm)
 
     // Here you can integrate with:
     // - Email service (send confirmation to user)

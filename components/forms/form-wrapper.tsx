@@ -4,6 +4,9 @@ import { useRouter } from 'next/navigation'
 import { MultiStepForm } from '@/components/forms/multi-step-form'
 import { FormConfig, FormData } from '@/lib/form-configs/types'
 import { calculateLeadScore } from '@/lib/lead-scoring'
+import { getCtmVisitorSid, type CtmSubmission } from '@/lib/ctm-client'
+
+const stringify = (v: string | string[] | undefined) => (Array.isArray(v) ? v.join(', ') : v ?? '')
 
 interface FormWrapperProps {
   config: FormConfig
@@ -16,8 +19,32 @@ export function FormWrapper({ config }: FormWrapperProps) {
     // Calculate lead score based on form responses
     const leadScore = calculateLeadScore(data)
 
+    // Forward to CTM FormReactor. Build a readable summary + custom fields from
+    // every answer (excluding contact + bookkeeping keys).
+    const skip = new Set(['name', 'email', 'phone', 'formType', 'submittedAt'])
+    const custom: Record<string, string> = {}
+    const summaryParts: string[] = []
+    for (const [key, value] of Object.entries(data)) {
+      if (skip.has(key)) continue
+      const v = stringify(value as string | string[] | undefined)
+      if (!v) continue
+      custom[key] = v
+      summaryParts.push(`${key}: ${v}`)
+    }
+    custom.form_type = config.id
+    custom.lead_score = String(leadScore.total)
+    custom.lead_category = leadScore.category
+    const ctm: CtmSubmission = {
+      caller_name: stringify(data.name),
+      email: stringify(data.email),
+      phone_number: stringify(data.phone),
+      message: summaryParts.join('\n'),
+      custom,
+      visitor_sid: getCtmVisitorSid(),
+    }
+
     try {
-      // Submit form data to API with lead score
+      // Submit form data to API with lead score; server forwards ctm to CTM.
       const response = await fetch('/api/forms/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -27,6 +54,7 @@ export function FormWrapper({ config }: FormWrapperProps) {
           leadCategory: leadScore.category,
           projectRangeMin: leadScore.projectRange.min,
           projectRangeMax: leadScore.projectRange.max,
+          ctm,
         }),
       })
 

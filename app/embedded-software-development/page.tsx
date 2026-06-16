@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 const relatedServices: RelatedItem[] = [
   { title: 'IoT Software Development', description: 'Cloud-connected IoT platforms that bridge your embedded devices to scalable backends, dashboards, and over-the-air update infrastructure.', href: '/iot-software-development/' },
-  { title: 'Custom Software Development', description: 'Bespoke software solutions built from the ground up to your specifications, from architecture design through production deployment.', href: '/custom-software-development/' },
+  { title: 'Custom Software Development', description: 'Bespoke software solutions built from the ground up to your specifications, from architecture design through production deployment.', href: '/' },
   { title: 'Data Analytics', description: 'Pipelines and dashboards that ingest telemetry from embedded and edge devices and surface actionable insights for engineering and operations teams.', href: '/data-analytics/' },
 ]
 

@@ -68,7 +68,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'API Integration',
     description: 'Connect your store with shipping providers, ERP systems, and third-party tools through robust, maintainable API integrations.',
-    href: '/custom-software-development/',
+    href: '/',
   },
 ]
 

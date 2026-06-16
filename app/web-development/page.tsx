@@ -59,7 +59,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Scalable enterprise software built around your exact business processes and workflows.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Mobile App Development',

@@ -68,7 +68,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.',
-    href: '/custom-software-development/',
+    href: '/',
   },
 ]
 

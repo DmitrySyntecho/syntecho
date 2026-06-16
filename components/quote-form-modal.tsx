@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
+import { getCtmVisitorSid } from '@/lib/ctm-client'
 
 interface QuoteFormModalProps {
   isOpen: boolean
@@ -107,6 +108,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
     setSubmitting(true)
+    const summary = `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`
     try {
       await fetch('/api/contact', {
         method: 'POST',
@@ -115,8 +117,23 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
           name: formData.name,
           email: formData.email,
           phone: formData.phone,
-          message: `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`,
+          message: summary,
           source: 'quote-form',
+          // Forwarded to CTM FormReactor server-side (key stays secret).
+          ctm: {
+            caller_name: formData.name,
+            phone_number: formData.phone,
+            email: formData.email,
+            message: summary,
+            custom: {
+              project_type: formData.projectType,
+              industry: formData.industry,
+              budget: formData.budget,
+              timeline: formData.timeline,
+              source: 'quote-form',
+            },
+            visitor_sid: getCtmVisitorSid(),
+          },
         }),
       })
       setSubmitted(true)

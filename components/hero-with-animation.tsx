@@ -1,9 +1,12 @@
 'use client'
 
 import { useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { QuoteFormModal } from '@/components/quote-form-modal'
+import { Breadcrumbs, type Crumb } from '@/components/breadcrumbs'
+import { slugToLabel } from '@/lib/locations'
 
 type AnimationType = 'code' | 'ai' | 'mobile' | 'cloud' | 'data' | 'erp' | 'web' | 'system'
 
@@ -31,6 +34,17 @@ export function HeroWithAnimation({
   animationType,
 }: HeroWithAnimationProps) {
   const [modalOpen, setModalOpen] = useState(false)
+  const pathname = usePathname() || '/'
+
+  // Breadcrumb: Syntecho > [path segments]. Last segment is the current page.
+  const segments = pathname.split('/').filter(Boolean)
+  const crumbs: Crumb[] = [
+    { label: 'Syntecho', href: '/' },
+    ...segments.map((seg, i) => ({
+      label: slugToLabel(seg),
+      href: i < segments.length - 1 ? `/${segments.slice(0, i + 1).join('/')}` : undefined,
+    })),
+  ]
 
   return (
     <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
@@ -44,6 +58,9 @@ export function HeroWithAnimation({
         />
       </div>
       <div className="relative mx-auto max-w-7xl px-6">
+        <FadeIn>
+          <Breadcrumbs items={crumbs} />
+        </FadeIn>
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
           {/* Left: Copy */}
           <div className="flex flex-col gap-5">

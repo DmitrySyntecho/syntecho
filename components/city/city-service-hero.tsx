@@ -2,9 +2,10 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import { ArrowRight, MapPin, CheckCircle2, ChevronRight } from 'lucide-react'
+import { ArrowRight, MapPin, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { QuoteFormModal } from '@/components/quote-form-modal'
+import { Breadcrumbs } from '@/components/breadcrumbs'
 
 export interface CityServiceHeroProps {
   service: string
@@ -44,15 +45,15 @@ export function CityServiceHero({
         </div>
 
         <div className="relative mx-auto max-w-7xl px-6">
-          {/* Breadcrumb */}
+          {/* Breadcrumb: Syntecho > City > Service */}
           <FadeIn>
-            <nav className="mb-6 flex items-center gap-1.5 text-xs text-muted-foreground">
-              <Link href="/" className="hover:text-primary transition-colors">Home</Link>
-              <ChevronRight className="h-3 w-3" />
-              <Link href={`/${serviceSlug}`} className="hover:text-primary transition-colors">{service}</Link>
-              <ChevronRight className="h-3 w-3" />
-              <span className="text-foreground/60">{city}</span>
-            </nav>
+            <Breadcrumbs
+              items={[
+                { label: 'Syntecho', href: '/' },
+                { label: city, href: `/${citySlug}` },
+                { label: service },
+              ]}
+            />
           </FadeIn>
 
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">

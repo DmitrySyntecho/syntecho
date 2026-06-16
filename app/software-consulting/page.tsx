@@ -63,7 +63,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Turn your consulting strategy into working software with an experienced engineering team that handles design, development, and delivery end to end.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'IT Services',

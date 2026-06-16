@@ -4,19 +4,14 @@ import Link from 'next/link'
 import { useState } from 'react'
 import {
   ArrowRight, MapPin, CheckCircle2,
-  Code, Globe, Brain, Smartphone, Target, Lightbulb,
+  Globe, Brain, Smartphone, Target, Lightbulb,
   Layers, Settings, Shield, BarChart3, Users, Cloud,
 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { QuoteFormModal } from '@/components/quote-form-modal'
+import { Breadcrumbs } from '@/components/breadcrumbs'
 
 const services = [
-  {
-    title: 'Custom Software Development',
-    description: 'Enterprise software built around your exact processes',
-    icon: Code,
-    slug: 'custom-software-development',
-  },
   {
     title: 'Web Development',
     description: 'Scalable web platforms and conversion-optimized sites',
@@ -119,6 +114,11 @@ export function CityHubPage({ city, state, region, slug, description }: CityHubP
         </div>
 
         <div className="relative mx-auto max-w-7xl px-6">
+          {/* Breadcrumb: Syntecho > City */}
+          <FadeIn>
+            <Breadcrumbs items={[{ label: 'Syntecho', href: '/' }, { label: city }]} />
+          </FadeIn>
+
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
             {/* Left: Copy */}
             <div className="flex flex-col gap-5">

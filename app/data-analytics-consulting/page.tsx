@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 const relatedServices: RelatedItem[] = [
   { title: 'Data Analytics', description: 'End-to-end analytics engineering covering data warehouses, ETL pipelines, dashboards, and predictive models built on your actual data.', href: '/data-analytics/' },
-  { title: 'Custom Software Development', description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.', href: '/custom-software-development/' },
+  { title: 'Custom Software Development', description: 'Bespoke applications built around your exact workflows, integrations, and scale requirements — from MVP to enterprise-grade systems.', href: '/' },
   { title: 'Enterprise Software Development', description: 'Large-scale, high-availability software engineered for complex organizational structures, compliance requirements, and multi-system integration.', href: '/enterprise-software-development/' },
 ]
 

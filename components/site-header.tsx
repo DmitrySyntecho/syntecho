@@ -14,13 +14,14 @@ import {
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { RegionSwitcher } from '@/components/region-switcher'
+import { findCity, regionAwareHref, type City } from '@/lib/locations'
 
 /* ────────────────────────────────────────────
    DROPDOWN DATA
    ──────────────────────────────────────────── */
 
 const servicesItemsColumn1 = [
-  { name: 'Custom Software Development', href: '/custom-software-development', icon: Code, color: 'oklch(0.58 0.23 290)' },
   { name: 'Web Development', href: '/web-development', icon: Code, color: 'oklch(0.7 0.18 250)' },
   { name: 'Mobile App Development', href: '/mobile-app-development', icon: Zap, color: 'oklch(0.72 0.15 195)' },
   { name: 'AI Software Development', href: '/ai-software-development', icon: Brain, color: 'oklch(0.72 0.19 145)' },
@@ -46,7 +47,6 @@ const industriesItemsColumn1 = [
   { name: 'Healthcare Software', href: '/healthcare-software-development', icon: Stethoscope, color: 'oklch(0.72 0.15 195)' },
   { name: 'Fintech Software', href: '/fintech-software-development', icon: DollarSign, color: 'oklch(0.72 0.19 145)' },
   { name: 'Logistics Software', href: '/logistics-software-development', icon: Route, color: 'oklch(0.75 0.18 60)' },
-  { name: 'IoT Software', href: '/iot-software-development', icon: Plug, color: 'oklch(0.58 0.23 290)' },
   { name: 'Energy Management Software', href: '/energy-software-development', icon: Zap, color: 'oklch(0.7 0.18 250)' },
   { name: 'Accounting Software', href: '/accounting-software-development', icon: BarChart3, color: 'oklch(0.72 0.19 145)' },
 ]
@@ -220,7 +220,7 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
           'rounded-xl p-2 shadow-xl glass border border-border/50 shadow-black/10',
           wide ? 'w-80' : 'w-72'
         )}>
-          {items.map((item) => (
+          {(items ?? []).map((item) => (
             <Link
               key={item.href}
               href={item.href}
@@ -293,6 +293,12 @@ export function SiteHeader() {
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
+  // Region-aware nav: when the user is on a city page, rewrite service/industry
+  // links that have a /{service}/{city} combo so the active region is preserved.
+  const city: City | null = findCity(pathname || '/')
+  const withCity = (items: NavDropdownItem[]) =>
+    items.map((i) => ({ ...i, href: regionAwareHref(i.href, city) }))
+
   // Theme-aware styling handled via CSS variables now
   const isLightPage = false // Deprecated - using CSS theme variables instead
 
@@ -336,15 +342,18 @@ export function SiteHeader() {
 
         {/* Desktop Nav — 6 dropdowns */}
         <nav className="hidden items-center gap-0.5 lg:flex">
-          <MegaMenuDropdown label="Services" id="services" icon={Cog} itemsColumn1={servicesItemsColumn1} itemsColumn2={servicesItemsColumn2} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <MegaMenuDropdown label="Services" id="services" icon={Cog} itemsColumn1={withCity(servicesItemsColumn1)} itemsColumn2={withCity(servicesItemsColumn2)} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Solutions" id="solutions" icon={Workflow} items={solutionsItems} hubHref="/solutions" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <MegaMenuDropdown label="Industries" id="industries" icon={Briefcase} itemsColumn1={industriesItemsColumn1} itemsColumn2={industriesItemsColumn2} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
+          <MegaMenuDropdown label="Industries" id="industries" icon={Briefcase} itemsColumn1={withCity(industriesItemsColumn1)} itemsColumn2={withCity(industriesItemsColumn2)} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
           <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
         </nav>
 
         {/* CTA + Theme Toggle + Mobile Toggle */}
         <div className="flex items-center gap-3">
+          <div className="hidden lg:block">
+            <RegionSwitcher />
+          </div>
           <div className="hidden lg:block">
             <ThemeToggle />
           </div>
@@ -382,9 +391,12 @@ export function SiteHeader() {
       >
         <div className="glass border-t border-border/50">
           <div className="mx-auto max-w-7xl space-y-1 overflow-y-auto px-6 py-4" style={{ maxHeight: '75vh' }}>
-            <MobileAccordion label="Services" id="services" items={servicesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <div className="mb-1 border-b border-border/30 pb-2">
+              <RegionSwitcher />
+            </div>
+            <MobileAccordion label="Services" id="services" items={withCity(servicesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Solutions" id="solutions" items={solutionsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Industries" id="industries" items={industriesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Industries" id="industries" items={withCity(industriesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
             <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
 

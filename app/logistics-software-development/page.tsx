@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Purpose-built logistics platforms engineered to your operational requirements, integration landscape, and scaling needs.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'Mobile App Development',

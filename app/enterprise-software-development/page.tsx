@@ -58,7 +58,7 @@ const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
     description: 'Commission purpose-built software that fits your exact workflows, integrates with your existing stack, and scales as your organization expands.',
-    href: '/custom-software-development/',
+    href: '/',
   },
   {
     title: 'ERP Software Development',

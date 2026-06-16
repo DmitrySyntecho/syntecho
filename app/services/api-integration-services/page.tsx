@@ -181,7 +181,7 @@ export default function APIIntegrationServices() {
             </div>
 
             <div className="mt-6 text-sm text-foreground/60">
-              Based in <Link href="/custom-software-development/west-palm-beach/" className="text-primary hover:underline">West Palm Beach</Link>, serving South Florida and beyond.
+              Based in <Link href="/west-palm-beach" className="text-primary hover:underline">West Palm Beach</Link>, serving South Florida and beyond.
             </div>
 
             {/* Hero Support Points */}
