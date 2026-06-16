@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react'
 import { Lock, Phone } from 'lucide-react'
 import { Question } from '@/lib/form-configs/types'
+import { formatUsPhone } from '@/lib/format'
 
 interface FormStepProps {
   question: Question
@@ -161,9 +162,10 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
           <input
             ref={inputRef}
             type="tel"
-            placeholder={question.placeholder || '+1 (555) 000-0000'}
+            placeholder={question.placeholder || '(555) 000-0000'}
+            inputMode="tel"
             value={selectedAnswer || ''}
-            onChange={e => onAnswer(e.target.value)}
+            onChange={e => onAnswer(formatUsPhone(e.target.value))}
             onKeyDown={handleKeyDown}
             disabled={isLoading}
             className={`w-full px-4 py-3 text-lg border-2 rounded-b-lg focus:outline-none focus:ring-1 bg-background text-foreground placeholder:text-foreground/40 disabled:opacity-50 disabled:cursor-not-allowed transition-all ${
