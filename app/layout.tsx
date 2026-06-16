@@ -43,23 +43,9 @@ export const metadata: Metadata = {
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
     images: ['https://syntecho.com/syntecho_og_image.png'],
   },
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  // Icons are provided via the Next.js file convention: app/icon.svg,
+  // app/apple-icon.png, app/favicon.ico. Next emits versioned (cache-busted)
+  // <link> tags automatically, so updated icons refresh in browsers.
   robots: {
     index: true,
     follow: true,
