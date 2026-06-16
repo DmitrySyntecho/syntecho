@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
 import { getCtmVisitorSid } from '@/lib/ctm-client'
+import { formatUsPhone } from '@/lib/format'
 
 interface QuoteFormModalProps {
   isOpen: boolean
@@ -228,8 +229,9 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                     </label>
                     <input
                       type="tel"
+                      inputMode="tel"
                       value={formData.phone}
-                      onChange={e => setFormData(p => ({ ...p, phone: e.target.value }))}
+                      onChange={e => setFormData(p => ({ ...p, phone: formatUsPhone(e.target.value) }))}
                       className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
                       placeholder="(555) 000-0000"
                     />
