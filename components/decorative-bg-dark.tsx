@@ -153,13 +153,15 @@ function AutomationLines() {
     <>
       <ScatteredDots />
 
-      {/* === Main data flow path (curved) === */}
-      <path d="M 5%,50% C 20%,30% 35%,65% 50%,42%" fill="none" stroke="oklch(0.7 0.14 200 / 0.22)" strokeWidth="1" />
-      <path d="M 50%,42% C 65%,20% 80%,55% 95%,38%" fill="none" stroke="oklch(0.65 0.18 290 / 0.18)" strokeWidth="1" />
-
-      {/* === Secondary flow === */}
-      <path d="M 10%,25% C 25%,20% 35%,35% 45%,28%" fill="none" stroke="oklch(0.65 0.18 290 / 0.12)" strokeWidth="0.8" />
-      <path d="M 55%,65% C 65%,70% 75%,60% 90%,72%" fill="none" stroke="oklch(0.6 0.2 310 / 0.12)" strokeWidth="0.8" />
+      {/* === Curved data-flow paths === */}
+      {/* Nested viewBox so path coords can use a 0–100 space (SVG <path d> does
+          not accept % units; the outer svg's %-based lines/dots are untouched). */}
+      <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" style={{ overflow: 'visible' }}>
+        <path d="M 5,50 C 20,30 35,65 50,42" fill="none" stroke="oklch(0.7 0.14 200 / 0.22)" strokeWidth="1" vectorEffect="non-scaling-stroke" />
+        <path d="M 50,42 C 65,20 80,55 95,38" fill="none" stroke="oklch(0.65 0.18 290 / 0.18)" strokeWidth="1" vectorEffect="non-scaling-stroke" />
+        <path d="M 10,25 C 25,20 35,35 45,28" fill="none" stroke="oklch(0.65 0.18 290 / 0.12)" strokeWidth="0.8" vectorEffect="non-scaling-stroke" />
+        <path d="M 55,65 C 65,70 75,60 90,72" fill="none" stroke="oklch(0.6 0.2 310 / 0.12)" strokeWidth="0.8" vectorEffect="non-scaling-stroke" />
+      </svg>
 
       {/* === Branch connections === */}
       <line x1="20%" y1="38%" x2="20%" y2="18%" stroke="oklch(0.65 0.18 290 / 0.14)" strokeWidth="0.8" />

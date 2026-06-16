@@ -332,3 +332,50 @@
     @apply border-b border-border/30 px-4 py-3 text-sm text-foreground/70;
   }
 }
+
+/* ── Clickable cursor ──────────────────────────────────────────────────────
+   Tailwind v4's Preflight no longer sets cursor:pointer on <button>, so
+   restore it for all interactive elements. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  label[for],
+  summary,
+  select,
+  a[href] {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+
+/* ── CTA attention pulse ───────────────────────────────────────────────────
+   Subtle expanding glow ring to draw the eye to the primary hero CTA. */
+@keyframes cta-attention {
+  0%   { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0.5); }
+  70%  { box-shadow: 0 0 0 10px oklch(0.58 0.23 290 / 0); }
+  100% { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0); }
+}
+@layer utilities {
+  .cta-attention {
+    animation: cta-attention 2.6s ease-out infinite;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta-attention { animation: none; }
+}
+
+/* Hero decorative connector lines — fade in after the cards appear. */
+@keyframes hero-connector-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.hero-connector {
+  opacity: 0;
+  animation: hero-connector-in 0.6s ease-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-connector { opacity: 1; animation: none; }
+}
