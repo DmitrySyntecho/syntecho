@@ -39,12 +39,10 @@
 # subdirs (nashville/orlando/tampa/raleigh/west-palm-beach), so it is safe.
 # ─────────────────────────────────────────────────────────────────────────────
 
-# Canonical host: apex -> www (permanent, method-preserving)
-[[redirects]]
-  from = "https://syntecho.com/*"
-  to = "https://www.syntecho.com/:splat"
-  status = 308
-  force = true
+# Canonical host (apex -> www) is handled by Netlify's Primary Domain setting
+# (Domain management). A manual rule here fights Netlify's built-in www<->apex
+# redirect and causes an ERR_TOO_MANY_REDIRECTS loop, so it is intentionally
+# omitted. Set the Primary Domain to www.syntecho.com in the Netlify dashboard.
 
 # ---- Retired service+city combos: /{service}/:city -> /:city ----
 [[redirects]]
