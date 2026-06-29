@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/contact',
   },
-  title: 'Contact Syntecho | Get a Free Consultation',
+  title: 'Contacts | Syntecho',
   description: 'Get in touch with Syntecho for custom software development, IT consulting, and system integration. Book a free strategy call today.',
 }
 
@@ -44,7 +44,7 @@ export default function ContactPage() {
           <FadeIn>
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
             <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              Contact Our Team
+              Contact Our Software Development Experts
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
               Tell us about your project and we&apos;ll come back with a clear plan — no sales pitch, just a real conversation.

@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/careers',
   },
-  title: 'Careers at Syntecho | Software Development Jobs',
-  description: 'Explore career opportunities at Syntecho. We hire talented software engineers, AI developers, and technical consultants who want to build real business systems.',
+  title: 'Careers at Syntecho | Join Our Tech Team',
+  description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants.',
 }
 
 const perks = [
@@ -61,7 +61,7 @@ export default function CareersPage() {
               </FadeIn>
               <FadeIn delay={100}>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  Build Real Systems. Work With Great People.
+                  Join the Syntecho Engineering Team
                 </h1>
               </FadeIn>
               <FadeIn delay={180}>

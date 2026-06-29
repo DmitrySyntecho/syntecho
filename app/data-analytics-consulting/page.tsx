@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting',
   },
-  title: 'Data Analytics Consulting Company | Syntecho',
-  description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
+  title: 'Data Analytics Consulting firm in USA | Syntecho',
+  description: "Transform your data into strategic insights with Syntecho's analytics consulting in the USA. We help you make smarter, faster business decisions.",
   keywords: 'data analytics consulting, data analytics services, business intelligence consulting',
   openGraph: {
-    title: 'Data Analytics Consulting Company | Syntecho',
-    description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
+    title: 'Data Analytics Consulting firm in USA | Syntecho',
+    description: "Transform your data into strategic insights with Syntecho's analytics consulting in the USA. We help you make smarter, faster business decisions.",
     type: 'website',
   },
 }
@@ -27,7 +27,7 @@ export default function DataAnalyticsConsultingPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Data Analytics Consulting Company for Actionable Business Insights"
+        title="Data Analytics Consulting Company in United States"
         description="Syntecho delivers data analytics consulting that transforms raw data into strategic business intelligence, driving informed decisions and competitive advantage."
         bullets={['Data strategy and roadmap aligned to business goals', 'BI tool selection, implementation, and training', 'Data governance, quality, and pipeline architecture', 'Ongoing analytics consulting and reporting optimization']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}

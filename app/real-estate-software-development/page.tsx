@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development',
   },
-  title: 'Real Estate Software Development Company | Syntecho',
-  description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
+  title: 'Real Estate Software Development Company in USA | Syntecho',
+  description: "Transform your real estate business with Syntecho's custom software in the USA, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',
   openGraph: {
-    title: 'Real Estate Software Development Company | Syntecho',
-    description: 'Syntecho builds property management platforms, MLS integrations, and CRM systems for real estate businesses.',
+    title: 'Real Estate Software Development Company in USA | Syntecho',
+    description: "Transform your real estate business with Syntecho's custom software in the USA, built to streamline listings, client management, and transaction workflows.",
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function RealEstateSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Real Estate Software Development Company for Property & CRM Platforms"
+        title="Real Estate Software Development Company in United States"
         description="Syntecho builds real estate software that streamlines operations and improves customer experience. From property management to marketplaces, we deliver solutions that scale your business."
         bullets={['Property listing management with MLS and IDX integration', 'CRM tools for lead tracking and agent productivity', 'Transaction management, e-signature, and document workflows', 'Rental management portals for landlords and tenants']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}

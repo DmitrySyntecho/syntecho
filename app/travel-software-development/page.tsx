@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development',
   },
-  title: 'Travel Software Development Company | Syntecho',
-  description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+  title: 'Travel Software Development Company in USA | Syntecho',
+  description: 'Syntecho specializes in custom travel software in the USA, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development, booking system, travel reservation, tourism software, hospitality platform',
   openGraph: {
-    title: 'Travel Software Development Company | Syntecho',
-    description: 'Syntecho is a trusted travel software development company building custom travel portals, booking engines, and travel management platforms.',
+    title: 'Travel Software Development Company in USA | Syntecho',
+    description: 'Syntecho specializes in custom travel software in the USA, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function TravelSoftwarePage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Travel Software Development Company for Booking & Portal Solutions"
+        title="Travel Software Development Company in United States"
         description="Syntecho builds travel software platforms for tourism and hospitality. From booking systems to destination management, we deliver travel solutions that drive revenue."
         bullets={['Booking engines with real-time availability and pricing', 'GDS integration with Amadeus, Sabre, and Travelport', 'Itinerary management, notifications, and traveler portals', 'Loyalty programs and dynamic pricing automation']}
         primaryCTA={{ text: 'Get a Quote', href: '/contact' }}

@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development',
   },
-  title: 'ERP Software Development Company | Syntecho',
-  description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
+  title: 'ERP Software Development Services in USA | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in the USA, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',
   openGraph: {
-    title: 'ERP Software Development Company | Syntecho',
-    description: 'Syntecho delivers custom ERP software to streamline operations, integrate workflows, and scale enterprise processes efficiently.',
+    title: 'ERP Software Development Services in USA | Syntecho',
+    description: "Transform your operations with Syntecho's custom ERP solutions in the USA, unifying business workflows to drive efficiency, visibility, and long-term growth.",
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function ERPSoftwareDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="ERP Software Development Company for Custom Business Systems"
+        title="Business Software Solutions & Custom ERP Systems in United States"
         description="Syntecho implements and customizes ERP systems that unify your operations. From Odoo to custom solutions, we build systems that work exactly how your business works."
         bullets={[
           'Full Odoo implementation and custom module development',

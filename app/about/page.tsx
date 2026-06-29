@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/about',
   },
-  title: 'About Syntecho | Custom Software & AI Automation Company',
-  description: 'Syntecho is a custom software development company that builds business systems, AI automation, and ERP integrations for growing companies across the US.',
+  title: 'About US | Syntecho',
+  description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
 }
 
 const values = [
@@ -68,7 +68,7 @@ export default function AboutPage() {
               </FadeIn>
               <FadeIn delay={100}>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  Building the Systems That Power Business Growth
+                  About Syntecho: Engineering Business Growth
                 </h1>
               </FadeIn>
               <FadeIn delay={180}>

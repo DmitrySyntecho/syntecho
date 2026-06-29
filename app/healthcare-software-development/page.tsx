@@ -8,15 +8,15 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Healthcare Software Development Company | Syntecho',
-  description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+  title: 'Healthcare Software Development Company in USA | Syntecho',
+  description: 'Syntecho specializes in healthcare software development in the USA. Partner with us to enhance patient care and streamline operations effectively.',
   keywords: 'healthcare software development, healthcare software development company, medical software development, EHR development, HIPAA compliance, healthcare IT',
   alternates: {
     canonical: '/healthcare-software-development',
   },
   openGraph: {
-    title: 'Healthcare Software Development Company | Syntecho',
-    description: 'Syntecho builds HIPAA-compliant EHR systems, telemedicine platforms, and patient management solutions for healthcare providers.',
+    title: 'Healthcare Software Development Company in USA | Syntecho',
+    description: 'Syntecho specializes in healthcare software development in the USA. Partner with us to enhance patient care and streamline operations effectively.',
     type: 'website',
     url: 'https://www.syntecho.com/healthcare-software-development',
   },
@@ -77,7 +77,7 @@ export default function HealthcareSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Healthcare Software Development Company for HIPAA-Compliant Systems"
+        title="Healthcare Software Development Company in United States"
         description="Syntecho builds HIPAA-compliant healthcare software that improves patient outcomes. From EHR systems to telemedicine platforms, we deliver secure, scalable solutions for modern healthcare."
         bullets={[
           'HIPAA-compliant architecture with encrypted data at rest and in transit',
