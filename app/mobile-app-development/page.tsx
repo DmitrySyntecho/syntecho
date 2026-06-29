@@ -8,15 +8,15 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Mobile App Development Company | Syntecho',
-  description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+  title: 'Mobile App Development Company in USA| Syntecho',
+  description: 'Partner with a leading mobile app development company in USA. We specialize in creating exceptional iOS and Android experiences that drive results.',
   keywords: 'mobile app development, mobile app development company, mobile app development agency, mobile software development, iOS Android development, app developers',
   alternates: {
     canonical: '/mobile-app-development',
   },
   openGraph: {
-    title: 'Mobile App Development Company | Syntecho',
-    description: 'Syntecho builds custom iOS, Android, and cross-platform mobile apps for startups and enterprise businesses.',
+    title: 'Mobile App Development Company in USA| Syntecho',
+    description: 'Partner with a leading mobile app development company in USA. We specialize in creating exceptional iOS and Android experiences that drive results.',
     type: 'website',
     url: 'https://www.syntecho.com/mobile-app-development',
   },
@@ -77,7 +77,7 @@ export default function MobileAppDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Mobile App Development Company for iOS & Android Experiences"
+        title="Mobile App Development Company for iOS & Android Experiences in United States"
         description="Syntecho builds native and cross-platform mobile applications that engage users and drive business results. From concept to App Store, we handle everything."
         bullets={[
           'Native iOS and Android apps with exceptional performance',

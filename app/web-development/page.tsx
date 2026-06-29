@@ -8,15 +8,15 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Web Development Company | Web Design | Syntecho',
-  description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+  title: 'Web Development Company in USA | Syntecho',
+  description: 'Elevate your online presence with our expert web development company in the USA, focused on creating scalable digital products that drive success.',
   keywords: 'web development, web development company, web design, web design and development, website development, web development services',
   alternates: {
     canonical: '/web-development',
   },
   openGraph: {
-    title: 'Web Development Company | Web Design | Syntecho',
-    description: 'Syntecho is a top-rated web development company offering web design and development services for fast, scalable, conversion-optimized websites.',
+    title: 'Web Development Company in USA | Syntecho',
+    description: 'Elevate your online presence with our expert web development company in the USA, focused on creating scalable digital products that drive success.',
     type: 'website',
     url: 'https://www.syntecho.com/web-development',
   },
@@ -77,7 +77,7 @@ export default function WebDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Web Development Company for Scalable Digital Products"
+        title="Web Development Company in United States for Scalable Digital Products"
         description="Syntecho builds custom web applications that scale with your business. From responsive websites to complex web platforms, we deliver solutions that work."
         bullets={[
           'Custom web apps built with modern React and Next.js stacks',

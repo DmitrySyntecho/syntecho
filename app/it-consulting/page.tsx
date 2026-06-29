@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting',
   },
-  title: 'IT Consulting Company for Small Business | Syntecho',
-  description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+  title: 'IT service company in USA | Syntecho',
+  description: 'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based in USA',
   keywords: 'IT consulting, IT consulting company, IT support, IT support for small business, IT management company, IT consulting services, managed IT support',
   openGraph: {
-    title: 'IT Consulting Company for Small Business | Syntecho',
-    description: 'Syntecho is a trusted IT consulting company offering expert IT support for small businesses and enterprises to optimize technology strategy.',
+    title: 'IT service company in USA | Syntecho',
+    description: 'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based in USA',
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function ITConsultingPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="IT Consulting & Managed Support for Growing Businesses"
+        title="IT Consulting & Managed Service Company in United States"
         description="Strategic IT consulting that aligns technology with your business goals. We help you navigate digital transformation, optimize costs, and build resilient infrastructure."
         bullets={[
           'Technology roadmaps aligned with your business objectives',

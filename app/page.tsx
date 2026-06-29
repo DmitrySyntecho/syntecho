@@ -1,29 +1,32 @@
 // Rebuild trigger — deploy
-import { HeroSection } from '@/components/home/hero-section'
-import { ClientLogoBanner } from '@/components/client-logo-banner'
-import { IntegrationsSection } from '@/components/home/integrations-section'
-import { ProblemSection } from '@/components/home/problem-section'
-import { SolutionSection } from '@/components/home/solution-section'
-import { ServicesGridSection } from '@/components/home/services-grid-section'
-import { IndustriesSection } from '@/components/home/industries-section'
-import { ProcessSection } from '@/components/home/process-section'
-import { FAQSection } from '@/components/home/faq-section'
-import { CTASection } from '@/components/home/cta-section'
+import { HeroSection } from '@/components/home/hero-section';
+import { ClientLogoBanner } from '@/components/client-logo-banner';
+import { IntegrationsSection } from '@/components/home/integrations-section';
+import { ProblemSection } from '@/components/home/problem-section';
+import { SolutionSection } from '@/components/home/solution-section';
+import { ServicesGridSection } from '@/components/home/services-grid-section';
+import { IndustriesSection } from '@/components/home/industries-section';
+import { ProcessSection } from '@/components/home/process-section';
+import { FAQSection } from '@/components/home/faq-section';
+import { CTASection } from '@/components/home/cta-section';
 
 export const metadata = {
-  title: { absolute: 'Custom Software Development Company | Syntecho' },
-  description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
-  keywords: 'custom software development company, software development company, custom software development, software development services, software development agency',
+  title: { absolute: 'Custom Software Development Company in USA | Syntecho' },
+  description:
+    'Discover a leading software development company in USA, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',
+  keywords:
+    'custom software development company, software development company, custom software development, software development services, software development agency',
   alternates: {
     canonical: 'https://www.syntecho.com',
   },
   openGraph: {
-    title: 'Custom Software Development Company | Syntecho',
-    description: 'Syntecho is a custom software development company specializing in web development, AI solutions, IT consulting, and ERP integrations for growing businesses.',
+    title: 'Custom Software Development Company in USA | Syntecho',
+    description:
+      'Discover a leading software development company in USA, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',
     type: 'website',
     url: 'https://www.syntecho.com',
   },
-}
+};
 
 export default function HomePage() {
   return (
@@ -49,5 +52,5 @@ export default function HomePage() {
       {/* 9. Final CTA */}
       <CTASection />
     </>
-  )
+  );
 }
