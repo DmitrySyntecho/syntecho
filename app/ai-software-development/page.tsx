@@ -8,15 +8,15 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'AI Software Development Company | Syntecho',
-  description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
+  title: 'AI Software Development Company in USA | Syntecho',
+  description: 'Syntecho specializes in AI software development in USA, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
   keywords: 'AI software development, AI/ML development, machine learning development, AI development company, artificial intelligence solutions, custom AI services',
   alternates: {
     canonical: '/ai-software-development',
   },
   openGraph: {
-    title: 'AI Software Development Company | Syntecho',
-    description: 'Syntecho builds intelligent AI-powered applications, machine learning models, and automation solutions for enterprise businesses.',
+    title: 'AI Software Development Company in USA | Syntecho',
+    description: 'Syntecho specializes in AI software development in USA, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
     type: 'website',
     url: 'https://www.syntecho.com/ai-software-development',
   },
@@ -77,7 +77,7 @@ export default function AISoftwareDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="AI Software Development Company for Intelligent Automation"
+        title="AI Software Development Company in United States"
         description="Syntecho builds custom AI and machine learning solutions that automate workflows, improve decisions, and create competitive advantages. From strategy to deployment, we deliver AI that works."
         bullets={[
           'Custom AI models trained on your specific business data',

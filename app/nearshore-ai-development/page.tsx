@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development',
   },
-  title: 'Nearshore AI Development Company | Syntecho',
-  description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
+  title: 'Nearshore AI Development Company in USA | Syntecho',
+  description: 'Nearshore AI development for US businesses. We provide skilled AI engineers to build machine learning, NLP & automation solutions at competitive rates.',
   keywords: 'nearshore AI development, nearshore software development, AI development company, software outsourcing',
   openGraph: {
-    title: 'Nearshore AI Software Development Company | Syntecho',
-    description: 'Syntecho is a nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
+    title: 'Nearshore AI Development Company in USA | Syntecho',
+    description: 'Nearshore AI development for US businesses. We provide skilled AI engineers to build machine learning, NLP & automation solutions at competitive rates.',
     type: 'website',
   },
 }
@@ -27,7 +27,7 @@ export default function NearshoreAIDevelopmentPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Nearshore AI Software Development Company for US Businesses"
+        title="Nearshore AI Software Development Services in USA"
         description="Syntecho delivers nearshore AI development with US-based oversight, combining cost efficiency with quality assurance for your AI projects."
         bullets={['Top AI engineers available in your timezone', 'Dedicated team model with full-time commitment', 'English-fluent teams with strong technical expertise', 'Cost-effective rates without sacrificing quality']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}

@@ -170,7 +170,7 @@ export function HeroSection() {
 
             <FadeIn delay={100}>
               <h1 className="text-3xl font-bold leading-[1.1] tracking-tight text-balance text-white sm:text-4xl lg:text-5xl xl:text-[3.2rem]">
-                Software Development Company Built for Business Growth
+                Software Development Company in United States Built for Business Growth
               </h1>
             </FadeIn>
 

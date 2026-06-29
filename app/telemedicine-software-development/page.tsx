@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development',
   },
-  title: 'Telemedicine Software Development | Syntecho',
-  description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
+  title: 'Telemedicine Software Development Company in USA | Syntecho',
+  description: 'Partner with Syntecho for telemedicine software development in the USA. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',
   keywords: 'telemedicine software development, telehealth platform, remote care software, virtual healthcare',
   openGraph: {
-    title: 'Telemedicine Software Development Company | Syntecho',
-    description: 'Syntecho is a trusted telemedicine software development company helping healthcare providers build custom telehealth platforms and remote care solutions.',
+    title: 'Telemedicine Software Development Company in USA | Syntecho',
+    description: 'Partner with Syntecho for telemedicine software development in the USA. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',
     type: 'website',
   },
 }
@@ -28,7 +28,7 @@ export default function TelemedicineSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Telemedicine Software Development Company for Remote Patient Care"
+        title="Telemedicine Software Development Company in United States"
         description="Syntecho builds HIPAA-compliant telemedicine platforms that enable secure video consultations, patient monitoring, and remote healthcare delivery."
         bullets={['HIPAA-compliant video consultations and patient portals', 'Appointment scheduling and automated reminders', 'EHR integration and secure medical record access', 'Prescription management and e-prescribing workflows']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}

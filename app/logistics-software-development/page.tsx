@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/logistics-software-development',
   },
-  title: 'Logistics Software Development Company | Syntecho',
-  description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+  title: 'Logistics Software Development Company in USA | Syntecho',
+  description: 'Transform your logistics operations with Syntecho, a premier software development company in the USA, specializing in tailored solutions for your business needs.',
   keywords: 'logistics software development, logistics software, supply chain software, fleet management, warehouse management, transportation software, logistics platform',
   openGraph: {
-    title: 'Logistics Software Development Company | Syntecho',
-    description: 'Syntecho builds custom fleet management, supply chain, and warehouse management software for logistics businesses.',
+    title: 'Logistics Software Development Company in USA | Syntecho',
+    description: 'Transform your logistics operations with Syntecho, a premier software development company in the USA, specializing in tailored solutions for your business needs.',
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function LogisticsSoftwareDevPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Logistics Software Development for Supply Chain Automation"
+        title="Logistics Software Development Company in United States"
         description="Syntecho builds logistics software that optimizes your supply chain. From fleet tracking to warehouse management, we deliver systems that reduce costs and improve efficiency."
         bullets={[
           'Real-time fleet tracking and route optimization',

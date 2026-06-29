@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting',
   },
-  title: 'Software Consulting Company | Software Development Consultant | Syntecho',
-  description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+  title: 'Software Consulting Company in USA | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in the USA. We plan, architect, and deliver complex software initiatives with precision.",
   keywords: 'software consulting, software development consulting, technology consulting, software architecture, digital transformation consulting',
   openGraph: {
-    title: 'Software Consulting Company | Syntecho',
-    description: 'Syntecho is a leading software consulting company helping businesses plan, design, and execute complex software projects.',
+    title: 'Software Consulting Company in USA | Syntecho',
+    description: "Unlock your business potential with Syntecho's software consulting in the USA. We plan, architect, and deliver complex software initiatives with precision.",
     type: 'website',
   },
 }
@@ -76,7 +76,7 @@ export default function SoftwareConsultingPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="Software Consulting Services for Technology Strategy"
+        title="Software Consulting Company in United States"
         description="Syntecho provides strategic software consulting that aligns technology with business goals. Expert guidance on architecture, transformation, and digital initiatives."
         bullets={['Technology assessments and architectural recommendations', 'Build-vs-buy analysis and vendor evaluation support', 'Code quality audits and technical debt remediation', 'Agile coaching and software delivery process improvement']}
         primaryCTA={{ text: 'Get a Consultation', href: '/contact' }}

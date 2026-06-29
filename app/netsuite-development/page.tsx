@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/netsuite-development',
   },
-  title: 'NetSuite Development Services | Syntecho',
-  description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.',
+  title: 'NetSuite Development Services in USA | Syntecho',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in the USA. We configure and optimize your NetSuite ERP for peak business performance.",
   keywords: 'NetSuite developer, NetSuite development, NetSuite API development, NetSuite customization, ERP implementation',
   openGraph: {
-    title: 'NetSuite Development Services | Syntecho',
-    description: 'Syntecho provides expert NetSuite development, customization, integration, and implementation services for growing businesses.',
+    title: 'NetSuite Development Services in USA | Syntecho',
+    description: "Unlock the full potential of NetSuite with Syntecho's services in the USA. We configure and optimize your NetSuite ERP for peak business performance.",
     type: 'website',
   },
 }
@@ -27,7 +27,7 @@ export default function NetsuiteDeveloperPage() {
   return (
     <main>
       <HeroWithAnimation
-        title="NetSuite Developer Services for Custom ERP Integrations"
+        title="NetSuite Developer Services Company in United States"
         description="Syntecho provides expert NetSuite development and customization services to maximize your ERP investment and streamline business operations."
         bullets={['NetSuite SuiteScript customization and SuiteFlow automation', 'Custom NetSuite modules, dashboards, and saved searches', 'Integration with Shopify, Salesforce, and third-party tools', 'NetSuite data migration and system health optimization']}
         primaryCTA={{ text: 'Get a Free Consultation', href: '/contact' }}

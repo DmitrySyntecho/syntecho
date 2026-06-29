@@ -4,13 +4,13 @@ import { MapPin, ArrowRight, CheckCircle2 } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 
 export const metadata: Metadata = {
-  title: 'Locations | Software Development Company | Syntecho',
+  title: 'Locations | Syntecho',
   description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
   alternates: {
     canonical: '/locations',
   },
   openGraph: {
-    title: 'Locations | Software Development Company | Syntecho',
+    title: 'Locations | Syntecho',
     description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
     type: 'website',
     url: 'https://www.syntecho.com/locations',
@@ -139,7 +139,7 @@ export default function LocationsPage() {
               </FadeIn>
               <FadeIn delay={100}>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  Serving Businesses Across the US
+                  Locations We Serve
                 </h1>
               </FadeIn>
               <FadeIn delay={180}>
