@@ -62,4 +62,5 @@ const defaultLocations: AreaLocation[] = [
   { name: 'Tampa', href: '/tampa' },
   { name: 'Raleigh', href: '/raleigh' },
   { name: 'Nashville', href: '/nashville' },
+  { name: 'New York', href: '/new-york' },
 ]

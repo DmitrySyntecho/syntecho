@@ -29,7 +29,7 @@ export function ServiceFAQ({ faqs }: { faqs: { question: string; answer: string 
           <div
             className={cn(
               'overflow-hidden transition-all duration-300',
-              openIndex === index ? 'max-h-40 pb-4' : 'max-h-0'
+              openIndex === index ? 'max-h-[32rem] pb-4' : 'max-h-0'
             )}
           >
             <p className="px-6 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>

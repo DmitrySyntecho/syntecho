@@ -4,8 +4,13 @@ export interface City {
   state: string
 }
 
-/** The 5 primary cities that have full /{service}/{city} combo pages + a /{city} hub. */
+/**
+ * Primary cities surfaced in the region switcher.
+ * Most support the full region-service matrix; New York currently supports
+ * a curated subset of service combo pages.
+ */
 export const CITIES: City[] = [
+  { slug: 'new-york', name: 'New York', state: 'New York' },
   { slug: 'nashville', name: 'Nashville', state: 'Tennessee' },
   { slug: 'orlando', name: 'Orlando', state: 'Florida' },
   { slug: 'tampa', name: 'Tampa', state: 'Florida' },
@@ -14,9 +19,8 @@ export const CITIES: City[] = [
 ]
 
 /**
- * Services that have valid /{service}/{city} combo pages for all 5 cities,
- * AFTER retirements (excludes the 8 retired services, custom-software-development,
- * and the about/contact/work/careers/resources sections). slug -> display name.
+ * Services that participate in the region-aware city switching system.
+ * Slug -> display name.
  */
 export const REGION_SERVICES: Record<string, string> = {
   'web-development': 'Web Development',
@@ -41,6 +45,17 @@ export const REGION_SERVICES: Record<string, string> = {
   'travel-software-development': 'Travel Software Development',
   'netsuite-development': 'NetSuite Development',
   'odoo-development': 'Odoo Development',
+}
+
+const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
+  'new-york': [
+    'web-development',
+    'mobile-app-development',
+    'ai-software-development',
+    'it-consulting',
+    'enterprise-software-development',
+    'saas-development',
+  ],
 }
 
 // Acronyms / brand words that should not be naively title-cased.
@@ -83,11 +98,17 @@ export function cityServiceHref(serviceSlug: string, citySlug: string): string {
   return `/${serviceSlug}/${citySlug}`
 }
 
+export function citySupportsService(city: City, serviceSlug: string): boolean {
+  const override = CITY_SERVICE_OVERRIDES[city.slug]
+  if (override) return override.includes(serviceSlug)
+  return isRegionService(serviceSlug)
+}
+
 /** Rewrite a service link to carry the active city when a combo exists. */
 export function regionAwareHref(href: string, city: City | null): string {
   if (!city) return href
   const slug = href.replace(/^\//, '').replace(/\/$/, '')
-  return isRegionService(slug) ? cityServiceHref(slug, city.slug) : href
+  return citySupportsService(city, slug) ? cityServiceHref(slug, city.slug) : href
 }
 
 /**
@@ -99,6 +120,6 @@ export function switchCityHref(pathname: string, city: City | null): string {
   if (!city) {
     return service ? `/${service}` : '/locations'
   }
-  if (service) return cityServiceHref(service, city.slug)
+  if (service) return citySupportsService(city, service) ? cityServiceHref(service, city.slug) : `/${city.slug}`
   return `/${city.slug}`
 }

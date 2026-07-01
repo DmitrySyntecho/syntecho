@@ -269,12 +269,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: 'https://www.syntecho.com/locations/new-york',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
       url: 'https://www.syntecho.com/west-palm-beach',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1230,6 +1224,48 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/it-security-services/nashville',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/ai-software-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/mobile-app-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/it-consulting/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/saas-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/enterprise-software-development/new-york',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
