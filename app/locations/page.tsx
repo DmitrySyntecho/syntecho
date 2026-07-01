@@ -57,7 +57,7 @@ const locationsByState = [
     cities: [
       {
         name: 'New York City',
-        href: '/locations/new-york/',
+        href: '/new-york/',
         description: 'Partnering with NYC fintech, media, and enterprise companies on scalable software systems and AI automation.',
       },
     ],

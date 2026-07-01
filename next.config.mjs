@@ -128,14 +128,12 @@ const nextConfig = {
     },
     // Old city homepages (SEO Core) → new city location pages
     { source: '/dallas', destination: '/locations/dallas', permanent: true },
-    { source: '/new-york', destination: '/locations/new-york', permanent: true },
     { source: '/chicago', destination: '/locations/chicago', permanent: true },
     { source: '/houston', destination: '/locations/houston', permanent: true },
     { source: '/cleveland', destination: '/', permanent: true },
     // Old service+city pages for retired cities → city location page
     // NOTE: exclude `locations` from :service so we don't redirect the real
     // /locations/<city> pages onto themselves (infinite 308 loop).
-    { source: '/:service((?!locations)[^/]+)/new-york', destination: '/locations/new-york', permanent: true },
     { source: '/:service((?!locations)[^/]+)/chicago', destination: '/locations/chicago', permanent: true },
     { source: '/:service((?!locations)[^/]+)/houston', destination: '/locations/houston', permanent: true },
     { source: '/:service((?!locations)[^/]+)/dallas', destination: '/locations/dallas', permanent: true },
