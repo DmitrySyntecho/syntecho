@@ -11,7 +11,6 @@ const footerColumns = {
     { name: 'IT Services', href: '/it-services' },
     { name: 'IT Consulting', href: '/it-consulting' },
     { name: 'ERP Software Development', href: '/erp-software-development' },
-    
   ],
   Industries: [
     { name: 'Healthcare Software', href: '/healthcare-software-development' },
@@ -45,52 +44,87 @@ const footerColumns = {
   ],
 }
 
-const socialLinks = [
-  { name: 'LinkedIn', initial: 'Li', href: '#' },
-  { name: 'GitHub', initial: 'Gh', href: '#' },
-  { name: 'Twitter', initial: 'X', href: '#' },
-]
+export interface FooterContactContent {
+  eyebrow: string
+  title: string
+  description: string
+  phoneDisplay?: string
+  phoneHref?: string
+  addressHref?: string
+  addressLines?: string[]
+}
 
-export function SiteFooter() {
+export const defaultFooterContactContent: FooterContactContent = {
+  eyebrow: 'Get in Touch',
+  title: 'Ready to start your project?',
+  description: "Send us a message and we'll get back to you within 24 hours — no pressure, no sales pitch.",
+  phoneDisplay: '(888) 807-8315',
+  phoneHref: 'tel:8888078315',
+  addressHref: 'https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401',
+  addressLines: ['700 S. Rosemary Ave, Suite 204', 'West Palm Beach, FL, US'],
+}
+
+export const newYorkFooterContactContent: FooterContactContent = {
+  eyebrow: 'Get in Touch',
+  title: 'Build Your Product With an Experienced New York Software Team',
+  description:
+    'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or SaaS product before we prepare a proposal.',
+  phoneDisplay: '(888) 807-8315',
+  phoneHref: 'tel:8888078315',
+}
+
+interface SiteFooterProps {
+  contactContent?: FooterContactContent
+}
+
+export function SiteFooter({ contactContent = defaultFooterContactContent }: SiteFooterProps) {
   return (
     <footer className="border-t border-border/50 bg-background">
-      {/* Footer Contact Form */}
-      <div className="border-b border-border/50 bg-slate-50">
+      <div className="border-b border-border/50 bg-secondary/30">
         <div className="mx-auto max-w-7xl px-6 py-16">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-start">
+          <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
-              <h2 className="mt-3 text-2xl font-bold text-slate-900">
-                Ready to start your project?
+              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+                {contactContent.eyebrow}
+              </span>
+              <h2 className="mt-3 text-2xl font-bold text-foreground">
+                {contactContent.title}
               </h2>
-              <p className="mt-3 text-slate-600 max-w-md">
-                Send us a message and we&apos;ll get back to you within 24 hours — no pressure, no sales pitch.
+              <p className="mt-3 max-w-md text-muted-foreground">
+                {contactContent.description}
               </p>
 
               <div className="mt-8 space-y-4">
-                <a
-                  href="tel:8888078315"
-                  className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
-                >
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                    <Phone className="h-4 w-4" />
-                  </div>
-                  (888) 807-8315
-                </a>
-                <a
-                  href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-start gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
-                >
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                    <MapPin className="h-4 w-4" />
-                  </div>
-                  <span>
-                    700 S. Rosemary Ave, Suite 204<br />
-                    West Palm Beach, FL, US
-                  </span>
-                </a>
+                {contactContent.phoneDisplay && contactContent.phoneHref && (
+                  <a
+                    href={contactContent.phoneHref}
+                    className="flex items-center gap-3 text-sm text-foreground/70 transition-colors hover:text-primary"
+                  >
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                      <Phone className="h-4 w-4" />
+                    </div>
+                    {contactContent.phoneDisplay}
+                  </a>
+                )}
+                {contactContent.addressHref && contactContent.addressLines?.length ? (
+                  <a
+                    href={contactContent.addressHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-start gap-3 text-sm text-foreground/70 transition-colors hover:text-primary"
+                  >
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                      <MapPin className="h-4 w-4" />
+                    </div>
+                    <span>
+                      {contactContent.addressLines.map((line) => (
+                        <span key={line} className="block">
+                          {line}
+                        </span>
+                      ))}
+                    </span>
+                  </a>
+                ) : null}
               </div>
             </div>
 
@@ -100,13 +134,13 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto max-w-7xl px-6 py-16">
-        {/* 6-Column Layout */}
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-6">
-          {/* Column 1: Company (Brand + CTA) */}
           <div className="space-y-5 lg:col-span-1">
             <div>
               <h3 className="text-2xl font-bold text-foreground">Syntecho</h3>
-              <p className="mt-1 text-xs text-foreground/60 font-medium uppercase tracking-wide">Custom Software Development Company</p>
+              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-foreground/60">
+                Custom Software Development Company
+              </p>
             </div>
             <p className="text-sm leading-relaxed text-foreground/70">
               We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
@@ -119,16 +153,12 @@ export function SiteFooter() {
             </Link>
           </div>
 
-          {/* Column 2: Services */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Services</h4>
+            <h4 className="mb-4 text-sm font-semibold text-foreground">Services</h4>
             <ul className="space-y-2.5">
               {footerColumns.Services.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
-                  >
+                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
                     {link.name}
                   </Link>
                 </li>
@@ -136,16 +166,12 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 3: Industries */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Industries</h4>
+            <h4 className="mb-4 text-sm font-semibold text-foreground">Industries</h4>
             <ul className="space-y-2.5">
               {footerColumns.Industries.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
-                  >
+                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
                     {link.name}
                   </Link>
                 </li>
@@ -153,16 +179,12 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 4: Resources */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Resources</h4>
+            <h4 className="mb-4 text-sm font-semibold text-foreground">Resources</h4>
             <ul className="space-y-2.5">
               {footerColumns.Resources.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
-                  >
+                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
                     {link.name}
                   </Link>
                 </li>
@@ -170,16 +192,12 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 5: Company */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Company</h4>
+            <h4 className="mb-4 text-sm font-semibold text-foreground">Company</h4>
             <ul className="space-y-2.5">
               {footerColumns.Company.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
-                  >
+                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
                     {link.name}
                   </Link>
                 </li>
@@ -187,16 +205,12 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 6: Locations */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-4">Locations</h4>
+            <h4 className="mb-4 text-sm font-semibold text-foreground">Locations</h4>
             <ul className="space-y-2.5">
               {footerColumns.Locations.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-foreground/60 transition-colors hover:text-primary"
-                  >
+                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
                     {link.name}
                   </Link>
                 </li>
@@ -205,21 +219,29 @@ export function SiteFooter() {
           </div>
         </div>
 
-        {/* SEO Text Block */}
-        <div className="mt-16 pt-12 border-t border-border/50">
-          <p className="max-w-3xl text-sm text-foreground/70 leading-relaxed">
-            <strong>Leading Software Development Company in the USA</strong><br/><br/>
+        <div className="mt-16 border-t border-border/50 pt-12">
+          <p className="max-w-3xl text-sm leading-relaxed text-foreground/70">
+            <strong>Leading Software Development Company in the USA</strong>
+            <br />
+            <br />
             Syntecho is a full-cycle software development company specializing in custom software development, AI software development, web development, mobile app development, IT consulting, and enterprise solutions for businesses across the United States.
           </p>
         </div>
 
-        {/* Contact Info */}
-        <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-          <a href="tel:8888078315" className="hover:text-primary transition-colors">(888) 807-8315</a>
-          <span>700 S. Rosemary Ave, Suite 204, West Palm Beach, FL, US</span>
-        </div>
+        {(contactContent.phoneDisplay && contactContent.phoneHref) ||
+        contactContent.addressLines?.length ? (
+          <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
+            {contactContent.phoneDisplay && contactContent.phoneHref && (
+              <a href={contactContent.phoneHref} className="transition-colors hover:text-primary">
+                {contactContent.phoneDisplay}
+              </a>
+            )}
+            {contactContent.addressLines?.length && (
+              <span>{contactContent.addressLines.join(', ')}</span>
+            )}
+          </div>
+        ) : null}
 
-        {/* Bottom Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row">
           <p className="text-xs text-foreground/40">
             &copy; {new Date().getFullYear()} Syntecho. All rights reserved. Serving clients across the United States.

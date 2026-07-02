@@ -71,21 +71,21 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
   }
 
   const inputClass =
-    'w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20'
+    'w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20'
 
-  const labelClass = 'mb-1.5 block text-sm font-medium text-slate-700'
+  const labelClass = 'mb-1.5 block text-sm font-medium text-foreground/80'
 
   if (status === 'success') {
     return (
-      <div className={cn('flex flex-col items-center justify-center gap-4 rounded-2xl border border-slate-200 bg-white p-12 text-center', className)}>
-        <CheckCircle className="h-12 w-12 text-violet-600" />
+      <div className={cn('flex flex-col items-center justify-center gap-4 rounded-2xl border border-border bg-card p-12 text-center', className)}>
+        <CheckCircle className="h-12 w-12 text-primary" />
         <div>
-          <h3 className="text-xl font-bold text-slate-900">Message received</h3>
-          <p className="mt-1 text-slate-600">We&apos;ll get back to you within 24 hours.</p>
+          <h3 className="text-xl font-bold text-foreground">Message received</h3>
+          <p className="mt-1 text-muted-foreground">We&apos;ll get back to you within 24 hours.</p>
         </div>
         <button
           onClick={() => { setStatus('idle'); startTimeRef.current = Date.now() }}
-          className="text-sm font-medium text-violet-600 hover:underline"
+          className="text-sm font-medium text-primary hover:underline"
         >
           Send another message
         </button>
@@ -98,7 +98,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       ref={formRef}
       onSubmit={handleSubmit}
       noValidate
-      className={cn('space-y-5 rounded-2xl border border-slate-200 bg-white p-8', className)}
+      className={cn('space-y-5 rounded-2xl border border-border bg-card p-8', className)}
     >
       {/* Honeypot — hidden from real users, bots fill it */}
       <div aria-hidden="true" className="absolute left-[-9999px] top-0 h-0 w-0 overflow-hidden opacity-0 pointer-events-none" tabIndex={-1}>
@@ -179,7 +179,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       )}
 
       {status === 'error' && (
-        <div className="flex items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+        <div className="flex items-center gap-2 rounded-xl border border-red-500/25 bg-red-500/10 px-4 py-3 text-sm text-red-400">
           <AlertCircle className="h-4 w-4 shrink-0" />
           {errorMsg}
         </div>
