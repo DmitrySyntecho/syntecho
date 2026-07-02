@@ -266,7 +266,6 @@ export function NewYorkPageClient() {
           <FadeIn className="rounded-2xl border border-border/50 bg-secondary/30 p-8 lg:p-10">
             <div className="grid gap-6 lg:grid-cols-[0.6fr_1.4fr] lg:items-start">
               <div>
-                <div className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Trust Bar</div>
                 <div className="mt-3 flex items-end gap-2">
                   <span className="text-4xl font-bold text-foreground">4.9</span>
                   <span className="pb-1 text-sm text-muted-foreground">client-rated delivery quality</span>
@@ -285,7 +284,6 @@ export function NewYorkPageClient() {
       <section className="border-t border-border/30 py-20">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Pain Points</span>
             <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
               Why Software Projects Stall in New York
             </h2>
@@ -489,7 +487,7 @@ export function NewYorkPageClient() {
         </div>
       </section>
 
-      <section className="relative border-t border-border/30 py-24">
+      {/* <section className="relative border-t border-border/30 py-24">
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
         </div>
@@ -517,7 +515,7 @@ export function NewYorkPageClient() {
             </div>
           </FadeIn>
         </div>
-      </section>
+      </section> */}
 
       <QuoteFormModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
     </>
