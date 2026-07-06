@@ -87,7 +87,7 @@ const sections = [
       { name: 'Tampa, FL', href: '/tampa' },
       { name: 'Raleigh, NC', href: '/raleigh' },
       { name: 'Nashville, TN', href: '/nashville' },
-      { name: 'Chicago, IL', href: '/locations/chicago' },
+      { name: 'Chicago, IL', href: '/chicago' },
       { name: 'Dallas, TX', href: '/locations/dallas' },
       { name: 'Houston, TX', href: '/locations/houston' },
       { name: 'Los Angeles, CA', href: '/locations/los-angeles' },

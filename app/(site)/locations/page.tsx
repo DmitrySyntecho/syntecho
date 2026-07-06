@@ -46,7 +46,7 @@ const locationsByState = [
     cities: [
       {
         name: 'Chicago',
-        href: '/locations/chicago/',
+        href: '/chicago/',
         description: 'Serving Chicago enterprises across finance, logistics, healthcare, and manufacturing with custom software and AI solutions.',
       },
     ],
