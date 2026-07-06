@@ -245,7 +245,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: 'https://www.syntecho.com/locations/chicago',
+      url: 'https://www.syntecho.com/chicago',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
