@@ -136,9 +136,30 @@ const nextConfig = {
     { source: '/:service((?!locations)[^/]+)/houston', destination: '/locations/houston', permanent: true },
     { source: '/:service((?!locations)[^/]+)/dallas', destination: '/locations/dallas', permanent: true },
     { source: '/:service((?!locations)[^/]+)/cleveland', destination: '/:service', permanent: true },
+    // Only Chicago and New York have dedicated SaaS city pages.
+    {
+      source: '/saas-development/:city((?!new-york$|chicago$)[^/]+)',
+      destination: '/saas-development',
+      permanent: false,
+    },
+    {
+      source: '/integrations/:integration((?!odoo-integration-services$)[^/]+)',
+      destination: '/saas-development',
+      permanent: false,
+    },
+    {
+      source: '/services/erp-software-development',
+      destination: '/solutions/erp-system-implementation',
+      permanent: false,
+    },
+    {
+      source: '/services/automation-integrations',
+      destination: '/solutions/ai-business-automation-system',
+      permanent: false,
+    },
     // NOTE: /custom-software-development/{primary-city} → /{city} and all other
     // page-retirement 301s now live in netlify.toml (literal 301 at the edge).
   ],
-}
+};
 
-export default nextConfig
+export default nextConfig;
