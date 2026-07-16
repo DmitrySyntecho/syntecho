@@ -40,6 +40,7 @@ const footerColumns = {
     { name: 'Tampa', href: '/tampa' },
     { name: 'Raleigh', href: '/raleigh' },
     { name: 'Nashville', href: '/nashville' },
+    { name: 'Houston', href: '/houston' },
     { name: 'Chicago', href: '/chicago' },
     { name: 'New York', href: '/new-york' },
   ],
@@ -79,6 +80,15 @@ export const chicagoFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With an Experienced Chicago Software Team',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or enterprise product before we prepare a proposal.',
+  phoneDisplay: '(888) 807-8315',
+  phoneHref: 'tel:8888078315',
+}
+
+export const houstonFooterContactContent: FooterContactContent = {
+  eyebrow: 'Get in Touch',
+  title: 'Build Your Product With an Experienced Houston Software Team',
+  description:
+    'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
   phoneDisplay: '(888) 807-8315',
   phoneHref: 'tel:8888078315',
 }

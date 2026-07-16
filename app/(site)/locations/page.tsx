@@ -95,7 +95,7 @@ const locationsByState = [
       },
       {
         name: 'Houston',
-        href: '/locations/houston/',
+        href: '/houston/',
         description: 'Supporting Houston energy, healthcare, and logistics companies with enterprise software and AI-driven automation.',
       },
     ],
