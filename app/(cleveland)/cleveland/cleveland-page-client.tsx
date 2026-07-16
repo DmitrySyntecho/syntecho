@@ -183,7 +183,7 @@ export function ClevelandPageClient() {
       <CityHubHero
         city="Cleveland"
         badge="Software Development Company · Cleveland"
-        heading="Software Development Company in Houston Built for Business Growth"
+        heading="Software Development Company in Cleveland Built for Business Growth"
         description="NE Ohio manufacturers, healthcare organizations, and B2B companies need software built for long-term use and supported by a team that understands the product over time. Syntecho provides custom software development for Cleveland teams, with senior engineers leading web, mobile, and platform delivery and remaining involved after launch to support and improve the product."
         bullets={[
           'Custom web, mobile, and platform software development',
