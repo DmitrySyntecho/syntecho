@@ -63,6 +63,17 @@ const locationsByState = [
     ],
   },
   {
+    state: 'Ohio',
+    abbreviation: 'OH',
+    cities: [
+      {
+        name: 'Cleveland',
+        href: '/cleveland/',
+        description: 'Supporting Cleveland manufacturers, healthcare organizations, and B2B companies with custom software built for long-term delivery and support.',
+      },
+    ],
+  },
+  {
     state: 'North Carolina',
     abbreviation: 'NC',
     cities: [

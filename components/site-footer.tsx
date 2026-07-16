@@ -36,6 +36,7 @@ const footerColumns = {
   ],
   Locations: [
     { name: 'West Palm Beach', href: '/west-palm-beach' },
+    { name: 'Cleveland', href: '/cleveland' },
     { name: 'Orlando', href: '/orlando' },
     { name: 'Tampa', href: '/tampa' },
     { name: 'Raleigh', href: '/raleigh' },
@@ -87,6 +88,15 @@ export const chicagoFooterContactContent: FooterContactContent = {
 export const houstonFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
   title: 'Build Your Product With an Experienced Houston Software Team',
+  description:
+    'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
+  phoneDisplay: '(888) 807-8315',
+  phoneHref: 'tel:8888078315',
+}
+
+export const clevelandFooterContactContent: FooterContactContent = {
+  eyebrow: 'Get in Touch',
+  title: 'Build Your Product With a Cleveland Software Team That Stays Involved',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
   phoneDisplay: '(888) 807-8315',
