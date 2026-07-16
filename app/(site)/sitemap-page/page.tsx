@@ -83,6 +83,7 @@ const sections = [
     links: [
       { name: 'All Locations', href: '/locations' },
       { name: 'West Palm Beach, FL (HQ)', href: '/west-palm-beach' },
+      { name: 'Cleveland, OH', href: '/cleveland' },
       { name: 'Orlando, FL', href: '/orlando' },
       { name: 'Tampa, FL', href: '/tampa' },
       { name: 'Raleigh, NC', href: '/raleigh' },
