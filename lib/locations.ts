@@ -6,12 +6,13 @@ export interface City {
 
 /**
  * Primary cities surfaced in the region switcher.
- * Most support the full region-service matrix; New York, Chicago, Houston, and Cleveland
+ * Most support the full region-service matrix; New York, Chicago, Cleveland, Dallas, and Houston
  * currently support curated subsets of service combo pages.
  */
 export const CITIES: City[] = [
   { slug: 'chicago', name: 'Chicago', state: 'Illinois' },
   { slug: 'cleveland', name: 'Cleveland', state: 'Ohio' },
+  { slug: 'dallas', name: 'Dallas', state: 'Texas' },
   { slug: 'houston', name: 'Houston', state: 'Texas' },
   { slug: 'new-york', name: 'New York', state: 'New York' },
   { slug: 'nashville', name: 'Nashville', state: 'Tennessee' },
@@ -61,6 +62,14 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'saas-development',
   ],
   cleveland: [
+    'web-development',
+    'mobile-app-development',
+    'ai-software-development',
+    'it-consulting',
+    'enterprise-software-development',
+    'saas-development',
+  ],
+  dallas: [
     'web-development',
     'mobile-app-development',
     'ai-software-development',

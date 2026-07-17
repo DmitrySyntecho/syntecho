@@ -101,7 +101,7 @@ const locationsByState = [
     cities: [
       {
         name: 'Dallas',
-        href: '/locations/dallas/',
+        href: '/dallas/',
         description: 'Helping Dallas enterprises in finance, real estate, and retail modernize with custom software and ERP solutions.',
       },
       {

@@ -257,7 +257,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: 'https://www.syntecho.com/locations/dallas',
+      url: 'https://www.syntecho.com/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
