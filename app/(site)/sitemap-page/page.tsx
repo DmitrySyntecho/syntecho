@@ -15,6 +15,8 @@ const sections = [
       { name: 'Mobile App Development', href: '/mobile-app-development' },
       { name: 'AI Software Development', href: '/ai-software-development' },
       { name: 'IT Consulting', href: '/it-consulting' },
+      { name: 'IT Company', href: '/it-company' },
+      { name: 'IT Company in New York', href: '/it-company/new-york' },
       { name: 'IT Services', href: '/it-services' },
       { name: 'ERP Software Development', href: '/erp-software-development' },
       { name: 'SaaS Development', href: '/saas-development' },
