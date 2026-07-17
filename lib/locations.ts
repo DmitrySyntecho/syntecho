@@ -27,6 +27,7 @@ export const CITIES: City[] = [
  * Slug -> display name.
  */
 export const REGION_SERVICES: Record<string, string> = {
+  'it-company': 'IT Company',
   'web-development': 'Web Development',
   'mobile-app-development': 'Mobile App Development',
   'ai-software-development': 'AI Software Development',
@@ -86,6 +87,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'saas-development',
   ],
   'new-york': [
+    'it-company',
     'web-development',
     'mobile-app-development',
     'ai-software-development',
