@@ -127,14 +127,12 @@ const nextConfig = {
       permanent: true,
     },
     // Old city homepages (SEO Core) → active location pages
-    { source: '/dallas', destination: '/locations/dallas', permanent: true },
     // Old service+city pages for retired cities → city page
     // NOTE: exclude `locations` from :service so we don't redirect the real
     // /locations/<city> pages onto themselves (infinite 308 loop).
-    { source: '/:service((?!locations)[^/]+)/dallas', destination: '/locations/dallas', permanent: true },
-    // Only Chicago, Cleveland, Houston, and New York have dedicated SaaS city pages.
+    // Only Chicago, Cleveland, Dallas, Houston, and New York have dedicated SaaS city pages.
     {
-      source: '/saas-development/:city((?!new-york$|chicago$|houston$|cleveland$)[^/]+)',
+      source: '/saas-development/:city((?!new-york$|chicago$|houston$|cleveland$|dallas$)[^/]+)',
       destination: '/saas-development',
       permanent: false,
     },
