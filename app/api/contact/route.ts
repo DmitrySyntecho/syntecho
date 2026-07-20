@@ -113,7 +113,18 @@ export async function POST(req: NextRequest) {
     }
 
     // Forward to CTM FormReactor (only legit submissions reach here).
-    await sendToCtm(body.ctm)
+    // Merge top-level fields so CTM still gets name/email/phone if `ctm` is partial.
+    await sendToCtm({
+      ...(body.ctm && typeof body.ctm === 'object' ? body.ctm : {}),
+      caller_name: body.ctm?.caller_name || name,
+      email: body.ctm?.email || email,
+      phone_number: body.ctm?.phone_number || phone,
+      message: body.ctm?.message || message,
+      custom: {
+        ...(body.ctm?.custom && typeof body.ctm.custom === 'object' ? body.ctm.custom : {}),
+        ...(company ? { company } : {}),
+      },
+    })
 
     // -------------------------------------------------------
     // Deliver the submission — integrate your CRM/email here
