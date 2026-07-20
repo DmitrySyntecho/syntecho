@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
-import { getCtmVisitorSid } from '@/lib/ctm-client'
+import { getCtmVisitorSid, getCtmEmbedUrl } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface QuoteFormModalProps {
@@ -134,6 +134,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
               source: 'quote-form',
             },
             visitor_sid: getCtmVisitorSid(),
+            embed_url: getCtmEmbedUrl(),
           },
         }),
       })

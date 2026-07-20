@@ -39,10 +39,18 @@ export interface CtmSubmission {
   email?: string
   /** Human-readable summary shown in CTM's Message column. */
   message?: string
+  /** Page URL where the form was submitted (like prime-site embed_url). */
+  embed_url?: string | null
   /** Extra fields → custom_fields[key]. Empty values are skipped server-side. */
   custom?: Record<string, string | number | null | undefined>
   /** Visitor session id (read client-side via getCtmVisitorSid). */
   visitor_sid?: string | null
+}
+
+/** Current page URL for CTM embed_url attribution. Browser-only. */
+export function getCtmEmbedUrl(): string | null {
+  if (typeof window === 'undefined') return null
+  return window.location.href
 }
 
 /**
@@ -59,7 +67,11 @@ export function getCtmVisitorSid(): string | null {
   return match ? decodeURIComponent(match[1]) : null
 }
 
-/** Convenience: build a submission with the current visitor_sid attached. */
+/** Convenience: attach visitor_sid + embed_url from the current browser context. */
 export function withVisitorSid(submission: CtmSubmission): CtmSubmission {
-  return { ...submission, visitor_sid: getCtmVisitorSid() }
+  return {
+    ...submission,
+    visitor_sid: getCtmVisitorSid(),
+    embed_url: submission.embed_url ?? getCtmEmbedUrl(),
+  }
 }

@@ -5,7 +5,7 @@ import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
-import { getCtmVisitorSid, type CtmSubmission } from '@/lib/ctm-client'
+import { getCtmVisitorSid, getCtmEmbedUrl, type CtmSubmission } from '@/lib/ctm-client'
 
 type EstimatorMode = 'full' | 'modal' | 'embedded'
 
@@ -195,6 +195,7 @@ export function SoftwareProjectEstimator({
         estimated_range: `$${budgetEstimate.min}-$${budgetEstimate.max}`,
       },
       visitor_sid: getCtmVisitorSid(),
+      embed_url: getCtmEmbedUrl(),
     }
 
     try {

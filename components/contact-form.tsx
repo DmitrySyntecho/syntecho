@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { getCtmVisitorSid } from '@/lib/ctm-client'
+import { getCtmVisitorSid, getCtmEmbedUrl } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface ContactFormProps {
@@ -49,6 +49,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
         message: fd.get('message') as string,
         custom: { company: fd.get('company') as string, source: 'contact-form' },
         visitor_sid: getCtmVisitorSid(),
+        embed_url: getCtmEmbedUrl(),
       },
     }
 

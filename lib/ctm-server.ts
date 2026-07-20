@@ -71,6 +71,12 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
     // Critical: bind to the visitor session for attribution + GA4 trigger.
     if (submission.visitor_sid) payload.append('visitor_sid', submission.visitor_sid)
 
+    // Page URL where the lead came from (same as prime-site).
+    if (submission.embed_url?.trim()) {
+      payload.append('embed_url', submission.embed_url.trim())
+      payload.append('custom_fields[embed_url]', submission.embed_url.trim())
+    }
+
     // Do NOT set Content-Type manually — FormData sets the multipart boundary.
     const url = `${ENDPOINT}/${formReactorId}?key=${apiKey}`
     const res = await fetch(url, {
