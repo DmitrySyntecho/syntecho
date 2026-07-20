@@ -4,6 +4,7 @@ import Script from 'next/script'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 import { SiteHeader } from '@/components/site-header'
+import { CTMScanner } from '@/components/ctm-scanner'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -166,6 +167,7 @@ export default function RootLayout({
         >
           <SiteHeader />
           {children}
+          <CTMScanner />
         </ThemeProvider>
       </body>
     </html>

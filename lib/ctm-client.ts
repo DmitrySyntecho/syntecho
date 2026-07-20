@@ -9,7 +9,23 @@
 
 declare global {
   interface Window {
-    __ctm?: { config?: { sid?: string } }
+    __ctm?: {
+      config?: { sid?: string }
+      main?: { scan?: () => void; runNow?: () => void }
+    }
+  }
+}
+
+/** Re-trigger CTM number swap (SPA navigations / late-rendered UI). */
+export function rescanCtm(): void {
+  if (typeof window === 'undefined') return
+  try {
+    const ctm = window.__ctm
+    if (!ctm) return
+    ctm.main?.scan?.()
+    ctm.main?.runNow?.()
+  } catch {
+    // Tracker may not be loaded yet; ignore.
   }
 }
 

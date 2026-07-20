@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Phone, MapPin, Clock, ChevronDown } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { ContactForm } from '@/components/contact-form'
+import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 
 export const metadata: Metadata = {
   alternates: {
@@ -77,15 +78,13 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <p className="text-sm font-medium text-slate-700">Phone</p>
-                <a
-                  href="tel:8888078315"
-                  className="flex items-center gap-3 text-sm text-slate-600 hover:text-violet-600 transition-colors"
-                >
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                    <Phone className="h-4 w-4" />
-                  </div>
-                  (888) 807-8315
-                </a>
+                        <a
+                          href={PHONE_TEL}
+                          suppressHydrationWarning
+                          className="text-sm text-slate-600 transition-colors hover:text-violet-600"
+                        >
+                          <span suppressHydrationWarning>{PHONE_DISPLAY}</span>
+                        </a>
                       </div>
                     </div>
 

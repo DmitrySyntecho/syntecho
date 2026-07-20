@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, Phone, MapPin } from 'lucide-react'
 import { ContactForm } from '@/components/contact-form'
+import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 
 const footerColumns = {
   Services: [
@@ -62,8 +63,8 @@ export const defaultFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
   title: 'Ready to start your project?',
   description: "Send us a message and we'll get back to you within 24 hours — no pressure, no sales pitch.",
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
   addressHref: 'https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401',
   addressLines: ['700 S. Rosemary Ave, Suite 204', 'West Palm Beach, FL, US'],
 }
@@ -73,8 +74,8 @@ export const newYorkFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With an Experienced New York Software Team',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or SaaS product before we prepare a proposal.',
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
 }
 
 export const chicagoFooterContactContent: FooterContactContent = {
@@ -82,8 +83,8 @@ export const chicagoFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With an Experienced Chicago Software Team',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or enterprise product before we prepare a proposal.',
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
 }
 
 export const houstonFooterContactContent: FooterContactContent = {
@@ -91,8 +92,8 @@ export const houstonFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With an Experienced Houston Software Team',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
 }
 
 export const clevelandFooterContactContent: FooterContactContent = {
@@ -100,8 +101,8 @@ export const clevelandFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With a Cleveland Software Team That Stays Involved',
   description:
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
 }
 
 export const dallasFooterContactContent: FooterContactContent = {
@@ -109,8 +110,8 @@ export const dallasFooterContactContent: FooterContactContent = {
   title: 'Build Your Product With a Dallas Software Team That Owns Delivery',
   description:
     'Tell us what you are building. Senior engineers who remain accountable for delivery will help define the scope for a web, mobile, or enterprise product before we prepare a proposal.',
-  phoneDisplay: '(888) 807-8315',
-  phoneHref: 'tel:8888078315',
+  phoneDisplay: PHONE_DISPLAY,
+  phoneHref: PHONE_TEL,
 }
 
 interface SiteFooterProps {
@@ -138,12 +139,13 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
                 {contactContent.phoneDisplay && contactContent.phoneHref && (
                   <a
                     href={contactContent.phoneHref}
+                    suppressHydrationWarning
                     className="flex items-center gap-3 text-sm text-foreground/70 transition-colors hover:text-primary"
                   >
                     <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
                       <Phone className="h-4 w-4" />
                     </div>
-                    {contactContent.phoneDisplay}
+                    <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
                   </a>
                 )}
                 {contactContent.addressHref && contactContent.addressLines?.length ? (
@@ -272,8 +274,12 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
         contactContent.addressLines?.length ? (
           <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
             {contactContent.phoneDisplay && contactContent.phoneHref && (
-              <a href={contactContent.phoneHref} className="transition-colors hover:text-primary">
-                {contactContent.phoneDisplay}
+              <a
+                href={contactContent.phoneHref}
+                suppressHydrationWarning
+                className="transition-colors hover:text-primary"
+              >
+                <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
               </a>
             )}
             {contactContent.addressLines?.length && (

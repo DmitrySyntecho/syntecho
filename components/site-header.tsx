@@ -13,6 +13,7 @@ import {
   Users, Route, Lock, Mail, Zap, ShoppingCart
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { rescanCtm } from '@/lib/ctm-client'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { RegionSwitcher } from '@/components/region-switcher'
 import { findCity, regionAwareHref, type City } from '@/lib/locations'
@@ -313,6 +314,17 @@ export function SiteHeader() {
     setOpenDropdown(null)
     setMobileAccordion(null)
   }, [pathname])
+
+  // CTM swap when mobile menu opens (late DOM missed by initial scan)
+  useEffect(() => {
+    if (!mobileMenuOpen) return
+    const t1 = setTimeout(rescanCtm, 50)
+    const t2 = setTimeout(rescanCtm, 400)
+    return () => {
+      clearTimeout(t1)
+      clearTimeout(t2)
+    }
+  }, [mobileMenuOpen])
 
   const toggleMobileAccordion = (key: string) => {
     setMobileAccordion((prev) => (prev === key ? null : key))

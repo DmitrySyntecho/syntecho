@@ -1,4 +1,21 @@
 /** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === 'production'
+
+// Content Security Policy — allows GTM/GA + CallTrackingMetrics (*.tctm.co)
+// while locking down framing. Kept permissive for Sanity/Mux and inline styles.
+const csp = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googletagmanager.com *.google-analytics.com *.clarity.ms *.bing.com *.tctm.co *.mux.com *.googleapis.com *.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src * data: blob:",
+  "font-src 'self' data:",
+  "media-src * blob:",
+  "connect-src *",
+  "worker-src 'self' blob:",
+  "frame-src *",
+  "frame-ancestors 'none'",
+].join('; ')
+
 const nextConfig = {
   // Pin the workspace root to this project so Next doesn't pick up an
   // unrelated lockfile higher up the tree (e.g. ~/package-lock.json).
@@ -22,6 +39,23 @@ const nextConfig = {
         hostname: 'images.unsplash.com',
       },
     ],
+  },
+  async headers() {
+    const headers = [
+      { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+    ]
+
+    // Frame-blocking / CSP only in production so local/preview iframes still work.
+    if (isProd) {
+      headers.push(
+        { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        { key: 'Content-Security-Policy', value: csp },
+      )
+    }
+
+    return [{ source: '/(.*)', headers }]
   },
   redirects: async () => [
     // /sitemap → /sitemap-page (HTML sitemap)

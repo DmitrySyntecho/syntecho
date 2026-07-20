@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowLeft } from 'lucide-react'
+import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Syntecho',
@@ -90,7 +91,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-2xl font-bold text-slate-900 mt-8 mb-4">9. Contact Us</h2>
             <p>
-              If you have any questions about these Terms of Service, please contact us by phone at <a href="tel:8888078315" className="text-violet-600 hover:text-violet-700">(888) 807-8315</a> or by visiting this page on our website: <Link href="/contact" className="text-violet-600 hover:text-violet-700">Contact Us</Link>
+              If you have any questions about these Terms of Service, please contact us by phone at <a href={PHONE_TEL} suppressHydrationWarning className="text-violet-600 hover:text-violet-700"><span suppressHydrationWarning>{PHONE_DISPLAY}</span></a> or by visiting this page on our website: <Link href="/contact" className="text-violet-600 hover:text-violet-700">Contact Us</Link>
             </p>
           </section>
         </div>
