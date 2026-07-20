@@ -55,6 +55,7 @@ export const REGION_SERVICES: Record<string, string> = {
 
 const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
   chicago: [
+    'it-company',
     'web-development',
     'mobile-app-development',
     'ai-software-development',
@@ -63,6 +64,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'saas-development',
   ],
   cleveland: [
+    'it-company',
     'web-development',
     'mobile-app-development',
     'ai-software-development',
@@ -79,6 +81,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'saas-development',
   ],
   houston: [
+    'it-company',
     'web-development',
     'mobile-app-development',
     'ai-software-development',
