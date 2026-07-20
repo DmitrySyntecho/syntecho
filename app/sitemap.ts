@@ -35,6 +35,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: 'https://www.syntecho.com/it-company/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-company/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-company/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-company/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.syntecho.com/it-consulting',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1278,12 +1302,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/enterprise-software-development/new-york',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://www.syntecho.com/it-company/new-york',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
