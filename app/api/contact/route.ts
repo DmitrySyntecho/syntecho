@@ -70,16 +70,29 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true })
     }
 
-    // Timing check — if form submitted in under 3 seconds it's almost certainly a bot
-    const timeTaken = Date.now() - Number(submittedAt)
-    if (timeTaken < 3000) {
-      return NextResponse.json({ success: true }) // silent reject
+    // Timing check — only when client sent a real start timestamp. Measure from
+    // first interaction (not page load) so legitimate quick fills still go to CTM.
+    const started = Number(submittedAt)
+    if (Number.isFinite(started) && started > 0) {
+      const timeTaken = Date.now() - started
+      if (timeTaken >= 0 && timeTaken < 1500) {
+        console.info('[contact] silent reject: submitted too fast', timeTaken)
+        return NextResponse.json({ success: true }) // silent reject
+      }
     }
 
-    // Required fields
+    // Required fields (phone is required — CTM FormReactor rejects leads without it)
     if (!name?.trim() || !email?.trim() || !message?.trim()) {
       return NextResponse.json(
         { error: 'Name, email, and message are required.' },
+        { status: 400 }
+      )
+    }
+
+    const phoneDigits = String(phone ?? '').replace(/\D/g, '')
+    if (phoneDigits.length < 10) {
+      return NextResponse.json(
+        { error: 'Please enter a valid phone number.' },
         { status: 400 }
       )
     }

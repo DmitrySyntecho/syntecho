@@ -5,10 +5,18 @@ export async function POST(request: NextRequest) {
   try {
     const formData = await request.json()
 
-    // Validate required fields
+    // Validate required fields (phone required for CTM FormReactor)
     if (!formData.email || !formData.name) {
       return NextResponse.json(
         { error: 'Email and name are required' },
+        { status: 400 }
+      )
+    }
+
+    const phoneDigits = String(formData.phone ?? formData.ctm?.phone_number ?? '').replace(/\D/g, '')
+    if (phoneDigits.length < 10) {
+      return NextResponse.json(
+        { error: 'Please enter a valid phone number.' },
         { status: 400 }
       )
     }

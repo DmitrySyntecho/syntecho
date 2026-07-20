@@ -115,10 +115,18 @@ export async function POST(request: NextRequest) {
   try {
     const payload: EstimatorPayload = await request.json()
 
-    // Validate required contact field
+    // Validate required contact fields (phone required for CTM FormReactor)
     if (!payload.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
       return NextResponse.json(
         { error: 'A valid email address is required.' },
+        { status: 400 }
+      )
+    }
+
+    const phoneDigits = String(payload.phone ?? payload.ctm?.phone_number ?? '').replace(/\D/g, '')
+    if (phoneDigits.length < 10) {
+      return NextResponse.json(
+        { error: 'Please enter a valid phone number.' },
         { status: 400 }
       )
     }

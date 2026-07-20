@@ -28,9 +28,14 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
   const formReactorId = process.env.CTM_FORM_REACTOR_ID
   const apiKey = process.env.CTM_API_KEY
   if (!formReactorId || !apiKey) {
-    if (process.env.NODE_ENV !== 'production') {
-      console.info('[ctm] skipped: CTM_FORM_REACTOR_ID / CTM_API_KEY not configured')
-    }
+    console.warn('[ctm] skipped: CTM_FORM_REACTOR_ID / CTM_API_KEY not configured')
+    return
+  }
+
+  // CTM FormReactor always requires phone_number — posts without it are rejected.
+  const phone = digitsOnly(submission.phone_number)
+  if (phone.length < 10) {
+    console.warn('[ctm] skipped: phone_number required (got', phone.length, 'digits)')
     return
   }
 
@@ -39,11 +44,8 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
 
     if (submission.caller_name?.trim()) payload.append('caller_name', submission.caller_name.trim())
 
-    const phone = digitsOnly(submission.phone_number)
-    if (phone) {
-      payload.append('phone_number', phone)
-      payload.append('country_code', (submission.country_code || '1').replace('+', ''))
-    }
+    payload.append('phone_number', phone)
+    payload.append('country_code', (submission.country_code || '1').replace('+', ''))
 
     if (submission.email?.trim()) payload.append('email', submission.email.trim())
     if (submission.message?.trim()) payload.append('message', submission.message.trim())
@@ -58,12 +60,19 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
     if (submission.visitor_sid) payload.append('visitor_sid', submission.visitor_sid)
 
     // Do NOT set Content-Type manually — FormData sets the multipart boundary.
-    const res = await fetch(`${ENDPOINT}/${formReactorId}?key=${apiKey}`, {
+    const url = `${ENDPOINT}/${formReactorId}?key=${apiKey}`
+    const res = await fetch(url, {
       method: 'POST',
       body: payload,
     })
 
-    if (!res.ok) console.warn(`[ctm] FormReactor returned ${res.status}`)
+    if (!res.ok) {
+      const body = await res.text().catch(() => '')
+      console.warn(`[ctm] FormReactor returned ${res.status}:`, body.slice(0, 500))
+      return
+    }
+
+    console.info('[ctm] FormReactor accepted lead', submission.email || phone)
   } catch (err) {
     console.warn('[ctm] forward failed', err)
   }

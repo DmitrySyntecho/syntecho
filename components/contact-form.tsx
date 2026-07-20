@@ -18,8 +18,12 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
   const [status, setStatus] = useState<Status>('idle')
   const [errorMsg, setErrorMsg] = useState('')
   const formRef = useRef<HTMLFormElement>(null)
-  // Record when the form was first rendered for the timing check
-  const startTimeRef = useRef<number>(Date.now())
+  // Anti-spam timing: start on first user interaction, not on mount.
+  const startTimeRef = useRef<number>(0)
+
+  function markInteracted() {
+    if (!startTimeRef.current) startTimeRef.current = Date.now()
+  }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -27,19 +31,20 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
     setErrorMsg('')
 
     const fd = new FormData(e.currentTarget)
+    const phone = (fd.get('phone') as string) || ''
 
     const payload = {
       name:        fd.get('name') as string,
       email:       fd.get('email') as string,
-      phone:       fd.get('phone') as string,
+      phone,
       company:     fd.get('company') as string,
       message:     fd.get('message') as string,
       honeypot:    fd.get('website_url') as string, // hidden bait field
-      submittedAt: startTimeRef.current,
+      submittedAt: startTimeRef.current || Date.now(),
       // Forwarded to CTM FormReactor server-side, after anti-spam checks pass.
       ctm: {
         caller_name: fd.get('name') as string,
-        phone_number: fd.get('phone') as string,
+        phone_number: phone,
         email: fd.get('email') as string,
         message: fd.get('message') as string,
         custom: { company: fd.get('company') as string, source: 'contact-form' },
@@ -84,7 +89,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
           <p className="mt-1 text-muted-foreground">We&apos;ll get back to you within 24 hours.</p>
         </div>
         <button
-          onClick={() => { setStatus('idle'); startTimeRef.current = Date.now() }}
+          onClick={() => { setStatus('idle'); startTimeRef.current = 0 }}
           className="text-sm font-medium text-primary hover:underline"
         >
           Send another message
@@ -97,6 +102,8 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
     <form
       ref={formRef}
       onSubmit={handleSubmit}
+      onFocusCapture={markInteracted}
+      onInputCapture={markInteracted}
       noValidate
       className={cn('space-y-5 rounded-2xl border border-border bg-card p-8', className)}
     >
@@ -125,8 +132,10 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor="cf-phone" className={labelClass}>Phone</label>
-              <input id="cf-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="(347) 878-4663" className={inputClass} onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }} />
+              <label htmlFor="cf-phone" className={labelClass}>
+                Phone <span className="text-red-500">*</span>
+              </label>
+              <input id="cf-phone" name="phone" type="tel" inputMode="tel" required autoComplete="tel" placeholder="(347) 878-4663" className={inputClass} onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }} />
             </div>
             <div>
               <label htmlFor="cf-company" className={labelClass}>Company</label>
@@ -161,6 +170,22 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
               Email <span className="text-red-500">*</span>
             </label>
             <input id="cf-compact-email" name="email" type="email" required autoComplete="email" placeholder="jane@company.com" className={inputClass} />
+          </div>
+          <div>
+            <label htmlFor="cf-compact-phone" className={labelClass}>
+              Phone <span className="text-red-500">*</span>
+            </label>
+            <input
+              id="cf-compact-phone"
+              name="phone"
+              type="tel"
+              inputMode="tel"
+              required
+              autoComplete="tel"
+              placeholder="(347) 878-4663"
+              className={inputClass}
+              onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }}
+            />
           </div>
           <div>
             <label htmlFor="cf-compact-message" className={labelClass}>
