@@ -9,7 +9,11 @@
 declare global {
   interface Window {
     __ctm?: {
-      config?: { sid?: string }
+      config?: {
+        sid?: string
+        aid?: string
+        host?: string
+      }
       sid?: string
       main?: { scan?: () => void; runNow?: () => void }
       tracker?: { trackEvent?: (...args: unknown[]) => void; popQueue?: () => void }
@@ -46,22 +50,65 @@ export function notifyCtmFormSubmit(): void {
 }
 
 /**
- * Wait for sid, flush pageview queue, then pause so x.json can land before
- * FormReactor. Without the pause, leads bind (trackback_id) but CTM UI shows
- * "No session data" (landing/referrer empty) — common on fast quote modals.
+ * Explicit pageview beacon (same payload shape as CTM t.js popQueue → x.json).
+ * popQueue alone is fire-and-forget; quote modals often POST FormReactor before
+ * CTM indexes the visit → "No session data" in the UI.
+ */
+async function sendCtmPageview(sid: string): Promise<boolean> {
+  if (typeof window === 'undefined') return false
+  const cfg = window.__ctm?.config
+  const host = cfg?.host
+  const aid = cfg?.aid
+  if (!host || !aid) return false
+
+  try {
+    const res = await fetch(`https://${host}/x.json`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify({
+        aid,
+        ref: document.referrer || '',
+        url: window.location.href,
+        nums: [],
+        sid,
+        ga: {},
+        t: document.title || '',
+        evt: 'track',
+      }),
+      mode: 'cors',
+      credentials: 'omit',
+      keepalive: true,
+    })
+    return res.ok || res.status === 201
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Wait for sid, record a pageview, then briefly settle before FormReactor.
+ * Prefer an awaited x.json POST; fall back to tracker popQueue.
  */
 export async function prepareCtmAttribution(options?: {
   timeoutMs?: number
   settleMs?: number
 }): Promise<string | null> {
-  const timeoutMs = options?.timeoutMs ?? 4000
-  const settleMs = options?.settleMs ?? 500
+  const timeoutMs = options?.timeoutMs ?? 5000
+  const settleMs = options?.settleMs ?? 800
   const visitorSid = await waitForCtmVisitorSid(timeoutMs)
-  notifyCtmFormSubmit()
+  const sid = visitorSid ?? getCtmVisitorSid()
+
+  if (sid) {
+    const sent = await sendCtmPageview(sid)
+    if (!sent) notifyCtmFormSubmit()
+  } else {
+    notifyCtmFormSubmit()
+  }
+
   if (settleMs > 0) {
     await new Promise((resolve) => setTimeout(resolve, settleMs))
   }
-  return visitorSid ?? getCtmVisitorSid()
+  return getCtmVisitorSid() ?? sid
 }
 
 export interface CtmSubmission {

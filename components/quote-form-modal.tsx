@@ -97,7 +97,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
   useEffect(() => {
     if (!isOpen) return
     rescanCtm()
-    void prepareCtmAttribution({ timeoutMs: 4000, settleMs: 300 })
+    void prepareCtmAttribution({ timeoutMs: 5000, settleMs: 400 })
   }, [isOpen])
 
   if (!isOpen) return null
