@@ -112,10 +112,9 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true }) // silent reject
     }
 
-    // SOP §6.3 — server proxy. Browser→CTM direct is blocked for this domain
-    // (422 invalid authenticity token), so always forward here with visitor_sid.
+    // SOP §6.3 — server proxy. Return bind status so Network tab can verify Session Data.
     const ctm = body.ctm && typeof body.ctm === 'object' ? body.ctm : {}
-    await sendToCtm({
+    const ctmResult = await sendToCtm({
       ...ctm,
       caller_name: ctm.caller_name || name,
       email: ctm.email || email,
@@ -137,11 +136,15 @@ export async function POST(req: NextRequest) {
       message,
       visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
       embed_url: ctm.embed_url || body.embed_url || null,
+      ctm: ctmResult,
       ip,
       timestamp: new Date().toISOString(),
     })
 
-    return NextResponse.json({ success: true })
+    return NextResponse.json({
+      success: true,
+      ctm: ctmResult,
+    })
   } catch (err) {
     console.error('[contact] Error:', err)
     return NextResponse.json(
