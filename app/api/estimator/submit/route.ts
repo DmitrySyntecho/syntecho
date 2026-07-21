@@ -131,8 +131,10 @@ export async function POST(request: NextRequest) {
       )
     }
 
-    // Forward to CTM FormReactor.
-    await sendToCtm(payload.ctm)
+    // Forward to CTM only if browser did not already submit (SOP §6.1).
+    if (!(payload as { ctmClientSubmitted?: boolean }).ctmClientSubmitted) {
+      await sendToCtm(payload.ctm)
+    }
 
     // ── Compute scoring ──────────────────────────────────────────────────────
     const score = calculateEstimatorScore({

@@ -68,8 +68,13 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
       }
     }
 
-    // Critical: bind to the visitor session for attribution + GA4 trigger.
-    if (submission.visitor_sid) payload.append('visitor_sid', submission.visitor_sid)
+    // Critical: bind to the visitor session for attribution + Session Data.
+    const sid = submission.visitor_sid ? String(submission.visitor_sid).trim() : ''
+    if (sid) {
+      payload.append('visitor_sid', sid)
+    } else {
+      console.warn('[ctm] FormReactor post without visitor_sid — Session Data will be empty')
+    }
 
     // Page URL where the lead came from (same as prime-site).
     if (submission.embed_url?.trim()) {
@@ -101,7 +106,12 @@ export async function sendToCtm(submission: CtmSubmission | undefined | null): P
       return
     }
 
-    console.info('[ctm] FormReactor accepted lead', email || phone, parsed?.ref_id ?? '')
+    console.info(
+      '[ctm] FormReactor accepted lead',
+      email || phone,
+      parsed?.ref_id ?? '',
+      sid ? `sid=${sid}` : 'sid=MISSING',
+    )
   } catch (err) {
     console.warn('[ctm] forward failed', err)
   }

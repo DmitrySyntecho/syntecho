@@ -126,18 +126,29 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID
+  // CTM account id for the tracking script (Numbers → Tracking Code). Creates
+  // the visitor session that fills Session Data when forms send visitor_sid.
+  const ctmAccountId = process.env.NEXT_PUBLIC_CTM_ACCOUNT_ID?.trim()
 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Google Tag Manager — single entry point for all tracking (GA4, the
-            CallTrackingMetrics tracker, Ads). Configure the CTM tag inside GTM
-            on a Consent Initialization / All Pages trigger so a visitor session
-            (visitor_sid) exists before any form submit. */}
+        {/* Google Tag Manager — GA4 / Ads. Prefer NOT to also load the CTM
+            tracker inside GTM when NEXT_PUBLIC_CTM_ACCOUNT_ID is set (double
+            install breaks session attribution). */}
         {gtmId && (
           <Script id="gtm" strategy="afterInteractive">
             {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`}
           </Script>
+        )}
+        {/* CallTrackingMetrics tracker — must run so __ctm / __ctmid exist
+            before form submit; otherwise leads land without Session Data. */}
+        {ctmAccountId && (
+          <Script
+            id="ctm-tracker"
+            src={`https://${ctmAccountId}.tctm.co/t.js`}
+            strategy="afterInteractive"
+          />
         )}
         <script
           type="application/ld+json"

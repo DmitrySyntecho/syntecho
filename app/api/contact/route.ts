@@ -112,19 +112,24 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true }) // silent reject
     }
 
-    // Forward to CTM FormReactor (only legit submissions reach here).
-    // Merge top-level fields so CTM still gets name/email/phone if `ctm` is partial.
-    await sendToCtm({
-      ...(body.ctm && typeof body.ctm === 'object' ? body.ctm : {}),
-      caller_name: body.ctm?.caller_name || name,
-      email: body.ctm?.email || email,
-      phone_number: body.ctm?.phone_number || phone,
-      message: body.ctm?.message || message,
-      custom: {
-        ...(body.ctm?.custom && typeof body.ctm.custom === 'object' ? body.ctm.custom : {}),
-        ...(company ? { company } : {}),
-      },
-    })
+    // Forward to CTM only when the browser did not already submit (SOP §6.1).
+    // Client-side POST is preferred so visitor_sid binds Session Data.
+    const ctm = body.ctm && typeof body.ctm === 'object' ? body.ctm : {}
+    if (!body.ctmClientSubmitted) {
+      await sendToCtm({
+        ...ctm,
+        caller_name: ctm.caller_name || name,
+        email: ctm.email || email,
+        phone_number: ctm.phone_number || phone,
+        message: ctm.message || message,
+        visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
+        embed_url: ctm.embed_url || body.embed_url || null,
+        custom: {
+          ...(ctm.custom && typeof ctm.custom === 'object' ? ctm.custom : {}),
+          ...(company ? { company } : {}),
+        },
+      })
+    }
 
     // -------------------------------------------------------
     // Deliver the submission — integrate your CRM/email here
@@ -136,6 +141,9 @@ export async function POST(req: NextRequest) {
       phone: phone ?? null,
       company: company ?? null,
       message,
+      visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
+      embed_url: ctm.embed_url || body.embed_url || null,
+      ctmClientSubmitted: Boolean(body.ctmClientSubmitted),
       ip,
       timestamp: new Date().toISOString(),
     })

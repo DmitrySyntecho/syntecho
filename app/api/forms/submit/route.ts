@@ -21,8 +21,10 @@ export async function POST(request: NextRequest) {
       )
     }
 
-    // Forward to CTM FormReactor.
-    await sendToCtm(formData.ctm)
+    // Forward to CTM only if browser did not already submit (SOP §6.1).
+    if (!formData.ctmClientSubmitted) {
+      await sendToCtm(formData.ctm)
+    }
 
     // Here you can integrate with:
     // - Email service (send confirmation to user)

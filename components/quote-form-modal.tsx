@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
-import { getCtmVisitorSid, getCtmEmbedUrl } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, waitForCtmVisitorSid, submitToCtm } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface QuoteFormModalProps {
@@ -111,6 +111,23 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
     setSubmitting(true)
     const summary = `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`
     try {
+      const visitorSid = await waitForCtmVisitorSid()
+      const ctm = {
+        caller_name: formData.name,
+        phone_number: formData.phone,
+        email: formData.email,
+        message: summary,
+        custom: {
+          project_type: formData.projectType,
+          industry: formData.industry,
+          budget: formData.budget,
+          timeline: formData.timeline,
+          source: 'quote-form',
+        },
+        visitor_sid: visitorSid,
+        embed_url: getCtmEmbedUrl(),
+      }
+      const ctmOk = await submitToCtm(ctm)
       await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -120,22 +137,8 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
           phone: formData.phone,
           message: summary,
           source: 'quote-form',
-          // Forwarded to CTM FormReactor server-side (key stays secret).
-          ctm: {
-            caller_name: formData.name,
-            phone_number: formData.phone,
-            email: formData.email,
-            message: summary,
-            custom: {
-              project_type: formData.projectType,
-              industry: formData.industry,
-              budget: formData.budget,
-              timeline: formData.timeline,
-              source: 'quote-form',
-            },
-            visitor_sid: getCtmVisitorSid(),
-            embed_url: getCtmEmbedUrl(),
-          },
+          ctmClientSubmitted: ctmOk,
+          ctm,
         }),
       })
       setSubmitted(true)
