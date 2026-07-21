@@ -172,15 +172,39 @@ export function buildCtmFormData(submission: CtmSubmission): FormData {
 
 /**
  * SOP §6.1 default — browser POSTs straight to FormReactor.
- * Uses NEXT_PUBLIC_CTM_FORM_URL (full URL with ?key=...).
+ * URL from NEXT_PUBLIC_CTM_FORM_URL, or /api/ctm-config (built from
+ * CTM_FORM_REACTOR_ID + CTM_API_KEY already in Netlify).
  * Returns false if URL unset or CTM rejects; never throws.
  */
+let cachedFormUrl: string | null | undefined
+
+async function resolveCtmFormUrl(): Promise<string | null> {
+  const fromEnv = process.env.NEXT_PUBLIC_CTM_FORM_URL?.trim()
+  if (fromEnv) return fromEnv
+
+  if (cachedFormUrl !== undefined) return cachedFormUrl
+
+  try {
+    const res = await fetch('/api/ctm-config', { method: 'GET' })
+    if (!res.ok) {
+      cachedFormUrl = null
+      return null
+    }
+    const data = (await res.json()) as { url?: string | null }
+    cachedFormUrl = data.url?.trim() || null
+    return cachedFormUrl
+  } catch {
+    cachedFormUrl = null
+    return null
+  }
+}
+
 export async function submitToCtm(submission: CtmSubmission): Promise<boolean> {
   if (typeof window === 'undefined') return false
 
-  const url = process.env.NEXT_PUBLIC_CTM_FORM_URL?.trim()
+  const url = await resolveCtmFormUrl()
   if (!url) {
-    console.warn('[ctm] NEXT_PUBLIC_CTM_FORM_URL is not set — skipping client submit')
+    console.warn('[ctm] FormReactor URL not configured — skipping client submit')
     return false
   }
 
