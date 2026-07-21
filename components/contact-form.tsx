@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, prepareCtmAttribution } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface ContactFormProps {
@@ -32,7 +32,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
 
     const fd = new FormData(e.currentTarget)
     const phone = (fd.get('phone') as string) || ''
-    const visitorSid = await waitForCtmVisitorSid()
+    const visitorSid = await prepareCtmAttribution()
 
     const ctm = {
       caller_name: fd.get('name') as string,
@@ -45,8 +45,6 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
     }
 
     // SOP §6.3: server proxy (browser→CTM blocked by authenticity token).
-    notifyCtmFormSubmit()
-
     const payload = {
       name:        fd.get('name') as string,
       email:       fd.get('email') as string,

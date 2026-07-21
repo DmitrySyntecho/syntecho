@@ -1,8 +1,8 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, prepareCtmAttribution, rescanCtm } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface QuoteFormModalProps {
@@ -81,6 +81,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
   const [currentStep, setCurrentStep] = useState(0)
   const [submitted, setSubmitted] = useState(false)
   const [submitting, setSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState('')
   const [formData, setFormData] = useState<FormData>({
     projectType: '',
     industry: '',
@@ -91,6 +92,13 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
     phone: '',
     details: '',
   })
+
+  // Warm CTM session as soon as the modal opens (pageview before final submit).
+  useEffect(() => {
+    if (!isOpen) return
+    rescanCtm()
+    void prepareCtmAttribution({ timeoutMs: 4000, settleMs: 300 })
+  }, [isOpen])
 
   if (!isOpen) return null
 
@@ -109,10 +117,10 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
     setSubmitting(true)
+    setSubmitError('')
     const summary = `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`
     try {
-      const visitorSid = await waitForCtmVisitorSid()
-      notifyCtmFormSubmit()
+      const visitorSid = await prepareCtmAttribution()
       const ctm = {
         caller_name: formData.name,
         phone_number: formData.phone,
@@ -128,7 +136,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
         visitor_sid: visitorSid,
         embed_url: getCtmEmbedUrl(),
       }
-      await fetch('/api/contact', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -140,9 +148,14 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
           ctm,
         }),
       })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        setSubmitError(data.error || 'Something went wrong. Please try again.')
+        return
+      }
       setSubmitted(true)
     } catch {
-      setSubmitted(true) // Show success even on network error
+      setSubmitError('Network error. Please check your connection and try again.')
     } finally {
       setSubmitting(false)
     }
@@ -228,11 +241,12 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                   </div>
                   <div>
                     <label className="mb-1 block text-sm font-medium text-slate-700">
-                      Phone
+                      Phone <span className="text-red-500">*</span>
                     </label>
                     <input
                       type="tel"
                       inputMode="tel"
+                      required
                       value={formData.phone}
                       onChange={e => setFormData(p => ({ ...p, phone: formatUsPhone(e.target.value) }))}
                       className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
@@ -283,6 +297,11 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                     {!submitting && <ArrowRight className="h-4 w-4" />}
                   </button>
                 </div>
+                {submitError && (
+                  <p className="text-sm text-red-600" role="alert">
+                    {submitError}
+                  </p>
+                )}
               </form>
             </div>
           ) : (

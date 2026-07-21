@@ -45,6 +45,25 @@ export function notifyCtmFormSubmit(): void {
   }
 }
 
+/**
+ * Wait for sid, flush pageview queue, then pause so x.json can land before
+ * FormReactor. Without the pause, leads bind (trackback_id) but CTM UI shows
+ * "No session data" (landing/referrer empty) — common on fast quote modals.
+ */
+export async function prepareCtmAttribution(options?: {
+  timeoutMs?: number
+  settleMs?: number
+}): Promise<string | null> {
+  const timeoutMs = options?.timeoutMs ?? 4000
+  const settleMs = options?.settleMs ?? 500
+  const visitorSid = await waitForCtmVisitorSid(timeoutMs)
+  notifyCtmFormSubmit()
+  if (settleMs > 0) {
+    await new Promise((resolve) => setTimeout(resolve, settleMs))
+  }
+  return visitorSid ?? getCtmVisitorSid()
+}
+
 export interface CtmSubmission {
   /** "First Last" — omitted if empty. */
   caller_name?: string

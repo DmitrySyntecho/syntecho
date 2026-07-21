@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation'
 import { MultiStepForm } from '@/components/forms/multi-step-form'
 import { FormConfig, FormData } from '@/lib/form-configs/types'
 import { calculateLeadScore } from '@/lib/lead-scoring'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit, type CtmSubmission } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, prepareCtmAttribution, type CtmSubmission } from '@/lib/ctm-client'
 
 const stringify = (v: string | string[] | undefined) => (Array.isArray(v) ? v.join(', ') : v ?? '')
 
@@ -34,8 +34,7 @@ export function FormWrapper({ config }: FormWrapperProps) {
     custom.form_type = config.id
     custom.lead_score = String(leadScore.total)
     custom.lead_category = leadScore.category
-    const visitorSid = await waitForCtmVisitorSid()
-    notifyCtmFormSubmit()
+    const visitorSid = await prepareCtmAttribution()
     const ctm: CtmSubmission = {
       caller_name: stringify(data.name),
       email: stringify(data.email),
