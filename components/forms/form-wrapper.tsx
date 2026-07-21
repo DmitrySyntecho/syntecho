@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation'
 import { MultiStepForm } from '@/components/forms/multi-step-form'
 import { FormConfig, FormData } from '@/lib/form-configs/types'
 import { calculateLeadScore } from '@/lib/lead-scoring'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, submitToCtm, type CtmSubmission } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit, type CtmSubmission } from '@/lib/ctm-client'
 
 const stringify = (v: string | string[] | undefined) => (Array.isArray(v) ? v.join(', ') : v ?? '')
 
@@ -35,6 +35,7 @@ export function FormWrapper({ config }: FormWrapperProps) {
     custom.lead_score = String(leadScore.total)
     custom.lead_category = leadScore.category
     const visitorSid = await waitForCtmVisitorSid()
+    notifyCtmFormSubmit()
     const ctm: CtmSubmission = {
       caller_name: stringify(data.name),
       email: stringify(data.email),
@@ -44,10 +45,8 @@ export function FormWrapper({ config }: FormWrapperProps) {
       visitor_sid: visitorSid,
       embed_url: getCtmEmbedUrl(),
     }
-    const ctmOk = await submitToCtm(ctm)
 
     try {
-      // Submit form data to API with lead score; CTM already posted client-side when possible.
       const response = await fetch('/api/forms/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -57,7 +56,6 @@ export function FormWrapper({ config }: FormWrapperProps) {
           leadCategory: leadScore.category,
           projectRangeMin: leadScore.projectRange.min,
           projectRangeMax: leadScore.projectRange.max,
-          ctmClientSubmitted: ctmOk,
           ctm,
         }),
       })

@@ -171,83 +171,12 @@ export function buildCtmFormData(submission: CtmSubmission): FormData {
 }
 
 /**
- * SOP §6.1 default — browser POSTs straight to FormReactor.
- * URL from NEXT_PUBLIC_CTM_FORM_URL, or /api/ctm-config (built from
- * CTM_FORM_REACTOR_ID + CTM_API_KEY already in Netlify).
- * Returns false if URL unset or CTM rejects; never throws.
+ * Client-side direct POST to FormReactor (SOP §6.1) does NOT work for this
+ * site: CTM returns 422 "invalid authenticity token" when Origin is
+ * www.syntecho.com. Use server proxy (lib/ctm-server.ts / SOP §6.3) instead.
+ *
+ * Kept as an explicit no-op so forms always fall through to the API forwarder.
  */
-let cachedFormUrl: string | null | undefined
-
-async function resolveCtmFormUrl(): Promise<string | null> {
-  const fromEnv = process.env.NEXT_PUBLIC_CTM_FORM_URL?.trim()
-  if (fromEnv) return fromEnv
-
-  if (cachedFormUrl !== undefined) return cachedFormUrl
-
-  try {
-    const res = await fetch('/api/ctm-config', { method: 'GET' })
-    if (!res.ok) {
-      cachedFormUrl = null
-      return null
-    }
-    const data = (await res.json()) as { url?: string | null }
-    cachedFormUrl = data.url?.trim() || null
-    return cachedFormUrl
-  } catch {
-    cachedFormUrl = null
-    return null
-  }
-}
-
-export async function submitToCtm(submission: CtmSubmission): Promise<boolean> {
-  if (typeof window === 'undefined') return false
-
-  const url = await resolveCtmFormUrl()
-  if (!url) {
-    console.warn('[ctm] FormReactor URL not configured — skipping client submit')
-    return false
-  }
-
-  let phone = digitsOnly(submission.phone_number)
-  if (phone.length === 11 && phone.startsWith('1')) phone = phone.slice(1)
-  if (phone.length < 10) {
-    console.warn('[ctm] skipped client submit: phone_number required')
-    return false
-  }
-
-  const enriched = withVisitorSid(submission)
-  if (!enriched.visitor_sid) {
-    console.warn('[ctm] submitting without visitor_sid — Session Data will be empty')
-  }
-
-  notifyCtmFormSubmit()
-
-  try {
-    // Do NOT set Content-Type — browser sets multipart boundary.
-    const res = await fetch(url, {
-      method: 'POST',
-      body: buildCtmFormData(enriched),
-    })
-
-    const bodyText = await res.text().catch(() => '')
-    let parsed: { status?: string } | null = null
-    try {
-      parsed = bodyText ? JSON.parse(bodyText) : null
-    } catch {
-      parsed = null
-    }
-
-    if (!res.ok || parsed?.status === 'error') {
-      console.warn('[ctm] FormReactor rejected:', res.status, bodyText.slice(0, 300))
-      return false
-    }
-
-    console.info('[ctm] FormReactor accepted (client)', enriched.email || phone, {
-      sid: enriched.visitor_sid || null,
-    })
-    return true
-  } catch (err) {
-    console.warn('[ctm] client submit failed', err)
-    return false
-  }
+export async function submitToCtm(_submission: CtmSubmission): Promise<boolean> {
+  return false
 }

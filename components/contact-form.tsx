@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react'
 import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, submitToCtm } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface ContactFormProps {
@@ -44,8 +44,8 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       embed_url: getCtmEmbedUrl(),
     }
 
-    // SOP §6.1: browser → FormReactor directly (binds Session Data via visitor_sid).
-    const ctmOk = await submitToCtm(ctm)
+    // SOP §6.3: server proxy (browser→CTM blocked by authenticity token).
+    notifyCtmFormSubmit()
 
     const payload = {
       name:        fd.get('name') as string,
@@ -55,8 +55,6 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       message:     fd.get('message') as string,
       honeypot:    fd.get('website_url') as string,
       submittedAt: startTimeRef.current || Date.now(),
-      // If client CTM already succeeded, tell the API not to double-post.
-      ctmClientSubmitted: ctmOk,
       ctm,
     }
 

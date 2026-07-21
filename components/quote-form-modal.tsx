@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, submitToCtm } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 
 interface QuoteFormModalProps {
@@ -112,6 +112,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
     const summary = `Project Type: ${formData.projectType}\nIndustry: ${formData.industry}\nBudget: ${formData.budget}\nTimeline: ${formData.timeline}\n\nDetails: ${formData.details}`
     try {
       const visitorSid = await waitForCtmVisitorSid()
+      notifyCtmFormSubmit()
       const ctm = {
         caller_name: formData.name,
         phone_number: formData.phone,
@@ -127,7 +128,6 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
         visitor_sid: visitorSid,
         embed_url: getCtmEmbedUrl(),
       }
-      const ctmOk = await submitToCtm(ctm)
       await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -137,7 +137,6 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
           phone: formData.phone,
           message: summary,
           source: 'quote-form',
-          ctmClientSubmitted: ctmOk,
           ctm,
         }),
       })

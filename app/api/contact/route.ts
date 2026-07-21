@@ -112,29 +112,23 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ success: true }) // silent reject
     }
 
-    // Forward to CTM only when the browser did not already submit (SOP §6.1).
-    // Client-side POST is preferred so visitor_sid binds Session Data.
+    // SOP §6.3 — server proxy. Browser→CTM direct is blocked for this domain
+    // (422 invalid authenticity token), so always forward here with visitor_sid.
     const ctm = body.ctm && typeof body.ctm === 'object' ? body.ctm : {}
-    if (!body.ctmClientSubmitted) {
-      await sendToCtm({
-        ...ctm,
-        caller_name: ctm.caller_name || name,
-        email: ctm.email || email,
-        phone_number: ctm.phone_number || phone,
-        message: ctm.message || message,
-        visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
-        embed_url: ctm.embed_url || body.embed_url || null,
-        custom: {
-          ...(ctm.custom && typeof ctm.custom === 'object' ? ctm.custom : {}),
-          ...(company ? { company } : {}),
-        },
-      })
-    }
+    await sendToCtm({
+      ...ctm,
+      caller_name: ctm.caller_name || name,
+      email: ctm.email || email,
+      phone_number: ctm.phone_number || phone,
+      message: ctm.message || message,
+      visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
+      embed_url: ctm.embed_url || body.embed_url || null,
+      custom: {
+        ...(ctm.custom && typeof ctm.custom === 'object' ? ctm.custom : {}),
+        ...(company ? { company } : {}),
+      },
+    })
 
-    // -------------------------------------------------------
-    // Deliver the submission — integrate your CRM/email here
-    // e.g. send to HubSpot, Notion, Slack webhook, etc.
-    // -------------------------------------------------------
     console.log('[contact] New submission:', {
       name,
       email,
@@ -143,7 +137,6 @@ export async function POST(req: NextRequest) {
       message,
       visitor_sid: ctm.visitor_sid || body.visitor_sid || null,
       embed_url: ctm.embed_url || body.embed_url || null,
-      ctmClientSubmitted: Boolean(body.ctmClientSubmitted),
       ip,
       timestamp: new Date().toISOString(),
     })

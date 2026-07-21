@@ -5,7 +5,7 @@ import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
 import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
-import { getCtmEmbedUrl, waitForCtmVisitorSid, submitToCtm, type CtmSubmission } from '@/lib/ctm-client'
+import { getCtmEmbedUrl, waitForCtmVisitorSid, notifyCtmFormSubmit, type CtmSubmission } from '@/lib/ctm-client'
 
 type EstimatorMode = 'full' | 'modal' | 'embedded'
 
@@ -173,8 +173,8 @@ export function SoftwareProjectEstimator({
     const budgetEstimate = getBudgetEstimate(score.complexity)
     const timelineEstimate = getTimelineEstimate(score.complexity)
 
-    // SOP §6.1: browser → FormReactor directly for Session Data binding.
     const visitorSid = await waitForCtmVisitorSid()
+    notifyCtmFormSubmit()
     const ctm: CtmSubmission = {
       email: formData.email,
       phone_number: formData.phone,
@@ -198,7 +198,6 @@ export function SoftwareProjectEstimator({
       visitor_sid: visitorSid,
       embed_url: getCtmEmbedUrl(),
     }
-    const ctmOk = await submitToCtm(ctm)
 
     try {
       // Submit to API with score data
@@ -212,7 +211,6 @@ export function SoftwareProjectEstimator({
           budgetMin: budgetEstimate.min,
           budgetMax: budgetEstimate.max,
           timelineWeeks: timelineEstimate.max,
-          ctmClientSubmitted: ctmOk,
           ctm,
         }),
       })
