@@ -17,6 +17,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: 'https://www.syntecho.com/web-development/small-business',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/enterprise',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/healthcare-software',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/real-estate-software',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.syntecho.com/ai-software-development',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1350,6 +1374,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/web-development/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/web-development/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
