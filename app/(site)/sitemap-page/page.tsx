@@ -12,6 +12,10 @@ const sections = [
     title: 'Services',
     links: [
       { name: 'Web Development', href: '/web-development' },
+      { name: 'Web Development for Small Business', href: '/web-development/small-business' },
+      { name: 'Enterprise Web Development', href: '/web-development/enterprise' },
+      { name: 'Healthcare Web Development', href: '/web-development/healthcare-software' },
+      { name: 'Real Estate Web Development', href: '/web-development/real-estate-software' },
       { name: 'Mobile App Development', href: '/mobile-app-development' },
       { name: 'AI Software Development', href: '/ai-software-development' },
       { name: 'IT Consulting', href: '/it-consulting' },

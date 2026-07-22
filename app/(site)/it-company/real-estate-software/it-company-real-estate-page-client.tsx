@@ -66,7 +66,7 @@ const services = [
   {
     title: 'Web Development for Real Estate',
     description: 'Listing portals, agent sites, and tenant-facing web platforms.',
-    href: '/web-development',
+    href: '/web-development/real-estate-software',
     icon: Building2,
   },
   {
