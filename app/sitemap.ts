@@ -125,6 +125,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.syntecho.com/it-company/dallas',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://www.syntecho.com/it-consulting',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1404,6 +1410,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/mobile-app-development/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/mobile-app-development/houston',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
