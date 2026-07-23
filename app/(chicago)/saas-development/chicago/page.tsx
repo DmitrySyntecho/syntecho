@@ -1,17 +1,16 @@
-import Link from 'next/link'
-import type { Metadata } from 'next'
-import { ArrowRight } from 'lucide-react'
-import { CityServiceHero } from '@/components/city/city-service-hero'
+import Link from 'next/link';
+import type { Metadata } from 'next';
+import { ArrowRight } from 'lucide-react';
+import { CityServiceHero } from '@/components/city/city-service-hero';
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: '/saas-development/chicago/',
+    canonical: '/saas-development/chicago',
   },
   title: 'SaaS Development Company in Chicago | Syntecho',
   description:
     'Syntecho provides SaaS development services for Chicago founders and product teams building scalable cloud software.',
-  keywords:
-    'saas development Chicago, SaaS product development Chicago, multi-tenant software Chicago',
+  keywords: 'saas development Chicago, SaaS product development Chicago, multi-tenant software Chicago',
   openGraph: {
     title: 'SaaS Development Company in Chicago | Syntecho',
     description:
@@ -19,7 +18,7 @@ export const metadata: Metadata = {
     type: 'website',
     url: 'https://www.syntecho.com/saas-development/chicago',
   },
-}
+};
 
 export default function SaaSDevelopmentChicagoPage() {
   return (
@@ -45,57 +44,102 @@ export default function SaaSDevelopmentChicagoPage() {
             <section>
               <h2 className="mb-4 mt-8 text-3xl font-bold">SaaS Development Services for Chicago Product Teams</h2>
               <p className="mb-4 leading-relaxed text-foreground/70">
-                Chicago is full of product companies and operational software teams that need to move quickly without making architectural decisions that become expensive later. Syntecho builds SaaS products with a delivery model that supports both early validation and long-term growth, from customer onboarding and billing to multi-tenant data structures and admin workflows.
+                Chicago is full of product companies and operational software teams that need to move quickly without
+                making architectural decisions that become expensive later. Syntecho builds SaaS products with a
+                delivery model that supports both early validation and long-term growth, from customer onboarding and
+                billing to multi-tenant data structures and admin workflows.
               </p>
               <p className="mb-4 leading-relaxed text-foreground/70">
-                We support greenfield builds, platform expansions, and inherited products that need clearer technical ownership, better architecture, or more consistent execution.
+                We support greenfield builds, platform expansions, and inherited products that need clearer technical
+                ownership, better architecture, or more consistent execution.
               </p>
             </section>
 
             <section>
               <h2 className="mb-4 mt-8 text-3xl font-bold">Why Chicago SaaS Teams Choose Syntecho</h2>
               <ul className="list-disc space-y-2 pl-6 text-foreground/70">
-                <li><strong>MVP to Scale Thinking:</strong> We design for launch today without blocking the next stage of product growth.</li>
-                <li><strong>Senior Product Engineering:</strong> Architecture and delivery decisions stay with experienced engineers, not only project coordinators.</li>
-                <li><strong>Execution Ownership:</strong> We help define priorities, scope releases, and keep product delivery moving.</li>
-                <li><strong>Operational Depth:</strong> Billing, analytics, permissions, and internal tooling are treated as core product surfaces.</li>
-                <li><strong>Long-Term Partnership:</strong> We can continue iterating after launch as the roadmap expands.</li>
+                <li>
+                  <strong>MVP to Scale Thinking:</strong> We design for launch today without blocking the next stage of
+                  product growth.
+                </li>
+                <li>
+                  <strong>Senior Product Engineering:</strong> Architecture and delivery decisions stay with experienced
+                  engineers, not only project coordinators.
+                </li>
+                <li>
+                  <strong>Execution Ownership:</strong> We help define priorities, scope releases, and keep product
+                  delivery moving.
+                </li>
+                <li>
+                  <strong>Operational Depth:</strong> Billing, analytics, permissions, and internal tooling are treated
+                  as core product surfaces.
+                </li>
+                <li>
+                  <strong>Long-Term Partnership:</strong> We can continue iterating after launch as the roadmap expands.
+                </li>
               </ul>
             </section>
 
             <section>
               <h2 className="mb-4 mt-8 text-3xl font-bold">Where We Add Value</h2>
               <ul className="list-disc space-y-3 pl-6 text-foreground/70">
-                <li><strong>Founders and Early Teams:</strong> MVP definition, architecture planning, and first-release execution with clear scope and delivery ownership.</li>
-                <li><strong>Growth-Stage SaaS:</strong> Product expansion, performance tuning, role permissions, subscription workflows, and operational tooling that keeps pace with customer growth.</li>
-                <li><strong>Legacy SaaS Products:</strong> Stabilization, inherited codebase cleanup, re-architecture, and delivery process recovery when product momentum has slowed.</li>
+                <li>
+                  <strong>Founders and Early Teams:</strong> MVP definition, architecture planning, and first-release
+                  execution with clear scope and delivery ownership.
+                </li>
+                <li>
+                  <strong>Growth-Stage SaaS:</strong> Product expansion, performance tuning, role permissions,
+                  subscription workflows, and operational tooling that keeps pace with customer growth.
+                </li>
+                <li>
+                  <strong>Legacy SaaS Products:</strong> Stabilization, inherited codebase cleanup, re-architecture, and
+                  delivery process recovery when product momentum has slowed.
+                </li>
               </ul>
             </section>
 
             <section>
               <h2 className="mb-4 mt-8 text-3xl font-bold">Other Services in Chicago</h2>
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                <Link href="/chicago" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/chicago"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">Custom Software Development</h3>
                   <p className="text-sm text-foreground/60">Full product engineering for Chicago companies</p>
                 </Link>
-                <Link href="/web-development/chicago/" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/web-development/chicago/"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">Web Development</h3>
                   <p className="text-sm text-foreground/60">Customer-facing and internal web platforms</p>
                 </Link>
-                <Link href="/mobile-app-development/chicago/" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/mobile-app-development/chicago/"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">Mobile App Development</h3>
                   <p className="text-sm text-foreground/60">Companion apps and mobile product experiences</p>
                 </Link>
-                <Link href="/ai-software-development/chicago/" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/ai-software-development/chicago/"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">AI Software Development</h3>
                   <p className="text-sm text-foreground/60">AI features and automation for SaaS workflows</p>
                 </Link>
-                <Link href="/enterprise-software-development/chicago/" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/enterprise-software-development/chicago/"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">Enterprise Software Development</h3>
                   <p className="text-sm text-foreground/60">Integrations and complex business systems</p>
                 </Link>
-                <Link href="/it-consulting/chicago/" className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50">
+                <Link
+                  href="/it-consulting/chicago/"
+                  className="rounded-lg border border-border p-4 transition-colors hover:border-primary/50"
+                >
                   <h3 className="mb-1 font-bold">IT Consulting</h3>
                   <p className="text-sm text-foreground/60">Technical strategy and architecture guidance</p>
                 </Link>
@@ -104,7 +148,10 @@ export default function SaaSDevelopmentChicagoPage() {
           </div>
 
           <div className="mt-12 flex gap-4">
-            <Link href="/contact" className="flex items-center gap-2 rounded bg-primary px-6 py-3 font-bold text-primary-foreground">
+            <Link
+              href="/contact"
+              className="flex items-center gap-2 rounded bg-primary px-6 py-3 font-bold text-primary-foreground"
+            >
               Get a Free Consultation <ArrowRight size={18} />
             </Link>
             <Link href="/saas-development" className="rounded border-2 border-primary px-6 py-3 font-bold text-primary">
@@ -114,5 +161,5 @@ export default function SaaSDevelopmentChicagoPage() {
         </div>
       </section>
     </main>
-  )
+  );
 }
