@@ -73,6 +73,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'saas-development',
   ],
   dallas: [
+    'it-company',
     'web-development',
     'mobile-app-development',
     'ai-software-development',
