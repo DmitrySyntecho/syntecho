@@ -91,7 +91,7 @@ const relatedServices = [
   { title: 'API Integration Services', href: '/services/api-integration-services' },
   { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
   { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
-  { title: 'ERP Software Development Services', href: '/services/erp-software-development' },
+  { title: 'ERP Software Development Services' },
   { title: 'Portal Development Services', href: '/services/portal-development-services' },
   { title: 'Custom Application Development', href: '/services/custom-application-development' },
   { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
@@ -453,13 +453,19 @@ export default function AIAutomationServices() {
           <div className="grid md:grid-cols-2 gap-4">
             {relatedServices.map((service, i) => (
               <FadeIn key={i} delay={i * 0.05}>
-                <Link
-                  href={service.href}
-                  className="flex items-center justify-between p-4 rounded-lg border border-border/50 bg-background hover:border-primary/50 hover:bg-primary/5 transition-all duration-200 group"
-                >
-                  <span className="font-medium text-foreground group-hover:text-primary transition-colors">{service.title}</span>
-                  <ArrowRight className="h-5 w-5 text-foreground/40 group-hover:text-primary group-hover:translate-x-1 transition-all" />
-                </Link>
+                {service.href ? (
+                  <Link
+                    href={service.href}
+                    className="flex items-center justify-between p-4 rounded-lg border border-border/50 bg-background hover:border-primary/50 hover:bg-primary/5 transition-all duration-200 group"
+                  >
+                    <span className="font-medium text-foreground group-hover:text-primary transition-colors">{service.title}</span>
+                    <ArrowRight className="h-5 w-5 text-foreground/40 group-hover:text-primary group-hover:translate-x-1 transition-all" />
+                  </Link>
+                ) : (
+                  <div className="flex items-center justify-between p-4 rounded-lg border border-border/50 bg-background">
+                    <span className="font-medium text-foreground">{service.title}</span>
+                  </div>
+                )}
               </FadeIn>
             ))}
           </div>

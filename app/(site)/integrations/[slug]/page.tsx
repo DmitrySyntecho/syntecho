@@ -49,7 +49,7 @@ type IntegrationData = {
   process: { step: string; description: string }[]
   faqs: { question: string; answer: string }[]
   relatedIntegrations: string[]
-  relatedServices: string[]
+  relatedServices: { title: string; href?: string }[]
 }
 
 const integrationsData: Record<string, IntegrationData> = {
@@ -104,7 +104,11 @@ const integrationsData: Record<string, IntegrationData> = {
       { question: 'What industries do you serve with Odoo?', answer: 'We have implemented Odoo for manufacturing, retail, wholesale, professional services, construction, and logistics companies.' },
     ],
     relatedIntegrations: ['netsuite-integration-services', 'salesforce-integration-services', 'stripe-integration-services'],
-    relatedServices: ['business-systems-engineering', 'automation-integrations', 'custom-software-development'],
+    relatedServices: [
+      { title: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
+      { title: 'Automation Integrations' },
+      { title: 'Custom Software Development' },
+    ],
   },
 }
 
@@ -328,21 +332,32 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
             <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Explore More Services</h2>
           </FadeIn>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {integration.relatedServices.map((serviceSlug, index) => (
-              <FadeIn key={serviceSlug} delay={index * 80}>
-                <Link
-                  href={`/services/${serviceSlug}`}
-                  className="group card-glow flex items-center gap-4 rounded-2xl border border-border/50 bg-card p-5 transition-all hover:border-primary/30"
-                >
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                    <Plug className="h-5 w-5 text-primary" />
+            {integration.relatedServices.map((service, index) => (
+              <FadeIn key={service.title} delay={index * 80}>
+                {service.href ? (
+                  <Link
+                    href={service.href}
+                    className="group card-glow flex items-center gap-4 rounded-2xl border border-border/50 bg-card p-5 transition-all hover:border-primary/30"
+                  >
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                      <Plug className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">
+                        {service.title}
+                      </h3>
+                    </div>
+                  </Link>
+                ) : (
+                  <div className="card-glow flex items-center gap-4 rounded-2xl border border-border/50 bg-card p-5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                      <Plug className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-foreground">{service.title}</h3>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors capitalize">
-                      {serviceSlug.replace(/-/g, ' ')}
-                    </h3>
-                  </div>
-                </Link>
+                )}
               </FadeIn>
             ))}
           </div>
