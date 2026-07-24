@@ -1475,11 +1475,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/industries/construction-trades-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/industries/events-operations-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/industries/finance-lending-operations-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/industries/insurance`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/industries/logistics-supply-chain`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/industries/marketing-agencies-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/industries/professional-services-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/industries/real-estate`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Service pages missing from sitemap + their city variants
     ...[
@@ -1488,7 +1486,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'enterprise-software-development',
       'it-outsourcing',
       'it-services',
-      'saas-development',
       'offshore-software-development',
       'accounting-software-development',
       'automotive-software-development',
@@ -1513,12 +1510,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/comparisons/odoo-vs-netsuite`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Resources (blog articles)
-    { url: `${baseUrl}/resources/ai-automation-cost`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/resources/custom-software-development-cost`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/resources/erp-implementation-cost`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/resources/software-development-cost`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/resources/what-is-ai-automation`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/resources/what-is-erp-system`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Tools
     { url: `${baseUrl}/tools`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
