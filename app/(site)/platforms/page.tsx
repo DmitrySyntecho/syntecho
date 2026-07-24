@@ -49,7 +49,6 @@ const platforms = [
     description:
       'NetSuite ERP implementation, SuiteScript customization, and integration with your existing business systems and workflows.',
     highlights: ['Implementation', 'SuiteScript', 'Integrations', 'Reporting'],
-    href: '/integrations/netsuite-integration-services',
     status: 'coming-soon',
   },
   {
@@ -59,7 +58,6 @@ const platforms = [
     description:
       'Salesforce CRM customization, Apex development, Lightning components, and integration with marketing, billing, and operations systems.',
     highlights: ['Customization', 'Apex Development', 'Lightning', 'Integrations'],
-    href: '/integrations/salesforce-integration-services',
     status: 'coming-soon',
   },
   {
@@ -69,7 +67,6 @@ const platforms = [
     description:
       'HubSpot CRM setup, custom integrations, workflow automation, and data synchronization with your business systems.',
     highlights: ['CRM Setup', 'Workflows', 'Integrations', 'Data Sync'],
-    href: '/integrations/hubspot-integration-services',
     status: 'coming-soon',
   },
   {
@@ -79,7 +76,6 @@ const platforms = [
     description:
       'Stripe payment integration, subscription billing, invoicing, and financial workflow automation for your applications.',
     highlights: ['Payments', 'Subscriptions', 'Invoicing', 'Webhooks'],
-    href: '/integrations/stripe-integration-services',
     status: 'coming-soon',
   },
   {
@@ -88,7 +84,6 @@ const platforms = [
     title: 'QuickBooks Integration Services',
     description: 'QuickBooks Online integration, automated bookkeeping workflows, and financial data synchronization.',
     highlights: ['Integration', 'Automation', 'Data Sync', 'Reporting'],
-    href: '/integrations/quickbooks-integration-services',
     status: 'coming-soon',
   },
 ];
