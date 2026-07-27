@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'AI Software Development Company in Tampa | Syntecho',
   description:
-    'Syntecho is a trusted ai software development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+    'Syntecho specializes in AI software development in Tampa, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
   keywords: 'ai software development Tampa, ai software development FL, software development Tampa',
   openGraph: {
     title: 'AI Software Development Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function AISoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="AI Software Development Company in Tampa, FL"
         description="Syntecho provides AI software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom AI models trained on your specific business data',

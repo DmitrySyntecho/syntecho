@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development/orlando',
   },
   title: 'NetSuite Development Services in Orlando | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services including custom modules, integrations, and NetSuite ERP implementation for gro Serving Orlando, Florida.',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in Orlando, Florida. We configure and optimize your NetSuite ERP for peak business performance.",
   keywords: 'netsuite development services in orlando, netsuite development services in orlando orlando, software development orlando',
   openGraph: {
     title: 'NetSuite Development Services in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function NetsuiteDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="NetSuite Developer Services Company in Orlando, FL"
         description="Syntecho provides NetSuite development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom NetSuite SuiteScript development and automation',

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'Cloud Migration Company in Nashville | Syntecho',
   description:
-    'Syntecho is a trusted cloud migration company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+    "Elevate your infrastructure with Syntecho's cloud migration services in Nashville, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",
   keywords:
     'cloud migration Nashville, cloud adoption Tennessee, AWS migration Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function CloudMigrationNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Cloud Migration Services Company in Nashville, TN"
         description="Syntecho provides cloud migration services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Zero-downtime migration with full rollback planning',

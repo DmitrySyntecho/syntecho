@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-software-development/west-palm-beach',
   },
-  title: 'AI Software Development in West Palm Beach | Syntecho',
+  title: 'AI Software Development Company in West Palm Beach | Syntecho',
   description:
-    'Syntecho is a trusted ai software development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
+    'Syntecho specializes in AI software development in West Palm Beach, offering innovative solutions tailored to your needs. Transform your business with our...',
   keywords:
     'ai software development West Palm Beach, ai software development South Florida, ai software development Boca Raton, ai software development Fort Lauderdale',
   openGraph: {
@@ -31,6 +31,7 @@ export default function AiSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="AI Software Development Company in West Palm Beach, FL"
         description="Syntecho provides AI software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom AI models trained on your specific business data',

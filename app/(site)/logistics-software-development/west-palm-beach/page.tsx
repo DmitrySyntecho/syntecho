@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/logistics-software-development/west-palm-beach',
   },
-  title: 'Logistics Software Development Comp in West Palm Beach | Syntecho',
-  description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and Serving West Palm Beach, Florida.',
+  title: 'Logistics Software Development Company in West Palm Beach | Syntecho',
+  description: 'Transform your logistics operations with Syntecho, a premier software development company in West Palm Beach, specializing in tailored solutions for your...',
   keywords: 'logistics software development comp in west palm beach, logistics software development comp in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Logistics Software Development Comp in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function LogisticsSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Logistics Software Development Company in West Palm Beach, FL"
         description="Syntecho provides logistics software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time fleet tracking and route optimization',

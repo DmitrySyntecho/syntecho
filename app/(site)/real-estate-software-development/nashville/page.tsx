@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development/nashville',
   },
-  title: 'Real Estate Software Development Com in Nashville | Syntecho',
-  description: 'Syntecho is a Nashville-based trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
+  title: 'Real Estate Software Development Company in Nashville | Syntecho',
+  description: "Transform your real estate business with Syntecho's custom software in Nashville, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development com in nashville, real estate software development com in nashville nashville, software development nashville',
   openGraph: {
     title: 'Real Estate Software Development Com in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function RealEstateSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Real Estate Software Development Company in Nashville, TN"
         description="Syntecho provides real estate software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Property listing platforms with MLS and IDX integration',

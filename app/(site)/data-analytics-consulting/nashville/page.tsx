@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting/nashville',
   },
-  title: 'Data Analytics Consulting Company in Nashville | Syntecho',
-  description: 'Syntecho is a Nashville-based trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
+  title: 'Data Analytics Consulting firm in Nashville | Syntecho',
+  description: "Transform your data into strategic insights with Syntecho's analytics consulting in Nashville, Tennessee. We help you make smarter, faster business decisions.",
   keywords: 'data analytics consulting company in nashville, data analytics consulting company in nashville nashville, software development nashville',
   openGraph: {
     title: 'Data Analytics Consulting Company in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function DataAnalyticsConsultingNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Data Analytics Consulting Company in Nashville, TN"
         description="Syntecho provides data analytics consulting services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Data strategy and roadmap development',

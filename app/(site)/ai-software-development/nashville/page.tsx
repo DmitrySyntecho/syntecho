@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'AI Software Development Company in Nashville | Syntecho',
   description:
-    'Syntecho is a trusted ai software development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+    'Syntecho specializes in AI software development in Nashville, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
   keywords:
     'AI software development Nashville, machine learning Tennessee, AI development Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function AiSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="AI Software Development Company in Nashville, TN"
         description="Syntecho provides AI software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom AI models trained on your specific business data',

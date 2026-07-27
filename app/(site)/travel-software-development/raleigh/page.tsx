@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     canonical: '/travel-software-development/raleigh',
   },
   title: 'Travel Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a Raleigh-based trusted travel software development company offering custom booking engines, travel portals, and reservation management solutions.',
+  description: 'Syntecho specializes in custom travel software in Raleigh, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development company in raleigh, travel software development company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Travel Software Development Company in Raleigh | Syntecho',
@@ -22,7 +22,7 @@ export default function TravelSoftwareDevelopmentRaleighPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company for Booking & Portal Solutions in Raleigh</h1>
+          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company in Raleigh, NC</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides travel software development services for businesses in Raleigh, Durham, and the Research Triangle. Raleigh is at the heart of the Research Triangle, one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

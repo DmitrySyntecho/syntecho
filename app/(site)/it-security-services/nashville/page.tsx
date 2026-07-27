@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services/nashville',
   },
-  title: 'IT Security Services Company in Nashville | Syntecho',
+  title: 'IT Security Solutions & Services in Nashville, TN| Syntecho',
   description:
-    'Syntecho provides it security services in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+    "Protect your business with Syntecho's IT security services in Nashville, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
   keywords:
     'IT security services Nashville, cybersecurity Tennessee, information security Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function ItSecurityServicesNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="IT Security Services Company in Nashville, TN"
         description="Syntecho provides IT security services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Vulnerability assessments and penetration testing',

@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services/tampa',
   },
-  title: 'IT Security Services Company in Tampa | Syntecho',
+  title: 'IT Security Solutions & Services in Tampa, FL| Syntecho',
   description:
-    'Syntecho provides it security services in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    "Protect your business with Syntecho's IT security services in Tampa, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
   keywords: 'it security services Tampa, it security services FL, software development Tampa',
   openGraph: {
     title: 'IT Security Services Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function ITSecurityServicesTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="IT Security Services Company in Tampa, FL"
         description="Syntecho provides IT security services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Vulnerability assessments and penetration testing',

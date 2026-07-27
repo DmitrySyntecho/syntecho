@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/tampa',
   },
-  title: 'Mobile App Development Company in Tampa | Syntecho',
+  title: 'Mobile App Development Company in Tampa, FL| Syntecho',
   description:
-    'Syntecho is a trusted mobile app development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+    'Partner with a leading mobile app development company in Tampa, Florida. We specialize in creating exceptional iOS and Android experiences that drive results.',
   keywords: 'mobile app development Tampa, mobile app development FL, software development Tampa',
   openGraph: {
     title: 'Mobile App Development Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function MobileAppDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Mobile App Development Company for iOS & Android Experiences in Tampa, FL"
         description="Syntecho provides mobile app development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Native iOS and Android apps with exceptional performance',

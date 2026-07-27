@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/raleigh',
   },
-  title: 'Telemedicine Software Development Comp in Raleigh | Syntecho',
-  description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and r Serving Raleigh, North Carolina.',
+  title: 'Telemedicine Software Development Company in Raleigh | Syntecho',
+  description: 'Partner with Syntecho for telemedicine software development in Raleigh, North Carolina. We deliver HIPAA-compliant, secure, and scalable virtual care...',
   keywords: 'telemedicine software development comp in raleigh, telemedicine software development comp in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Telemedicine Software Development Comp in Raleigh | Syntecho',
@@ -22,7 +22,7 @@ export default function TelemedicineSoftwareDevelopmentRaleighPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company for Remote Patient Care in Raleigh</h1>
+          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company in Raleigh, NC</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides telemedicine software development services for businesses in Raleigh, Durham, and the Research Triangle. Raleigh is at the heart of the Research Triangle, one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

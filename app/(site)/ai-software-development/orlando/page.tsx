@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'AI Software Development Company in Orlando | Syntecho',
   description:
-    'Syntecho is a trusted ai software development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
+    'Syntecho specializes in AI software development in Orlando, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
   keywords: 'ai software development Orlando, ai software development FL, software development Orlando',
   openGraph: {
     title: 'AI Software Development Company in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function AISoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="AI Software Development Company in Orlando, FL"
         description="Syntecho provides AI software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom AI models trained on your specific business data',

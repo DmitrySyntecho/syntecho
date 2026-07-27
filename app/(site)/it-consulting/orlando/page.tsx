@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/orlando',
   },
-  title: 'IT Consulting Company in Orlando | Syntecho',
+  title: 'IT Consulting Company in Orlando, FL | Syntecho',
   description:
-    'Syntecho is a trusted it consulting company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
+    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
   keywords: 'it consulting Orlando, it consulting FL, software development Orlando',
   openGraph: {
     title: 'IT Consulting Company in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function ITConsultingOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="IT Consulting & Managed Service Company in Orlando, FL"
         description="Syntecho provides IT consulting services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology roadmaps aligned with your business objectives',

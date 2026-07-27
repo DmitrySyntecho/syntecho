@@ -14,6 +14,7 @@ export interface CityServiceHeroProps {
   citySlug: string
   state: string
   region: string
+  h1?: string
   description: string
   bullets: string[]
 }
@@ -25,6 +26,7 @@ export function CityServiceHero({
   citySlug,
   state,
   region,
+  h1,
   description,
   bullets,
 }: CityServiceHeroProps) {
@@ -70,7 +72,7 @@ export function CityServiceHero({
 
               <FadeIn delay={100}>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  {service} Company in {city}
+                  {h1 ?? `${service} Company in ${city}`}
                 </h1>
               </FadeIn>
 

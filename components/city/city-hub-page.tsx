@@ -92,10 +92,11 @@ export interface CityHubPageProps {
   state: string
   region: string
   slug: string
+  h1?: string
   description: string
 }
 
-export function CityHubPage({ city, state, region, slug, description }: CityHubPageProps) {
+export function CityHubPage({ city, state, region, slug, h1, description }: CityHubPageProps) {
   const [modalOpen, setModalOpen] = useState(false)
 
   return (
@@ -133,7 +134,7 @@ export function CityHubPage({ city, state, region, slug, description }: CityHubP
 
               <FadeIn delay={100}>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  Software Development Company in {city}
+                  {h1 ?? `Software Development Company in ${city}`}
                 </h1>
               </FadeIn>
 

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'Cloud Migration Company in Tampa | Syntecho',
   description:
-    'Syntecho is a trusted cloud migration company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+    "Elevate your infrastructure with Syntecho's cloud migration services in Tampa, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",
   keywords: 'cloud migration Tampa, cloud migration FL, software development Tampa',
   openGraph: {
     title: 'Cloud Migration Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function CloudMigrationTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Cloud Migration Services Company in Tampa, FL"
         description="Syntecho provides cloud migration services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Zero-downtime migration with full rollback planning',

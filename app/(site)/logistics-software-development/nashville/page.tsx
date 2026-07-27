@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/logistics-software-development/nashville',
   },
-  title: 'Logistics Software Development Compa in Nashville | Syntecho',
-  description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and supply chai Serving Nashville, Tennessee.',
+  title: 'Logistics Software Development Company in Nashville | Syntecho',
+  description: 'Transform your logistics operations with Syntecho, a premier software development company in Nashville, specializing in tailored solutions for your business...',
   keywords: 'logistics software development compa in nashville, logistics software development compa in nashville nashville, software development nashville',
   openGraph: {
     title: 'Logistics Software Development Compa in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function LogisticsSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Logistics Software Development Company in Nashville, TN"
         description="Syntecho provides logistics software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time fleet tracking and route optimization',

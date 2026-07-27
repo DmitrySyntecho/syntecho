@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development/west-palm-beach',
   },
-  title: 'ERP Software Development Company in West Palm Beach | Syntecho',
-  description: 'Syntecho is a leading ERP software development company offering custom ERP systems, business process automation, and enterpris Serving West Palm Beach, Florida.',
+  title: 'ERP Software Development Services in West Palm Beach | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in West Palm Beach, unifying business workflows to drive efficiency, visibility, and...",
   keywords: 'erp software development company in west palm beach, erp software development company in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'ERP Software Development Company in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function ErpSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Business Software Solutions & Custom ERP Systems in West Palm Beach, FL"
         description="Syntecho provides ERP software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Full Odoo implementation and custom module development',

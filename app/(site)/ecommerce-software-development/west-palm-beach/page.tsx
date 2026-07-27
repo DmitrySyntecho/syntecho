@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development/west-palm-beach',
   },
-  title: 'E-commerce Software Development Com in West Palm Beach | Syntecho',
-  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, Serving West Palm Beach, Florida.',
+  title: 'Ecommerce Software Development Services in West Palm Beach | Syntecho',
+  description: 'Syntecho specializes in ecommerce software in West Palm Beach, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'e-commerce software development com in west palm beach, e-commerce software development com in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'E-commerce Software Development Com in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function EcommerceSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Ecommerce Software Development Company for Retail & Online Growth in West Palm Beach, FL"
         description="Syntecho provides ecommerce software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom storefronts and marketplace platforms',

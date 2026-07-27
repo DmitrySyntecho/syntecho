@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'IT Outsourcing Company in Tampa | Syntecho',
   description:
-    'Syntecho is a trusted it outsourcing company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+    "Transform your IT operations with Syntecho's outsourcing services in Tampa, Florida. Partner with dedicated teams and managed IT support to drive business...",
   keywords: 'it outsourcing Tampa, it outsourcing FL, software development Tampa',
   openGraph: {
     title: 'IT Outsourcing Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function ITOutsourcingTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="IT Outsourcing Company in Tampa, FL"
         description="Syntecho provides IT outsourcing services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Dedicated offshore teams that work in your timezone',

@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/raleigh',
   },
-  title: 'Mobile App Development Company in Raleigh | Syntecho',
+  title: 'Mobile App Development Company in Raleigh, NC| Syntecho',
   description:
-    'Syntecho is a trusted mobile app development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
+    'Partner with a leading mobile app development company in Raleigh, North Carolina. We specialize in creating exceptional iOS and Android experiences that...',
   keywords:
     'mobile app development Raleigh, mobile app development North Carolina, app development Research Triangle, software development Raleigh',
   openGraph: {
@@ -31,6 +31,7 @@ export default function MobileAppDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Mobile App Development Company for iOS & Android Experiences in Raleigh, NC"
         description="Syntecho provides mobile app development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Native iOS and Android apps with exceptional performance',

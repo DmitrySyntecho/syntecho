@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development/tampa',
   },
-  title: 'E-commerce Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  title: 'Ecommerce Software Development Services in Tampa | Syntecho',
+  description: 'Syntecho specializes in ecommerce software in Tampa, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'e-commerce software development company in tampa, e-commerce software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'E-commerce Software Development Company in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function EcommerceSoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Ecommerce Software Development Company for Retail & Online Growth in Tampa, FL"
         description="Syntecho provides ecommerce software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom storefronts and marketplace platforms',

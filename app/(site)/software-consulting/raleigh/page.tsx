@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/raleigh',
   },
-  title: 'Software Consulting Services in Raleigh | Syntecho',
-  description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions th Serving Raleigh, North Carolina.',
+  title: 'Software Consulting Company in Raleigh | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in Raleigh, North Carolina. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in raleigh, software consulting services in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Software Consulting Services in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function SoftwareConsultingRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Software Consulting Company in Raleigh, NC"
         description="Syntecho provides software consulting services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology assessments and architectural recommendations',

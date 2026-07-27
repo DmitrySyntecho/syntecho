@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/logistics-software-development/orlando',
   },
   title: 'Logistics Software Development Company in Orlando | Syntecho',
-  description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and supply chain so Serving Orlando, Florida.',
+  description: 'Transform your logistics operations with Syntecho, a premier software development company in Orlando, specializing in tailored solutions for your business...',
   keywords: 'logistics software development company in orlando, logistics software development company in orlando orlando, software development orlando',
   openGraph: {
     title: 'Logistics Software Development Company in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function LogisticsSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Logistics Software Development Company in Orlando, FL"
         description="Syntecho provides logistics software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time fleet tracking and route optimization',

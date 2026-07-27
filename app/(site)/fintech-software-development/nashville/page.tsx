@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/fintech-software-development/nashville',
   },
   title: 'Fintech Software Development Company in Nashville | Syntecho',
-  description: 'Syntecho is a leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
+  description: 'Unlock your fintech potential with Syntecho, a premier software development company in Nashville, Tennessee. Experience innovation and excellence in every...',
   keywords: 'fintech software development company in nashville, fintech software development company in nashville nashville, software development nashville',
   openGraph: {
     title: 'Fintech Software Development Company in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function FintechSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Fintech Software Development Company in Nashville, TN"
         description="Syntecho provides fintech software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'PCI-DSS compliant payment processing and gateway integrations',

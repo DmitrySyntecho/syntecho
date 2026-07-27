@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/nashville',
   },
-  title: 'Software Consulting Services in Nashville | Syntecho',
-  description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions Serving Nashville, Tennessee.',
+  title: 'Software Consulting Company in Nashville | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in Nashville, Tennessee. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in nashville, software consulting services in nashville nashville, software development nashville',
   openGraph: {
     title: 'Software Consulting Services in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function SoftwareConsultingNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Software Consulting Company in Nashville, TN"
         description="Syntecho provides software consulting services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology assessments and architectural recommendations',

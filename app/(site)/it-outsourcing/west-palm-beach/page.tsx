@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'IT Outsourcing Company in West Palm Beach | Syntecho',
   description:
-    'Syntecho is a trusted it outsourcing company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
+    "Transform your IT operations with Syntecho's outsourcing services in West Palm Beach, Florida. Partner with dedicated teams and managed IT support to drive...",
   keywords:
     'it outsourcing West Palm Beach, it outsourcing South Florida, it outsourcing Boca Raton, it outsourcing Fort Lauderdale',
   openGraph: {
@@ -31,6 +31,7 @@ export default function ItOutsourcingWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="IT Outsourcing Company in West Palm Beach, FL"
         description="Syntecho provides IT outsourcing services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Dedicated offshore teams that work in your timezone',

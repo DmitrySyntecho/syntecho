@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/healthcare-software-development/tampa',
   },
   title: 'Healthcare Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a Tampa-based trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+  description: 'Syntecho specializes in healthcare software development in Tampa, Florida. Partner with us to enhance patient care and streamline operations effectively.',
   keywords: 'healthcare software development company in tampa, healthcare software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'Healthcare Software Development Company in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function HealthcareSoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Healthcare Software Development Company in Tampa, FL"
         description="Syntecho provides healthcare software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'HIPAA-compliant architecture with encrypted data',

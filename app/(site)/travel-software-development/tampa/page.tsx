@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     canonical: '/travel-software-development/tampa',
   },
   title: 'Travel Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a Tampa-based trusted travel software development company offering custom booking engines, travel portals, and reservation management solutions.',
+  description: 'Syntecho specializes in custom travel software in Tampa, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development company in tampa, travel software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'Travel Software Development Company in Tampa | Syntecho',
@@ -22,7 +22,7 @@ export default function TravelSoftwareDevelopmentTampaPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company for Booking & Portal Solutions in Tampa</h1>
+          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company in Tampa, FL</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides travel software development services for businesses in Tampa, St. Petersburg, and the Tampa Bay Area. Tampa is a rapidly growing business center in Florida, with a strong presence in finance, healthcare, logistics, and technology sectors. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">
