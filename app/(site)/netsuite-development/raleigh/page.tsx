@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development/raleigh',
   },
   title: 'NetSuite Development Services in Raleigh | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services including custom modules, integrations, and NetSuite ERP Serving Raleigh, North Carolina.',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in Raleigh, North Carolina. We configure and optimize your NetSuite ERP for peak business...",
   keywords: 'netsuite development services in raleigh, netsuite development services in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'NetSuite Development Services in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function NetsuiteDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="NetSuite Developer Services Company in Raleigh, NC"
         description="Syntecho provides NetSuite development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom NetSuite SuiteScript development and automation',

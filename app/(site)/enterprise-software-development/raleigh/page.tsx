@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development/raleigh',
   },
-  title: 'Enterprise Software Development in Raleigh | Syntecho',
+  title: 'Enterprise Software Development Company in Raleigh | Syntecho',
   description:
-    'Syntecho provides enterprise software development in Raleigh, NC. Serving biotech, research, and enterprise technology businesses. Get a free consultation.',
+    'Transform your business with Syntecho, the premier enterprise software development company in Raleigh, specializing in custom software solutions.',
   keywords:
     'enterprise software development Raleigh, enterprise software North Carolina, enterprise technology Raleigh, software development Raleigh',
   openGraph: {
@@ -31,6 +31,7 @@ export default function EnterpriseSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Enterprise Software Development Company for Complex Systems in Raleigh, NC"
         description="Syntecho provides enterprise software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Mission-critical systems built with 99.9% uptime architecture',

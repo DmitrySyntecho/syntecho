@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/healthcare-software-development/orlando',
   },
-  title: 'Healthcare Software Development Compan in Orlando | Syntecho',
-  description: 'Syntecho is a Orlando-based trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+  title: 'Healthcare Software Development Company in Orlando | Syntecho',
+  description: 'Syntecho specializes in healthcare software development in Orlando, Florida. Partner with us to enhance patient care and streamline operations effectively.',
   keywords: 'healthcare software development compan in orlando, healthcare software development compan in orlando orlando, software development orlando',
   openGraph: {
     title: 'Healthcare Software Development Compan in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function HealthcareSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Healthcare Software Development Company in Orlando, FL"
         description="Syntecho provides healthcare software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'HIPAA-compliant architecture with encrypted data',

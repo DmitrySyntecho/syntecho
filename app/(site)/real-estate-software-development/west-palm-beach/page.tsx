@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development/west-palm-beach',
   },
-  title: 'Real Estate Software Development Co in West Palm Beach | Syntecho',
-  description: 'Syntecho is a trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
+  title: 'Real Estate Software Development Company in West Palm Beach | Syntecho',
+  description: "Transform your real estate business with Syntecho's custom software in West Palm Beach, built to streamline listings, client management, and transaction...",
   keywords: 'real estate software development co in west palm beach, real estate software development co in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Real Estate Software Development Co in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function RealEstateSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Real Estate Software Development Company in West Palm Beach, FL"
         description="Syntecho provides real estate software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Property listing platforms with MLS and IDX integration',

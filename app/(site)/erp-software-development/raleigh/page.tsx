@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development/raleigh',
   },
-  title: 'ERP Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a leading ERP software development company offering custom ERP systems, business process automation, and enterprise Serving Raleigh, North Carolina.',
+  title: 'ERP Software Development Services in Raleigh | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in Raleigh, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'erp software development company in raleigh, erp software development company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'ERP Software Development Company in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function ErpSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Business Software Solutions & Custom ERP Systems in Raleigh, NC"
         description="Syntecho provides ERP software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Full Odoo implementation and custom module development',

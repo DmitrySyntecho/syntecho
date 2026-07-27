@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/web-development/nashville/',
   },
   title: 'Web Development Company in Nashville | Syntecho',
-  description: 'Syntecho is a trusted web development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+  description: 'Elevate your online presence with our expert web development company in Nashville, focused on creating scalable digital products that drive success',
   keywords: 'web development Nashville, web development Tennessee, web development Music City, software development Nashville',
   openGraph: {
     title: 'Web Development Company in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function WebDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Web Development Company in Nashville, TN for Scalable Digital Products"
         description="Syntecho provides web development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom web apps with React, Next.js, and modern stacks',

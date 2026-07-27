@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/orlando',
   },
-  title: 'Software Consulting Services in Orlando | Syntecho',
-  description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions that driv Serving Orlando, Florida.',
+  title: 'Software Consulting Company in Orlando | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in Orlando, Florida. We plan, architect, and deliver complex software initiatives with...",
   keywords: 'software consulting services in orlando, software consulting services in orlando orlando, software development orlando',
   openGraph: {
     title: 'Software Consulting Services in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function SoftwareConsultingOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Software Consulting Company in Orlando, FL"
         description="Syntecho provides software consulting services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology assessments and architectural recommendations',

@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development/orlando',
   },
-  title: 'Enterprise Software Development in Orlando | Syntecho',
+  title: 'Enterprise Software Development Company in Orlando | Syntecho',
   description:
-    'Syntecho provides enterprise software development in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    'Transform your business with Syntecho, the premier enterprise software development company in Orlando, specializing in custom software solutions.',
   keywords: 'enterprise software development Orlando, enterprise software development FL, software development Orlando',
   openGraph: {
     title: 'Enterprise Software Development in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function EnterpriseSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Enterprise Software Development Company for Complex Systems in Orlando, FL"
         description="Syntecho provides enterprise software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Mission-critical systems built with 99.9% uptime architecture',

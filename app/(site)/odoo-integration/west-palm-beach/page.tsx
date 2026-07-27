@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/west-palm-beach',
   },
-  title: 'Odoo ERP Integration in West Palm Beach | Syntecho',
-  description: 'Syntecho provides expert Odoo integration services to connect your Odoo ERP with third-party tools, platforms, and business sy Serving West Palm Beach, Florida.',
+  title: 'Odoo Integration Services in West Palm Beach | Syntecho',
+  description: 'Syntecho specializes in Odoo integration services in West Palm Beach, connecting your business systems for streamlined workflows and unified data management.',
   keywords: 'odoo erp integration in west palm beach, odoo erp integration in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Odoo ERP Integration in West Palm Beach | Syntecho',
@@ -22,7 +22,7 @@ export default function OdooIntegrationWestPalmBeachPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services for Connected Workflows in West Palm Beach</h1>
+          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services in West Palm Beach, FL for Connected Workflows</h1>
           <p className="text-xl text-foreground/70 mb-12">Syntecho provides expert Odoo integration services for businesses in West Palm Beach, Florida. We connect your Odoo ERP with the tools your team already uses to eliminate manual data entry and streamline operations.</p>
 
           <h2 className="text-3xl font-bold mb-8">Odoo Integrations Available in West Palm Beach</h2>

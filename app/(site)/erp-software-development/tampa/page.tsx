@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development/tampa',
   },
-  title: 'ERP Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a leading ERP software development company offering custom ERP systems, business process automation, and enterprise resource Serving Tampa, Florida.',
+  title: 'ERP Software Development Services in Tampa | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in Tampa, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'erp software development company in tampa, erp software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'ERP Software Development Company in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function ErpSoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Business Software Solutions & Custom ERP Systems in Tampa, FL"
         description="Syntecho provides ERP software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Full Odoo implementation and custom module development',

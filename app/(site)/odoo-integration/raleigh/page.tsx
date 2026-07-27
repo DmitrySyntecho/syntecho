@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/raleigh',
   },
-  title: 'Odoo ERP Integration in Raleigh | Syntecho',
-  description: 'Syntecho provides expert Odoo integration services to connect your Odoo ERP with third-party tools, platforms, and business sys Serving Raleigh, North Carolina.',
+  title: 'Odoo Integration Services in Raleigh | Syntecho',
+  description: 'Syntecho specializes in Odoo integration services in Raleigh, connecting your business systems for streamlined workflows and unified data management.',
   keywords: 'odoo erp integration in raleigh, odoo erp integration in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Odoo ERP Integration in Raleigh | Syntecho',
@@ -22,7 +22,7 @@ export default function OdooIntegrationRaleighPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services for Connected Workflows in Raleigh</h1>
+          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services in Raleigh, NC for Connected Workflows</h1>
           <p className="text-xl text-foreground/70 mb-12">Syntecho provides expert Odoo integration services for businesses in Raleigh, North Carolina. We connect your Odoo ERP with the tools your team already uses to eliminate manual data entry and streamline operations.</p>
 
           <h2 className="text-3xl font-bold mb-8">Odoo Integrations Available in Raleigh</h2>

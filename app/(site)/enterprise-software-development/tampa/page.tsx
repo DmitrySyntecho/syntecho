@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'Enterprise Software Development Company in Tampa | Syntecho',
   description:
-    'Syntecho provides enterprise software development in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    'Transform your business with Syntecho, the premier enterprise software development company in Tampa, specializing in custom software solutions.',
   keywords: 'enterprise software development Tampa, enterprise software development FL, software development Tampa',
   openGraph: {
     title: 'Enterprise Software Development Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function EnterpriseSoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Enterprise Software Development Company for Complex Systems in Tampa, FL"
         description="Syntecho provides enterprise software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Mission-critical systems built with 99.9% uptime architecture',

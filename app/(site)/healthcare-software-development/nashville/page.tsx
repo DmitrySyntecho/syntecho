@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/healthcare-software-development/nashville',
   },
-  title: 'Healthcare Software Development Comp in Nashville | Syntecho',
-  description: 'Syntecho is a Nashville-based trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+  title: 'Healthcare Software Development Company in Nashville | Syntecho',
+  description: 'Syntecho specializes in healthcare software development in Nashville, Tennessee. Partner with us to enhance patient care and streamline operations effectively.',
   keywords: 'healthcare software development comp in nashville, healthcare software development comp in nashville nashville, software development nashville',
   openGraph: {
     title: 'Healthcare Software Development Comp in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function HealthcareSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Healthcare Software Development Company in Nashville, TN"
         description="Syntecho provides healthcare software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'HIPAA-compliant architecture with encrypted data',

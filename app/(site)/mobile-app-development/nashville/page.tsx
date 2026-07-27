@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/nashville',
   },
-  title: 'Mobile App Development Company in Nashville | Syntecho',
+  title: 'Mobile App Development Company in Nashville, TN| Syntecho',
   description:
-    'Syntecho is a trusted mobile app development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+    'Partner with a leading mobile app development company in Nashville, Tennessee. We specialize in creating exceptional iOS and Android experiences that drive...',
   keywords:
     'mobile app development Nashville, app development Tennessee, iOS Android Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function MobileAppDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Mobile App Development Company for iOS & Android Experiences in Nashville, TN"
         description="Syntecho provides mobile app development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Native iOS and Android apps with exceptional performance',

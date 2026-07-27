@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     canonical: '/travel-software-development/west-palm-beach',
   },
   title: 'Travel Software Development Company in West Palm Beach | Syntecho',
-  description: 'Syntecho is a trusted travel software development company offering custom booking engines, travel portals, and reservation man Serving West Palm Beach, Florida.',
+  description: 'Syntecho specializes in custom travel software in West Palm Beach, helping hospitality businesses build scalable booking platforms and seamless digital...',
   keywords: 'travel software development company in west palm beach, travel software development company in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Travel Software Development Company in West Palm Beach | Syntecho',
@@ -22,7 +22,7 @@ export default function TravelSoftwareDevelopmentWestPalmBeachPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company for Booking & Portal Solutions in West Palm Beach</h1>
+          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company in West Palm Beach, FL</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides travel software development services for businesses in West Palm Beach, Boca Raton, and South Florida. West Palm Beach is a thriving business hub in South Florida, home to a growing technology sector and diverse industries including finance, healthcare, and real estate. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

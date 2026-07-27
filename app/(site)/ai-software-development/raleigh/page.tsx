@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'AI Software Development Company in Raleigh | Syntecho',
   description:
-    'Syntecho is a trusted ai software development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
+    'Syntecho specializes in AI software development in Raleigh, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
   keywords:
     'AI software development Raleigh, AI development North Carolina, machine learning Raleigh, software development Raleigh',
   openGraph: {
@@ -31,6 +31,7 @@ export default function AiSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="AI Software Development Company in Raleigh, NC"
         description="Syntecho provides AI software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom AI models trained on your specific business data',

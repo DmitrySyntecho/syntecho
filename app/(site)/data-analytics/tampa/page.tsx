@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/tampa',
   },
-  title: 'Data Analytics Company in Tampa | Syntecho',
+  title: 'Data Analytics Services Company in Tampa | Syntecho',
   description:
-    'Syntecho provides data analytics in Tampa, FL. Serving finance, cybersecurity, and logistics businesses. Get a free consultation.',
+    "Transform your data into strategic insights with Syntecho's analytics services. Serving businesses across Tampa, we help you make informed decisions.",
   keywords: 'data analytics Tampa, data analytics FL, software development Tampa',
   openGraph: {
     title: 'Data Analytics Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function DataAnalyticsTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Data Analytics Services for Actionable Business Intelligence in Tampa, FL"
         description="Syntecho provides data analytics services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time dashboards with live business metrics',

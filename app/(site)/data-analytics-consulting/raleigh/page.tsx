@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting/raleigh',
   },
-  title: 'Data Analytics Consulting Company in Raleigh | Syntecho',
-  description: 'Syntecho is a Raleigh-based trusted data analytics consulting company offering expert data analytics services and IBM-level professional analytics consulting.',
+  title: 'Data Analytics Consulting firm in Raleigh | Syntecho',
+  description: "Transform your data into strategic insights with Syntecho's analytics consulting in Raleigh, North Carolina. We help you make smarter, faster business...",
   keywords: 'data analytics consulting company in raleigh, data analytics consulting company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Data Analytics Consulting Company in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function DataAnalyticsConsultingRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Data Analytics Consulting Company in Raleigh, NC"
         description="Syntecho provides data analytics consulting services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Data strategy and roadmap development',

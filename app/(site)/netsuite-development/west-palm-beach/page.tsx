@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development/west-palm-beach',
   },
   title: 'NetSuite Development Services in West Palm Beach | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services including custom modules, integrations, and NetSuite ERP implementation Serving West Palm Beach, Florida.',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in West Palm Beach, Florida. We configure and optimize your NetSuite ERP for peak business...",
   keywords: 'netsuite development services in west palm beach, netsuite development services in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'NetSuite Development Services in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function NetsuiteDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="NetSuite Developer Services Company in West Palm Beach, FL"
         description="Syntecho provides NetSuite development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom NetSuite SuiteScript development and automation',

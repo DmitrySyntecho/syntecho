@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development/orlando',
   },
-  title: 'E-commerce Software Development Compan in Orlando | Syntecho',
-  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  title: 'Ecommerce Software Development Services in Orlando | Syntecho',
+  description: 'Syntecho specializes in ecommerce software in Orlando, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'e-commerce software development compan in orlando, e-commerce software development compan in orlando orlando, software development orlando',
   openGraph: {
     title: 'E-commerce Software Development Compan in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function EcommerceSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Ecommerce Software Development Company for Retail & Online Growth in Orlando, FL"
         description="Syntecho provides ecommerce software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom storefronts and marketplace platforms',

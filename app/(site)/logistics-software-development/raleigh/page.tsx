@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/logistics-software-development/raleigh',
   },
   title: 'Logistics Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a leading logistics software development company offering custom fleet management, route optimization, and supply c Serving Raleigh, North Carolina.',
+  description: 'Transform your logistics operations with Syntecho, a premier software development company in Raleigh, specializing in tailored solutions for your business...',
   keywords: 'logistics software development company in raleigh, logistics software development company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Logistics Software Development Company in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function LogisticsSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Logistics Software Development Company in Raleigh, NC"
         description="Syntecho provides logistics software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time fleet tracking and route optimization',

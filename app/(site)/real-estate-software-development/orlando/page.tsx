@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development/orlando',
   },
-  title: 'Real Estate Software Development Compa in Orlando | Syntecho',
-  description: 'Syntecho is a Orlando-based trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
+  title: 'Real Estate Software Development Company in Orlando | Syntecho',
+  description: "Transform your real estate business with Syntecho's custom software in Orlando, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development compa in orlando, real estate software development compa in orlando orlando, software development orlando',
   openGraph: {
     title: 'Real Estate Software Development Compa in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function RealEstateSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Real Estate Software Development Company in Orlando, FL"
         description="Syntecho provides real estate software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Property listing platforms with MLS and IDX integration',

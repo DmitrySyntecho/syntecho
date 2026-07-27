@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/orlando',
   },
-  title: 'Odoo ERP Integration in Orlando | Syntecho',
-  description: 'Syntecho provides expert Odoo integration services to connect your Odoo ERP with third-party tools, platforms, and business systems. Serving Orlando, Florida.',
+  title: 'Odoo Integration Services in Orlando | Syntecho',
+  description: 'Syntecho specializes in Odoo integration services in Orlando, connecting your business systems for streamlined workflows and unified data management.',
   keywords: 'odoo erp integration in orlando, odoo erp integration in orlando orlando, software development orlando',
   openGraph: {
     title: 'Odoo ERP Integration in Orlando | Syntecho',
@@ -22,7 +22,7 @@ export default function OdooIntegrationOrlandoPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services for Connected Workflows in Orlando</h1>
+          <h1 className="text-5xl font-bold mb-6">Odoo Integration Services in Orlando, FL for Connected Workflows</h1>
           <p className="text-xl text-foreground/70 mb-12">Syntecho provides expert Odoo integration services for businesses in Orlando, Florida. We connect your Odoo ERP with the tools your team already uses to eliminate manual data entry and streamline operations.</p>
 
           <h2 className="text-3xl font-bold mb-8">Odoo Integrations Available in Orlando</h2>

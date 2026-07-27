@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development/raleigh',
   },
-  title: 'Real Estate Software Development Compa in Raleigh | Syntecho',
-  description: 'Syntecho is a Raleigh-based trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
+  title: 'Real Estate Software Development Company in Raleigh | Syntecho',
+  description: "Transform your real estate business with Syntecho's custom software in Raleigh, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development compa in raleigh, real estate software development compa in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Real Estate Software Development Compa in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function RealEstateSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Real Estate Software Development Company in Raleigh, NC"
         description="Syntecho provides real estate software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Property listing platforms with MLS and IDX integration',

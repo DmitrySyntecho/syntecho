@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development/orlando',
   },
-  title: 'ERP Software Development Company in Orlando | Syntecho',
-  description: 'Syntecho is a leading ERP software development company offering custom ERP systems, business process automation, and enterprise resour Serving Orlando, Florida.',
+  title: 'ERP Software Development Services in Orlando | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in Orlando, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'erp software development company in orlando, erp software development company in orlando orlando, software development orlando',
   openGraph: {
     title: 'ERP Software Development Company in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function ErpSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Business Software Solutions & Custom ERP Systems in Orlando, FL"
         description="Syntecho provides ERP software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Full Odoo implementation and custom module development',

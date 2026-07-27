@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'Web Development Company in Tampa | Syntecho',
   description:
-    'Syntecho is a trusted web development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+    'Elevate your online presence with our expert web development company in Tampa, focused on creating scalable digital products that drive success',
   keywords: 'web development Tampa, web development FL, software development Tampa',
   openGraph: {
     title: 'Web Development Company in Tampa | Syntecho',
@@ -30,6 +30,7 @@ export default function WebDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Web Development Company in Tampa, FL for Scalable Digital Products"
         description="Syntecho provides web development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom web apps with React, Next.js, and modern stacks',

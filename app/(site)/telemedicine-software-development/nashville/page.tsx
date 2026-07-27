@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/nashville',
   },
-  title: 'Telemedicine Software Development Co in Nashville | Syntecho',
-  description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and remo Serving Nashville, Tennessee.',
+  title: 'Telemedicine Software Development Company in Nashville | Syntecho',
+  description: 'Partner with Syntecho for telemedicine software development in Nashville, Tennessee. We deliver HIPAA-compliant, secure, and scalable virtual care solutions...',
   keywords: 'telemedicine software development co in nashville, telemedicine software development co in nashville nashville, software development nashville',
   openGraph: {
     title: 'Telemedicine Software Development Co in Nashville | Syntecho',
@@ -22,7 +22,7 @@ export default function TelemedicineSoftwareDevelopmentNashvillePage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company for Remote Patient Care in Nashville</h1>
+          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company in Nashville, TN</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides telemedicine software development services for businesses in Nashville, Brentwood, and Middle Tennessee. Nashville is one of the South's fastest-growing cities, with a booming healthcare IT sector, logistics industry, and a thriving entrepreneurial ecosystem. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

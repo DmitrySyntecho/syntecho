@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/nashville',
   },
-  title: 'IT Consulting Company in Nashville | Syntecho',
+  title: 'IT Consulting Company in Nashville, TN | Syntecho',
   description:
-    'Syntecho is a trusted it consulting company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
   keywords:
     'IT consulting Nashville, technology consulting Tennessee, IT strategy Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function ItConsultingNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="IT Consulting & Managed Service Company in Nashville, TN"
         description="Syntecho provides IT consulting services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology roadmaps aligned with your business objectives',

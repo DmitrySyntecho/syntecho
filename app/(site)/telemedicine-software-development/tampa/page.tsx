@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/tampa',
   },
-  title: 'Telemedicine Software Development Compan in Tampa | Syntecho',
-  description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and remote pat Serving Tampa, Florida.',
+  title: 'Telemedicine Software Development Company in Tampa | Syntecho',
+  description: 'Partner with Syntecho for telemedicine software development in Tampa, Florida. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for...',
   keywords: 'telemedicine software development compan in tampa, telemedicine software development compan in tampa tampa, software development tampa',
   openGraph: {
     title: 'Telemedicine Software Development Compan in Tampa | Syntecho',
@@ -22,7 +22,7 @@ export default function TelemedicineSoftwareDevelopmentTampaPage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company for Remote Patient Care in Tampa</h1>
+          <h1 className="text-5xl font-bold mb-6">Telemedicine Software Development Company in Tampa, FL</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides telemedicine software development services for businesses in Tampa, St. Petersburg, and the Tampa Bay Area. Tampa is a rapidly growing business center in Florida, with a strong presence in finance, healthcare, logistics, and technology sectors. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

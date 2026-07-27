@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development/nashville',
   },
   title: 'NetSuite Development Services in Nashville | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services including custom modules, integrations, and NetSuite ERP implementation for Serving Nashville, Tennessee.',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in Nashville, Tennessee. We configure and optimize your NetSuite ERP for peak business...",
   keywords: 'netsuite development services in nashville, netsuite development services in nashville nashville, software development nashville',
   openGraph: {
     title: 'NetSuite Development Services in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function NetsuiteDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="NetSuite Developer Services Company in Nashville, TN"
         description="Syntecho provides NetSuite development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom NetSuite SuiteScript development and automation',

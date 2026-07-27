@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/real-estate-software-development/tampa',
   },
   title: 'Real Estate Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a Tampa-based trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
+  description: "Transform your real estate business with Syntecho's custom software in Tampa, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development company in tampa, real estate software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'Real Estate Software Development Company in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function RealEstateSoftwareDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Real Estate Software Development Company in Tampa, FL"
         description="Syntecho provides real estate software development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Property listing platforms with MLS and IDX integration',

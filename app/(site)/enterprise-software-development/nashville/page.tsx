@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development/nashville',
   },
-  title: 'Enterprise Software Development in Nashville | Syntecho',
+  title: 'Enterprise Software Development Company in Nashville | Syntecho',
   description:
-    'Syntecho provides enterprise software development in Nashville, TN. Serving healthcare IT, music tech, and logistics businesses. Get a free consultation.',
+    'Transform your business with Syntecho, the premier enterprise software development company in Nashville, specializing in custom software solutions.',
   keywords:
     'enterprise software development Nashville, enterprise software Tennessee, enterprise technology Nashville, software development Nashville',
   openGraph: {
@@ -31,6 +31,7 @@ export default function EnterpriseSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Enterprise Software Development Company for Complex Systems in Nashville, TN"
         description="Syntecho provides enterprise software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Mission-critical systems built with 99.9% uptime architecture',

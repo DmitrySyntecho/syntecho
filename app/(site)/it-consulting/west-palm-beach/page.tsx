@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/west-palm-beach',
   },
-  title: 'IT Consulting Company in West Palm Beach | Syntecho',
+  title: 'IT Consulting Company in West Palm Beach, FL | Syntecho',
   description:
-    'Syntecho is a trusted it consulting company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
+    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
   keywords:
     'it consulting West Palm Beach, it consulting South Florida, it consulting Boca Raton, it consulting Fort Lauderdale',
   openGraph: {
@@ -31,6 +31,7 @@ export default function ItConsultingWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="IT Consulting & Managed Service Company in West Palm Beach, FL"
         description="Syntecho provides IT consulting services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology roadmaps aligned with your business objectives',

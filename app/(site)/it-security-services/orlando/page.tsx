@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services/orlando',
   },
-  title: 'IT Security Services Company in Orlando | Syntecho',
+  title: 'IT Security Solutions & Services in Orlando, FL| Syntecho',
   description:
-    'Syntecho provides it security services in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    "Protect your business with Syntecho's IT security services in Orlando, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
   keywords: 'it security services Orlando, it security services FL, software development Orlando',
   openGraph: {
     title: 'IT Security Services Company in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function ITSecurityServicesOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="IT Security Services Company in Orlando, FL"
         description="Syntecho provides IT security services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Vulnerability assessments and penetration testing',

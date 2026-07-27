@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/orlando',
   },
-  title: 'Data Analytics Company in Orlando | Syntecho',
+  title: 'Data Analytics Services Company in Orlando | Syntecho',
   description:
-    'Syntecho provides data analytics in Orlando, FL. Serving tourism, hospitality, and simulation technology businesses. Get a free consultation.',
+    "Transform your data into strategic insights with Syntecho's analytics services. Serving businesses across Orlando, we help you make informed decisions.",
   keywords: 'data analytics Orlando, data analytics FL, software development Orlando',
   openGraph: {
     title: 'Data Analytics Company in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function DataAnalyticsOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Data Analytics Services for Actionable Business Intelligence in Orlando, FL"
         description="Syntecho provides data analytics services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Real-time dashboards with live business metrics',

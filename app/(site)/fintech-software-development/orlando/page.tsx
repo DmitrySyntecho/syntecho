@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/fintech-software-development/orlando',
   },
   title: 'Fintech Software Development Company in Orlando | Syntecho',
-  description: 'Syntecho is a Orlando-based leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
+  description: 'Unlock your fintech potential with Syntecho, a premier software development company in Orlando, Florida. Experience innovation and excellence in every project.',
   keywords: 'fintech software development company in orlando, fintech software development company in orlando orlando, software development orlando',
   openGraph: {
     title: 'Fintech Software Development Company in Orlando | Syntecho',
@@ -28,6 +28,7 @@ export default function FintechSoftwareDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Fintech Software Development Company in Orlando, FL"
         description="Syntecho provides fintech software development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'PCI-DSS compliant payment processing and gateway integrations',

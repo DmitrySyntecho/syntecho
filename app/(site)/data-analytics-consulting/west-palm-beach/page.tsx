@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting/west-palm-beach',
   },
-  title: 'Data Analytics Consulting Company in West Palm Beach | Syntecho',
-  description: 'Syntecho is a trusted data analytics consulting company offering expert data analytics services and IBM-level professional ana Serving West Palm Beach, Florida.',
+  title: 'Data Analytics Consulting firm in West Palm Beach | Syntecho',
+  description: "Transform your data into strategic insights with Syntecho's analytics consulting in West Palm Beach, Florida. We help you make smarter, faster business...",
   keywords: 'data analytics consulting company in west palm beach, data analytics consulting company in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Data Analytics Consulting Company in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function DataAnalyticsConsultingWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Data Analytics Consulting Company in West Palm Beach, FL"
         description="Syntecho provides data analytics consulting services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Data strategy and roadmap development',

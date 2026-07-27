@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development/west-palm-beach',
   },
-  title: 'Enterprise SW Dev Company in West Palm Beach | Syntecho',
+  title: 'Enterprise Software Development Company in West Palm Beach | Syntecho',
   description:
-    'Syntecho provides enterprise software development in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',
+    'Transform your business with Syntecho, the premier enterprise software development company in West Palm Beach, specializing in custom software solutions.',
   keywords:
     'enterprise software development West Palm Beach, enterprise software development South Florida, enterprise software development Boca Raton, enterprise software development Fort Lauderdale',
   openGraph: {
@@ -31,6 +31,7 @@ export default function EnterpriseSoftwareDevelopmentWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Enterprise Software Development Company for Complex Systems in West Palm Beach, FL"
         description="Syntecho provides enterprise software development services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Mission-critical systems built with 99.9% uptime architecture',

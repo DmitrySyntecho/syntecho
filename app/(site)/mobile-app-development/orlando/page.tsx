@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/orlando',
   },
-  title: 'Mobile App Development Company in Orlando | Syntecho',
+  title: 'Mobile App Development Company in Orlando, FL| Syntecho',
   description:
-    'Syntecho is a trusted mobile app development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
+    'Partner with a leading mobile app development company in Orlando, Florida. We specialize in creating exceptional iOS and Android experiences that drive results.',
   keywords: 'mobile app development Orlando, mobile app development FL, software development Orlando',
   openGraph: {
     title: 'Mobile App Development Company in Orlando | Syntecho',
@@ -30,6 +30,7 @@ export default function MobileAppDevelopmentOrlandoPage() {
         citySlug="orlando"
         state="Florida"
         region="Central Florida"
+        h1="Mobile App Development Company for iOS & Android Experiences in Orlando, FL"
         description="Syntecho provides mobile app development services for businesses in Orlando and throughout Central Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Native iOS and Android apps with exceptional performance',

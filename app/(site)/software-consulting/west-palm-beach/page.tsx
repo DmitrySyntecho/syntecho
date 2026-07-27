@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/west-palm-beach',
   },
-  title: 'Software Consulting Services in West Palm Beach | Syntecho',
-  description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions t Serving West Palm Beach, Florida.',
+  title: 'Software Consulting Company in West Palm Beach | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in West Palm Beach, Florida. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in west palm beach, software consulting services in west palm beach west palm beach, software development west palm beach',
   openGraph: {
     title: 'Software Consulting Services in West Palm Beach | Syntecho',
@@ -28,6 +28,7 @@ export default function SoftwareConsultingWestPalmBeachPage() {
         citySlug="west-palm-beach"
         state="Florida"
         region="South Florida"
+        h1="Software Consulting Company in West Palm Beach, FL"
         description="Syntecho provides software consulting services for businesses in West Palm Beach and throughout South Florida. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology assessments and architectural recommendations',

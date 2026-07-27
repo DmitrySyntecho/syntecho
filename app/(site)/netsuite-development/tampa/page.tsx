@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/netsuite-development/tampa',
   },
   title: 'NetSuite Development Services in Tampa | Syntecho',
-  description: 'Syntecho provides expert NetSuite development services including custom modules, integrations, and NetSuite ERP implementation for growi Serving Tampa, Florida.',
+  description: "Unlock the full potential of NetSuite with Syntecho's services in Tampa, Florida. We configure and optimize your NetSuite ERP for peak business performance.",
   keywords: 'netsuite development services in tampa, netsuite development services in tampa tampa, software development tampa',
   openGraph: {
     title: 'NetSuite Development Services in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function NetsuiteDevelopmentTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="NetSuite Developer Services Company in Tampa, FL"
         description="Syntecho provides NetSuite development services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom NetSuite SuiteScript development and automation',

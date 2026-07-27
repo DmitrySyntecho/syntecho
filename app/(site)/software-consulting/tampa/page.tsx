@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/tampa',
   },
-  title: 'Software Consulting Services in Tampa | Syntecho',
-  description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions that Serving Tampa, Florida.',
+  title: 'Software Consulting Company in Tampa | Syntecho',
+  description: "Unlock your business potential with Syntecho's software consulting in Tampa, Florida. We plan, architect, and deliver complex software initiatives with...",
   keywords: 'software consulting services in tampa, software consulting services in tampa tampa, software development tampa',
   openGraph: {
     title: 'Software Consulting Services in Tampa | Syntecho',
@@ -28,6 +28,7 @@ export default function SoftwareConsultingTampaPage() {
         citySlug="tampa"
         state="Florida"
         region="the Tampa Bay Area"
+        h1="Software Consulting Company in Tampa, FL"
         description="Syntecho provides software consulting services for businesses in Tampa and throughout the Tampa Bay Area. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology assessments and architectural recommendations',

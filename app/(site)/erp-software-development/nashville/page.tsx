@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development/nashville',
   },
-  title: 'ERP Software Development Company in Nashville | Syntecho',
-  description: 'Syntecho is a leading ERP software development company offering custom ERP systems, business process automation, and enterprise re Serving Nashville, Tennessee.',
+  title: 'ERP Software Development Services in Nashville | Syntecho',
+  description: "Transform your operations with Syntecho's custom ERP solutions in Nashville, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'erp software development company in nashville, erp software development company in nashville nashville, software development nashville',
   openGraph: {
     title: 'ERP Software Development Company in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function ErpSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Business Software Solutions & Custom ERP Systems in Nashville, TN"
         description="Syntecho provides ERP software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Full Odoo implementation and custom module development',

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/fintech-software-development/raleigh',
   },
   title: 'Fintech Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a Raleigh-based leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',
+  description: 'Unlock your fintech potential with Syntecho, a premier software development company in Raleigh, North Carolina. Experience innovation and excellence in...',
   keywords: 'fintech software development company in raleigh, fintech software development company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Fintech Software Development Company in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function FintechSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Fintech Software Development Company in Raleigh, NC"
         description="Syntecho provides fintech software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'PCI-DSS compliant payment processing and gateway integrations',

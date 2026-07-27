@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     canonical: '/travel-software-development/nashville',
   },
   title: 'Travel Software Development Company in Nashville | Syntecho',
-  description: 'Syntecho is a Nashville-based trusted travel software development company offering custom booking engines, travel portals, and reservation management solutions.',
+  description: 'Syntecho specializes in custom travel software in Nashville, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development company in nashville, travel software development company in nashville nashville, software development nashville',
   openGraph: {
     title: 'Travel Software Development Company in Nashville | Syntecho',
@@ -22,7 +22,7 @@ export default function TravelSoftwareDevelopmentNashvillePage() {
     <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
       <section className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company for Booking & Portal Solutions in Nashville</h1>
+          <h1 className="text-5xl font-bold mb-6">Travel Software Development Company in Nashville, TN</h1>
           <p className="text-xl text-foreground/70 mb-8">Syntecho provides travel software development services for businesses in Nashville, Brentwood, and Middle Tennessee. Nashville is one of the South's fastest-growing cities, with a booming healthcare IT sector, logistics industry, and a thriving entrepreneurial ecosystem. We partner with companies of all sizes to deliver scalable, results-driven technology solutions.</p>
 
           <div className="prose prose-invert max-w-none mb-12 space-y-8">

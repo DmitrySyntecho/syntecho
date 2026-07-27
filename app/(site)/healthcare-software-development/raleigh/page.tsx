@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/healthcare-software-development/raleigh',
   },
-  title: 'Healthcare Software Development Compan in Raleigh | Syntecho',
-  description: 'Syntecho is a Raleigh-based trusted healthcare software development company offering custom EHR, telemedicine, and patient management software solutions.',
+  title: 'Healthcare Software Development Company in Raleigh | Syntecho',
+  description: 'Syntecho specializes in healthcare software development in Raleigh, North Carolina. Partner with us to enhance patient care and streamline operations...',
   keywords: 'healthcare software development compan in raleigh, healthcare software development compan in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'Healthcare Software Development Compan in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function HealthcareSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Healthcare Software Development Company in Raleigh, NC"
         description="Syntecho provides healthcare software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'HIPAA-compliant architecture with encrypted data',

@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development/raleigh',
   },
-  title: 'E-commerce Software Development Compan in Raleigh | Syntecho',
-  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and shopping solutions.',
+  title: 'Ecommerce Software Development Services in Raleigh | Syntecho',
+  description: 'Syntecho specializes in ecommerce software in Raleigh, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'e-commerce software development compan in raleigh, e-commerce software development compan in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'E-commerce Software Development Compan in Raleigh | Syntecho',
@@ -28,6 +28,7 @@ export default function EcommerceSoftwareDevelopmentRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Ecommerce Software Development Company for Retail & Online Growth in Raleigh, NC"
         description="Syntecho provides ecommerce software development services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom storefronts and marketplace platforms',

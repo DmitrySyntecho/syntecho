@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development/nashville',
   },
-  title: 'E-commerce Software Development Comp in Nashville | Syntecho',
-  description: 'Syntecho is a trusted e-commerce software development company offering custom online store development, marketplace platforms, and Serving Nashville, Tennessee.',
+  title: 'Ecommerce Software Development Services in Nashville | Syntecho',
+  description: 'Syntecho specializes in ecommerce software in Nashville, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'e-commerce software development comp in nashville, e-commerce software development comp in nashville nashville, software development nashville',
   openGraph: {
     title: 'E-commerce Software Development Comp in Nashville | Syntecho',
@@ -28,6 +28,7 @@ export default function EcommerceSoftwareDevelopmentNashvillePage() {
         citySlug="nashville"
         state="Tennessee"
         region="Middle Tennessee"
+        h1="Ecommerce Software Development Company for Retail & Online Growth in Nashville, TN"
         description="Syntecho provides ecommerce software development services for businesses in Nashville and throughout Middle Tennessee. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Custom storefronts and marketplace platforms',

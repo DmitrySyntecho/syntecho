@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   },
   title: 'Cloud Migration Company in Raleigh | Syntecho',
   description:
-    'Syntecho is a trusted cloud migration company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
+    "Elevate your infrastructure with Syntecho's cloud migration services in Raleigh, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",
   keywords:
     'cloud migration Raleigh, cloud adoption North Carolina, AWS migration Raleigh, software development Raleigh',
   openGraph: {
@@ -31,6 +31,7 @@ export default function CloudMigrationRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="Cloud Migration Services Company in Raleigh, NC"
         description="Syntecho provides cloud migration services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Zero-downtime migration with full rollback planning',

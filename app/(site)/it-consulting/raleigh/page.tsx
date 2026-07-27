@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/raleigh',
   },
-  title: 'IT Consulting Company in Raleigh | Syntecho',
+  title: 'IT Consulting Company in Raleigh, NC | Syntecho',
   description:
-    'Syntecho is a trusted it consulting company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
+    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
   keywords:
     'IT consulting Raleigh, technology consulting North Carolina, IT strategy Raleigh, software development Raleigh',
   openGraph: {
@@ -31,6 +31,7 @@ export default function ItConsultingRaleighPage() {
         citySlug="raleigh"
         state="North Carolina"
         region="the Research Triangle"
+        h1="IT Consulting & Managed Service Company in Raleigh, NC"
         description="Syntecho provides IT consulting services for businesses in Raleigh and throughout the Research Triangle. We partner with local companies to build scalable, results-driven technology solutions."
         bullets={[
           'Technology roadmaps aligned with your business objectives',
