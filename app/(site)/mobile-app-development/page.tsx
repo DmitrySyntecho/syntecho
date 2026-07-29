@@ -73,6 +73,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'West Palm Beach', href: '/mobile-app-development/west-palm-beach' },
+  { name: 'Orlando', href: '/mobile-app-development/orlando' },
+  { name: 'Tampa', href: '/mobile-app-development/tampa' },
+  { name: 'Raleigh', href: '/mobile-app-development/raleigh' },
+  { name: 'Nashville', href: '/mobile-app-development/nashville' },
+  { name: 'New York', href: '/mobile-app-development/new-york' },
+  { name: 'Chicago', href: '/mobile-app-development/chicago' },
+  { name: 'Houston', href: '/mobile-app-development/houston' },
+  { name: 'Dallas', href: '/mobile-app-development/dallas' },
+  { name: 'Cleveland', href: '/mobile-app-development/cleveland' },
+]
+
 export default function MobileAppDevelopmentPage() {
   return (
     <main>
@@ -168,7 +181,7 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe locations={areasWeServeLocations} />
     </main>
   )
 }
