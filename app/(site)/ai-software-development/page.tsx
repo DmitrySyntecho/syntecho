@@ -73,6 +73,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/ai-software-development/chicago' },
+  { name: 'Cleveland', href: '/ai-software-development/cleveland' },
+  { name: 'Dallas', href: '/ai-software-development/dallas' },
+  { name: 'Houston', href: '/ai-software-development/houston' },
+  { name: 'New York', href: '/ai-software-development/new-york' },
+  { name: 'Nashville', href: '/ai-software-development/nashville' },
+  { name: 'Orlando', href: '/ai-software-development/orlando' },
+  { name: 'Tampa', href: '/ai-software-development/tampa' },
+  { name: 'Raleigh', href: '/ai-software-development/raleigh' },
+  { name: 'West Palm Beach', href: '/ai-software-development/west-palm-beach' },
+]
+
 export default function AISoftwareDevelopmentPage() {
   return (
     <main>
@@ -168,7 +181,10 @@ export default function AISoftwareDevelopmentPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our AI software development coverage across major U.S. markets"
+      />
     </main>
   )
 }

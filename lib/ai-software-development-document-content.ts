@@ -1,0 +1,619 @@
+export interface AIDocumentServiceCard {
+  title: string
+  description: string
+  href?: string
+}
+
+export interface AIDocumentFeature {
+  title: string
+  description: string
+}
+
+export interface AIDocumentProcessStep {
+  title: string
+  description: string
+}
+
+export interface AIDocumentTechTab {
+  label: string
+  items: string[]
+}
+
+export interface AIDocumentFaqItem {
+  question: string
+  answer: string
+}
+
+export interface AIDocumentContent {
+  metadataTitle: string
+  metadataDescription: string
+  metadataH1: string
+  hero: {
+    badge: string
+    subtext: string
+    bullets: string[]
+    ctaLabel: string
+    guarantee: string
+  }
+  trustBar: {
+    stats: string[]
+    subtext: string
+    rating: string
+    trustLine: string
+  }
+  painPoints: {
+    headline: string
+    narrative: string
+    cards: { title: string; description: string }[]
+    transition: string
+  }
+  services: {
+    headline: string
+    subtext: string
+    cards: AIDocumentServiceCard[]
+  }
+  solutionFeatures: {
+    headline: string
+    features: AIDocumentFeature[]
+  }
+  howWeWork: {
+    headline: string
+    steps: AIDocumentProcessStep[]
+  }
+  techStack: AIDocumentTechTab[]
+  caseStudies: {
+    title: string
+    description: string
+    href: string
+    ctaLabel: string
+  }
+  faq: AIDocumentFaqItem[]
+  ctaBanner: {
+    headline: string
+    subtext: string
+  }
+}
+
+export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> = {
+  chicago: {
+    metadataTitle: 'AI Software Development Company in Chicago| Syntecho',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Chicago, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
+    metadataH1: 'AI Software Development Company in Chicago',
+    hero: {
+      badge: 'AI Software Development · Chicago',
+      subtext:
+        'Syntecho develops AI software for Chicago companies, including generative AI and LLM applications, custom ML models, computer vision, NLP, AI integration, and MLOps. Senior engineers help turn validated use cases into production systems for B2B, manufacturing, logistics, and operations-focused organizations.',
+      bullets: [
+        'Custom AI and ML, generative AI and LLM applications, and AI integration',
+        'Senior AI engineers involved from prototype validation through production deployment',
+        'Designed around your data, integrated with your systems and operations, and supported for production use',
+      ],
+      ctaLabel: 'Talk to Our AI Team',
+      guarantee:
+        'Direct involvement from senior AI engineers  ·  Prototype-to-production engineering  ·  Free AI scoping consultation',
+    },
+    trustBar: {
+      stats: [
+        '50+ AI/ML Solutions Shipped',
+        'Prototype to Production: Engineering and Deployment',
+        'LLM · ML · Computer Vision · NLP',
+        'Senior AI Engineers: Direct Project Involvement',
+      ],
+      subtext:
+        'AI software development in Chicago for B2B, manufacturing, logistics, and operations, including custom AI, generative AI and LLM applications, ML models, and AI integration.',
+      rating: '4.9',
+      trustLine:
+        'Production AI requires more than a prototype: data validation, evaluation, integration, security, deployment, monitoring, and a defined operating model for real operational environments.',
+    },
+    painPoints: {
+      headline: 'Common Challenges in Production AI Development',
+      narrative:
+        'AI prototypes often require substantial engineering before they can operate against real operational data, user workflows, security requirements, performance targets, and production infrastructure. These are common challenges companies bring to an AI development engagement.',
+      cards: [
+        {
+          title: 'A prototype that is not ready for production.',
+          description:
+            'The initial concept may not yet be validated against production data, expected load, integration requirements, security controls, or operating costs.',
+        },
+        {
+          title: 'Unsupported or inconsistent model outputs.',
+          description:
+            'An LLM feature may produce unsupported responses when retrieval, prompting, evaluation, guardrails, and review workflows are not designed for the use case.',
+        },
+        {
+          title: 'Poor fit with operational systems and workflows.',
+          description:
+            'An isolated AI prototype may not align with existing systems, ERP architecture, data models, APIs, or operational workflows.',
+        },
+        {
+          title: 'No monitoring or model lifecycle plan.',
+          description:
+            'Without monitoring, evaluation, versioning, and controlled update workflows, quality changes may go undetected and improvements become difficult to manage.',
+        },
+      ],
+      transition:
+        'These challenges require coordinated work across data, model behavior, operational integration, infrastructure, security, evaluation, and MLOps.',
+    },
+    services: {
+      headline: 'Our Technology Services in Chicago',
+      subtext: 'Beyond AI — the web, mobile, data, and platform engineering that AI plugs into.',
+      cards: [
+        { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/chicago' },
+        { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/chicago' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/chicago' },
+        { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/chicago' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+      ],
+    },
+    solutionFeatures: {
+      headline: 'Why Chicago Companies Choose Syntecho for AI',
+      features: [
+        { title: 'Production-Oriented Engineering', description: 'We engineer AI systems for operational data, expected load, system integration, security requirements, observability, and production operations.' },
+        { title: 'Grounding, Evaluation, and Guardrails', description: 'Retrieval, evaluation, constraints, guardrails, and review workflows help reduce unsupported outputs and make model behavior measurable.' },
+        { title: 'Integrated Into Operations', description: 'AI capabilities are designed around existing systems, ERP architecture, data, APIs, users, and operational workflows.' },
+        { title: 'MLOps and Model Lifecycle Support', description: 'Monitoring, evaluation, versioning, deployment controls, and retraining workflows help teams detect quality changes and manage updates over time.' },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Build',
+      steps: [
+        { title: 'Discovery & Use Case', description: 'We define the use case, users, available data, operational constraints, risks, and measurable success criteria. Deliverable: scope and feasibility assessment.' },
+        { title: 'Data & Prototype', description: 'We assess data quality and access, select an initial technical approach, and build a prototype to validate the use case. Deliverable: prototype and evaluation findings.' },
+        { title: 'Build & Integrate', description: 'Senior engineers develop the model or LLM application and integrate it with the agreed systems, data, and infrastructure. Deliverable: testable, integrated build.' },
+        { title: 'Evaluate & Harden', description: 'We evaluate model behavior, test retrieval and guardrails, address performance and security requirements, and prepare the system for the target environment. Deliverable: production release candidate.' },
+        { title: 'Deploy & MLOps', description: 'We deploy within the agreed environment and establish monitoring, evaluation, versioning, and update workflows. Deliverable: deployed system and the agreed MLOps and support components.' },
+      ],
+    },
+    techStack: [
+      { label: 'Languages / Core', items: ['Python', 'TypeScript', 'SQL'] },
+      { label: 'ML Frameworks', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face'] },
+      { label: 'LLM / Generative', items: ['OpenAI', 'Anthropic', 'open models', 'LangChain/LlamaIndex', 'RAG', 'vector DBs (Pinecone, pgvector)'] },
+      { label: 'Data / MLOps', items: ['Airflow', 'dbt', 'MLflow', 'Weights & Biases', 'feature stores'] },
+      { label: 'Cloud / Deploy', items: ['AWS SageMaker', 'Azure AI', 'GCP Vertex AI', 'Docker', 'Kubernetes'] },
+      { label: 'Integration', items: ['REST/GraphQL APIs', 'ERP/operations systems', 'your existing stack'] },
+    ],
+    caseStudies: {
+      title: 'Build a Chicago Delivery Roadmap Around the Technology and Services Your AI Product Needs',
+      description:
+        'Tell us whether you need web development, mobile app development, data analytics, SaaS and product engineering, enterprise software development, or FinTech software development. A senior engineer will help define the scope before a proposal is prepared.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: [
+      { question: 'What does an AI software development company build?', answer: 'We develop AI and ML software for production use, including generative AI and LLM applications such as RAG assistants and copilots, custom ML models for prediction and forecasting, computer vision, NLP and document AI, AI integration, and MLOps. The exact delivery scope depends on the use case, available data, evaluation criteria, target environment, and operational requirements.' },
+      { question: 'Can you build a generative AI chatbot or copilot using our data?', answer: 'Yes. We can build retrieval-augmented generation applications, chatbots, copilots, and AI agents that use approved business data and knowledge sources. The engagement may include retrieval architecture, prompting, evaluation, guardrails, access controls, integration, deployment, and monitoring. RAG can improve grounding, but it does not eliminate every unsupported or incorrect output.' },
+      { question: 'Can you take a prototype to production?', answer: 'Yes, when the prototype, data, architecture, and target environment are suitable. We assess the current implementation, identify production gaps, and define the work needed for evaluation, security, integration, performance, observability, deployment, and MLOps. The final scope depends on the prototype’s quality and the production requirements.' },
+      { question: 'Do you build predictive and forecasting models?', answer: 'Yes. We can develop models for demand and supply-chain forecasting, predictive maintenance, classification, recommendation, quality inspection, defect detection, and document workflows. Feasibility and model performance depend on the available data, target outcomes, evaluation design, operating conditions, and integration requirements.' },
+      { question: 'Can you integrate AI into our ERP or operations?', answer: 'Yes. We can add AI capabilities to existing systems, ERP platforms, data environments, and operational workflows through available APIs, services, events, and interfaces. The integration approach depends on the current architecture, data access, security requirements, latency targets, user experience, and operational ownership.' },
+      { question: 'Do you provide MLOps and model lifecycle support?', answer: 'Yes. MLOps scope may include deployment pipelines, model and prompt versioning, evaluation frameworks, monitoring, data-quality checks, incident workflows, and controlled retraining or update processes. These controls help teams detect changes and manage improvements, but the required operating model depends on the system and its risk profile.' },
+      { question: 'How are data access, model use, and intellectual property handled?', answer: 'Data access, deliverable ownership, model licensing, intellectual property, confidentiality, retention, and permitted third-party services are defined in the project agreement. Architecture decisions also account for the data-handling terms of model and infrastructure providers. Required controls are scoped according to the sensitivity of the data, the target environment, and the organization’s policies.' },
+      { question: 'How do we start?', answer: 'Start with a free AI scoping consultation. Tell us about the use case, users, available data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help assess feasibility and define the scope before we prepare a proposal. We respond within one business day.' },
+    ],
+    ctaBanner: {
+      headline: 'Take Your AI Product From Validated Prototype to Production.',
+      subtext: 'Tell us about your use case, users, data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, and MLOps scope before we prepare a proposal.',
+    },
+  },
+  cleveland: {
+    metadataTitle: 'AI Software Development Company in Cleveland| Syntecho',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Cleveland, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
+    metadataH1: 'AI Software Development Company in Cleveland',
+    hero: {
+      badge: 'AI Software Development · Cleveland',
+      subtext:
+        'Syntecho develops AI software for Cleveland and Northeast Ohio companies, including generative AI and LLM applications, custom ML models, computer vision, NLP and document AI, AI integration, and MLOps. Senior engineers help turn validated use cases into production systems for manufacturing, healthcare technology, and other operations-focused organizations.',
+      bullets: [
+        'Custom AI and ML, generative AI and LLM applications, predictive models, and AI integration',
+        'Senior AI engineers involved from prototype validation through production deployment',
+        'Designed around approved business and operational data, integrated with existing systems, and measured against agreed success criteria',
+      ],
+      ctaLabel: 'Talk to Our AI Team',
+      guarantee:
+        'Direct involvement from senior AI engineers  ·  Prototype-to-production engineering  ·  Free AI scoping consultation',
+    },
+    trustBar: {
+      stats: [
+        '50+ AI/ML Solutions Shipped',
+        'Prototype to Production: Engineering and Deployment',
+        'LLM · ML · Computer Vision · NLP',
+        'Senior AI Engineers: Direct Project Involvement',
+      ],
+      subtext:
+        'AI software development in Cleveland and Northeast Ohio for manufacturing, healthcare technology, and mid-market operations, including custom AI, generative AI and LLM applications, ML models, and AI integration.',
+      rating: '4.9',
+      trustLine:
+        'Production AI requires more than a prototype: data validation, evaluation, integration, security, deployment, monitoring, and a defined operating model for real operational environments.',
+    },
+    painPoints: {
+      headline: 'Common Challenges in Production AI Development',
+      narrative:
+        'AI prototypes often require substantial engineering before they can operate against real data, plant-floor and business workflows, security requirements, performance targets, and production infrastructure. These are common challenges companies bring to an AI development engagement.',
+      cards: [
+        { title: 'A prototype that is not ready for production.', description: 'The initial concept may not yet be validated against production data, expected load, integration requirements, security controls, or operating costs.' },
+        { title: 'Unsupported or inconsistent model outputs.', description: 'An LLM feature may produce unsupported responses when retrieval, prompting, evaluation, guardrails, and review workflows are not designed for the use case.' },
+        { title: 'Poor fit with operational systems and workflows.', description: 'An isolated AI prototype may not align with existing systems, ERP architecture, plant-floor data, APIs, or operational workflows.' },
+        { title: 'No monitoring, model lifecycle, or value-measurement plan.', description: 'Without monitoring, evaluation, versioning, and agreed business metrics, quality changes may go undetected and the project’s operational value can be difficult to assess.' },
+      ],
+      transition:
+        'These challenges require coordinated work across data, model behavior, operational integration, infrastructure, security, evaluation, MLOps, and business measurement.',
+    },
+    services: {
+      headline: 'Our Technology Services in Cleveland',
+      subtext: 'Beyond AI — the web, mobile, data, and platform engineering that AI plugs into.',
+      cards: [
+        { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/cleveland' },
+        { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/cleveland' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/cleveland' },
+        { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/cleveland' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+      ],
+    },
+    solutionFeatures: {
+      headline: 'Why Cleveland Companies Choose Syntecho for AI',
+      features: [
+        { title: 'Production-Oriented Engineering', description: 'We engineer AI systems for real data, expected load, system integration, security requirements, observability, and production operations.' },
+        { title: 'Grounding, Evaluation, and Guardrails', description: 'Retrieval, evaluation, constraints, guardrails, and review workflows help reduce unsupported outputs and make model behavior measurable.' },
+        { title: 'Integrated Into Operations', description: 'AI capabilities are designed around existing systems, ERP architecture, plant-floor data, APIs, users, and operational workflows.' },
+        { title: 'Use-Case and Value Measurement', description: 'The engagement starts with a defined use case, measurable success criteria, and a plan for evaluating operational and business value.' },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Build',
+      steps: [
+        { title: 'Discovery & Use Case', description: 'We define the use case, users, available data, operational constraints, risks, and measurable success criteria, including relevant business metrics. Deliverable: scope and feasibility assessment.' },
+        { title: 'Data & Prototype', description: 'We assess data quality and access, select an initial technical approach, and build a prototype to validate the use case. Deliverable: prototype and evaluation findings.' },
+        { title: 'Build & Integrate', description: 'Senior engineers develop the model or LLM application and integrate it with the agreed systems, data, and infrastructure. Deliverable: testable, integrated build.' },
+        { title: 'Evaluate & Harden', description: 'We evaluate model behavior, test retrieval and guardrails, address performance and security requirements, and prepare the system for the target environment. Deliverable: production release candidate.' },
+        { title: 'Deploy & MLOps', description: 'We deploy within the agreed environment and establish monitoring, evaluation, versioning, and update workflows. Deliverable: deployed system and the agreed MLOps and support components.' },
+      ],
+    },
+    techStack: [
+      { label: 'Languages / Core', items: ['Python', 'TypeScript', 'SQL'] },
+      { label: 'ML Frameworks', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face'] },
+      { label: 'LLM / Generative', items: ['OpenAI', 'Anthropic', 'open models', 'LangChain/LlamaIndex', 'RAG', 'vector DBs (Pinecone, pgvector)'] },
+      { label: 'Data / MLOps', items: ['Airflow', 'dbt', 'MLflow', 'Weights & Biases', 'feature stores'] },
+      { label: 'Cloud / Deploy', items: ['AWS SageMaker', 'Azure AI', 'GCP Vertex AI', 'Docker', 'Kubernetes', 'edge'] },
+      { label: 'Integration', items: ['REST/GraphQL APIs', 'ERP/plant systems', 'your existing stack'] },
+    ],
+    caseStudies: {
+      title: 'Build a Cleveland Delivery Roadmap Around the Technology and Services Your AI Product Needs',
+      description:
+        'Tell us whether you need web development, mobile app development, data analytics, SaaS and product engineering, enterprise software development, or FinTech software development. A senior engineer will help define the scope before a proposal is prepared.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: [
+      { question: 'What does an AI software development company build?', answer: 'We develop AI and ML software for production use, including generative AI and LLM applications such as RAG assistants and copilots, custom ML models for prediction and predictive maintenance, computer vision, NLP and document AI, AI integration, and MLOps. The exact delivery scope depends on the use case, available data, evaluation criteria, target environment, and operational requirements.' },
+      { question: 'Can you build a generative AI chatbot or copilot using our data?', answer: 'Yes. We can build retrieval-augmented generation applications, chatbots, copilots, and AI agents that use approved business data and knowledge sources. The engagement may include retrieval architecture, prompting, evaluation, guardrails, access controls, integration, deployment, and monitoring. RAG can improve grounding, but it does not eliminate every unsupported or incorrect output.' },
+      { question: 'Can you take a prototype to production?', answer: 'Yes, when the prototype, data, architecture, and target environment are suitable. We assess the current implementation, identify production gaps, and define the work needed for evaluation, security, integration, performance, observability, deployment, and MLOps. The final scope depends on the prototype’s quality and the production requirements.' },
+      { question: 'Do you build quality inspection and predictive maintenance?', answer: 'Yes. We can develop computer-vision systems for inspection support and defect detection, as well as predictive-maintenance models using equipment and time-series data. Feasibility and model performance depend on data coverage and quality, target outcomes, operating conditions, evaluation design, and integration requirements. Model outputs should support, rather than replace, qualified quality, maintenance, and operational decisions.' },
+      { question: 'Can you integrate AI into our ERP or plant systems?', answer: 'Yes. We can integrate AI capabilities with existing systems, ERP platforms, plant-floor data environments, and operational workflows through available APIs, services, events, and interfaces, with edge deployment where the use case and infrastructure support it. The approach depends on architecture, data access, cybersecurity requirements, latency, reliability, and operational ownership. Changes affecting control systems or safety-critical operations require the appropriate internal and specialist review.' },
+      { question: 'How do you evaluate the business value of an AI project?', answer: 'We begin with a defined use case, baseline, measurable success criteria, and a plan for evaluating operational and business value. Depending on the project, metrics may include cycle time, error rates, throughput, quality indicators, maintenance efficiency, adoption, or cost. Results depend on data quality, operating conditions, implementation, and organizational adoption, so ROI is evaluated rather than guaranteed.' },
+      { question: 'How are data access, model use, and intellectual property handled?', answer: 'Data access, deliverable ownership, model licensing, intellectual property, confidentiality, retention, and permitted third-party services are defined in the project agreement. Architecture decisions also account for the data-handling terms of model and infrastructure providers. Required controls are scoped according to the sensitivity of the data, the target environment, and the organization’s policies.' },
+      { question: 'How do we start?', answer: 'Start with a free AI scoping consultation. Tell us about the use case, users, available data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help assess feasibility and define the scope before we prepare a proposal. We respond within one business day.' },
+    ],
+    ctaBanner: {
+      headline: 'Take Your AI Product From Validated Prototype to Production.',
+      subtext: 'Tell us about your use case, users, data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, and MLOps scope before we prepare a proposal.',
+    },
+  },
+  dallas: {
+    metadataTitle: 'AI Software Development Company in Dallas | Syntecho',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Dallas, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
+    metadataH1: 'AI Software Development Company in Dallas',
+    hero: {
+      badge: 'AI Software Development · Dallas',
+      subtext:
+        'Syntecho develops AI software for Dallas-Fort Worth companies, including generative AI and LLM applications, custom ML models, AI-first products, AI integration, computer vision, NLP, and MLOps. Senior engineers help growth-stage and enterprise teams turn validated use cases into production systems engineered for growth.',
+      bullets: [
+        'Custom AI and ML, generative AI and LLM applications, AI-first products, and AI integration',
+        'Senior AI engineers directly involved from prototype validation through production deployment',
+        'Designed around approved data, integrated with your product or platform, and engineered for expected usage, latency, reliability, and cost targets',
+      ],
+      ctaLabel: 'Talk to Our AI Team',
+      guarantee:
+        'Direct involvement from senior AI engineers  ·  Prototype-to-production engineering  ·  Free AI scoping consultation',
+    },
+    trustBar: {
+      stats: [
+        '50+ AI/ML Solutions Shipped',
+        'Prototype to Production: Engineering, Deployment, and Scaling',
+        'LLM · ML · Computer Vision · NLP',
+        'Senior AI Engineers: Direct Project Involvement',
+      ],
+      subtext:
+        'AI software development for growth-stage and enterprise organizations in Dallas-Fort Worth, including custom AI, generative AI and LLM applications, ML models, AI-first products, and AI integration.',
+      rating: '4.9',
+      trustLine:
+        'Production AI requires more than a prototype: data validation, evaluation, integration, security, deployment, observability, capacity planning, and cost controls.',
+    },
+    painPoints: {
+      headline: 'Common Challenges in Production AI Development and Scaling',
+      narrative:
+        'AI prototypes often require substantial engineering before they can operate against real data, product workflows, security requirements, performance targets, and production infrastructure. Scaling also requires deliberate architecture, observability, capacity planning, and cost management.',
+      cards: [
+        { title: 'A prototype that is not ready for production.', description: 'The initial concept may not yet be validated against production data, expected load, integration requirements, security controls, or operating costs.' },
+        { title: 'Unsupported or inconsistent model outputs.', description: 'An LLM feature may produce unsupported responses when retrieval, prompting, evaluation, guardrails, and review workflows are not designed for the use case.' },
+        { title: 'Architecture that does not meet growth requirements.', description: 'A system that performs well at low usage levels may encounter latency, throughput, reliability, or cost constraints as data volumes and user demand grow.' },
+        { title: 'No monitoring or model lifecycle plan.', description: 'Without evaluation, monitoring, versioning, incident workflows, and controlled updates, quality changes and cost increases may go undetected.' },
+      ],
+      transition:
+        'These challenges require coordinated work across data, model behavior, product integration, infrastructure, security, performance, evaluation, cost, and MLOps.',
+    },
+    services: {
+      headline: 'Our Technology Services in Dallas',
+      subtext: 'Beyond AI — the web, mobile, data, and platform engineering that AI plugs into.',
+      cards: [
+        { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/dallas' },
+        { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/dallas' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/dallas' },
+        { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/dallas' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+      ],
+    },
+    solutionFeatures: {
+      headline: 'Why Dallas Companies Choose Syntecho for AI',
+      features: [
+        { title: 'Production-Oriented Engineering', description: 'We engineer AI systems for real data, expected load, product integration, security requirements, observability, and production operations.' },
+        { title: 'Grounding, Evaluation, and Guardrails', description: 'Retrieval, evaluation, constraints, guardrails, and review workflows help reduce unsupported outputs and make model behavior measurable.' },
+        { title: 'Architecture for Growth and Cost Control', description: 'Architecture and infrastructure are designed around expected traffic, latency, reliability, data growth, and operating-cost requirements.' },
+        { title: 'MLOps and Model Lifecycle Support', description: 'Monitoring, evaluation, versioning, deployment controls, and update workflows help teams detect quality changes and manage improvements over time.' },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Build',
+      steps: [
+        { title: 'Discovery & Use Case', description: 'We define the use case, users, available data, constraints, risks, expected usage, and measurable success criteria. Deliverable: scope and feasibility assessment.' },
+        { title: 'Data & Prototype', description: 'We assess data quality and access, select an initial technical approach, and build a prototype to validate the use case. Deliverable: prototype and evaluation findings.' },
+        { title: 'Build & Integrate', description: 'Senior engineers develop the model or LLM application and integrate it with the agreed product, data, and infrastructure. Deliverable: testable, integrated build.' },
+        { title: 'Evaluate & Harden', description: 'We evaluate model behavior, test retrieval and guardrails, address performance and security requirements, and prepare the system for the target environment. Deliverable: production release candidate.' },
+        { title: 'Deploy, Observe, and Scale', description: 'We deploy within the agreed environment and establish observability, evaluation, versioning, capacity planning, and controlled update workflows. Deliverable: deployed system and the agreed MLOps, scaling, and support components.' },
+      ],
+    },
+    techStack: [
+      { label: 'Languages / Core', items: ['Python', 'TypeScript', 'SQL'] },
+      { label: 'ML Frameworks', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face'] },
+      { label: 'LLM / Generative', items: ['OpenAI', 'Anthropic', 'open models', 'LangChain/LlamaIndex', 'RAG', 'vector DBs (Pinecone, pgvector)'] },
+      { label: 'Data / MLOps', items: ['Airflow', 'dbt', 'MLflow', 'Weights & Biases', 'feature stores'] },
+      { label: 'Cloud / Scale', items: ['AWS SageMaker', 'Azure AI', 'GCP Vertex AI', 'Docker', 'Kubernetes', 'autoscaling'] },
+      { label: 'Integration', items: ['REST/GraphQL APIs', 'event streaming', 'your existing product stack'] },
+    ],
+    caseStudies: {
+      title: 'Build a Dallas Delivery Roadmap Around the Technology and Services Your AI Product Needs',
+      description:
+        'Tell us whether you need web development, mobile app development, data analytics, SaaS and product engineering, enterprise software development, or FinTech software development. A senior engineer will help define the scope before a proposal is prepared.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: [
+      { question: 'What does an AI software development company build?', answer: 'We develop AI and ML software for production use, including generative AI and LLM applications such as RAG assistants and copilots, custom ML models, AI-first products, AI integration, computer vision, NLP and document AI, and MLOps. The exact delivery scope depends on the use case, available data, evaluation criteria, target environment, expected usage, and operational requirements.' },
+      { question: 'Can you build a generative AI chatbot or copilot using our data?', answer: 'Yes. We can build retrieval-augmented generation applications, chatbots, copilots, and AI agents that use approved business data and knowledge sources. The engagement may include retrieval architecture, prompting, evaluation, guardrails, access controls, product integration, deployment, and monitoring. RAG can improve grounding, but it does not eliminate every unsupported or incorrect output.' },
+      { question: 'Can you take a prototype to production?', answer: 'Yes, when the prototype, data, architecture, and target environment are suitable. We assess the current implementation, identify production gaps, and define the work needed for evaluation, security, integration, performance, observability, deployment, and MLOps. The final scope depends on the prototype’s quality and the production requirements.' },
+      { question: 'Can you build an AI product that scales?', answer: 'Yes. We can design AI-first products around expected traffic, latency, reliability, data growth, model-serving patterns, observability, and cost constraints. Scaling may involve load testing, caching, batching, asynchronous processing, autoscaling, model optimization, and infrastructure changes. Actual capacity and cost depend on the architecture, workload, providers, and operating environment.' },
+      { question: 'Can you integrate AI into our existing product?', answer: 'Yes. We can add AI capabilities to an existing product or platform and its workflows through available APIs, services, events, and product interfaces. The integration approach depends on the current architecture, data access, security requirements, latency targets, user experience, expected usage, and operational ownership.' },
+      { question: 'Do you provide MLOps, observability, and scaling support?', answer: 'Yes. MLOps scope may include deployment pipelines, model and prompt versioning, evaluation frameworks, monitoring, data-quality checks, incident workflows, capacity planning, cost tracking, and controlled updates. These controls help teams detect changes and manage growth, but the required operating model depends on the system and its risk profile.' },
+      { question: 'How are data access, model use, and intellectual property handled?', answer: 'Data access, deliverable ownership, model licensing, intellectual property, confidentiality, retention, and permitted third-party services are defined in the project agreement. Architecture decisions also account for the data-handling terms of model and infrastructure providers. Required controls are scoped according to the sensitivity of the data, the target environment, and the organization’s policies.' },
+      { question: 'How do we start?', answer: 'Start with a free AI scoping consultation. Tell us about the use case, users, available data, current prototype or product, target environment, expected usage, constraints, and success criteria. Senior AI engineers will help assess feasibility and define the scope before we prepare a proposal. We respond within one business day.' },
+    ],
+    ctaBanner: {
+      headline: 'Take Your AI Product From a Validated Prototype to Production and Scale.',
+      subtext: 'Tell us about your use case, users, data, current prototype or product, target environment, expected usage, constraints, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, scaling, and MLOps scope before we prepare a proposal.',
+    },
+  },
+  houston: {
+    metadataTitle: 'AI Software Development Company in Houston | Syntecho',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Houston, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
+    metadataH1: 'AI Software Development Company in Houston',
+    hero: {
+      badge: 'AI Software Development · Houston',
+      subtext:
+        'Syntecho develops AI software for Houston companies, including generative AI and LLM applications, predictive and time-series ML, computer vision, NLP and document AI, AI integration, and MLOps. Senior engineers help turn validated use cases into production systems for energy, field operations, healthcare technology, and other data-intensive environments.',
+      bullets: [
+        'Custom AI and ML, generative AI and LLM applications, predictive models, and AI integration',
+        'Senior AI engineers involved from prototype validation through production deployment',
+        'Designed around approved business, sensor, and operational data, integrated with existing systems, and supported for production use',
+      ],
+      ctaLabel: 'Talk to Our AI Team',
+      guarantee:
+        'Direct involvement from senior AI engineers  ·  Prototype-to-production engineering  ·  Free AI scoping consultation',
+    },
+    trustBar: {
+      stats: [
+        '50+ AI/ML Solutions Shipped',
+        'Prototype to Production: Engineering and Deployment',
+        'LLM · ML · Computer Vision · Time-Series',
+        'Senior AI Engineers: Direct Project Involvement',
+      ],
+      subtext:
+        'AI software development in Houston for energy, field operations, healthcare technology, and other data-intensive organizations, including custom AI, generative AI and LLM applications, predictive models, and AI integration.',
+      rating: '4.9',
+      trustLine:
+        'Production AI requires more than a prototype: data validation, evaluation, integration, security, deployment, monitoring, and a defined operating model for environments that rely on sensor and operational data.',
+    },
+    painPoints: {
+      headline: 'Common Challenges in Production AI Development',
+      narrative:
+        'AI prototypes often require substantial engineering before they can operate against real sensor and operational data, field workflows, security requirements, performance targets, and production infrastructure. These are common challenges companies bring to an AI development engagement.',
+      cards: [
+        { title: 'A prototype that is not ready for production.', description: 'The initial concept may not yet be validated against production data, expected load, integration requirements, security controls, or operating costs.' },
+        { title: 'Unsupported or inconsistent model outputs.', description: 'An LLM feature may produce unsupported responses when retrieval, prompting, evaluation, guardrails, and review workflows are not designed for the use case.' },
+        { title: 'Poor fit with field systems and operational workflows.', description: 'An isolated AI prototype may not align with field systems, SCADA and IoT architectures, sensor data, APIs, or operational workflows.' },
+        { title: 'No monitoring or model lifecycle plan.', description: 'Without monitoring, evaluation, versioning, and controlled update workflows, quality changes may go undetected and improvements become difficult to manage.' },
+      ],
+      transition:
+        'These challenges require coordinated work across data, model behavior, field and operational integration, infrastructure, security, evaluation, and MLOps.',
+    },
+    services: {
+      headline: 'Our Technology Services in Houston',
+      subtext: 'Beyond AI — the web, mobile, data, and platform engineering that AI plugs into.',
+      cards: [
+        { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/houston' },
+        { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/houston' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/houston' },
+        { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/houston' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+      ],
+    },
+    solutionFeatures: {
+      headline: 'Why Houston Companies Choose Syntecho for AI',
+      features: [
+        { title: 'Production-Oriented Engineering', description: 'We engineer AI systems for operational and sensor data, expected load, system integration, security requirements, observability, and production operations.' },
+        { title: 'Grounding, Evaluation, and Guardrails', description: 'Retrieval, evaluation, constraints, guardrails, and review workflows help reduce unsupported outputs and make model behavior measurable.' },
+        { title: 'Integrated Into Operations', description: 'AI capabilities are designed around field systems, SCADA and IoT architectures, sensor data, APIs, users, and operational workflows.' },
+        { title: 'MLOps and Model Lifecycle Support', description: 'Monitoring, evaluation, versioning, deployment controls, and retraining workflows help teams detect quality changes and manage updates over time.' },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Build',
+      steps: [
+        { title: 'Discovery & Use Case', description: 'We define the use case, users, available data, operational constraints, risks, and measurable success criteria. Deliverable: scope and feasibility assessment.' },
+        { title: 'Data & Prototype', description: 'We assess data quality and access, select an initial technical approach, and build a prototype to validate the use case. Deliverable: prototype and evaluation findings.' },
+        { title: 'Build & Integrate', description: 'Senior engineers develop the model or LLM application and integrate it with the agreed systems, data, and infrastructure. Deliverable: testable, integrated build.' },
+        { title: 'Evaluate & Harden', description: 'We evaluate model behavior, test retrieval and guardrails, address performance and security requirements, and prepare the system for the target environment. Deliverable: production release candidate.' },
+        { title: 'Deploy & MLOps', description: 'We deploy within the agreed environment and establish monitoring, evaluation, versioning, and update workflows. Deliverable: deployed system and the agreed MLOps and support components.' },
+      ],
+    },
+    techStack: [
+      { label: 'Languages / Core', items: ['Python', 'TypeScript', 'SQL'] },
+      { label: 'ML Frameworks', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'time-series libraries'] },
+      { label: 'LLM / Generative', items: ['OpenAI', 'Anthropic', 'open models', 'LangChain/LlamaIndex', 'RAG', 'vector DBs (Pinecone, pgvector)'] },
+      { label: 'Data / MLOps', items: ['Airflow', 'dbt', 'MLflow', 'Weights & Biases', 'feature stores', 'time-series/IoT pipelines'] },
+      { label: 'Cloud / Deploy', items: ['AWS SageMaker', 'Azure AI', 'GCP Vertex AI', 'Docker', 'Kubernetes', 'edge'] },
+      { label: 'Integration', items: ['REST/GraphQL APIs', 'SCADA/IoT', 'operational systems', 'your existing stack'] },
+    ],
+    caseStudies: {
+      title: 'Build a Houston Delivery Roadmap Around the Technology and Services Your AI Product Needs',
+      description:
+        'Tell us whether you need web development, mobile app development, data analytics, SaaS and product engineering, enterprise software development, or FinTech software development. A senior engineer will help define the scope before a proposal is prepared.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: [
+      { question: 'What does an AI software development company build?', answer: 'We develop AI and ML software for production use, including generative AI and LLM applications such as RAG assistants and copilots, predictive and time-series models, computer vision, NLP and document AI, AI integration, and MLOps. The exact delivery scope depends on the use case, available data, evaluation criteria, target environment, and operational requirements.' },
+      { question: 'Can you build a generative AI chatbot or copilot using our data?', answer: 'Yes. We can build retrieval-augmented generation applications, chatbots, copilots, and AI agents that use approved operational documents, reports, and business knowledge sources. The engagement may include retrieval architecture, prompting, evaluation, guardrails, access controls, integration, deployment, and monitoring. RAG can improve grounding, but it does not eliminate every unsupported or incorrect output.' },
+      { question: 'Can you take a prototype to production?', answer: 'Yes, when the prototype, data, architecture, and target environment are suitable. We assess the current implementation, identify production gaps, and define the work needed for evaluation, security, integration, performance, observability, deployment, and MLOps. The final scope depends on the prototype’s quality and the production requirements.' },
+      { question: 'Do you build predictive maintenance on sensor and time-series data?', answer: 'Yes. We can develop models for predictive maintenance, anomaly detection, and forecasting using equipment, sensor, and time-series data. Feasibility and model performance depend on data coverage and quality, target outcomes, operating conditions, evaluation design, and integration requirements. Model outputs should support, rather than replace, qualified operational and maintenance decisions.' },
+      { question: 'Can you integrate AI into SCADA, IoT, or operations?', answer: 'Yes. We can integrate AI capabilities with operational systems, SCADA and IoT data environments, and field workflows through available APIs, services, events, and interfaces, with edge deployment where the use case and infrastructure support it. The approach depends on architecture, data access, cybersecurity requirements, latency, reliability, and operational ownership. Changes affecting control systems or safety-critical operations require the appropriate internal and specialist review.' },
+      { question: 'Do you provide MLOps and model lifecycle support?', answer: 'Yes. MLOps scope may include deployment pipelines, model and prompt versioning, evaluation frameworks, monitoring, data-quality checks, incident workflows, and controlled retraining or update processes. These controls help teams detect changes and manage improvements, but the required operating model depends on the system and its risk profile.' },
+      { question: 'How are data access, model use, and intellectual property handled?', answer: 'Data access, deliverable ownership, model licensing, intellectual property, confidentiality, retention, and permitted third-party services are defined in the project agreement. Architecture decisions also account for the data-handling terms of model and infrastructure providers. Required controls are scoped according to the sensitivity of operational and sensor data, the target environment, and the organization’s policies.' },
+      { question: 'How do we start?', answer: 'Start with a free AI scoping consultation. Tell us about the use case, users, available data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help assess feasibility and define the scope before we prepare a proposal. We respond within one business day.' },
+    ],
+    ctaBanner: {
+      headline: 'Take Your AI Product From Validated Prototype to Production.',
+      subtext: 'Tell us about your use case, users, data, current prototype or systems, target environment, operational constraints, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, and MLOps scope before we prepare a proposal.',
+    },
+  },
+  'new-york': {
+    metadataTitle: 'AI Software Development Company in New York | Syntecho',
+    metadataDescription:
+      'Syntecho specializes in AI software development in New York, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
+    metadataH1: 'AI Software Development Company in New York',
+    hero: {
+      badge: 'AI Software Development · New York',
+      subtext:
+        'Syntecho develops AI software for New York companies, including generative AI and LLM applications, custom ML models, computer vision, NLP, AI integration, and MLOps. Senior engineers help turn validated use cases into production systems for fintech, media, and enterprise organizations.',
+      bullets: [
+        'Custom AI and ML, generative AI and LLM applications, and AI integration',
+        'Senior AI engineers involved from prototype validation through production deployment',
+        'Designed around your data, integrated with your product, and supported for production use',
+      ],
+      ctaLabel: 'Talk to Our AI Team',
+      guarantee:
+        'Direct involvement from senior AI engineers  ·  Prototype-to-production engineering  ·  Free AI scoping consultation',
+    },
+    trustBar: {
+      stats: [
+        '50+ AI/ML Solutions Shipped',
+        'Prototype to Production: Engineering and Deployment',
+        'LLM · ML · Computer Vision · NLP',
+        'Senior AI Engineers: Direct Project Involvement',
+      ],
+      subtext:
+        'AI software development in New York: custom AI, generative AI and LLM applications, ML models, and AI integration.',
+      rating: '4.9',
+      trustLine:
+        'Production AI requires more than a prototype: data validation, evaluation, integration, security, deployment, monitoring, and a defined operating model.',
+    },
+    painPoints: {
+      headline: 'Common Challenges in Production AI Development',
+      narrative:
+        'AI prototypes often require substantial engineering before they can operate against real data, user workflows, security requirements, performance targets, and production infrastructure. These are common challenges companies bring to an AI development engagement.',
+      cards: [
+        { title: 'A prototype that is not ready for production.', description: 'The initial concept may not yet be validated against production data, expected load, integration requirements, security controls, or operating costs.' },
+        { title: 'Unsupported or inconsistent model outputs.', description: 'An LLM feature may produce unsupported responses when retrieval, prompting, evaluation, guardrails, and review workflows are not designed for the use case.' },
+        { title: 'Poor product and workflow fit.', description: 'An isolated AI prototype may not align with the existing application architecture, data model, APIs, user experience, or operational workflow.' },
+        { title: 'No monitoring or model lifecycle plan.', description: 'Without monitoring, evaluation, versioning, and controlled update workflows, quality changes may go undetected and improvements become difficult to manage.' },
+      ],
+      transition:
+        'These challenges require coordinated work across data, model behavior, product integration, infrastructure, security, evaluation, and MLOps.',
+    },
+    services: {
+      headline: 'Our Technology Services in New York',
+      subtext: 'Beyond AI — the web, mobile, data, and platform engineering that AI plugs into.',
+      cards: [
+        { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/new-york' },
+        { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/new-york' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/new-york' },
+        { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/new-york' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+      ],
+    },
+    solutionFeatures: {
+      headline: 'Why New York Companies Choose Syntecho for AI',
+      features: [
+        { title: 'Production-Oriented Engineering', description: 'We engineer AI systems for real data, expected load, product integration, security requirements, observability, and production operations.' },
+        { title: 'Grounding, Evaluation, and Guardrails', description: 'Retrieval, evaluation, constraints, guardrails, and review workflows help reduce unsupported outputs and make model behavior measurable.' },
+        { title: 'Integrated Into Your Product', description: 'AI capabilities are designed around the application architecture, data, APIs, user experience, and operational workflows.' },
+        { title: 'MLOps and Model Lifecycle Support', description: 'Monitoring, evaluation, versioning, deployment controls, and retraining workflows help teams detect quality changes and manage updates over time.' },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Build',
+      steps: [
+        { title: 'Discovery & Use Case', description: 'We define the use case, users, available data, constraints, risks, and measurable success criteria. Deliverable: scope and feasibility assessment.' },
+        { title: 'Data & Prototype', description: 'We assess data quality and access, select an initial technical approach, and build a prototype to validate the use case. Deliverable: prototype and evaluation findings.' },
+        { title: 'Build & Integrate', description: 'Senior engineers develop the model or LLM application and integrate it with the agreed product, data, and infrastructure. Deliverable: testable, integrated build.' },
+        { title: 'Evaluate & Harden', description: 'We evaluate model behavior, test retrieval and guardrails, address performance and security requirements, and prepare the system for the target environment. Deliverable: production release candidate.' },
+        { title: 'Deploy & MLOps', description: 'We deploy within the agreed environment and establish monitoring, evaluation, versioning, and update workflows. Deliverable: deployed system and the agreed MLOps and support components.' },
+      ],
+    },
+    techStack: [
+      { label: 'Languages / Core', items: ['Python', 'TypeScript', 'SQL'] },
+      { label: 'ML Frameworks', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face'] },
+      { label: 'LLM / Generative', items: ['OpenAI', 'Anthropic', 'open models', 'LangChain/LlamaIndex', 'RAG', 'vector DBs (Pinecone, pgvector)'] },
+      { label: 'Data / MLOps', items: ['Airflow', 'dbt', 'MLflow', 'Weights & Biases', 'feature stores'] },
+      { label: 'Cloud / Deploy', items: ['AWS SageMaker', 'Azure AI', 'GCP Vertex AI', 'Docker', 'Kubernetes'] },
+      { label: 'Integration', items: ['REST/GraphQL APIs', 'streaming', 'your existing product stack'] },
+    ],
+    caseStudies: {
+      title: 'Build a New York Delivery Roadmap Around the Technology and Services Your AI Product Needs',
+      description:
+        'Tell us whether you need web development, mobile app development, data analytics, SaaS and product engineering, enterprise software development, or FinTech software development. A senior engineer will help define the scope before a proposal is prepared.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: [
+      { question: 'What does an AI software development company build?', answer: 'We develop AI and ML software for production use, including generative AI and LLM applications such as RAG assistants and copilots, custom ML models, computer vision, NLP and document AI, AI integration, and MLOps. The exact delivery scope depends on the use case, available data, evaluation criteria, target environment, and operational requirements.' },
+      { question: 'Can you build a generative AI chatbot or copilot using our data?', answer: 'Yes. We can build retrieval-augmented generation applications, chatbots, copilots, and AI agents that use approved business data and knowledge sources. The engagement may include retrieval architecture, prompting, evaluation, guardrails, access controls, product integration, deployment, and monitoring. RAG can improve grounding, but it does not eliminate every unsupported or incorrect output.' },
+      { question: 'Can you take a prototype to production?', answer: 'Yes, when the prototype, data, architecture, and target environment are suitable. We assess the current implementation, identify production gaps, and define the work needed for evaluation, security, integration, performance, observability, deployment, and MLOps. The final scope depends on the prototype’s quality and the production requirements.' },
+      { question: 'How do you reduce unsupported or incorrect LLM outputs?', answer: 'We use techniques such as retrieval, source attribution, structured outputs, tool restrictions, validation rules, automated evaluations, monitoring, and human review based on the use case and risk level. No method eliminates every error, so the implementation should also include fallback behavior, escalation paths, and defined operating limits.' },
+      { question: 'Can you integrate AI into our existing product?', answer: 'Yes. We can add AI capabilities to an existing application, data platform, and workflow through available APIs, services, events, and product interfaces. The integration approach depends on the current architecture, data access, security requirements, latency targets, user experience, and operational ownership.' },
+      { question: 'Do you provide MLOps and model lifecycle support?', answer: 'Yes. MLOps scope may include deployment pipelines, model and prompt versioning, evaluation frameworks, monitoring, data-quality checks, incident workflows, and controlled retraining or update processes. These controls help teams detect changes and manage improvements, but the required operating model depends on the system and its risk profile.' },
+      { question: 'How are data access, model use, and intellectual property handled?', answer: 'Data access, deliverable ownership, model licensing, intellectual property, confidentiality, retention, and permitted third-party services are defined in the project agreement. Architecture decisions also account for the data-handling terms of model and infrastructure providers. Required controls are scoped according to the sensitivity of the data, the target environment, and the organization’s policies.' },
+      { question: 'How do we start?', answer: 'Start with a free AI scoping consultation. Tell us about the use case, users, available data, current prototype or product, target environment, constraints, and success criteria. Senior AI engineers will help assess feasibility and define the scope before we prepare a proposal. We respond within one business day.' },
+    ],
+    ctaBanner: {
+      headline: 'Take Your AI Product From Validated Prototype to Production.',
+      subtext: 'Tell us about your use case, users, data, current prototype or product, target environment, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, and MLOps scope before we prepare a proposal.',
+    },
+  },
+}
