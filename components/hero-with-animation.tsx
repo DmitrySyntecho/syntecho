@@ -1,5 +1,6 @@
 'use client'
 
+import type { ReactNode } from 'react'
 import { useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
@@ -13,7 +14,9 @@ type AnimationType = 'code' | 'ai' | 'mobile' | 'cloud' | 'data' | 'erp' | 'web'
 interface HeroWithAnimationProps {
   title: string
   description: string
+  badge?: string
   bullets?: string[]
+  microcopy?: string
   primaryCTA?: {
     text: string
     href?: string
@@ -24,14 +27,18 @@ interface HeroWithAnimationProps {
     href: string
   }
   animationType: AnimationType
+  sideContent?: ReactNode
 }
 
 export function HeroWithAnimation({
   title,
   description,
+  badge,
   bullets,
+  microcopy = 'No credit card required. Free consultation.',
   primaryCTA = { text: 'Get a Free Consultation' },
   animationType,
+  sideContent,
 }: HeroWithAnimationProps) {
   const [modalOpen, setModalOpen] = useState(false)
   const pathname = usePathname() || '/'
@@ -65,6 +72,11 @@ export function HeroWithAnimation({
           {/* Left: Copy */}
           <div className="flex flex-col gap-5">
             <FadeIn>
+              {badge ? (
+                <div className="mb-3 inline-flex w-fit rounded-full border border-primary/15 bg-primary/8 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-primary">
+                  {badge}
+                </div>
+              ) : null}
               <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
                 {title}
               </h1>
@@ -95,15 +107,18 @@ export function HeroWithAnimation({
                   {primaryCTA.text}
                   <ArrowRight className="h-5 w-5" />
                 </button>
-                <p className="microcopy">No credit card required. Free consultation.</p>
+                <p className="microcopy">{microcopy}</p>
               </div>
             </FadeIn>
           </div>
 
           {/* Right: Animation */}
-          <FadeIn delay={0.2} className="relative flex items-center justify-center">
-            <HeroAnimation type={animationType} />
-          </FadeIn>
+          <div className="flex flex-col gap-6">
+            <FadeIn delay={0.2} className="relative flex items-center justify-center">
+              <HeroAnimation type={animationType} />
+            </FadeIn>
+            {sideContent ? <FadeIn delay={0.28}>{sideContent}</FadeIn> : null}
+          </div>
         </div>
       </div>
 
