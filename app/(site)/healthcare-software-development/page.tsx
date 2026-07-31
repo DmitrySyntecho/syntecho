@@ -58,19 +58,35 @@ const servicesOffered = [
 const relatedServices: RelatedItem[] = [
   {
     title: 'Custom Software Development',
-    description: 'Bespoke healthcare applications built around your clinical workflows when generic platforms cannot meet your requirements.',
-    href: '/',
+    description:
+      'Bespoke healthcare applications built around your clinical workflows when generic platforms cannot meet your requirements.',
+    href: '/custom-software-development/',
   },
   {
     title: 'Data Analytics',
-    description: 'Turn patient and operational data into actionable intelligence with HIPAA-compliant analytics pipelines and dashboards.',
+    description:
+      'Turn patient and operational data into actionable intelligence with HIPAA-compliant analytics pipelines and dashboards.',
     href: '/data-analytics/',
   },
   {
     title: 'Cloud Migration',
-    description: 'Migrate healthcare workloads to HIPAA-eligible cloud infrastructure with encrypted storage, audit logging, and zero data loss.',
+    description:
+      'Migrate healthcare workloads to HIPAA-eligible cloud infrastructure with encrypted storage, audit logging, and zero data loss.',
     href: '/cloud-migration/',
   },
+]
+
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/healthcare-software-development/chicago' },
+  { name: 'Cleveland', href: '/healthcare-software-development/cleveland' },
+  { name: 'Dallas', href: '/healthcare-software-development/dallas' },
+  { name: 'Houston', href: '/healthcare-software-development/houston' },
+  { name: 'New York', href: '/healthcare-software-development/new-york' },
+  { name: 'Nashville', href: '/healthcare-software-development/nashville' },
+  { name: 'Orlando', href: '/healthcare-software-development/orlando' },
+  { name: 'Raleigh', href: '/healthcare-software-development/raleigh' },
+  { name: 'Tampa', href: '/healthcare-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/healthcare-software-development/west-palm-beach' },
 ]
 
 export default function HealthcareSoftwareDevPage() {
@@ -168,7 +184,10 @@ export default function HealthcareSoftwareDevPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our healthcare software development coverage across key U.S. markets"
+      />
     </main>
   )
 }
