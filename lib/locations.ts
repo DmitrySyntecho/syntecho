@@ -63,6 +63,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'enterprise-software-development',
     'saas-development',
     'healthcare-software-development',
+    'fintech-software-development',
   ],
   cleveland: [
     'it-company',
@@ -73,6 +74,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'enterprise-software-development',
     'saas-development',
     'healthcare-software-development',
+    'fintech-software-development',
   ],
   dallas: [
     'it-company',
@@ -83,6 +85,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'enterprise-software-development',
     'saas-development',
     'healthcare-software-development',
+    'fintech-software-development',
   ],
   houston: [
     'it-company',
@@ -93,6 +96,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'enterprise-software-development',
     'saas-development',
     'healthcare-software-development',
+    'fintech-software-development',
   ],
   'new-york': [
     'it-company',
@@ -103,6 +107,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'enterprise-software-development',
     'saas-development',
     'healthcare-software-development',
+    'fintech-software-development',
   ],
 }
 
