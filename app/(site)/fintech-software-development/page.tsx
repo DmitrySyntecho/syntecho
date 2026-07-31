@@ -82,6 +82,19 @@ const relatedServices: RelatedItem[] = [
   },
 ];
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/fintech-software-development/chicago' },
+  { name: 'Cleveland', href: '/fintech-software-development/cleveland' },
+  { name: 'Dallas', href: '/fintech-software-development/dallas' },
+  { name: 'Houston', href: '/fintech-software-development/houston' },
+  { name: 'New York', href: '/fintech-software-development/new-york' },
+  { name: 'Nashville', href: '/fintech-software-development/nashville' },
+  { name: 'Orlando', href: '/fintech-software-development/orlando' },
+  { name: 'Raleigh', href: '/fintech-software-development/raleigh' },
+  { name: 'Tampa', href: '/fintech-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/fintech-software-development/west-palm-beach' },
+]
+
 export default function FintechSoftwareDevPage() {
   return (
     <main>
@@ -173,7 +186,10 @@ export default function FintechSoftwareDevPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our fintech software development coverage across key U.S. markets"
+      />
     </main>
   );
 }

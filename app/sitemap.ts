@@ -1379,6 +1379,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/fintech-software-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/web-development/chicago',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1434,6 +1440,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/enterprise-software-development/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/fintech-software-development/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/fintech-software-development/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/fintech-software-development/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/fintech-software-development/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
