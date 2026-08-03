@@ -72,6 +72,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/logistics-software-development/chicago' },
+  { name: 'Cleveland', href: '/logistics-software-development/cleveland' },
+  { name: 'Dallas', href: '/logistics-software-development/dallas' },
+  { name: 'Houston', href: '/logistics-software-development/houston' },
+  { name: 'New York', href: '/logistics-software-development/new-york' },
+  { name: 'Nashville', href: '/logistics-software-development/nashville' },
+  { name: 'Orlando', href: '/logistics-software-development/orlando' },
+  { name: 'Raleigh', href: '/logistics-software-development/raleigh' },
+  { name: 'Tampa', href: '/logistics-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/logistics-software-development/west-palm-beach' },
+]
+
 export default function LogisticsSoftwareDevPage() {
   return (
     <main>
@@ -167,7 +180,10 @@ export default function LogisticsSoftwareDevPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our logistics software development coverage across key U.S. markets"
+      />
     </main>
   )
 }
