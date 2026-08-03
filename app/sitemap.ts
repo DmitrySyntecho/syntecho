@@ -1385,6 +1385,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/logistics-software-development/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/web-development/chicago',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1451,7 +1457,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/logistics-software-development/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/fintech-software-development/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/logistics-software-development/houston',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
@@ -1463,7 +1481,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/logistics-software-development/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/fintech-software-development/dallas',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/logistics-software-development/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
