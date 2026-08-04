@@ -1385,6 +1385,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/data-analytics/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/logistics-software-development/new-york',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1463,6 +1469,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/data-analytics/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/fintech-software-development/houston',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1470,6 +1482,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/logistics-software-development/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/data-analytics/houston',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
@@ -1487,6 +1505,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://www.syntecho.com/data-analytics/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.syntecho.com/fintech-software-development/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -1494,6 +1518,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/logistics-software-development/dallas',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://www.syntecho.com/data-analytics/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
@@ -1520,6 +1550,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services/odoo-integration-services`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/services/portal-development-services`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/services/software-development-consulting`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+
+    // Data analytics industry pages
+    { url: `${baseUrl}/data-analytics/small-business`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/healthcare-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/fintech-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/real-estate-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/education-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/logistics-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Solutions sub-pages
     { url: `${baseUrl}/solutions`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
