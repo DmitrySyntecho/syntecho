@@ -55,7 +55,7 @@ const config = {
     items: [
       { title: 'ERP Software Development', description: 'Unify core business operations on a custom ERP platform.', href: '/erp-software-development', icon: Workflow },
       { title: 'Cloud Migration', description: 'Migrate and modernize workloads with enterprise-grade reliability.', href: '/cloud-migration', icon: Cloud },
-      { title: 'Data Analytics', description: 'Enterprise reporting, governance, and decision intelligence.', href: '/data-analytics', icon: BarChart3 },
+      { title: 'Data Analytics', description: 'Enterprise reporting, governance, and decision intelligence.', href: '/data-analytics/new-york', icon: BarChart3 },
       { title: 'IT Security Services', description: 'Protect applications, data, and infrastructure across the enterprise.', href: '/it-security-services', icon: Shield },
       { title: 'SaaS & Product Engineering', description: 'Multi-tenant platforms engineered to scale across the organization.', href: '/saas-development/new-york', icon: Database },
       { title: 'IT Consulting', description: 'Architecture, technology strategy, and delivery advisory.', href: '/it-consulting/new-york', icon: Wrench },

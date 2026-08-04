@@ -54,7 +54,7 @@ const config = {
       { title: 'Web Development', description: 'Tracking portals, dispatch dashboards, and operations platforms.', href: '/web-development/cleveland', icon: Globe },
       { title: 'Mobile App Development', description: 'Driver, warehouse, and last-mile delivery apps.', href: '/mobile-app-development/cleveland', icon: Smartphone },
       { title: 'AI Software Development', description: 'Route optimization, demand forecasting, and intelligent dispatch.', href: '/ai-software-development/cleveland', icon: Bot },
-      { title: 'Data Analytics', description: 'Route, cost, and delivery performance reporting in real time.', href: '/data-analytics', icon: BarChart3 },
+      { title: 'Data Analytics', description: 'Route, cost, and delivery performance reporting in real time.', href: '/data-analytics/cleveland', icon: BarChart3 },
       { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for complex supply chains.', href: '/enterprise-software-development/cleveland', icon: Building2 },
       { title: 'Cloud Migration', description: 'Scale and modernize logistics infrastructure with reliability.', href: '/cloud-migration', icon: Cloud },
     ],

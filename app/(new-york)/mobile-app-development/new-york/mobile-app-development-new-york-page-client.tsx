@@ -114,7 +114,7 @@ const config = {
       {
         title: 'FinTech Software Development',
         description: 'Payments, wallets, and financial apps for the New York market.',
-        href: '/fintech-software-development',
+        href: '/fintech-software-development/new-york',
         icon: Landmark,
       },
       {

@@ -85,7 +85,7 @@ const services = [
   {
     title: 'Data Analytics',
     description: 'Turn data into dashboards, insights, and decision-ready reporting.',
-    href: '/data-analytics',
+    href: '/data-analytics/houston',
     icon: BarChart3,
   },
   {
