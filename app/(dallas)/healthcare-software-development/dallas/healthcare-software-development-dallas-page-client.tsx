@@ -56,7 +56,7 @@ const config = {
       { title: 'Web Development', description: 'Patient portals, provider dashboards, and care-team web platforms.', href: '/web-development/dallas', icon: Globe },
       { title: 'Mobile App Development', description: 'Patient, provider, and care-team apps built for healthcare.', href: '/mobile-app-development/dallas', icon: Smartphone },
       { title: 'Telemedicine Software Development', description: 'Virtual care, scheduling, and remote patient monitoring platforms.', href: '/telemedicine-software-development', icon: Video },
-      { title: 'Data Analytics', description: 'Clinical, operational, and population health reporting.', href: '/data-analytics', icon: BarChart3 },
+      { title: 'Data Analytics', description: 'Clinical, operational, and population health reporting.', href: '/data-analytics/dallas', icon: BarChart3 },
       { title: 'AI Software Development', description: 'Clinical decision support, triage, and intelligent automation.', href: '/ai-software-development/dallas', icon: Bot },
       { title: 'IT Security Services', description: 'Protect patient data and meet HIPAA and compliance demands.', href: '/it-security-services', icon: Shield },
     ],

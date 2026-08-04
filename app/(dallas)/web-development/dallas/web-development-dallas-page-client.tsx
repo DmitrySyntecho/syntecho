@@ -115,7 +115,7 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Data Analytics',
         description: 'Turn product and user data into dashboards and insights.',
-        href: '/data-analytics',
+        href: '/data-analytics/dallas',
         icon: BarChart3,
       },
     ],

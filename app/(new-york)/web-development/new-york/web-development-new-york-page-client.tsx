@@ -98,7 +98,7 @@ const services = [
   {
     title: 'Data Analytics',
     description: 'Turn product and user data into dashboards and insights.',
-    href: '/data-analytics',
+    href: '/data-analytics/new-york',
     icon: BarChart3,
   },
 ]

@@ -114,7 +114,7 @@ const config = {
       {
         title: 'Data Analytics',
         description: 'Product usage, retention, and performance reporting.',
-        href: '/data-analytics',
+        href: '/data-analytics/houston',
         icon: BarChart3,
       },
     ],
