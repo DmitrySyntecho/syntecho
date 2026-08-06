@@ -730,6 +730,110 @@ function industryPage(
 }
 
 export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig> = {
+  'automotive-software-development': industryPage(
+    'Data Analytics · Automotive',
+    'Data Analytics Solutions for Automotive Industry in the USA',
+    'Automotive data is scattered across plants, dealers, and vehicles, with MES, ERP, DMS, warranty, and telematics systems that do not always align. Syntecho builds data analytics for the automotive industry, including clean pipelines and dashboards for production, sales, warranty, and supply-chain data.',
+    [
+      'BI and dashboards on production, quality, and warranty',
+      'Sales, inventory, and dealer performance reporting',
+      'Supply chain and connected-vehicle/telematics data, in one place',
+    ],
+    [
+      { value: '50+ Automotive Analytics Projects', valueClassName: 'text-xl md:text-2xl' },
+      { value: 'Production · Sales · Warranty · Supply Chain', valueClassName: 'text-base md:text-lg' },
+      { value: 'Connected-Vehicle / Telematics Data', valueClassName: 'text-base md:text-lg' },
+      { value: 'Senior Data Engineers with Automotive Experience', valueClassName: 'text-base md:text-lg' },
+    ],
+    'Automotive analytics needs to reconcile data across plants, dealers, and vehicles to support reliable quality, warranty, and sales reporting.',
+    'Why Automotive Analytics Is Hard',
+    'Automotive data spans plants, dealers, and vehicles, with MES, ERP, DMS, warranty, and telematics feeds that arrive quickly and do not always align.',
+    [
+      { title: 'Siloed systems.', description: 'MES, ERP, DMS, and warranty systems are not always connected, making reporting manual across plants and dealers.' },
+      { title: 'High-volume vehicle data.', description: 'Connected-vehicle and telematics data can exceed what spreadsheets can handle reliably.' },
+      { title: 'Numbers that do not reconcile.', description: 'Production, sales, and warranty data may not align, reducing trust in reports.' },
+      { title: 'Late quality and warranty signals.', description: 'Defect and warranty trends may surface too late to support timely action.' },
+    ],
+    'Each one is a data engineering problem: connect plants, dealers, and vehicles, handle high-volume data, and reconcile production, sales, and warranty numbers.',
+    'Data Analytics for Automotive Software',
+    'Telemetry, inventory, and sales intelligence — plus the AI and systems behind it.',
+    [
+      { title: 'Web Development for Automotive', description: 'The dealer, inventory, and telematics platforms that generate your data.', href: '/web-development', icon: Globe },
+      { title: 'AI Software Development', description: 'Predictive maintenance, demand forecasting, and connected-vehicle intelligence.', href: '/ai-software-development', icon: Bot },
+      { title: 'ERP for Automotive', description: 'Unify inventory, parts, service, and sales data on one system.', href: '/erp-software-development', icon: Building2 },
+      { title: 'Mobile App Development', description: 'Real-time telemetry and connected-vehicle data from the field.', href: '/mobile-app-development', icon: Smartphone },
+      { title: 'Embedded Software Development', description: 'In-vehicle systems and firmware that stream operational data.', href: '/embedded-software-development', icon: Bot },
+      { title: 'Custom CRM Development', description: 'Lead, customer, and dealership data management.', icon: Users },
+    ],
+    'Why Automotive Companies Choose Our Data Analytics Services',
+    [
+      { title: 'Automotive-Aware', description: 'Engineers who understand MES, DMS, warranty, and supply chain.' },
+      { title: 'Built for High Volume', description: 'Pipelines that keep up with connected-vehicle and telematics data.' },
+      { title: 'Reconciled Data', description: 'Production, sales, and warranty numbers that agree across plants and dealers.' },
+      { title: 'Full Stack', description: 'Pipelines, warehouse, and BI, not just a dashboard on top.' },
+    ],
+    [
+      { number: '01', title: 'Discovery & Data Audit', description: 'We map data sources (MES/ERP/DMS/telematics/warranty), questions, and volume. Deliverable: scope and data plan.' },
+      { number: '02', title: 'Architecture & Modeling', description: 'We design a warehouse and model built for high-volume vehicle data. Deliverable: architecture and model.' },
+      { number: '03', title: 'Build Pipelines & Integration', description: 'We build MES, ERP, DMS, and telematics pipelines and reconcile the data. Deliverable: reconciled data.' },
+      { number: '04', title: 'Dashboards & Reporting', description: 'We build production, sales, and warranty dashboards. Deliverable: live dashboards.' },
+      { number: '05', title: 'Run, Monitor & Support', description: 'We provide monitoring, data quality management, and support. Deliverable: running analytics, support, and an SLA.' },
+    ],
+    'Technologies and Platforms We Use for Automotive Analytics',
+    [
+      { label: 'Warehouse / Lakehouse', items: ['Snowflake', 'BigQuery', 'Redshift', 'Databricks'] },
+      { label: 'Pipelines / Streaming', items: ['dbt', 'Airflow', 'Kafka', 'event streaming (telematics)'] },
+      { label: 'BI / Visualization', items: ['Power BI', 'Tableau', 'Looker'] },
+      { label: 'Sources / Integration', items: ['MES', 'ERP', 'DMS', 'telematics/IoT', 'warranty systems'] },
+      { label: 'Languages', items: ['SQL', 'Python', 'R'] },
+      { label: 'Cloud / Ops', items: ['AWS', 'Azure', 'GCP', 'data quality', 'monitoring'] },
+    ],
+    'Questions About Data Analytics for Automotive',
+    [
+      {
+        question: 'What does data analytics for the automotive industry mean, versus building automotive software or consulting?',
+        answer:
+          'We build and run analytics on your automotive data: BI and dashboards, pipelines, and reporting across production, sales, warranty, and supply chain. Building the software itself, dealer systems, connected-car platforms, or manufacturing systems, is a separate build service. Data strategy and advisory are consulting services. If you need one clear, reconciled view across plants, dealers, and vehicles, that is this.',
+      },
+      {
+        question: 'Do you build production and quality dashboards?',
+        answer:
+          'Yes. We build plant throughput, OEE, and defect and quality dashboards on trusted data, so production performance and quality issues are visible across plants in one place. We design the metrics around how your operation measures them and connect the systems that feed them, including MES, ERP, and quality systems.',
+      },
+      {
+        question: 'Which data can you work with, production, sales, or warranty?',
+        answer:
+          'All of these, plus supply chain and telematics data. We connect production and quality, sales and inventory and dealer, warranty and service, supply chain, and connected-vehicle data, then reconcile them so production, sales, and warranty numbers agree. Bringing these siloed sources together into trustworthy reporting is the core of automotive analytics work.',
+      },
+      {
+        question: 'Can you connect MES, ERP, DMS, and telematics?',
+        answer:
+          'Yes. We build pipelines from manufacturing execution systems, ERP, dealer management systems, telematics and IoT, and warranty systems, so data flows into the warehouse reliably instead of being exported and re-keyed. We map exactly what needs to connect during discovery.',
+      },
+      {
+        question: 'Can you handle connected-vehicle and high-volume telematics data?',
+        answer:
+          'Yes. We support connected-vehicle and high-volume telematics data. We build pipelines and a lakehouse designed for these workloads, using event streaming and tools like Databricks, so the platform can handle data volumes that spreadsheets or a small warehouse may not support reliably.',
+      },
+      {
+        question: 'Do you do warranty and recall analytics?',
+        answer:
+          'Yes. We build warranty claims, recall, and aftermarket reporting on reconciled data, so defect and warranty trends surface earlier and can be traced back to production and supply chain. We tie warranty data to production and dealer data so the picture is connected, not isolated.',
+      },
+      {
+        question: 'Do you do predictive maintenance or defect prediction?',
+        answer:
+          'We build reporting and analytics on defect, warranty, and vehicle data. If a predictive-maintenance model, defect-prediction engine, or a connected-vehicle machine-learning model is the core product, that is a custom AI or ML build and a separate engagement. For this service, we make the production, warranty, and vehicle data clean, reconciled, and visible.',
+      },
+      {
+        question: 'How do we start?',
+        answer:
+          'Start with a free data scoping consultation. Tell us about your systems, including MES, ERP, DMS, and telematics, and the questions you need answered. Senior data engineers with automotive experience will scope the work, data plan, and expected volume before you commit. We respond within one business day.',
+      },
+    ],
+    'Get One Clear View Across Plants, Dealers, and Vehicles.',
+    'Tell us about your systems, including MES, ERP, DMS, and telematics, and the questions you need answered. We will scope the work with senior data engineers who have automotive experience, with an architecture designed for high-volume data.',
+  ),
   'small-business': industryPage(
     'Data Analytics · Small Business',
     'Small Business Data Analytics Services in the USA',

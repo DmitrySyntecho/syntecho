@@ -1558,6 +1558,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/data-analytics/real-estate-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/data-analytics/education-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/data-analytics/logistics-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/data-analytics/automotive-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/it-outsourcing/small-business`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/it-outsourcing/healthcare-software`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/cloud-migration/small-business`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
 
     // Solutions sub-pages
     { url: `${baseUrl}/solutions`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
@@ -1601,6 +1605,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.7,
       })),
     ]),
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
+      url: `${baseUrl}/offshore-software-development/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    ...['new-york', 'chicago', 'houston', 'cleveland'].map((city) => ({
+      url: `${baseUrl}/it-outsourcing/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
+      url: `${baseUrl}/cloud-migration/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
 
     // Comparisons
     { url: `${baseUrl}/comparisons`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
