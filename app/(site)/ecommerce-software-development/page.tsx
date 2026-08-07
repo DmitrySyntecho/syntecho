@@ -72,6 +72,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/ecommerce-software-development/chicago' },
+  { name: 'Cleveland', href: '/ecommerce-software-development/cleveland' },
+  { name: 'Dallas', href: '/ecommerce-software-development/dallas' },
+  { name: 'Houston', href: '/ecommerce-software-development/houston' },
+  { name: 'New York', href: '/ecommerce-software-development/new-york' },
+  { name: 'Nashville', href: '/ecommerce-software-development/nashville' },
+  { name: 'Orlando', href: '/ecommerce-software-development/orlando' },
+  { name: 'Raleigh', href: '/ecommerce-software-development/raleigh' },
+  { name: 'Tampa', href: '/ecommerce-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/ecommerce-software-development/west-palm-beach' },
+]
+
 export default function EcommerceSoftwarePage() {
   return (
     <main>
@@ -167,7 +180,10 @@ export default function EcommerceSoftwarePage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our ecommerce software development coverage across key U.S. markets"
+      />
     </main>
   )
 }
