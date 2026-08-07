@@ -72,6 +72,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/software-consulting/chicago' },
+  { name: 'Cleveland', href: '/software-consulting/cleveland' },
+  { name: 'Dallas', href: '/software-consulting/dallas' },
+  { name: 'Houston', href: '/software-consulting/houston' },
+  { name: 'New York', href: '/software-consulting/new-york' },
+  { name: 'Nashville', href: '/software-consulting/nashville' },
+  { name: 'Orlando', href: '/software-consulting/orlando' },
+  { name: 'Raleigh', href: '/software-consulting/raleigh' },
+  { name: 'Tampa', href: '/software-consulting/tampa' },
+  { name: 'West Palm Beach', href: '/software-consulting/west-palm-beach' },
+]
+
 export default function SoftwareConsultingPage() {
   return (
     <main>
@@ -162,7 +175,10 @@ export default function SoftwareConsultingPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our software consulting coverage across key U.S. markets"
+      />
     </main>
   )
 }

@@ -1,168 +1,57 @@
 import type { Metadata } from 'next'
-import { CheckCircle2, BarChart3, DollarSign, FileText, Users, Lock } from 'lucide-react'
-import Link from 'next/link'
-import { HeroWithAnimation } from '@/components/hero-with-animation'
-import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
-import { FadeIn } from '@/components/fade-in'
-import { ArrowRight } from 'lucide-react'
+import { AccountingSoftwareDevelopmentPage } from '@/components/accounting-software-development/accounting-software-development-page'
+import {
+  accountingMainFaqs,
+  accountingMainPageConfig,
+} from '@/lib/accounting-software-development-document-content'
 
 export const metadata: Metadata = {
   alternates: {
     canonical: '/accounting-software-development',
   },
-  title: 'Accounting Software Development Company | Syntecho',
-  description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
-  keywords: 'accounting software development, financial management, bookkeeping software, accounting system',
+  title: 'Custom Accounting Software Development in USA | Syntecho',
+  description:
+    'Syntecho specializes in custom accounting software in the USA for finance teams and enterprises seeking tailored financial management and reporting solutions.',
   openGraph: {
-    title: 'Custom Accounting Software Development | Syntecho',
-    description: 'Syntecho builds custom accounting software development solutions for finance teams, SMBs, and enterprises seeking tailored financial management tools.',
+    title: 'Custom Accounting Software Development in USA | Syntecho',
+    description:
+      'Syntecho specializes in custom accounting software in the USA for finance teams and enterprises seeking tailored financial management and reporting solutions.',
     type: 'website',
+    url: 'https://www.syntecho.com/accounting-software-development',
   },
 }
 
-const servicesOffered = [
-  {
-    icon: BarChart3,
-    title: 'Financial Management',
-    description: 'We build general ledger systems, budget tracking tools, and financial dashboards that give finance teams a complete picture of company finances.',
-  },
-  {
-    icon: DollarSign,
-    title: 'Invoicing & Billing',
-    description: 'We automate invoice generation, recurring billing cycles, and payment collection to reduce manual work and accelerate cash flow.',
-  },
-  {
-    icon: FileText,
-    title: 'Financial Reporting',
-    description: 'We develop customizable reporting modules that produce P&L statements, balance sheets, and cash flow reports in real time.',
-  },
-  {
-    icon: Users,
-    title: 'Multi-entity Accounting',
-    description: 'We build accounting systems that handle multiple legal entities, currencies, and cost centers under a consolidated view for group finance teams.',
-  },
-  {
-    icon: Lock,
-    title: 'Audit & Compliance',
-    description: 'We implement immutable audit trails, role-based access controls, and compliance workflows aligned with GAAP, IFRS, and local tax regulations.',
-  },
-  {
-    icon: CheckCircle2,
-    title: 'Integration',
-    description: 'We connect your accounting platform with banks, payroll systems, ERP tools, and payment gateways for seamless data flow across your finance stack.',
-  },
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: accountingMainFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  })),
+}
+
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/accounting-software-development/chicago' },
+  { name: 'Cleveland', href: '/accounting-software-development/cleveland' },
+  { name: 'Dallas', href: '/accounting-software-development/dallas' },
+  { name: 'Houston', href: '/accounting-software-development/houston' },
+  { name: 'New York', href: '/accounting-software-development/new-york' },
 ]
 
-const relatedServices: RelatedItem[] = [
-  {
-    title: 'Custom Software Development',
-    description: 'We design and develop bespoke software solutions built around your exact workflows, replacing off-the-shelf tools that no longer fit.',
-    href: '/',
-  },
-  {
-    title: 'Data Analytics',
-    description: 'We build financial analytics dashboards and reporting pipelines that turn transactional data into strategic business intelligence.',
-    href: '/data-analytics/',
-  },
-  {
-    title: 'Cloud Migration',
-    description: 'We move your accounting systems and financial data to the cloud securely, ensuring compliance, availability, and reduced infrastructure costs.',
-    href: '/cloud-migration/',
-  },
-]
-
-export default function AccountingSoftwarePage() {
+export default function AccountingSoftwareDevelopmentMainPage() {
   return (
     <main>
-      <HeroWithAnimation
-        title="Custom Accounting Software Development for Finance Teams & SMBs"
-        description="Syntecho builds custom accounting systems for businesses and accountants. From invoicing to reporting, we deliver financial management software that scales."
-        bullets={['Custom invoicing, expense tracking, and financial reporting', 'Multi-currency support and automated tax calculations', 'Integration with banks, payment gateways, and payroll systems', 'Audit trails, role-based access, and compliance controls']}
-        primaryCTA={{ text: 'Get a Quote', href: '/contact' }}
-        secondaryCTA={{ text: 'Learn More', href: '#services' }}
-        animationType="data"
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <AccountingSoftwareDevelopmentPage config={accountingMainPageConfig} />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our custom accounting software development coverage across key U.S. markets"
       />
-
-      <section id="services" className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              Services
-            </span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Accounting Software Development
-            </h2>
-          </FadeIn>
-
-          <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {servicesOffered.map((service, idx) => {
-              const Icon = service.icon
-              return (
-                <FadeIn key={idx} delay={idx * 0.05}>
-                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 h-full hover:border-primary/50 hover:bg-primary/5 transition-all">
-                    <Icon className="h-10 w-10 text-primary mb-4" />
-                    <h3 className="text-lg font-bold text-foreground mb-2">{service.title}</h3>
-                    <p className="text-muted-foreground">{service.description}</p>
-                  </div>
-                </FadeIn>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground text-balance">
-              Why Choose Our Accounting Software Services
-            </h2>
-          </FadeIn>
-
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {[
-              'General ledger and financial management',
-              'Automated invoicing and collections',
-              'Multi-currency and multi-language support',
-              'Compliance with accounting standards',
-              'Real-time financial reporting',
-              'Integration with banking systems',
-            ].map((benefit, idx) => (
-              <FadeIn key={idx} delay={idx * 0.05}>
-                <div className="flex gap-4">
-                  <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-0.5" />
-                  <p className="text-lg text-foreground">{benefit}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="rounded-xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-12 md:p-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-balance">
-              Ready to Build Your Accounting Platform?
-            </h2>
-            <p className="mt-4 text-lg text-muted-foreground max-w-2xl">
-              Let's develop a financial management system that streamlines accounting operations.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-              >
-                Start Your Platform <ArrowRight className="h-5 w-5" />
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      <RelatedServices items={relatedServices} />
-      <AreasWeServe />
     </main>
   )
 }
