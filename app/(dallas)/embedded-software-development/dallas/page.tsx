@@ -1,0 +1,43 @@
+import type { Metadata } from 'next'
+import { EmbeddedSoftwareDevelopmentPage } from '@/components/embedded-software-development/embedded-software-development-page'
+import { embeddedCityPages } from '@/lib/embedded-software-development-document-content'
+
+const faqs = embeddedCityPages.dallas.faq.items
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/embedded-software-development/dallas',
+  },
+  title: 'Embedded Software Development Company in Dallas | Syntecho',
+  description:
+    'Discover precision-engineered embedded software development in Dallas with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',
+  openGraph: {
+    title: 'Embedded Software Development Company in Dallas | Syntecho',
+    description:
+      'Discover precision-engineered embedded software development in Dallas with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',
+    type: 'website',
+    url: 'https://www.syntecho.com/embedded-software-development/dallas',
+  },
+}
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  })),
+}
+
+export default function EmbeddedSoftwareDevelopmentDallasPage() {
+  return (
+    <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <EmbeddedSoftwareDevelopmentPage config={embeddedCityPages.dallas} />
+    </main>
+  )
+}

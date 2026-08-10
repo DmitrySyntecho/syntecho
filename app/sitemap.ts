@@ -1591,9 +1591,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'offshore-software-development',
       'automotive-software-development',
       'ehr-software-development',
-      'embedded-software-development',
-      'energy-software-development',
-      'insurance-software-development',
     ].flatMap((slug) => [
       { url: `${baseUrl}/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 },
       ...['west-palm-beach', 'orlando', 'tampa', 'raleigh', 'nashville'].map((city) => ({
@@ -1621,9 +1618,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
+    { url: `${baseUrl}/insurance-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
+      url: `${baseUrl}/insurance-software-development/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
     { url: `${baseUrl}/education-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
     ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
       url: `${baseUrl}/education-software-development/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    { url: `${baseUrl}/embedded-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
+      url: `${baseUrl}/embedded-software-development/${city}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+    { url: `${baseUrl}/energy-software-development`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
+      url: `${baseUrl}/energy-software-development/${city}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
