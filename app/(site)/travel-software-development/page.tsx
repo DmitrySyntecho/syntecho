@@ -72,6 +72,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/travel-software-development/chicago' },
+  { name: 'Cleveland', href: '/travel-software-development/cleveland' },
+  { name: 'Dallas', href: '/travel-software-development/dallas' },
+  { name: 'Houston', href: '/travel-software-development/houston' },
+  { name: 'New York', href: '/travel-software-development/new-york' },
+  { name: 'Nashville', href: '/travel-software-development/nashville' },
+  { name: 'Orlando', href: '/travel-software-development/orlando' },
+  { name: 'Raleigh', href: '/travel-software-development/raleigh' },
+  { name: 'Tampa', href: '/travel-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/travel-software-development/west-palm-beach' },
+]
+
 export default function TravelSoftwarePage() {
   return (
     <main>
@@ -162,7 +175,10 @@ export default function TravelSoftwarePage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our travel software development coverage across key U.S. markets"
+      />
     </main>
   )
 }

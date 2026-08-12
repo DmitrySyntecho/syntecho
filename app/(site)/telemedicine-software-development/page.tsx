@@ -18,6 +18,19 @@ export const metadata: Metadata = {
   },
 }
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/telemedicine-software-development/chicago' },
+  { name: 'Cleveland', href: '/telemedicine-software-development/cleveland' },
+  { name: 'Dallas', href: '/telemedicine-software-development/dallas' },
+  { name: 'Houston', href: '/telemedicine-software-development/houston' },
+  { name: 'New York', href: '/telemedicine-software-development/new-york' },
+  { name: 'Nashville', href: '/telemedicine-software-development/nashville' },
+  { name: 'Orlando', href: '/telemedicine-software-development/orlando' },
+  { name: 'Raleigh', href: '/telemedicine-software-development/raleigh' },
+  { name: 'Tampa', href: '/telemedicine-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/telemedicine-software-development/west-palm-beach' },
+]
+
 const relatedServices: RelatedItem[] = [
   { title: 'Healthcare Software Development', description: 'We build HIPAA-compliant digital health solutions — from patient portals to clinical workflow tools — tailored to healthcare providers of all sizes.', href: '/healthcare-software-development/' },
   { title: 'EHR Software Development', description: 'We develop and integrate electronic health record systems that streamline clinical documentation, data sharing, and regulatory compliance.', href: '/ehr-software-development/' },
@@ -36,7 +49,10 @@ export default function TelemedicineSoftwareDevPage() {
         animationType="health"
       />
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our telemedicine software development coverage across key U.S. markets"
+      />
     </main>
   )
 }

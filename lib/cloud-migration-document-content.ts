@@ -63,6 +63,24 @@ const techStack = {
   ],
 }
 
+const CITY_GUARANTEE_SENIOR = 'Senior cloud engineers  ·  Planned cutover  ·  Free migration assessment'
+
+const CITY_CLOUD_BULLETS = [
+  'Migrate to AWS, Azure, or GCP with cutover planning designed to minimize downtime',
+  'Rehost, replatform, or refactor based on each workload',
+  'Cost planning and right-sizing to improve predictability',
+]
+
+const CITY_CLOUD_TRUST_LINE =
+  'A cloud migration delivers value when availability, security, and cloud costs remain controlled, so we plan for all three before moving workloads.'
+
+const CITY_CLOUD_PAIN_ITEMS = [
+  { title: 'Downtime during cutover.', description: 'A rushed move can disrupt systems during a critical operating window.' },
+  painItems[1],
+  painItems[2],
+  painItems[3],
+]
+
 function cityServices(citySlug: string) {
   const itOutsourcingHref = citySlug === 'dallas' ? '/it-outsourcing' : `/it-outsourcing/${citySlug}`
   return [
@@ -248,47 +266,46 @@ export const cloudMigrationMainPageConfig: CloudMigrationPageConfig = {
   },
 }
 
-function cityConfig(citySlug: string, cityName: string): CloudMigrationPageConfig {
+function buildCityPage(config: {
+  citySlug: string
+  cityName: string
+  description: string
+  trustLine: string
+  painItems: CloudMigrationPageConfig['painPoints']['items']
+  servicesDescription: string
+  differentiatorsTitle: string
+  differentiators: CloudMigrationPageConfig['differentiators']['items']
+  finalTitle: string
+  finalDescription: string
+}) {
   return {
     hero: {
-      breadcrumbLabel: `Cloud Migration in ${cityName}`,
-      badge: `Cloud Migration · ${cityName}`,
-      heading: `Cloud Migration Services Company in ${cityName}`,
-      description:
-        `A rushed lift-and-shift can create downtime, unexpected costs, and workload compatibility issues. Syntecho supports cloud migrations for ${cityName} companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.`,
-      bullets: [
-        'Migrate to AWS, Azure, or GCP with cutover planning designed to minimize downtime',
-        'Rehost, replatform, or refactor based on each workload',
-        'Cost planning and right-sizing to improve predictability',
-      ],
+      breadcrumbLabel: `Cloud Migration in ${config.cityName}`,
+      badge: `Cloud Migration · ${config.cityName}`,
+      heading: `Cloud Migration Services Company in ${config.cityName}`,
+      description: config.description,
+      bullets: CITY_CLOUD_BULLETS,
       ctaLabel: 'Talk to Our Cloud Team',
-      ctaMicrocopy: 'Senior cloud engineers  ·  Planned cutover  ·  Free migration assessment',
+      ctaMicrocopy: CITY_GUARANTEE_SENIOR,
       trustStats,
     },
-    trustLine:
-      'A cloud migration delivers value when availability, security, and cloud costs remain controlled, so we plan for all three before moving workloads.',
+    trustLine: config.trustLine,
     painPoints: {
       title: 'Why Cloud Migrations Can Go Wrong',
       description:
         'Migration challenges often begin when workloads are moved before dependencies, architecture, and target-state requirements are fully assessed.',
-      items: [
-        { title: 'Downtime during cutover.', description: 'A rushed move can disrupt systems during a critical operating window.' },
-        painItems[1],
-        painItems[2],
-        painItems[3],
-      ],
+      items: config.painItems,
       footer:
         'These risks can be reduced by assessing first, planning the path per workload, protecting availability, and right-sizing before cutover.',
     },
     services: {
-      title: `Our Cloud & Platform Services in ${cityName}`,
-      description:
-        `Beyond migration — the software, data, security, and consulting services that help ${cityName} companies modernize cloud platforms.`,
-      items: cityServices(citySlug),
+      title: `Our Cloud & Platform Services in ${config.cityName}`,
+      description: config.servicesDescription,
+      items: cityServices(config.citySlug),
     },
     differentiators: {
-      title: `Why ${cityName} Companies Choose Our Cloud Migration`,
-      items: differentiators,
+      title: config.differentiatorsTitle,
+      items: config.differentiators,
     },
     process: {
       title: 'How We Migrate',
@@ -296,31 +313,110 @@ function cityConfig(citySlug: string, cityName: string): CloudMigrationPageConfi
     },
     techStack,
     caseStudy: {
-      title: `Review Cloud Migration Work for ${cityName} Teams`,
+      title: `Review Cloud Migration Work for ${config.cityName} Teams`,
       description:
         'See how Syntecho supports cloud migrations with assessment-first planning, managed cutover, and post-launch optimization.',
       href: '/work',
       ctaLabel: 'View Case Studies',
     },
     faq: {
-      title: `Questions About Cloud Migration in ${cityName}`,
+      title: `Questions About Cloud Migration in ${config.cityName}`,
       items: cityFaqs(),
     },
     finalCta: {
-      title: `Migrate to the Cloud in ${cityName} with a Planned Cutover.`,
-      description:
-        'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+      title: config.finalTitle,
+      description: config.finalDescription,
       ctaLabel: 'Talk to Our Cloud Team',
     },
-  }
+  } satisfies CloudMigrationPageConfig
 }
 
 export const cloudMigrationCityPages: Record<string, CloudMigrationPageConfig> = {
-  chicago: cityConfig('chicago', 'Chicago'),
-  cleveland: cityConfig('cleveland', 'Cleveland'),
-  dallas: cityConfig('dallas', 'Dallas'),
-  houston: cityConfig('houston', 'Houston'),
-  'new-york': cityConfig('new-york', 'New York'),
+  chicago: buildCityPage({
+    citySlug: 'chicago',
+    cityName: 'Chicago',
+    description:
+      'A rushed lift-and-shift can create downtime, unexpected costs, and workload compatibility issues. Syntecho supports cloud migrations for Chicago companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.',
+    trustLine: CITY_CLOUD_TRUST_LINE,
+    painItems: CITY_CLOUD_PAIN_ITEMS,
+    servicesDescription:
+      'Beyond migration — the software, data, security, and consulting services that help Chicago companies modernize cloud platforms.',
+    differentiatorsTitle: 'Why Chicago Companies Choose Our Cloud Migration',
+    differentiators,
+    finalTitle: 'Migrate to the Cloud in Chicago with a Planned Cutover.',
+    finalDescription:
+      'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
+  cleveland: buildCityPage({
+    citySlug: 'cleveland',
+    cityName: 'Cleveland',
+    description:
+      'A rushed lift-and-shift can create downtime, unexpected costs, and workload compatibility issues. Syntecho supports cloud migrations for Cleveland companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.',
+    trustLine: CITY_CLOUD_TRUST_LINE,
+    painItems: CITY_CLOUD_PAIN_ITEMS,
+    servicesDescription:
+      'Beyond migration — the software, data, security, and consulting services that help Cleveland companies modernize cloud platforms.',
+    differentiatorsTitle: 'Why Cleveland Companies Choose Our Cloud Migration',
+    differentiators,
+    finalTitle: 'Migrate to the Cloud in Cleveland with a Planned Cutover.',
+    finalDescription:
+      'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
+  dallas: buildCityPage({
+    citySlug: 'dallas',
+    cityName: 'Dallas',
+    description:
+      'Dallas teams may need cloud infrastructure that can support continued growth without unnecessary disruption, unexpected costs, or workload compatibility issues. Syntecho supports cloud migrations for Dallas companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.',
+    trustLine: CITY_CLOUD_TRUST_LINE,
+    painItems: [
+      { title: 'Downtime during cutover.', description: 'A rushed move can disrupt systems during a critical stage of growth.' },
+      { title: 'Unexpected cloud costs.', description: 'Lift-and-shift without right-sizing can increase costs after go-live.' },
+      { title: 'Workloads that require a different path.', description: 'Some applications benefit from replatforming or refactoring rather than a direct copy, particularly when future scalability matters.' },
+      painItems[3],
+    ],
+    servicesDescription:
+      'Beyond migration — the software, data, security, and consulting services that help Dallas companies modernize cloud platforms.',
+    differentiatorsTitle: 'Why Dallas Companies Choose Our Cloud Migration',
+    differentiators: [
+      { title: 'Assessment-First', description: 'We plan the path per workload before moving anything.' },
+      { title: 'Planned Cutover', description: 'Migration waves and validation designed to limit disruption.' },
+      { title: 'Cost Planning', description: 'Right-sizing and optimization to improve cloud cost predictability as capacity grows.' },
+      { title: 'Portability & Exit Planning', description: 'Portable architecture and documented exit considerations.' },
+    ],
+    finalTitle: 'Migrate to the Cloud in Dallas with a Planned Cutover.',
+    finalDescription:
+      'Tell us about your workloads and target cloud. We’ll assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
+  houston: buildCityPage({
+    citySlug: 'houston',
+    cityName: 'Houston',
+    description:
+      'A rushed lift-and-shift can create downtime, unexpected costs, and workload compatibility issues. Syntecho supports cloud migrations for Houston companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.',
+    trustLine: CITY_CLOUD_TRUST_LINE,
+    painItems: CITY_CLOUD_PAIN_ITEMS,
+    servicesDescription:
+      'Beyond migration — the software, data, security, and consulting services that help Houston companies modernize cloud platforms.',
+    differentiatorsTitle: 'Why Houston Companies Choose Our Cloud Migration',
+    differentiators,
+    finalTitle: 'Migrate to the Cloud in Houston with a Planned Cutover.',
+    finalDescription:
+      'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
+  'new-york': buildCityPage({
+    citySlug: 'new-york',
+    cityName: 'New York',
+    description:
+      'A rushed lift-and-shift can create downtime, unexpected costs, and workload compatibility issues. Syntecho supports cloud migrations for New York companies through an assessment-first approach, then selects the appropriate path for each workload moving to AWS, Azure, or GCP.',
+    trustLine: CITY_CLOUD_TRUST_LINE,
+    painItems: CITY_CLOUD_PAIN_ITEMS,
+    servicesDescription:
+      'Beyond migration — the software, data, security, and consulting services that help New York companies modernize cloud platforms.',
+    differentiatorsTitle: 'Why New York Companies Choose Our Cloud Migration',
+    differentiators,
+    finalTitle: 'Migrate to the Cloud in New York with a Planned Cutover.',
+    finalDescription:
+      'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
 }
 
 export const cloudMigrationSmallBusinessPageConfig: CloudMigrationPageConfig = {

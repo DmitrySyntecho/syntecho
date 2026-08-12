@@ -21,6 +21,19 @@ export const metadata: Metadata = {
   },
 }
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/real-estate-software-development/chicago' },
+  { name: 'Cleveland', href: '/real-estate-software-development/cleveland' },
+  { name: 'Dallas', href: '/real-estate-software-development/dallas' },
+  { name: 'Houston', href: '/real-estate-software-development/houston' },
+  { name: 'New York', href: '/real-estate-software-development/new-york' },
+  { name: 'Nashville', href: '/real-estate-software-development/nashville' },
+  { name: 'Orlando', href: '/real-estate-software-development/orlando' },
+  { name: 'Raleigh', href: '/real-estate-software-development/raleigh' },
+  { name: 'Tampa', href: '/real-estate-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/real-estate-software-development/west-palm-beach' },
+]
+
 const servicesOffered = [
   {
     icon: Building2,
@@ -162,7 +175,10 @@ export default function RealEstateSoftwareDevPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our real estate software development coverage across key U.S. markets"
+      />
     </main>
   )
 }

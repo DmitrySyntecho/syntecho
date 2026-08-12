@@ -17,9 +17,9 @@ const mainTrustStats = [
 
 const cityTrustStats = [
   { value: '50+ Education Platforms Built', valueClassName: 'text-xl md:text-2xl' },
-  { value: 'Custom - Fits How You Teach', valueClassName: 'text-base md:text-lg' },
-  { value: 'Integrations - SIS / LMS / LTI / SSO', valueClassName: 'text-base md:text-lg' },
-  { value: 'Accessible - WCAG-Aware', valueClassName: 'text-base md:text-lg' },
+  { value: 'Custom — Fits How You Teach', valueClassName: 'text-base md:text-lg' },
+  { value: 'Integrations — SIS / LMS / LTI / SSO', valueClassName: 'text-base md:text-lg' },
+  { value: 'Accessible — WCAG-Aware', valueClassName: 'text-base md:text-lg' },
 ]
 
 const mainPainPoints = [
@@ -29,7 +29,7 @@ const mainPainPoints = [
   { title: 'Student-data handling.', description: 'You need careful, appropriate handling of student information, not an afterthought.' },
 ]
 
-const commonTechStack = {
+const mainTechStack = {
   title: 'Technologies and Platforms We Use',
   tabs: [
     { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
@@ -38,6 +38,66 @@ const commonTechStack = {
     { label: 'Ed-Tech Standards', items: ['LTI', 'SCORM/xAPI', 'OneRoster', 'QTI'] },
     { label: 'Auth / Rostering', items: ['SSO (SAML/OAuth)', 'Clever', 'ClassLink', 'SIS APIs'] },
     { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'student-data handling'] },
+  ],
+}
+
+const chicagoTechStack = {
+  title: 'Technologies and Platforms We Use',
+  tabs: [
+    { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
+    { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI'] },
+    { label: 'Data', items: ['PostgreSQL', 'learning data', 'analytics'] },
+    { label: 'Edtech Standards', items: ['LTI', 'SCORM', 'xAPI', 'SSO/SAML', 'OneRoster'] },
+    { label: 'Integrations', items: ['SIS', 'LMS', 'HR', 'content', 'video', 'and payment APIs'] },
+    { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'learner-data privacy'] },
+  ],
+}
+
+const newYorkTechStack = {
+  title: 'Technologies and Platforms We Use',
+  tabs: [
+    { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
+    { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI'] },
+    { label: 'Data', items: ['PostgreSQL', 'learning data', 'analytics'] },
+    { label: 'Edtech Standards', items: ['LTI', 'SCORM', 'xAPI', 'SSO/SAML', 'OneRoster'] },
+    { label: 'Integrations', items: ['SIS', 'LMS', 'content', 'video', 'and payment APIs'] },
+    { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'student-data privacy'] },
+  ],
+}
+
+const houstonTechStack = {
+  title: 'Technologies and Platforms We Use',
+  tabs: [
+    { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
+    { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI'] },
+    { label: 'Data', items: ['PostgreSQL', 'learning data', 'analytics'] },
+    { label: 'Edtech Standards', items: ['LTI', 'SCORM', 'xAPI', 'SSO/SAML', 'OneRoster'] },
+    { label: 'Integrations', items: ['SIS', 'LMS', 'HR', 'content', 'video', 'payment', 'and reporting APIs'] },
+    { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'learner data privacy'] },
+  ],
+}
+
+const clevelandTechStack = {
+  title: 'Technologies and Platforms We Use',
+  tabs: [
+    { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
+    { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI'] },
+    { label: 'Data', items: ['PostgreSQL', 'learning data', 'analytics'] },
+    { label: 'Edtech Standards', items: ['LTI', 'SCORM', 'xAPI', 'SSO/SAML', 'OneRoster'] },
+    { label: 'Integrations', items: ['SIS', 'LMS', 'HR', 'content', 'video', 'payment', 'and reporting APIs'] },
+    { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'learner data privacy'] },
+  ],
+}
+
+const dallasTechStack = {
+  title: 'Technologies and Platforms We Use',
+  tabs: [
+    { label: 'Backend', items: ['Node.js', 'Python', 'Java', '.NET'] },
+    { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI'] },
+    { label: 'Data', items: ['PostgreSQL', 'learning data', 'analytics'] },
+    { label: 'Edtech Standards', items: ['LTI', 'SCORM', 'xAPI', 'SSO/SAML', 'OneRoster'] },
+    { label: 'Integrations', items: ['SIS', 'LMS', 'HR', 'content', 'video', 'payment', 'and reporting APIs'] },
+    { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'encryption', 'role-based access', 'learner data privacy'] },
   ],
 }
 
@@ -161,7 +221,7 @@ export const educationMainPageConfig: EducationSoftwareDevelopmentPageConfig = {
     title: 'How We Work',
     steps: mainProcess,
   },
-  techStack: commonTechStack,
+  techStack: mainTechStack,
   caseStudy: {
     title: 'Review Education Platforms and Digital Learning Delivery Work',
     description:
@@ -566,65 +626,101 @@ const cityContent = {
   },
 }
 
-function cityConfig(citySlug: string, cityName: string): EducationSoftwareDevelopmentPageConfig {
-  const content = cityContent[citySlug as keyof typeof cityContent]
-
+function buildCityPage(config: {
+  citySlug: string
+  cityName: string
+  description: string
+  bullets: string[]
+  painDescription: string
+  painItems: EducationSoftwareDevelopmentPageConfig['painPoints']['items']
+  painFooter: string
+  differentiators: EducationSoftwareDevelopmentPageConfig['differentiators']['items']
+  process: EducationSoftwareDevelopmentPageConfig['process']['steps']
+  techStack: EducationSoftwareDevelopmentPageConfig['techStack']
+  finalTitle: string
+  finalDescription: string
+}) {
   return {
     hero: {
-      breadcrumbLabel: `Education Software Development - ${cityName}`,
-      badge: `Education Software Development - ${cityName}`,
-      heading: `Education Software Development Company in ${cityName}`,
-      description: content.description,
-      bullets: content.bullets,
+      breadcrumbLabel: `Education Software Development · ${config.cityName}`,
+      badge: `Education Software Development · ${config.cityName}`,
+      heading: `Education Software Development Company in ${config.cityName}`,
+      description: config.description,
+      bullets: config.bullets,
       ctaLabel: 'Talk to Us About Your Build',
-      ctaMicrocopy: 'Edtech engineers - Accessibility-aware - Free scoping consultation',
+      ctaMicrocopy: 'Edtech engineers · Accessibility-aware · Free scoping consultation',
       trustStats: cityTrustStats,
     },
     trustLine:
       'Education software only works if learners and educators actually use it. So we build for engagement and accessibility first.',
     painPoints: {
       title: "When an Off-the-Shelf LMS Isn't Enough",
-      description: content.painDescription,
-      items: content.painItems,
-      footer: content.painFooter,
+      description: config.painDescription,
+      items: config.painItems,
+      footer: config.painFooter,
     },
     services: {
-      title: `Our Education Technology Services in ${cityName}`,
-      description: `Beyond education software - the mobile, web, data, AI, and product services that help ${cityName} learning organizations build better digital experiences.`,
-      items: cityServices(citySlug),
+      title: `Our Education Technology Services in ${config.cityName}`,
+      description: `Beyond education software — the mobile, web, data, AI, and product services that help ${config.cityName} learning organizations build better digital experiences.`,
+      items: cityServices(config.citySlug),
     },
     differentiators: {
       title: 'Why Institutions Choose Our Education Software',
-      items: content.differentiators,
+      items: config.differentiators,
     },
     process: {
       title: 'How We Work',
-      steps: content.process,
+      steps: config.process,
     },
-    techStack: commonTechStack,
+    techStack: config.techStack,
     caseStudy: {
-      title: `Review Education Platform and Learning Delivery Work for ${cityName}`,
+      title: `Review Education Platform and Learning Delivery Work for ${config.cityName}`,
       description:
         'See how Syntecho supports learning organizations with custom LMS, SIS, integrations, and learner-first product delivery.',
       href: '/work',
       ctaLabel: 'View Case Studies',
     },
     faq: {
-      title: `Questions About Education Software Development in ${cityName}`,
-      items: cityFaqs(cityName),
+      title: `Questions About Education Software Development in ${config.cityName}`,
+      items: cityFaqs(config.cityName),
     },
     finalCta: {
-      title: content.finalTitle,
-      description: content.finalDescription,
+      title: config.finalTitle,
+      description: config.finalDescription,
       ctaLabel: 'Talk to Us About Your Build',
     },
-  }
+  } satisfies EducationSoftwareDevelopmentPageConfig
 }
 
 export const educationCityPages: Record<string, EducationSoftwareDevelopmentPageConfig> = {
-  chicago: cityConfig('chicago', 'Chicago'),
-  cleveland: cityConfig('cleveland', 'Cleveland'),
-  dallas: cityConfig('dallas', 'Dallas'),
-  houston: cityConfig('houston', 'Houston'),
-  'new-york': cityConfig('new-york', 'New York'),
+  chicago: buildCityPage({
+    citySlug: 'chicago',
+    cityName: 'Chicago',
+    techStack: chicagoTechStack,
+    ...cityContent.chicago,
+  }),
+  cleveland: buildCityPage({
+    citySlug: 'cleveland',
+    cityName: 'Cleveland',
+    techStack: clevelandTechStack,
+    ...cityContent.cleveland,
+  }),
+  dallas: buildCityPage({
+    citySlug: 'dallas',
+    cityName: 'Dallas',
+    techStack: dallasTechStack,
+    ...cityContent.dallas,
+  }),
+  houston: buildCityPage({
+    citySlug: 'houston',
+    cityName: 'Houston',
+    techStack: houstonTechStack,
+    ...cityContent.houston,
+  }),
+  'new-york': buildCityPage({
+    citySlug: 'new-york',
+    cityName: 'New York',
+    techStack: newYorkTechStack,
+    ...cityContent['new-york'],
+  }),
 }
