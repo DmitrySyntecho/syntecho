@@ -72,6 +72,19 @@ const relatedServices: RelatedItem[] = [
   },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/erp-software-development/chicago' },
+  { name: 'Cleveland', href: '/erp-software-development/cleveland' },
+  { name: 'Dallas', href: '/erp-software-development/dallas' },
+  { name: 'Houston', href: '/erp-software-development/houston' },
+  { name: 'New York', href: '/erp-software-development/new-york' },
+  { name: 'Nashville', href: '/erp-software-development/nashville' },
+  { name: 'Orlando', href: '/erp-software-development/orlando' },
+  { name: 'Raleigh', href: '/erp-software-development/raleigh' },
+  { name: 'Tampa', href: '/erp-software-development/tampa' },
+  { name: 'West Palm Beach', href: '/erp-software-development/west-palm-beach' },
+]
+
 export default function ERPSoftwareDevelopmentPage() {
   return (
     <main>
@@ -167,7 +180,10 @@ export default function ERPSoftwareDevelopmentPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our ERP software development coverage across key U.S. markets"
+      />
     </main>
   )
 }
