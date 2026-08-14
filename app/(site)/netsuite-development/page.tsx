@@ -23,6 +23,19 @@ const relatedServices: RelatedItem[] = [
   { title: 'Custom Software Development', description: 'Bespoke business software built around your exact workflows and integration requirements.', href: '/' },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/netsuite-development/chicago' },
+  { name: 'Cleveland', href: '/netsuite-development/cleveland' },
+  { name: 'Dallas', href: '/netsuite-development/dallas' },
+  { name: 'Houston', href: '/netsuite-development/houston' },
+  { name: 'New York', href: '/netsuite-development/new-york' },
+  { name: 'Nashville', href: '/netsuite-development/nashville' },
+  { name: 'Orlando', href: '/netsuite-development/orlando' },
+  { name: 'Raleigh', href: '/netsuite-development/raleigh' },
+  { name: 'Tampa', href: '/netsuite-development/tampa' },
+  { name: 'West Palm Beach', href: '/netsuite-development/west-palm-beach' },
+]
+
 export default function NetsuiteDeveloperPage() {
   return (
     <main>
@@ -35,7 +48,10 @@ export default function NetsuiteDeveloperPage() {
         animationType="code"
       />
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our NetSuite development coverage across key U.S. markets"
+      />
     </main>
   )
 }
