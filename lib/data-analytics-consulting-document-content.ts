@@ -110,7 +110,7 @@ export const dataAnalyticsConsultingCityPages = {
     hero: {
       breadcrumbLabel: 'Data Analytics Consulting in Chicago',
       badge: 'Data Analytics Consultants in Chicago',
-      heading: 'Data Analytics Consultants Company in Chicago',
+      heading: 'Data Analytics Consulting Company in Chicago',
       description:
         'Most Chicago operations have plenty of data but still make daily decisions from instinct, spreadsheet exports, and reports that do not agree across ERP, WMS, and shop-floor systems. Syntecho is a data analytics consultancy in Chicago that turns operational data into decisions through strategy, data engineering, BI, data science, and governance.',
       bullets: [
@@ -318,7 +318,7 @@ export const dataAnalyticsConsultingCityPages = {
     hero: {
       breadcrumbLabel: 'Data Analytics Consulting in New York',
       badge: 'Data Analytics Consultants in New York',
-      heading: 'Data Analytics Consultants Company in New York',
+      heading: 'Data Analytics Consulting Company in New York',
       description:
         'Most New York companies have plenty of data but still make decisions from instinct, spreadsheet exports, and reports that do not agree. Syntecho is a data analytics consultancy in New York that turns data into decisions through strategy, data engineering, BI, data science, and governance.',
       bullets: [
@@ -526,7 +526,7 @@ export const dataAnalyticsConsultingCityPages = {
     hero: {
       breadcrumbLabel: 'Data Analytics Consulting in Houston',
       badge: 'Data Analytics Consultants in Houston',
-      heading: 'Data Analytics Consultants Company in Houston',
+      heading: 'Data Analytics Consulting Company in Houston',
       description:
         'Most Houston operations have plenty of data but still make daily decisions from instinct, spreadsheet exports, and reports that do not agree across asset, field, and operational systems. Syntecho is a data analytics consultancy in Houston that turns operational data into decisions through strategy, data engineering, BI, data science, and governance.',
       bullets: [
@@ -734,7 +734,7 @@ export const dataAnalyticsConsultingCityPages = {
     hero: {
       breadcrumbLabel: 'Data Analytics Consulting in Cleveland',
       badge: 'Data Analytics Consultants in Cleveland',
-      heading: 'Data Analytics Consultants Company in Cleveland',
+      heading: 'Data Analytics Consulting Company in Cleveland',
       description:
         "You have plenty of data. What you do not have is one set of numbers everyone agrees on. Reports land late, two systems give two answers, and last year's dashboard sits unopened. Syntecho is a data analytics consultancy for Cleveland companies that starts with the analytics with the clearest business case, from strategy and data engineering through BI, data science, and governance.",
       bullets: [
@@ -943,7 +943,7 @@ export const dataAnalyticsConsultingCityPages = {
     hero: {
       breadcrumbLabel: 'Data Analytics Consulting in Dallas',
       badge: 'Data Analytics Consultants in Dallas',
-      heading: 'Data Analytics Consultants Company in Dallas',
+      heading: 'Data Analytics Consulting Company in Dallas',
       description:
         'The volume of data was never your problem. Every site reports on its own schedule, two entities define margin differently, and someone rebuilds the roll-up by hand at month end. Syntecho is a data analytics consultancy that helps Dallas companies keep analytics consistent across the operation, from strategy and data engineering through BI, data science, and governance.',
       bullets: [
