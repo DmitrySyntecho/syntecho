@@ -3,7 +3,7 @@ import { CheckCircle2, Shield, AlertTriangle, Lock, Users, BarChart3 } from 'luc
 import Link from 'next/link'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
-import { AreasWeServe } from '@/components/areas-we-serve'
+import { AreasWeServe, type AreaLocation } from '@/components/areas-we-serve'
 import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 
@@ -70,6 +70,19 @@ const relatedServices: RelatedItem[] = [
     description: 'Strategic technology advisory services that align your IT investments with business goals and help you navigate complex infrastructure decisions.',
     href: '/it-consulting/',
   },
+]
+
+const securityLocations: AreaLocation[] = [
+  { name: 'Chicago', href: '/it-security-services/chicago' },
+  { name: 'Cleveland', href: '/it-security-services/cleveland' },
+  { name: 'Dallas', href: '/it-security-services/dallas' },
+  { name: 'Houston', href: '/it-security-services/houston' },
+  { name: 'New York', href: '/it-security-services/new-york' },
+  { name: 'Nashville', href: '/it-security-services/nashville' },
+  { name: 'Orlando', href: '/it-security-services/orlando' },
+  { name: 'Raleigh', href: '/it-security-services/raleigh' },
+  { name: 'Tampa', href: '/it-security-services/tampa' },
+  { name: 'West Palm Beach', href: '/it-security-services/west-palm-beach' },
 ]
 
 export default function ITSecurityPage() {
@@ -167,7 +180,7 @@ export default function ITSecurityPage() {
       </section>
 
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe locations={securityLocations} />
     </main>
   )
 }

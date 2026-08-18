@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
-import { AreasWeServe } from '@/components/areas-we-serve'
+import { AreasWeServe, type AreaLocation } from '@/components/areas-we-serve'
 
 export const metadata: Metadata = {
   alternates: {
@@ -23,6 +23,19 @@ const relatedServices: RelatedItem[] = [
   { title: 'Enterprise Software Development', description: 'Large-scale, high-availability software engineered for complex organizational structures, compliance requirements, and multi-system integration.', href: '/enterprise-software-development/' },
 ]
 
+const consultingLocations: AreaLocation[] = [
+  { name: 'Chicago', href: '/data-analytics-consulting/chicago' },
+  { name: 'Cleveland', href: '/data-analytics-consulting/cleveland' },
+  { name: 'Dallas', href: '/data-analytics-consulting/dallas' },
+  { name: 'Houston', href: '/data-analytics-consulting/houston' },
+  { name: 'New York', href: '/data-analytics-consulting/new-york' },
+  { name: 'Nashville', href: '/data-analytics-consulting/nashville' },
+  { name: 'Orlando', href: '/data-analytics-consulting/orlando' },
+  { name: 'Raleigh', href: '/data-analytics-consulting/raleigh' },
+  { name: 'Tampa', href: '/data-analytics-consulting/tampa' },
+  { name: 'West Palm Beach', href: '/data-analytics-consulting/west-palm-beach' },
+]
+
 export default function DataAnalyticsConsultingPage() {
   return (
     <main>
@@ -35,7 +48,7 @@ export default function DataAnalyticsConsultingPage() {
         animationType="code"
       />
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe locations={consultingLocations} />
     </main>
   )
 }

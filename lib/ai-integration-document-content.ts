@@ -111,7 +111,7 @@ const mainServices = [
   {
     title: 'AI Agent Development',
     description: 'Agentic systems that use your tools, data, and workflows.',
-    href: '/services/ai-agent-development-services',
+    href: '/ai-agent-development',
     icon: Bot,
   },
   {
@@ -150,7 +150,7 @@ function cityServices(citySlug: string) {
     {
       title: 'AI Agent Development',
       description: 'Agentic systems that use your tools, data, and workflows.',
-      href: '/services/ai-agent-development-services',
+      href: `/ai-agent-development/${citySlug}`,
       icon: Bot,
     },
     {
