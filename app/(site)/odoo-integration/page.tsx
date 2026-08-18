@@ -23,6 +23,19 @@ const relatedServices: RelatedItem[] = [
   { title: 'Custom Software Development', description: 'Get tailor-made software solutions designed around your specific business processes, built to scale as your organization grows.', href: '/' },
 ]
 
+const areasWeServeLocations = [
+  { name: 'Chicago', href: '/odoo-integration/chicago' },
+  { name: 'Cleveland', href: '/odoo-integration/cleveland' },
+  { name: 'Dallas', href: '/odoo-integration/dallas' },
+  { name: 'Houston', href: '/odoo-integration/houston' },
+  { name: 'New York', href: '/odoo-integration/new-york' },
+  { name: 'Nashville', href: '/odoo-integration/nashville' },
+  { name: 'Orlando', href: '/odoo-integration/orlando' },
+  { name: 'Raleigh', href: '/odoo-integration/raleigh' },
+  { name: 'Tampa', href: '/odoo-integration/tampa' },
+  { name: 'West Palm Beach', href: '/odoo-integration/west-palm-beach' },
+]
+
 export default function OdooIntegrationPage() {
   return (
     <main>
@@ -35,7 +48,10 @@ export default function OdooIntegrationPage() {
         animationType="code"
       />
       <RelatedServices items={relatedServices} />
-      <AreasWeServe />
+      <AreasWeServe
+        locations={areasWeServeLocations}
+        subtitle="Explore our Odoo integration coverage across key U.S. markets"
+      />
     </main>
   )
 }

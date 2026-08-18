@@ -109,13 +109,13 @@ const commonServices = [
   {
     title: 'AI Agent Development',
     description: 'Build agentic systems that execute, coordinate, and improve automated workflows.',
-    href: '/services/ai-agent-development-services',
+    href: '/ai-agent-development',
     icon: Bot,
   },
   {
     title: 'AI Integration',
     description: 'Connect AI automation into your tools, apps, platforms, and operational systems.',
-    href: '/services/ai-integration-services',
+    href: '/ai-integration',
     icon: Plug,
   },
   {
@@ -155,13 +155,13 @@ function cityServices(citySlug: string) {
     {
       title: 'AI Agent Development',
       description: 'Build agentic systems that execute and coordinate automated work.',
-      href: '/services/ai-agent-development-services',
+      href: `/ai-agent-development/${citySlug}`,
       icon: Bot,
     },
     {
       title: 'AI Integration',
       description: 'Connect AI automation into tools, apps, and operational systems.',
-      href: '/services/ai-integration-services',
+      href: `/ai-integration/${citySlug}`,
       icon: Plug,
     },
     {
