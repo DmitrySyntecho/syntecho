@@ -32,9 +32,11 @@ export function CityHubPainPoints({ title, description, items, footer }: CityHub
           ))}
         </div>
 
-        <FadeIn delay={200}>
-          <p className="mt-10 max-w-4xl text-sm leading-relaxed text-foreground/70">{footer}</p>
-        </FadeIn>
+        {footer ? (
+          <FadeIn delay={200}>
+            <p className="mt-10 max-w-4xl text-sm leading-relaxed text-foreground/70">{footer}</p>
+          </FadeIn>
+        ) : null}
       </div>
     </section>
   )
