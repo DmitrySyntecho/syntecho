@@ -11,7 +11,7 @@ export interface CityHubCaseStudiesProps {
 
 export function CityHubCaseStudies({ title, description, href, ctaLabel }: CityHubCaseStudiesProps) {
   const hasCopy = Boolean(title || description)
-  const linkLabel = ctaLabel ?? href
+  const linkLabel = ctaLabel ?? 'View Case Studies'
 
   return (
     <section className="border-t border-border/30 py-20">

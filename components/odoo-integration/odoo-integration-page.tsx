@@ -14,6 +14,10 @@ import {
 } from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import {
+  CityHubCaseStudies,
+  type CityHubCaseStudiesProps,
+} from '@/components/city/city-hub-case-studies'
+import {
   CityHubDifferentiators,
   type CityHubDifferentiator,
 } from '@/components/city/city-hub-differentiators'
@@ -83,6 +87,7 @@ export interface OdooIntegrationPageConfig {
     title: string
     tabs: CityHubTechTab[]
   }
+  caseStudy?: CityHubCaseStudiesProps
   faq: {
     title: string
     items: CityHubFaq[]
@@ -148,6 +153,7 @@ export function OdooIntegrationPage({ config }: { config: OdooIntegrationPageCon
       />
       <CityHubProcess title={config.process.title} steps={config.process.steps} />
       <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
+      {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       <section className="border-t border-border/30 py-20">
         <div className="mx-auto max-w-7xl px-6">
