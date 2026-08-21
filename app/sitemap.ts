@@ -65,6 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.syntecho.com/custom-crm-development',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: 'https://www.syntecho.com/mobile-app-development',
       lastModified: new Date(),
       changeFrequency: 'monthly',
@@ -144,6 +150,48 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/it-company/dallas',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/small-business',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/new-york',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/chicago',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/houston',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/cleveland',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/it-support/dallas',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -240,6 +288,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://www.syntecho.com/odoo-integration-woocommerce',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/odoo-integration-sap',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/odoo-integration-google',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/odoo-integration-slack',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/odoo-integration-freshdesk',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://www.syntecho.com/odoo-integration-3cx',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
