@@ -154,7 +154,7 @@ const relatedServices = [
   { title: 'API Integration Services', href: '/services/api-integration-services' },
   { title: 'Custom Application Development', href: '/services/custom-application-development' },
   { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
-  { title: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
+  { title: 'Business Systems Engineering' },
 ]
 
 const faqs = [
@@ -463,16 +463,23 @@ export default function FinanceLendingPage() {
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {relatedServices.map((service, index) => (
                 <FadeIn key={service.title} delay={index * 50}>
-                  <Link
-                    href={service.href}
-                    className="group p-6 rounded-xl border border-border/50 bg-background/50 hover:border-primary/30 hover:bg-card/50 transition-all"
-                  >
-                    <h3 className="font-semibold text-foreground flex items-center justify-between mb-2">
-                      {service.title}
-                      <ArrowRight size={18} className="opacity-0 group-hover:opacity-100 transition-opacity text-primary" />
-                    </h3>
-                    <p className="text-sm text-foreground/60">Learn more about this service</p>
-                  </Link>
+                  {service.href ? (
+                    <Link
+                      href={service.href}
+                      className="group p-6 rounded-xl border border-border/50 bg-background/50 hover:border-primary/30 hover:bg-card/50 transition-all"
+                    >
+                      <h3 className="font-semibold text-foreground flex items-center justify-between mb-2">
+                        {service.title}
+                        <ArrowRight size={18} className="opacity-0 group-hover:opacity-100 transition-opacity text-primary" />
+                      </h3>
+                      <p className="text-sm text-foreground/60">Learn more about this service</p>
+                    </Link>
+                  ) : (
+                    <div className="p-6 rounded-xl border border-border/50 bg-background/50">
+                      <h3 className="font-semibold text-foreground mb-2">{service.title}</h3>
+                      <p className="text-sm text-foreground/60">Learn more about this service</p>
+                    </div>
+                  )}
                 </FadeIn>
               ))}
             </div>

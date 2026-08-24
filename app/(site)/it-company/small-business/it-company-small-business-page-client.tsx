@@ -77,7 +77,7 @@ const services = [
   {
     title: 'Data Analytics',
     description: 'Turn your data into clear dashboards and decision-ready reporting.',
-    href: '/data-analytics',
+    href: '/data-analytics/small-business',
     icon: BarChart3,
   },
   {

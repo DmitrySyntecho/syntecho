@@ -103,11 +103,11 @@ const benefits = [
 ]
 
 const industries = [
-  { name: 'Logistics', href: '/industries/logistics' },
-  { name: 'Healthcare', href: '/industries/healthcare' },
+  { name: 'Logistics', href: '/logistics-software-development' },
+  { name: 'Healthcare', href: '/healthcare-software-development' },
   { name: 'Insurance', href: '/industries/insurance' },
   { name: 'Real Estate', href: '/industries/real-estate' },
-  { name: 'Fintech', href: '/industries/fintech' },
+  { name: 'Fintech', href: '/fintech-software-development' },
 ]
 
 const relatedServices = [

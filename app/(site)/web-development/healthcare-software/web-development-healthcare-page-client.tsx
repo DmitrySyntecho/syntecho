@@ -90,19 +90,19 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Mobile App Development',
         description: 'Patient, provider, and care-team apps built for healthcare.',
-        href: '/mobile-app-development',
+        href: '/mobile-app-development/healthcare-software',
         icon: Smartphone,
       },
       {
         title: 'Data Analytics',
         description: 'Clinical, operational, and population health reporting.',
-        href: '/data-analytics',
+        href: '/data-analytics/healthcare-software',
         icon: BarChart3,
       },
       {
         title: 'IT Consulting',
         description: 'Compliance-aware technology strategy and architecture.',
-        href: '/it-consulting',
+        href: '/it-consulting/healthcare-software',
         icon: Sparkles,
       },
       {

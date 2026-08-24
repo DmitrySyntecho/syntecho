@@ -54,7 +54,7 @@ const services = [
   {
     title: 'IT Consulting',
     description: 'Technology strategy, architecture, and delivery advisory for complex organizations.',
-    href: '/it-consulting',
+    href: '/it-consulting/enterprise',
     icon: Users,
   },
   {

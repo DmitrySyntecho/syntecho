@@ -105,7 +105,7 @@ const integrationsData: Record<string, IntegrationData> = {
     ],
     relatedIntegrations: ['netsuite-integration-services', 'salesforce-integration-services', 'stripe-integration-services'],
     relatedServices: [
-      { title: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
+      { title: 'Business Systems Engineering' },
       { title: 'Automation Integrations' },
       { title: 'Custom Software Development' },
     ],

@@ -70,7 +70,7 @@ const services = [
   {
     title: 'Data Analytics for Logistics',
     description: 'Route, cost, and delivery performance reporting in real time.',
-    href: '/data-analytics',
+    href: '/data-analytics/logistics-software',
     icon: BarChart3,
   },
   {

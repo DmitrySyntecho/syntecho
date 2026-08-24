@@ -89,7 +89,7 @@ const config = {
       {
         title: 'Web Development',
         description: 'Web apps and dashboards that pair with your financial products.',
-        href: '/web-development',
+        href: '/web-development/real-estate-software',
         icon: Globe,
       },
       {

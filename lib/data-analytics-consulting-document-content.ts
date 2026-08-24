@@ -537,7 +537,7 @@ export const dataAnalyticsConsultingCityPages = {
       ctaLabel,
       ctaMicrocopy: 'Data & analytics consultants · Tool-agnostic · Free scoping',
       trustStats: [
-        { value: 'Data & Analytics Engagements Delivered', valueClassName: 'text-xl md:text-2xl' },
+        { value: '50+ Data & Analytics Engagements Delivered', valueClassName: 'text-xl md:text-2xl' },
         { value: 'Decision-Focused · Analytics Tied to Real Decisions', valueClassName: 'text-base md:text-lg' },
         { value: 'Full-Stack · Strategy · Engineering · BI · Data Science', valueClassName: 'text-base md:text-lg' },
         { value: 'Tool-Agnostic · Snowflake · dbt · Power BI · SOC 2-Aware', valueClassName: 'text-base md:text-lg' },
