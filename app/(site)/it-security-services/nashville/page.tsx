@@ -115,7 +115,7 @@ export default function ItSecurityServicesNashvillePage() {
               <h2 className="text-3xl font-bold mt-8 mb-4">Other Services in Nashville</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <Link
-                  href="/web-development/nashville/"
+                  href="/web-development/nashville"
                   className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
                 >
                   <h3 className="font-bold mb-1">Web Development</h3>
