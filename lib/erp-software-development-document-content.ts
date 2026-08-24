@@ -561,117 +561,230 @@ export const erpCityPages = {
     finalDescription:
       'Tell us what you want to build: custom modules, an integration layer, a data migration, or a full ERP. We will scope it with engineers who understand enterprise systems.',
   }),
-  cleveland: buildCityPage({
-    citySlug: 'cleveland',
-    cityName: 'Cleveland',
-    heading: 'Custom ERP Development in Cleveland',
-    description:
-      'Off-the-shelf ERP suites can support standard operating models, but they can also leave Cleveland teams managing gaps through spreadsheets, extra subscriptions, and manual work. Syntecho builds custom ERP software around lean operations: modules and integrations that reduce manual work and fit how the business actually runs, from finance and inventory to reporting.',
-    bullets: [
-      'Custom ERP modules for finance, inventory, orders, and operations',
-      'Integration with your existing systems that reduces the spreadsheet layer around them',
-      'Scoped around payback: we start with the workflows that consume the most staff time',
-    ],
-    trustStats: [
-      trustStatBuilt,
-      {
-        value: 'Custom-Fit — Your Processes, Your Data, Your Workflows',
-        valueClassName: 'text-base md:text-lg',
-      },
-      trustStatIntegrationsGeneric,
-      trustStatSecurity,
-    ],
+  cleveland: {
+    hero: {
+      breadcrumbLabel: 'ERP Software Development Cleveland',
+      badge: 'ERP Software Development in Cleveland',
+      heading: 'Business Software Solutions & Custom ERP Systems in Cleveland',
+      description:
+        'Off-the-shelf ERP suites can support standard operating models, but they can also leave Cleveland teams managing gaps through spreadsheets, extra subscriptions, and manual work. Syntecho builds custom ERP software around lean operations: modules and integrations that reduce manual work and fit how the business actually runs, from finance and inventory to reporting.',
+      bullets: [
+        'Custom ERP modules for finance, inventory, orders, and operations',
+        'Integration with your existing systems that reduces the spreadsheet layer around them',
+        'Scoped around payback: we start with the workflows that consume the most staff time',
+      ],
+      ctaLabel: 'Talk to Us About Your Platform',
+      ctaMicrocopy: guaranteeLine,
+      trustStats: [
+        trustStatBuilt,
+        {
+          value: 'Custom-Fit — Your Processes, Your Data, Your Workflows',
+          valueClassName: 'text-base md:text-lg',
+        },
+        trustStatIntegrationsGeneric,
+        trustStatSecurity,
+      ],
+    },
     trustLine:
       'Cleveland teams often operate lean, so every system has to provide clear operational value. We build ERP software that reduces manual work instead of adding another subscription to manage.',
-    painDescription:
-      'Many companies start with an off-the-shelf ERP suite. It works until workarounds, spreadsheets, and extra subscriptions accumulate, and a lean team spends too much time keeping them in sync. Here is where those limitations begin to cost you.',
-    painItems: [
-      {
-        title: 'You pay for the suite and the gaps around it.',
-        description:
-          'ERP licenses may be joined by extra subscriptions for unsupported workflows, while staff fill in the rest manually.',
-      },
-      {
-        title: 'Important work happens outside the ERP.',
-        description:
-          'Teams maintain parallel spreadsheets for unsupported processes, and the ERP may no longer serve as the system of record everyone trusts.',
-      },
-      {
-        title: 'The ERP and spreadsheet layer do not share data reliably.',
-        description:
-          'Information is re-entered between systems, creating reporting discrepancies and adding hours to reconciliation.',
-      },
-      {
-        title: 'Maintenance consumes team time.',
-        description:
-          'A lean staff can spend too much time keeping the suite, workarounds, and integrations running instead of improving operations.',
-      },
-    ],
-    servicesDescription:
-      'Beyond ERP software — the cloud, data, enterprise, consulting, and security services that help Cleveland companies connect core operations.',
-    differentiators: [
-      {
-        title: 'Enterprise Engineers',
-        description:
-          'Teams that already understand ERP data models, integrations, and migrations, so discovery begins with systems context rather than from scratch.',
-      },
-      {
-        title: 'Integration-Ready',
-        description:
-          'SAP, Oracle, NetSuite, and Dynamics-class systems, legacy databases, and APIs connected from the start.',
-      },
-      {
-        title: 'Scoped Around Payback',
-        description:
-          'Discovery ranks workflows by the staff time they consume, so development begins where custom ERP can deliver operational value first.',
-      },
-      {
-        title: 'Built for Your Processes',
-        description:
-          'Your workflows, approvals, and data model; the ERP adapts to the business, not the reverse.',
-      },
-    ],
-    faq: [
-      {
-        question: 'What does ERP software development include, and how is it different from buying an off-the-shelf ERP?',
-        answer:
-          'ERP software development means building, customizing, or integrating a system around your processes: your modules, data model, and workflows. An off-the-shelf ERP suite is a standardized product that you configure around your business. Our team builds custom ERP software, extends existing suites, and integrates ERP with legacy systems, APIs, and data workflows. When an off-the-shelf solution meets the requirements, we will recommend keeping it.',
-      },
-      {
-        question: 'How do we know a custom ERP will pay off?',
-        answer:
-          'We evaluate the business case using your operating data rather than promised percentages. Discovery reviews staff time, license fees, and subscriptions in your current setup, then ranks workflows by the amount of manual work they create. Development begins where the clearest operational value appears first.',
-      },
-      {
-        question: 'Can you integrate with or extend our existing ERP (SAP/Oracle/NetSuite/Dynamics-class)?',
-        answer:
-          'Yes. We build integrations with SAP, Oracle, NetSuite, and Dynamics-class ERP platforms, add custom modules, connect legacy systems and APIs, and migrate data between systems. ERP licenses and the terms governing them remain your responsibility; we handle the development, integration, and migration work.',
-      },
-      {
-        question: 'How do you handle data security and SOC 2?',
-        answer:
-          'We build on SOC 2-aware architecture with access control, encryption, and audit logging designed in from the start. Certification and final compliance remain your responsibility and that of your providers. We design the software to support your control environment.',
-      },
-      {
-        question: 'How long does an ERP project take?',
-        answer:
-          'The timeline depends on scope, the number of modules, and the depth of integration and migration. Most projects run in phases, with early modules going live while later ones are still in development, so value is delivered before the full platform is complete. You receive a plan and estimate after scoping.',
-      },
-      {
-        question: 'Can you rebuild or replace a legacy ERP?',
-        answer:
-          'Yes. We handle rebuilds, modernization, and phased replacement, with data migrated, reconciled, and validated as we go. Phased cutover keeps the existing system operational while it is retired module by module. The migration plan includes data preservation and documented cutover and fallback procedures.',
-      },
-      {
-        question: 'How do we start?',
-        answer:
-          'Start with a free scoping call. We map your processes, current systems, integrations, and data, then send an estimate with a milestone plan before development begins.',
-      },
-    ],
-    finalTitle: 'Build Custom ERP Around Operational Value in Cleveland',
-    finalDescription:
-      'Tell us what you want to build and what it should replace: custom modules, an integration layer, a data migration, or a full ERP. We will scope it around the areas with the clearest operational value.',
-  }),
+    painPoints: {
+      title: 'When an Off-the-Shelf ERP Stops Fitting',
+      description:
+        'Many companies start with an off-the-shelf ERP suite. It works until workarounds, spreadsheets, and extra subscriptions accumulate, and a lean team spends too much time keeping them in sync. Here is where those limitations begin to cost you.',
+      items: [
+        {
+          title: 'You pay for the suite and the gaps around it.',
+          description:
+            'ERP licenses may be joined by extra subscriptions for unsupported workflows, while staff fill in the rest manually.',
+        },
+        {
+          title: 'Important work happens outside the ERP.',
+          description:
+            'Teams maintain parallel spreadsheets for unsupported processes, and the ERP may no longer serve as the system of record everyone trusts.',
+        },
+        {
+          title: 'The ERP and spreadsheet layer do not share data reliably.',
+          description:
+            'Information is re-entered between systems, creating reporting discrepancies and adding hours to reconciliation.',
+        },
+        {
+          title: 'Maintenance consumes team time.',
+          description:
+            'A lean staff can spend too much time keeping the suite, workarounds, and integrations running instead of improving operations.',
+        },
+      ],
+      footer:
+        'Custom ERP and integration remove the ceiling: the system is built around your processes and connected to what you already run, not the other way around.',
+    },
+    services: {
+      title: 'Our ERP Technology Services in Cleveland',
+      description:
+        'Beyond ERP software — the cloud, data, enterprise, consulting, and security services that help Cleveland companies connect core operations.',
+      items: [
+        {
+          title: 'Cloud Migration',
+          description:
+            'Modern cloud infrastructure for ERP platforms, integrations, data systems, and business operations.',
+          href: '/cloud-migration/cleveland',
+          icon: Cloud,
+        },
+        {
+          title: 'Data Analytics',
+          description:
+            'Finance, operations, inventory, workflow, and business performance reporting.',
+          href: '/data-analytics/cleveland',
+          icon: BarChart3,
+        },
+        {
+          title: 'Enterprise Software Development',
+          description:
+            'Large-scale systems and integrations that connect ERP with business operations.',
+          href: '/enterprise-software-development/cleveland',
+          icon: Building2,
+        },
+        {
+          title: 'IT Consulting',
+          description:
+            'ERP architecture, roadmap planning, integration strategy, and delivery advisory.',
+          href: '/it-consulting/cleveland',
+          icon: Briefcase,
+        },
+        {
+          title: 'IT Security Services',
+          description:
+            'Protect ERP data, access controls, workflows, integrations, and compliance-sensitive systems.',
+          href: '/it-security-services/cleveland',
+          icon: Shield,
+        },
+        {
+          title: 'SaaS & Product Engineering',
+          description:
+            'Multi-tenant platforms and product systems connected to ERP workflows.',
+          href: '/saas-development/cleveland',
+          icon: Package,
+        },
+      ],
+    },
+    differentiators: {
+      title: 'Why Build Custom With Syntecho',
+      items: [
+        {
+          title: 'Enterprise Engineers',
+          description:
+            'Teams that already understand ERP data models, integrations, and migrations, so discovery begins with systems context rather than from scratch.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'SAP, Oracle, NetSuite, and Dynamics-class systems, legacy databases, and APIs connected from the start.',
+        },
+        {
+          title: 'Scoped Around Payback',
+          description:
+            'Discovery ranks workflows by the staff time they consume, so development begins where custom ERP can deliver operational value first.',
+        },
+        {
+          title: 'Built for Your Processes',
+          description:
+            'Your workflows, approvals, and data model; the ERP adapts to the business, not the reverse.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Build It',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Process Scope',
+          description:
+            'processes, current systems, data, integrations, and applicable requirements audit. The engagement begins with a free scoping call. Deliverable: scope plus integration and migration map.',
+        },
+        {
+          number: '02',
+          title: 'Design & Data Model',
+          description:
+            'ERP data model, module design, and role-based UX. Deliverable: architecture plus working prototype.',
+        },
+        {
+          number: '03',
+          title: 'Build in Sprints',
+          description:
+            'agile delivery with working increments you can review each sprint. Deliverable: usable releases each sprint.',
+        },
+        {
+          number: '04',
+          title: 'Integrate & Migrate',
+          description:
+            'existing systems connected and data migrated, reconciled, and validated with representative data and real operating scenarios, with security testing included. Deliverable: tested integrations plus validated migration.',
+        },
+        {
+          number: '05',
+          title: 'Launch & Support',
+          description:
+            'final validation, data preservation, documented cutover and fallback procedures, phased go-live, user onboarding, and ongoing ERP development. Deliverable: monitoring under the agreed SLA plus roadmap.',
+        },
+      ],
+    },
+    techStack: commonTechStack,
+    caseStudy: {
+      title: 'Review ERP Platform and Integration Work for Cleveland Teams',
+      description:
+        'See how Syntecho supports Cleveland businesses with custom ERP platforms, integrations, data migration, and operational reporting.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does ERP software development include, and how is it different from buying an off-the-shelf ERP?',
+          answer:
+            'ERP software development means building, customizing, or integrating a system around your processes: your modules, data model, and workflows. An off-the-shelf ERP suite is a standardized product that you configure around your business. Our team builds custom ERP software, extends existing suites, and integrates ERP with legacy systems, APIs, and data workflows. When an off-the-shelf solution meets the requirements, we will recommend keeping it.',
+        },
+        {
+          question: 'What ERP modules can you build?',
+          answer:
+            'We build finance and accounting, inventory, supply chain, manufacturing, operations and automation, HR and payroll, CRM, and reporting or BI. We deliver them as a full platform or as individual modules that plug into what you already run.',
+        },
+        {
+          question: 'Can you integrate with or extend our existing ERP (SAP/Oracle/NetSuite/Dynamics-class)?',
+          answer:
+            'Yes. We build integrations with SAP, Oracle, NetSuite, and Dynamics-class ERP platforms, add custom modules, connect legacy systems and APIs, and migrate data between systems. ERP licenses and the terms governing them remain your responsibility; we handle the development, integration, and migration work.',
+        },
+        {
+          question: 'How do you handle data security and SOC 2?',
+          answer:
+            'We build on SOC 2-aware architecture with access control, encryption, and audit logging designed in from the start. Certification and final compliance remain your responsibility and that of your providers. We design the software to support your control environment.',
+        },
+        {
+          question: 'How do we know a custom ERP will pay off?',
+          answer:
+            'We evaluate the business case using your operating data rather than promised percentages. Discovery reviews staff time, license fees, and subscriptions in your current setup, then ranks workflows by the amount of manual work they create. Development begins where the clearest operational value appears first.',
+        },
+        {
+          question: 'How long does an ERP project take?',
+          answer:
+            'The timeline depends on scope, the number of modules, and the depth of integration and migration. Most projects run in phases, with early modules going live while later ones are still in development, so value is delivered before the full platform is complete. You receive a plan and estimate after scoping.',
+        },
+        {
+          question: 'Can you rebuild or replace a legacy ERP?',
+          answer:
+            'Yes. We handle rebuilds, modernization, and phased replacement, with data migrated, reconciled, and validated as we go. Phased cutover keeps the existing system operational while it is retired module by module. The migration plan includes data preservation and documented cutover and fallback procedures.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'Start with a free scoping call. We map your processes, current systems, integrations, and data, then send an estimate with a milestone plan before development begins.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Build Custom ERP Around Operational Value in Cleveland',
+      description:
+        'Tell us what you want to build and what it should replace: custom modules, an integration layer, a data migration, or a full ERP. We will scope it around the areas with the clearest operational value.',
+      ctaLabel: 'Talk to Us About Your Platform',
+    },
+  } satisfies ERPSoftwareDevelopmentPageConfig,
   dallas: buildCityPage({
     citySlug: 'dallas',
     cityName: 'Dallas',

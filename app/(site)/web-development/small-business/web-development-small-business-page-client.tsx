@@ -84,13 +84,13 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Mobile App Development',
         description: 'Native and cross-platform apps to reach customers on the go.',
-        href: '/mobile-app-development',
+        href: '/mobile-app-development/small-business',
         icon: Smartphone,
       },
       {
         title: 'Data Analytics',
         description: 'Turn your website and sales data into clear, actionable reporting.',
-        href: '/data-analytics',
+        href: '/data-analytics/small-business',
         icon: BarChart3,
       },
       {

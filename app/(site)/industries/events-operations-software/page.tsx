@@ -153,7 +153,7 @@ const relatedServices = [
   { title: 'Portal Development Services', href: '/services/portal-development-services' },
   { title: 'Custom Application Development', href: '/services/custom-application-development' },
   { title: 'API Integration Services', href: '/services/api-integration-services' },
-  { title: 'Business Systems Engineering', href: '/services/business-systems-engineering' },
+  { title: 'Business Systems Engineering' },
   { title: 'AI Automation Services', href: '/services/ai-automation-services' },
 ]
 
@@ -363,15 +363,23 @@ export default function EventsOperationsPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {relatedServices.map((service, index) => (
               <FadeIn key={index} delay={index * 0.05}>
-                <Link
-                  href={service.href}
-                  className="group p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all"
-                >
-                  <span className="text-foreground font-medium group-hover:text-primary transition-colors inline-flex items-center gap-2">
-                    {service.title}
-                    <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
-                  </span>
-                </Link>
+                {service.href ? (
+                  <Link
+                    href={service.href}
+                    className="group p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all"
+                  >
+                    <span className="text-foreground font-medium group-hover:text-primary transition-colors inline-flex items-center gap-2">
+                      {service.title}
+                      <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </span>
+                  </Link>
+                ) : (
+                  <div className="p-4 rounded-lg border border-border">
+                    <span className="text-foreground font-medium inline-flex items-center gap-2">
+                      {service.title}
+                    </span>
+                  </div>
+                )}
               </FadeIn>
             ))}
           </div>

@@ -85,7 +85,7 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Mobile App Development',
         description: 'Native and cross-platform apps for enterprise-scale user bases.',
-        href: '/mobile-app-development',
+        href: '/mobile-app-development/enterprise',
         icon: Smartphone,
       },
       {
@@ -103,7 +103,7 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'IT Consulting',
         description: 'Technology strategy, architecture, and delivery advisory.',
-        href: '/it-consulting',
+        href: '/it-consulting/enterprise',
         icon: BarChart3,
       },
       {

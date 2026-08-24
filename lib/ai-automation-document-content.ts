@@ -1,5 +1,6 @@
 import {
   BarChart3,
+  Briefcase,
   Bot,
   Brain,
   Building2,
@@ -131,16 +132,16 @@ const commonServices = [
     icon: Building2,
   },
   {
+    title: 'AI Consulting',
+    description: 'Strategy and roadmap for practical, high-impact automation use cases.',
+    href: '/ai-consulting',
+    icon: Briefcase,
+  },
+  {
     title: 'Data Analytics',
     description: 'The data foundation for triggers, decisions, monitoring, and workflow optimization.',
     href: '/data-analytics',
     icon: BarChart3,
-  },
-  {
-    title: 'SaaS & Product Engineering',
-    description: 'Multi-tenant products with AI automation built into the core.',
-    href: '/saas-development',
-    icon: Package,
   },
 ]
 
@@ -250,9 +251,9 @@ function buildPage(config: {
 }
 
 export const aiAutomationMainPageConfig = buildPage({
-  breadcrumbLabel: 'AI Automation',
+  breadcrumbLabel: 'Ai Automation Services in United States',
   badge: 'AI Automation Agency',
-  heading: 'AI Automation Agency',
+  heading: 'Ai Automation Services in United States',
   description:
     'Every team has repetitive, rules-based work that slows operations down: data entry, document processing, routing, and follow-ups. As an artificial intelligence automation agency, Syntecho builds AI automations that connect to your systems, reduce manual work, and keep a human in the loop where accuracy and business risk matter.',
   bullets: [

@@ -72,7 +72,7 @@ const services = [
   {
     title: 'Mobile App Development',
     description: 'Apps for agents, tenants, and on-the-go property management.',
-    href: '/mobile-app-development',
+    href: '/mobile-app-development/real-estate-software',
     icon: Smartphone,
   },
   {
@@ -83,7 +83,7 @@ const services = [
   {
     title: 'Data Analytics for Real Estate',
     description: 'Valuations, market trends, and portfolio performance reporting.',
-    href: '/data-analytics',
+    href: '/data-analytics/real-estate-software',
     icon: BarChart3,
   },
   {

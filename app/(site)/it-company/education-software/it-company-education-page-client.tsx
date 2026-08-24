@@ -61,7 +61,7 @@ const services = [
   {
     title: 'Mobile App Development',
     description: 'Learning apps for students, instructors, and administrators.',
-    href: '/mobile-app-development',
+    href: '/mobile-app-development/education-software',
     icon: MonitorSmartphone,
   },
   {
@@ -79,7 +79,7 @@ const services = [
   {
     title: 'Data Analytics',
     description: 'Learning outcomes, engagement, and institutional reporting.',
-    href: '/data-analytics',
+    href: '/data-analytics/education-software',
     icon: BarChart3,
   },
   {

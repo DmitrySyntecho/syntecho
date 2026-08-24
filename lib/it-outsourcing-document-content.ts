@@ -1,14 +1,5 @@
-import {
-  Briefcase,
-  Building2,
-  Cloud,
-  Database,
-  Globe,
-  HeartPulse,
-  Layers3,
-  Smartphone,
-} from 'lucide-react'
-import type { ITOutsourcingPageConfig } from '@/components/it-outsourcing/it-outsourcing-page'
+import { Briefcase, Building2, Cloud, Database, Globe, HeartPulse, Layers3, Smartphone } from 'lucide-react';
+import type { ITOutsourcingPageConfig } from '@/components/it-outsourcing/it-outsourcing-page';
 
 const commonTechStack = {
   title: 'Technologies and Platforms We Use',
@@ -20,7 +11,7 @@ const commonTechStack = {
     { label: 'Cloud / DevOps', items: ['AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'CI/CD'] },
     { label: 'Collaboration', items: ['Jira', 'Slack', 'GitHub', 'GitLab', 'your tools'] },
   ],
-}
+};
 
 const healthcareTechStack = {
   title: 'Technologies and Platforms We Use',
@@ -32,115 +23,277 @@ const healthcareTechStack = {
     { label: 'Cloud / DevOps', items: ['AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'CI/CD'] },
     { label: 'Collaboration', items: ['Jira', 'Slack', 'GitHub', 'GitLab', 'your tools'] },
   ],
-}
+};
 
 const commonPainPoints = [
-  { title: 'Hiring can be slow and costly.', description: 'Building an in-house team can take months and delay delivery.' },
-  { title: 'Capacity and skill gaps.', description: 'You may need specialized skills or additional capacity for a limited period.' },
-  { title: 'Concerns about control.', description: 'Some outsourcing models provide limited visibility into what is being built.' },
-  { title: 'Hidden costs and vendor lock-in.', description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.' },
-]
+  {
+    title: 'Hiring can be slow and costly.',
+    description: 'Building an in-house team can take months and delay growth.',
+  },
+  {
+    title: 'Capacity and skill gaps.',
+    description: 'You may need specialized skills or additional capacity for a limited period.',
+  },
+  {
+    title: 'Concerns about control.',
+    description: 'Some outsourcing models provide limited visibility into what is being built.',
+  },
+  {
+    title: 'Hidden costs and vendor lock-in.',
+    description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.',
+  },
+];
 
 const commonDifferentiators = [
-  { title: 'Flexible Engagement', description: 'A dedicated team, staff augmentation, or project-based delivery based on your needs.' },
+  {
+    title: 'Flexible Engagement',
+    description: 'A dedicated team, staff augmentation, or project-based delivery based on your needs.',
+  },
   { title: 'Senior Talent', description: 'Experienced engineers matched to the work.' },
   { title: 'Full Visibility', description: 'Your tools, your standups, your board, real progress you can see.' },
   { title: 'Transparent & Yours', description: 'Clear pricing, defined ownership, and code and IP handover.' },
-]
+];
 
 const smallBusinessDifferentiators = [
   { title: 'Right-Sized', description: 'Right-sized support without unnecessary enterprise overhead.' },
   { title: 'Senior Talent', description: 'Experienced engineers matched to the work.' },
   { title: 'Full Visibility', description: 'Your tools, your standups, your board, real progress you can see.' },
   { title: 'Clear Pricing', description: 'Predictable costs, defined terms, and clear ownership.' },
-]
+];
 
 const healthcareDifferentiators = [
-  { title: 'Flexible Engagement', description: 'A dedicated team, staff augmentation, or project-based delivery based on your needs.' },
+  {
+    title: 'Flexible Engagement',
+    description: 'A dedicated team, staff augmentation, or project-based delivery based on your needs.',
+  },
   { title: 'Healthcare-Aware', description: 'Engineers who understand EHR, integration, and compliance.' },
   { title: 'Full Visibility', description: 'Your tools, your standups, your board, real progress you can see.' },
   { title: 'HIPAA-Conscious', description: 'PHI under a BAA, access controls, and audit trails.' },
-]
+];
 
 const commonProcess = [
-  { number: '01', title: 'Scoping & Model Fit', description: 'We scope the work and recommend the engagement model. Deliverable: plan, model, and estimate.' },
-  { number: '02', title: 'Team Match & Onboarding', description: 'We match senior talent and integrate with your tools. Deliverable: team and working agreement.' },
-  { number: '03', title: 'Deliver in Sprints', description: 'We work in sprints with standups and demos. Deliverable: working output every sprint.' },
-  { number: '04', title: 'QA & Review', description: 'Testing and review to your standards. Deliverable: production-ready output.' },
-  { number: '05', title: 'Run, Support & Handover', description: 'We provide support, iteration, and full handover. Deliverable: ongoing delivery, IP handover, and support under the agreed SLA.' },
-]
+  {
+    number: '01',
+    title: 'Scoping & Model Fit',
+    description: 'We scope the work and recommend the engagement model. Deliverable: plan, model, and estimate.',
+  },
+  {
+    number: '02',
+    title: 'Team Match & Onboarding',
+    description: 'We match senior talent and integrate with your tools. Deliverable: team and working agreement.',
+  },
+  {
+    number: '03',
+    title: 'Deliver in Sprints',
+    description: 'We work in sprints with standups and demos. Deliverable: working output every sprint.',
+  },
+  {
+    number: '04',
+    title: 'QA & Review',
+    description: 'Testing and review to your standards. Deliverable: production-ready output.',
+  },
+  {
+    number: '05',
+    title: 'Run, Support & Handover',
+    description:
+      'We provide support, iteration, and full handover. Deliverable: ongoing delivery, IP handover, and support under the agreed SLA.',
+  },
+];
 
 const healthcareProcess = [
-  { number: '01', title: 'Scoping, PHI & Model Fit', description: 'We scope the work and PHI/BAA requirements, then recommend the engagement model. Deliverable: plan, model, and required BAA terms.' },
+  {
+    number: '01',
+    title: 'Scoping, PHI & Model Fit',
+    description:
+      'We scope the work and PHI/BAA requirements, then recommend the engagement model. Deliverable: plan, model, and required BAA terms.',
+  },
   commonProcess[1],
   commonProcess[2],
   commonProcess[3],
   commonProcess[4],
-]
+];
 
 const mainTrustStats = [
   { value: '50+ Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
   { value: 'Your IP: Full Ownership & Control', valueClassName: 'text-base md:text-lg' },
   { value: 'Flexible Engagement Models', valueClassName: 'text-base md:text-lg' },
   { value: '4.9 Client Rating', valueClassName: 'text-base md:text-lg' },
-]
+];
 
 const healthcareTrustStats = [
   { value: '50+ Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
   { value: 'HIPAA-Conscious: PHI under BAA', valueClassName: 'text-base md:text-lg' },
   { value: 'EHR · Integration · IT Work', valueClassName: 'text-base md:text-lg' },
   { value: '4.9 Client Rating', valueClassName: 'text-base md:text-lg' },
-]
+];
 
 const smallBusinessTrustStats = [
   { value: '50+ Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
   { value: 'Right-Sized Support for Small Teams', valueClassName: 'text-base md:text-lg' },
   { value: 'Clear Pricing & Ownership', valueClassName: 'text-base md:text-lg' },
   { value: '4.9 Client Rating', valueClassName: 'text-base md:text-lg' },
-]
+];
 
 function mainServices() {
   return [
-    { title: 'Offshore Software Development', description: 'Remote software teams and delivery capacity for scalable development.', href: '/offshore-software-development', icon: Globe },
-    { title: 'Web Development', description: 'Web applications, portals, and platforms built by experienced engineering teams.', href: '/web-development', icon: Globe },
-    { title: 'Mobile App Development', description: 'Native and cross-platform apps delivered by dedicated software teams.', href: '/mobile-app-development', icon: Smartphone },
-    { title: 'SaaS & Product Engineering', description: 'Product teams for MVPs, multi-tenant platforms, and long-term SaaS growth.', href: '/saas-development', icon: Layers3 },
-    { title: 'Enterprise Software Development', description: 'Large-scale systems, integrations, and modernization for complex organizations.', href: '/enterprise-software-development', icon: Building2 },
-    { title: 'IT Consulting', description: 'Architecture, delivery planning, and technical guidance for software projects.', href: '/it-consulting', icon: Briefcase },
-  ]
+    {
+      title: 'Offshore Software Development',
+      description: 'Remote software teams and delivery capacity for scalable development.',
+      href: '/offshore-software-development',
+      icon: Globe,
+    },
+    {
+      title: 'Web Development',
+      description: 'Web applications, portals, and platforms built by experienced engineering teams.',
+      href: '/web-development',
+      icon: Globe,
+    },
+    {
+      title: 'Mobile App Development',
+      description: 'Native and cross-platform apps delivered by dedicated software teams.',
+      href: '/mobile-app-development',
+      icon: Smartphone,
+    },
+    {
+      title: 'SaaS & Product Engineering',
+      description: 'Product teams for MVPs, multi-tenant platforms, and long-term SaaS growth.',
+      href: '/saas-development',
+      icon: Layers3,
+    },
+    {
+      title: 'Enterprise Software Development',
+      description: 'Large-scale systems, integrations, and modernization for complex organizations.',
+      href: '/enterprise-software-development',
+      icon: Building2,
+    },
+    {
+      title: 'IT Consulting',
+      description: 'Architecture, delivery planning, and technical guidance for software projects.',
+      href: '/it-consulting',
+      icon: Briefcase,
+    },
+  ];
 }
 
 function cityServices(citySlug: string, cityName: string) {
   return [
-    { title: 'Offshore Software Development', description: 'Remote software teams and delivery capacity for scalable development.', href: `/offshore-software-development/${citySlug}`, icon: Globe },
-    { title: 'Web Development', description: 'Web applications, portals, and platforms built by experienced engineering teams.', href: `/web-development/${citySlug}`, icon: Globe },
-    { title: 'Mobile App Development', description: 'Native and cross-platform apps delivered by dedicated software teams.', href: `/mobile-app-development/${citySlug}`, icon: Smartphone },
-    { title: 'SaaS & Product Engineering', description: 'Product teams for MVPs, multi-tenant platforms, and long-term SaaS growth.', href: `/saas-development/${citySlug}`, icon: Layers3 },
-    { title: 'Enterprise Software Development', description: 'Large-scale systems, integrations, and modernization for complex organizations.', href: `/enterprise-software-development/${citySlug}`, icon: Building2 },
-    { title: 'IT Consulting', description: `Architecture, delivery planning, and technical guidance for software projects serving ${cityName.toLowerCase()} teams.`, href: `/it-consulting/${citySlug}`, icon: Briefcase },
-  ]
+    {
+      title: 'Offshore Software Development',
+      description: 'Remote software teams and delivery capacity for scalable development.',
+      href: `/offshore-software-development/${citySlug}`,
+      icon: Globe,
+    },
+    {
+      title: 'Web Development',
+      description: 'Web applications, portals, and platforms built by experienced engineering teams.',
+      href: `/web-development/${citySlug}`,
+      icon: Globe,
+    },
+    {
+      title: 'Mobile App Development',
+      description: 'Native and cross-platform apps delivered by dedicated software teams.',
+      href: `/mobile-app-development/${citySlug}`,
+      icon: Smartphone,
+    },
+    {
+      title: 'SaaS & Product Engineering',
+      description: 'Product teams for MVPs, multi-tenant platforms, and long-term SaaS growth.',
+      href: `/saas-development/${citySlug}`,
+      icon: Layers3,
+    },
+    {
+      title: 'Enterprise Software Development',
+      description: 'Large-scale systems, integrations, and modernization for complex organizations.',
+      href: `/enterprise-software-development/${citySlug}`,
+      icon: Building2,
+    },
+    {
+      title: 'IT Consulting',
+      description: `Architecture, delivery planning, and technical guidance for software projects serving ${cityName.toLowerCase()} teams.`,
+      href: `/it-consulting/${citySlug}`,
+      icon: Briefcase,
+    },
+  ];
 }
 
 function smallBusinessServices() {
   return [
-    { title: 'IT Support', description: 'Ongoing technical support to keep day-to-day systems and teams running.', icon: Briefcase },
-    { title: 'Cloud Migration', description: 'Move systems to the cloud and reduce infrastructure cost and maintenance.', href: '/cloud-migration', icon: Cloud },
-    { title: 'Data Analytics', description: 'Turn business, sales, and operations data into clear reporting.', href: '/data-analytics/small-business', icon: Database },
-    { title: 'Odoo Integration', description: 'Connect CRM, inventory, accounting, and operations on one affordable platform.', href: '/odoo-integration', icon: Building2 },
-    { title: 'Web Development', description: 'Build or improve web platforms that support growth and customer acquisition.', href: '/web-development/small-business', icon: Globe },
-    { title: 'AI Consulting', description: 'Practical, low-risk ways to automate repetitive work and improve operations.', icon: Briefcase },
-  ]
+    {
+      title: 'IT Support',
+      description: 'Ongoing technical support to keep day-to-day systems and teams running.',
+      icon: Briefcase,
+    },
+    {
+      title: 'Cloud Migration',
+      description: 'Move systems to the cloud and reduce infrastructure cost and maintenance.',
+      href: '/cloud-migration',
+      icon: Cloud,
+    },
+    {
+      title: 'Data Analytics',
+      description: 'Turn business, sales, and operations data into clear reporting.',
+      href: '/data-analytics/small-business',
+      icon: Database,
+    },
+    {
+      title: 'Odoo Integration',
+      description: 'Connect CRM, inventory, accounting, and operations on one affordable platform.',
+      href: '/odoo-integration',
+      icon: Building2,
+    },
+    {
+      title: 'Web Development',
+      description: 'Build or improve web platforms that support growth and customer acquisition.',
+      href: '/web-development/small-business',
+      icon: Globe,
+    },
+    {
+      title: 'AI Consulting',
+      description: 'Practical, low-risk ways to automate repetitive work and improve operations.',
+      icon: Briefcase,
+    },
+  ];
 }
 
 function healthcareServices() {
   return [
-    { title: 'Healthcare Software Development', description: 'Custom clinical, patient, and operational platforms for healthcare organizations.', href: '/healthcare-software-development', icon: HeartPulse },
-    { title: 'IT Consulting', description: 'Compliance-aware technology strategy, architecture, and delivery advisory.', href: '/it-consulting/healthcare-software', icon: Briefcase },
-    { title: 'Data Analytics', description: 'Clinical, operational, and population health reporting.', href: '/data-analytics/healthcare-software', icon: Database },
-    { title: 'Web Development', description: 'Patient portals, provider dashboards, and care-team platforms.', href: '/web-development/healthcare-software', icon: Globe },
-    { title: 'Mobile App Development', description: 'Patient, provider, and care-team apps built for healthcare workflows.', href: '/mobile-app-development/healthcare-software', icon: Smartphone },
-    { title: 'ERP for Healthcare', description: 'Unify clinical operations, finance, and supply on one system.', href: '/erp-software-development', icon: Building2 },
-  ]
+    {
+      title: 'Healthcare Software Development',
+      description: 'Custom clinical, patient, and operational platforms for healthcare organizations.',
+      href: '/healthcare-software-development',
+      icon: HeartPulse,
+    },
+    {
+      title: 'IT Consulting',
+      description: 'Compliance-aware technology strategy, architecture, and delivery advisory.',
+      href: '/it-consulting/healthcare-software',
+      icon: Briefcase,
+    },
+    {
+      title: 'Data Analytics',
+      description: 'Clinical, operational, and population health reporting.',
+      href: '/data-analytics/healthcare-software',
+      icon: Database,
+    },
+    {
+      title: 'Web Development',
+      description: 'Patient portals, provider dashboards, and care-team platforms.',
+      href: '/web-development/healthcare-software',
+      icon: Globe,
+    },
+    {
+      title: 'Mobile App Development',
+      description: 'Patient, provider, and care-team apps built for healthcare workflows.',
+      href: '/mobile-app-development/healthcare-software',
+      icon: Smartphone,
+    },
+    {
+      title: 'ERP for Healthcare',
+      description: 'Unify clinical operations, finance, and supply on one system.',
+      href: '/erp-software-development',
+      icon: Building2,
+    },
+  ];
 }
 
 export const itOutsourcingMainFaqs = [
@@ -184,7 +337,7 @@ export const itOutsourcingMainFaqs = [
     answer:
       'Start with a free scoping consultation. Tell us what you need done and how you want to work. We will recommend the engagement model, match senior talent, and propose a plan before you commit. We respond within one business day.',
   },
-]
+];
 
 function cityFaqs(cityName: string) {
   return [
@@ -195,8 +348,7 @@ function cityFaqs(cityName: string) {
     },
     {
       question: 'Which engagement models do you offer?',
-      answer:
-        `We offer three models: a dedicated team focused on your product, staff augmentation in which senior engineers join your existing ${cityName} team, and project-based delivery of a scoped build from start to finish. We recommend the model that fits the work during scoping, and it can change as your needs evolve.`,
+      answer: `We offer three models: a dedicated team focused on your product, staff augmentation in which senior engineers join your existing ${cityName} team, and project-based delivery of a scoped build from start to finish. We recommend the model that fits the work during scoping, and it can change as your needs evolve.`,
     },
     {
       question: 'What can we outsource?',
@@ -228,7 +380,7 @@ function cityFaqs(cityName: string) {
       answer:
         'Start with a free scoping consultation. Tell us what you need done and how you want to work. We will recommend the engagement model, match senior talent, and propose a plan before you commit. We respond within one business day.',
     },
-  ]
+  ];
 }
 
 export const itOutsourcingSmallBusinessFaqs = [
@@ -272,7 +424,7 @@ export const itOutsourcingSmallBusinessFaqs = [
     answer:
       'Start with a free scoping consultation. Tell us what you need done and how you want to work. We will recommend a right-sized engagement, match senior talent, and provide clear pricing before you commit. We respond within one business day.',
   },
-]
+];
 
 export const itOutsourcingHealthcareFaqs = [
   {
@@ -315,7 +467,7 @@ export const itOutsourcingHealthcareFaqs = [
     answer:
       'Start with a free scoping consultation. Tell us what you need done and how you want to work. We will recommend the engagement model, define PHI and BAA requirements, match senior talent, and propose a plan before you commit. We respond within one business day.',
   },
-]
+];
 
 export const itOutsourcingMainPageConfig: ITOutsourcingPageConfig = {
   hero: {
@@ -375,7 +527,7 @@ export const itOutsourcingMainPageConfig: ITOutsourcingPageConfig = {
       'Tell us what you need done and how you want to work. We will recommend the engagement model, match senior talent, and keep you in control with your code and IP.',
     ctaLabel: 'Talk to Us About Outsourcing',
   },
-}
+};
 
 function cityConfig(citySlug: string, cityName: string): ITOutsourcingPageConfig {
   return {
@@ -383,8 +535,7 @@ function cityConfig(citySlug: string, cityName: string): ITOutsourcingPageConfig
       breadcrumbLabel: `IT Outsourcing in ${cityName}`,
       badge: `IT Outsourcing · ${cityName}`,
       heading: `IT Outsourcing Company in ${cityName}`,
-      description:
-        `${cityName} teams may need additional IT and engineering capacity without a lengthy hiring cycle, while outsourcing can raise concerns about control and consistency. Syntecho is an IT outsourcing company serving ${cityName} teams, helping you outsource software and IT work through the engagement model that fits, with senior talent and full visibility.`,
+      description: `${cityName} teams may need additional IT and engineering capacity without a lengthy hiring cycle, while outsourcing can raise concerns about control and consistency. Syntecho is an IT outsourcing company serving ${cityName} teams, helping you outsource software and IT work through the engagement model that fits, with senior talent and full visibility.`,
       bullets: [
         'Flexible models: dedicated team, staff augmentation, or project-based',
         'Outsource development, QA, DevOps, or support',
@@ -406,8 +557,7 @@ function cityConfig(citySlug: string, cityName: string): ITOutsourcingPageConfig
     },
     services: {
       title: `Our Software Delivery Services in ${cityName}`,
-      description:
-        `Beyond outsourcing — the offshore teams, engineering, consulting, and product services that help ${cityName} companies scale delivery.`,
+      description: `Beyond outsourcing — the offshore teams, engineering, consulting, and product services that help ${cityName} companies scale delivery.`,
       items: cityServices(citySlug, cityName),
     },
     differentiators: {
@@ -436,15 +586,118 @@ function cityConfig(citySlug: string, cityName: string): ITOutsourcingPageConfig
         'Tell us what you need done and how you want to work. We will recommend the engagement model, match senior talent, and keep you in control with your code and IP.',
       ctaLabel: 'Talk to Us About Outsourcing',
     },
-  }
+  };
 }
 
 export const itOutsourcingCityPages: Record<string, ITOutsourcingPageConfig> = {
   chicago: cityConfig('chicago', 'Chicago'),
   cleveland: cityConfig('cleveland', 'Cleveland'),
+  dallas: {
+    hero: {
+      breadcrumbLabel: 'IT Outsourcing in Dallas',
+      badge: 'IT Outsourcing · Dallas',
+      heading: 'IT Outsourcing Company in Dallas',
+      description:
+        'Dallas teams may need additional IT and engineering capacity as they scale, while outsourcing can raise concerns about control and consistency. Syntecho is an IT outsourcing company serving Dallas teams, helping you outsource software and IT work through the engagement model that fits, with senior talent and full visibility.',
+      bullets: [
+        'Flexible models: dedicated team, staff augmentation, or project-based',
+        'Outsource development, QA, DevOps, or support',
+        'Senior talent, your tools, your control and IP',
+      ],
+      ctaLabel: 'Talk to Us About Outsourcing',
+      ctaMicrocopy: 'Senior talent  ·  Flexible engagement  ·  Free scoping consultation',
+      trustStats: [
+        { value: '50+ Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
+        { value: 'Your IP: Full Ownership & Control', valueClassName: 'text-base md:text-lg' },
+      ],
+    },
+    trustLine:
+      'Outsourcing is most effective when quality remains consistent and you retain control, so we build for visibility rather than a simple handoff.',
+    painPoints: {
+      title: 'Why Teams Outsource IT (and What They Worry About)',
+      description:
+        'In-house teams have real constraints, but companies often hesitate to outsource because of concerns about control, quality, and hidden costs.',
+      items: commonPainPoints,
+      footer:
+        'The right outsourcing model addresses both sides through flexible engagement, senior talent, transparent pricing, and full visibility.',
+    },
+    services: {
+      title: 'Our Software Delivery Services in Dallas',
+      description:
+        'Beyond outsourcing — the offshore teams, engineering, consulting, and product services that help Dallas companies scale delivery.',
+      items: cityServices('dallas', 'Dallas'),
+    },
+    differentiators: {
+      title: 'Why Dallas Companies Choose Our IT Outsourcing',
+      items: commonDifferentiators,
+    },
+    process: {
+      title: 'How We Work',
+      steps: commonProcess,
+    },
+    techStack: commonTechStack,
+    caseStudy: {
+      title: 'Review Outsourced Delivery Work for Dallas Teams',
+      description:
+        'See how Syntecho supports software delivery with senior talent, visible execution, and long-term code ownership.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: 'Questions About IT Outsourcing in Dallas',
+      items: [
+        {
+          question: 'What is IT outsourcing, versus managed IT, offshore, consulting, or staff augmentation?',
+          answer:
+            'IT outsourcing means delegating IT and software work to an external team through a dedicated team, staff augmentation, or project-based engagement while you retain control. The model is location-neutral and may be onshore, nearshore, or offshore. Managed IT refers to one partner running IT on an ongoing basis (/it-company); offshore describes where the team is located (/offshore-software-development); consulting focuses on advice rather than delivery (/it-consulting); and staff augmentation is one outsourcing model rather than a separate category.',
+        },
+        {
+          question: 'Which engagement models do you offer?',
+          answer:
+            'We offer three models: a dedicated team focused on your product, staff augmentation in which senior engineers join your existing Dallas team, and project-based delivery of a scoped build from start to finish. We recommend the model that fits the work during scoping, and it can change as your needs evolve.',
+        },
+        {
+          question: 'What can we outsource?',
+          answer:
+            'Software development (web, mobile, custom), QA, DevOps and cloud, and support and maintenance. You can outsource a whole function or a slice of one, for a defined period or ongoing. We scope exactly what you want to hand off and what stays in-house so the boundary is clear.',
+        },
+        {
+          question: 'Do you offer onshore, offshore, or nearshore?',
+          answer:
+            'We support onshore, nearshore, and offshore delivery. Because outsourcing is location-neutral, the location can be matched to your budget, overlap requirements, and operating preferences. For offshore delivery specifically, we have a dedicated practice with senior engineers and real timezone overlap; location is one choice within the broader outsourcing model.',
+        },
+        {
+          question: 'How do we keep control and visibility?',
+          answer:
+            'We work in your existing tools, including Slack, Jira, and your repositories, with daily standups and a visible delivery board. Because control and visibility are common outsourcing concerns, progress remains transparent throughout delivery rather than appearing only near the deadline.',
+        },
+        {
+          question: 'Who owns the code and IP?',
+          answer:
+            'Under the agreed contract, you own the code, software, and IP, and we hand over the repositories and documentation. Pricing, ownership, and handover terms are defined from the start so responsibilities are clear and the project is not dependent on our systems.',
+        },
+        {
+          question: 'Can IT outsourcing provide a cost advantage, and how much does it cost?',
+          answer:
+            'Costs depend on scope, engagement model, and team size, so we define the work before quoting rather than promising a fixed savings percentage. Outsourcing can offer a cost advantage over building the same team in-house and can support faster capacity growth than local hiring, but the value depends on quality and avoiding rework. That is why we prioritize senior talent and delivery standards rather than the lowest possible rate.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'Start with a free scoping consultation. Tell us what you need done and how you want to work. We’ll recommend the engagement model, match senior talent, and propose a plan before you commit. We respond within one business day.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Outsource Your IT in Dallas with Greater Visibility and Control.',
+      description:
+        'Tell us what you need done and how you want to work. We’ll recommend the engagement model, match senior talent, and keep you in control with your code and IP.',
+      ctaLabel: 'Talk to Us About Outsourcing',
+    },
+  },
   houston: cityConfig('houston', 'Houston'),
   'new-york': cityConfig('new-york', 'New York'),
-}
+};
 
 export const itOutsourcingSmallBusinessPageConfig: ITOutsourcingPageConfig = {
   hero: {
@@ -469,10 +722,22 @@ export const itOutsourcingSmallBusinessPageConfig: ITOutsourcingPageConfig = {
     description:
       'A small business may not need a full IT team, but owners often hesitate to outsource because of concerns about control, reliability, and unexpected costs.',
     items: [
-      { title: 'A full IT team may be more than you need.', description: 'You need reliable support without unnecessary permanent headcount.' },
-      { title: 'IT responsibilities are unclear.', description: 'Support requests and small software fixes can accumulate without clear ownership.' },
-      { title: 'Concerns about control.', description: 'Some outsourcing models provide limited visibility into what is being built.' },
-      { title: 'Hidden costs and vendor lock-in.', description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.' },
+      {
+        title: 'A full IT team may be more than you need.',
+        description: 'You need reliable support without unnecessary permanent headcount.',
+      },
+      {
+        title: 'IT responsibilities are unclear.',
+        description: 'Support requests and small software fixes can accumulate without clear ownership.',
+      },
+      {
+        title: 'Concerns about control.',
+        description: 'Some outsourcing models provide limited visibility into what is being built.',
+      },
+      {
+        title: 'Hidden costs and vendor lock-in.',
+        description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.',
+      },
     ],
     footer:
       'The right outsourcing model addresses both sides through flexible engagement, senior talent, transparent pricing, and full visibility.',
@@ -509,7 +774,7 @@ export const itOutsourcingSmallBusinessPageConfig: ITOutsourcingPageConfig = {
       'Tell us what you need done and how you want to work. We will recommend the engagement model, match senior talent, and maintain clear ownership of your code and IP.',
     ctaLabel: 'Talk to Us About Outsourcing',
   },
-}
+};
 
 export const itOutsourcingHealthcarePageConfig: ITOutsourcingPageConfig = {
   hero: {
@@ -534,10 +799,23 @@ export const itOutsourcingHealthcarePageConfig: ITOutsourcingPageConfig = {
     description:
       'Healthcare IT talent can be difficult and costly to hire, while teams often hesitate to outsource because of concerns about PHI, compliance responsibilities, and control.',
     items: [
-      { title: 'Hiring can be slow and costly.', description: 'Building an in-house team can take months and delay delivery.' },
-      { title: 'Capacity and skill gaps.', description: 'You may need specialized skills or additional capacity for a limited period.' },
-      { title: 'PHI and compliance requirements.', description: 'Vendors without healthcare experience may lack appropriate processes for protected health information and HIPAA-related requirements.' },
-      { title: 'Hidden costs and vendor lock-in.', description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.' },
+      {
+        title: 'Hiring can be slow and costly.',
+        description: 'Building an in-house team can take months and delay delivery.',
+      },
+      {
+        title: 'Capacity and skill gaps.',
+        description: 'You may need specialized skills or additional capacity for a limited period.',
+      },
+      {
+        title: 'PHI and compliance requirements.',
+        description:
+          'Vendors without healthcare experience may lack appropriate processes for protected health information and HIPAA-related requirements.',
+      },
+      {
+        title: 'Hidden costs and vendor lock-in.',
+        description: 'Vague scopes and rigid contracts can increase costs beyond the quoted rate.',
+      },
     ],
     footer:
       'These challenges can be addressed through flexible engagement, senior healthcare-aware talent, defined PHI handling under a BAA, transparent pricing, and full visibility.',
@@ -574,4 +852,4 @@ export const itOutsourcingHealthcarePageConfig: ITOutsourcingPageConfig = {
       'Tell us what you need done and how you want to work. We will recommend the engagement model, define PHI handling requirements, match senior talent, and maintain clear ownership of your code and IP.',
     ctaLabel: 'Talk to Us About Outsourcing',
   },
-}
+};

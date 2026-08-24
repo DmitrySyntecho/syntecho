@@ -144,6 +144,7 @@ const CITY_SERVICE_OVERRIDES: Partial<Record<string, string[]>> = {
     'ai-automation',
     'ai-integration',
     'erp-software-development',
+    'it-outsourcing',
     'it-security-services',
     'it-support',
     'cloud-migration',

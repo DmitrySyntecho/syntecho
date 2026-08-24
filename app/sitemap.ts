@@ -2086,7 +2086,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
-    ...['new-york', 'chicago', 'houston', 'cleveland'].map((city) => ({
+    ...['new-york', 'chicago', 'houston', 'cleveland', 'dallas'].map((city) => ({
       url: `${baseUrl}/it-outsourcing/${city}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
