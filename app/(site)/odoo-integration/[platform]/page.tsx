@@ -1,57 +1,79 @@
-import type { Metadata } from 'next'
-import { HeroWithAnimation } from '@/components/hero-with-animation'
-import { RelatedServices } from '@/components/related-services'
-import { AreasWeServe } from '@/components/areas-we-serve'
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { HeroWithAnimation } from '@/components/hero-with-animation';
+import { RelatedServices } from '@/components/related-services';
+import { AreasWeServe } from '@/components/areas-we-serve';
 
 const platforms = {
-  'shopify': 'Shopify',
-  'quickbooks': 'QuickBooks',
-  'magento': 'Magento',
-  'hubspot': 'HubSpot',
-  'sap': 'SAP',
-  'woocommerce': 'WooCommerce',
-  'google': 'Google Workspace',
+  shopify: 'Shopify',
+  quickbooks: 'QuickBooks',
+  magento: 'Magento',
+  hubspot: 'HubSpot',
+  sap: 'SAP',
+  woocommerce: 'WooCommerce',
+  google: 'Google Workspace',
   'microsoft-365': 'Microsoft 365',
-  'klaviyo': 'Klaviyo',
-  'freshdesk': 'Freshdesk',
-  'slack': 'Slack',
+  klaviyo: 'Klaviyo',
+  freshdesk: 'Freshdesk',
+  slack: 'Slack',
   '3cx': '3CX',
-} as const
+} as const;
 
-type PlatformKey = keyof typeof platforms
+type PlatformKey = keyof typeof platforms;
 
-const getPlatformName = (slug: string): string => platforms[slug as PlatformKey] || slug
+function isPlatformKey(slug: string): slug is PlatformKey {
+  return slug in platforms;
+}
 
-export async function generateMetadata({
-  params,
-}: {
-  params: { platform: string }
-}): Promise<Metadata> {
-  const platformName = getPlatformName(params.platform)
+function getPlatformName(slug: string): string {
+  if (!isPlatformKey(slug)) {
+    notFound();
+  }
+
+  return platforms[slug];
+}
+
+export async function generateStaticParams(): Promise<Array<{ platform: PlatformKey }>> {
+  return Object.keys(platforms).map((platform) => ({
+    platform: platform as PlatformKey,
+  }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ platform: string }> }): Promise<Metadata> {
+  const { platform } = await params;
+  const platformName = getPlatformName(platform);
+  const canonicalPath = `/odoo-integration/${platform}`;
+  const title = `Odoo ${platformName} Integration | Syntecho`;
+  const description = `Seamlessly connect Odoo with ${platformName}. Syntecho provides custom Odoo ${platformName} integration services to automate your workflows and sync your data in real time.`;
 
   return {
-    title: `Odoo ${platformName} Integration | Syntecho`,
-    description: `Seamlessly connect Odoo with ${platformName}. Syntecho provides custom Odoo ${platformName} integration services to automate your workflows and sync your data in real time.`,
+    alternates: {
+      canonical: canonicalPath,
+    },
+    title,
+    description,
     keywords: `Odoo integration, Odoo ${platformName} integration, API integration, workflow automation`,
     openGraph: {
-      title: `Odoo ${platformName} Integration | Syntecho`,
-      description: `Seamlessly connect Odoo with ${platformName}. Syntecho provides custom Odoo ${platformName} integration services to automate your workflows.`,
+      title,
+      description,
       type: 'website',
+      url: `https://www.syntecho.com${canonicalPath}`,
     },
-  }
+  };
 }
 
 const relatedServices = [
   { title: 'Odoo Development', description: 'Custom Odoo ERP development', href: '/odoo-development/' },
-  { title: 'API Integration Services', description: 'Seamless integrations', href: '/services/api-integration-services/' },
-]
+  {
+    title: 'API Integration Services',
+    description: 'Seamless integrations',
+    href: '/services/api-integration-services/',
+  },
+];
 
-export default function OdooPlatformIntegrationPage({
-  params,
-}: {
-  params: { platform: string }
-}) {
-  const platformName = getPlatformName(params.platform)
+export default async function OdooPlatformIntegrationPage({ params }: { params: Promise<{ platform: string }> }) {
+  const { platform } = await params;
+  const platformName = getPlatformName(platform);
 
   return (
     <main>
@@ -65,5 +87,5 @@ export default function OdooPlatformIntegrationPage({
       <RelatedServices items={relatedServices} />
       <AreasWeServe />
     </main>
-  )
+  );
 }
