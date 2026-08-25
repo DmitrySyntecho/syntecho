@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   },
   title: 'IT Consulting Company in Raleigh, NC | Syntecho',
   description:
-    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
+    'IT consulting in Raleigh for Research Triangle biotech, research, and SaaS teams needing technology roadmaps, architecture reviews, and clearer priorities.',
   keywords:
     'IT consulting Raleigh, technology consulting North Carolina, IT strategy Raleigh, software development Raleigh',
   openGraph: {
     title: 'IT Consulting Company in Raleigh | Syntecho',
     description:
-      'Syntecho is a trusted it consulting company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
+      'IT consulting in Raleigh for Research Triangle biotech, research, and SaaS teams needing technology roadmaps, architecture reviews, and clearer priorities.',
     type: 'website',
     url: 'https://www.syntecho.com/it-consulting/raleigh',
   },

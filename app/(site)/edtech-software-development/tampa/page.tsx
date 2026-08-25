@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/edtech-software-development/tampa',
   },
   title: 'EdTech Software Development Company in Tampa | Syntecho',
-  description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+  description: 'EdTech software development company in Tampa creating LMS platforms, training portals, assessments, and learning apps for Tampa Bay businesses.',
   keywords: 'edtech software development company in tampa, edtech software development company in tampa tampa, software development tampa',
   openGraph: {
     title: 'EdTech Software Development Company in Tampa | Syntecho',
-    description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+    description: 'EdTech software development company in Tampa creating LMS platforms, training portals, assessments, and learning apps for Tampa Bay businesses.',
     type: 'website',
     url: 'https://www.syntecho.com/edtech-software-development/tampa',
   },

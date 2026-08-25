@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   },
   title: 'IT Consulting Company in Tampa, FL | Syntecho',
   description:
-    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
+    'IT consulting in Tampa for finance, cybersecurity, and logistics firms needing clear technology strategy, vendor selection, and compliance planning.',
   keywords: 'it consulting Tampa, it consulting FL, software development Tampa',
   openGraph: {
     title: 'IT Consulting Company in Tampa | Syntecho',
     description:
-      'Syntecho is a trusted it consulting company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
+      'IT consulting in Tampa for finance, cybersecurity, and logistics firms needing clear technology strategy, vendor selection, and compliance planning.',
     type: 'website',
     url: 'https://www.syntecho.com/it-consulting/tampa',
   },

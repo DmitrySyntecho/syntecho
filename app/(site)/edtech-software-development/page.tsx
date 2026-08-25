@@ -7,11 +7,11 @@ export const metadata: Metadata = {
     canonical: '/edtech-software-development',
   },
   title: 'EdTech Software Development Company | Syntecho',
-  description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+  description: 'EdTech software development company building custom LMS platforms, student portals, assessments, and e-learning products for growing teams at scale.',
   keywords: 'edtech software development company',
   openGraph: {
     title: 'EdTech Software Development Company | Syntecho',
-    description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+    description: 'EdTech software development company building custom LMS platforms, student portals, assessments, and e-learning products for growing teams at scale.',
     type: 'website',
     url: 'https://www.syntecho.com/edtech-software-development',
   },
