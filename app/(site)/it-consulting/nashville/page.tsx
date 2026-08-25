@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   },
   title: 'IT Consulting Company in Nashville, TN | Syntecho',
   description:
-    'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based...',
+    'IT consulting in Nashville for healthcare, music tech, and logistics teams needing practical roadmaps, cloud strategy, and vendor guidance that sticks.',
   keywords:
     'IT consulting Nashville, technology consulting Tennessee, IT strategy Nashville, software development Nashville',
   openGraph: {
     title: 'IT Consulting Company in Nashville | Syntecho',
     description:
-      'Syntecho is a trusted it consulting company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
+      'IT consulting in Nashville for healthcare, music tech, and logistics teams needing practical roadmaps, cloud strategy, and vendor guidance that sticks.',
     type: 'website',
     url: 'https://www.syntecho.com/it-consulting/nashville',
   },

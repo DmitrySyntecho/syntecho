@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     canonical: '/edtech-software-development/raleigh',
   },
   title: 'EdTech Software Development Company in Raleigh | Syntecho',
-  description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+  description: 'EdTech software development company in Raleigh building LMS platforms, student portals, and learning tools for the Research Triangle market.',
   keywords: 'edtech software development company in raleigh, edtech software development company in raleigh raleigh, software development raleigh',
   openGraph: {
     title: 'EdTech Software Development Company in Raleigh | Syntecho',
-    description: 'Syntecho is a trusted EdTech software development company offering custom e-learning platforms, LMS development, and educational technology solutions.',
+    description: 'EdTech software development company in Raleigh building LMS platforms, student portals, and learning tools for the Research Triangle market.',
     type: 'website',
     url: 'https://www.syntecho.com/edtech-software-development/raleigh',
   },
