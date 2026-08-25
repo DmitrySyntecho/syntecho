@@ -1,90 +1,101 @@
-import Link from 'next/link'
-import type { Metadata } from 'next'
-import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Plug, CheckCircle2 } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import Link from 'next/link';
+import type { Metadata } from 'next';
+import { Cog, Code, Workflow, LayoutDashboard, Headphones, ArrowRight, Users, Plug, CheckCircle2 } from 'lucide-react';
+import { FadeIn } from '@/components/fade-in';
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://syntecho.com/services/',
+    canonical: 'https://syntecho.com/services',
   },
   title: 'Software Development Services | Custom, AI, API, ERP | Syntecho',
-  description: 'Professional software development services including custom applications, AI automation, API integration, ERP consulting, and business systems engineering. Get a free assessment.',
-  keywords: 'software development services, custom software development, software consulting, web application development, SaaS development',
+  description:
+    'Professional software development services including custom applications, AI automation, API integration, ERP consulting, and business systems engineering. Get a free assessment.',
+  keywords:
+    'software development services, custom software development, software consulting, web application development, SaaS development',
   openGraph: {
     title: 'Software Development Services | Syntecho',
     description: 'Full-cycle software engineering services for growing businesses',
     type: 'website',
   },
-}
+};
 
 const coreServices = [
   {
     icon: Cog,
     title: 'Business Systems Engineering',
-    description: 'We audit, architect, and connect your CRM, billing, and operations into a unified system. Stop managing disconnected tools and start running a real business engine.',
+    description:
+      'We audit, architect, and connect your CRM, billing, and operations into a unified system. Stop managing disconnected tools and start running a real business engine.',
     highlights: ['Systems Audit', 'CRM Architecture', 'Data Pipeline Design', 'Tool Consolidation'],
     href: '/services/business-systems-engineering',
   },
   {
     icon: Code,
     title: 'Custom Software Development Services',
-    description: 'Web apps, SaaS platforms, and internal tools built with modern frameworks. From MVP to enterprise scale, we write clean code that ships fast.',
+    description:
+      'Web apps, SaaS platforms, and internal tools built with modern frameworks. From MVP to enterprise scale, we write clean code that ships fast.',
     highlights: ['Web Applications', 'SaaS Platforms', 'Internal Tools', 'E-Commerce'],
     href: '/services/custom-software-development-services',
   },
   {
     icon: Workflow,
     title: 'API Integration Services',
-    description: 'API integrations, workflow automation, and AI-powered processes that eliminate manual data entry and keep your entire stack in sync.',
+    description:
+      'API integrations, workflow automation, and AI-powered processes that eliminate manual data entry and keep your entire stack in sync.',
     highlights: ['API Integrations', 'Workflow Automation', 'AI Processes', 'Data Sync'],
     href: '/services/api-integration-services',
   },
   {
     icon: LayoutDashboard,
     title: 'Portal Development Services',
-    description: 'Client portals, admin dashboards, and reporting interfaces that give your team and customers real-time visibility into what matters.',
+    description:
+      'Client portals, admin dashboards, and reporting interfaces that give your team and customers real-time visibility into what matters.',
     highlights: ['Client Portals', 'Admin Dashboards', 'Reporting', 'Self-Service Tools'],
     href: '/services/portal-development-services',
   },
   {
     icon: Workflow,
     title: 'AI Automation Services',
-    description: 'AI-powered automation, intelligent routing, and workflow optimization that reduce manual work, improve consistency, and scale operations.',
+    description:
+      'AI-powered automation, intelligent routing, and workflow optimization that reduce manual work, improve consistency, and scale operations.',
     highlights: ['AI Automation', 'Intelligent Routing', 'Workflow Optimization', 'Scaling'],
     href: '/services/ai-automation-services',
   },
-]
+];
 
 const specializedServices = [
   {
     icon: Code,
     title: 'Custom Application Development',
-    description: 'Bespoke software built exactly for your unique business processes. When off-the-shelf solutions do not fit, we build what you need.',
+    description:
+      'Bespoke software built exactly for your unique business processes. When off-the-shelf solutions do not fit, we build what you need.',
     highlights: ['Bespoke Software', 'Industry-Specific', 'Full Ownership'],
     href: '/services/custom-application-development',
   },
   {
     icon: Users,
     title: 'Software Development Consulting',
-    description: 'Strategic technology guidance including architecture consulting, vendor selection, team building, and fractional CTO services.',
+    description:
+      'Strategic technology guidance including architecture consulting, vendor selection, team building, and fractional CTO services.',
     highlights: ['Tech Strategy', 'Architecture Review', 'Fractional CTO'],
     href: '/services/software-development-consulting',
   },
   {
     icon: Plug,
     title: 'Odoo Consulting',
-    description: 'Expert Odoo ERP/CRM implementation consulting, module selection, and optimization strategy for businesses standardizing on the Odoo platform.',
+    description:
+      'Expert Odoo ERP/CRM implementation consulting, module selection, and optimization strategy for businesses standardizing on the Odoo platform.',
     highlights: ['Odoo Implementation', 'Module Strategy', 'ERP Consulting'],
     href: '/services/odoo-consulting',
   },
   {
     icon: Plug,
     title: 'Odoo Integration Services',
-    description: 'Custom Odoo integrations, third-party system connections, and API development for businesses extending their Odoo platform.',
+    description:
+      'Custom Odoo integrations, third-party system connections, and API development for businesses extending their Odoo platform.',
     highlights: ['Odoo Implementation', 'Custom Modules', 'Third-Party Integration'],
     href: '/services/odoo-integration-services',
   },
-]
+];
 
 export default function ServicesPage() {
   return (
@@ -96,7 +107,8 @@ export default function ServicesPage() {
           <div
             className="absolute inset-0"
             style={{
-              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
+              background:
+                'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
             }}
           />
         </div>
@@ -113,7 +125,8 @@ export default function ServicesPage() {
               </FadeIn>
               <FadeIn delay={180}>
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                  From custom software and AI automation to ERP implementation and platform integrations — we build the systems that power business operations.
+                  From custom software and AI automation to ERP implementation and platform integrations — we build the
+                  systems that power business operations.
                 </p>
               </FadeIn>
               <FadeIn delay={250}>
@@ -182,9 +195,7 @@ export default function ServicesPage() {
                     <service.icon className="h-7 w-7 text-primary" />
                   </div>
                   <h3 className="text-xl font-bold text-foreground">{service.title}</h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-                    {service.description}
-                  </p>
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
                   <div className="mt-5 flex flex-wrap gap-2">
                     {service.highlights.map((highlight) => (
                       <span
@@ -222,9 +233,7 @@ export default function ServicesPage() {
                     <service.icon className="h-6 w-6 text-primary" />
                   </div>
                   <h3 className="text-lg font-bold text-foreground">{service.title}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                    {service.description}
-                  </p>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {service.highlights.map((highlight) => (
                       <span
@@ -268,5 +277,5 @@ export default function ServicesPage() {
         </div>
       </section>
     </>
-  )
+  );
 }

@@ -117,7 +117,7 @@ export default function MobileAppDevelopmentWestPalmBeachPage() {
                   <p className="text-sm text-foreground/60">Custom software for West Palm Beach businesses</p>
                 </Link>
                 <Link
-                  href="/web-development/west-palm-beach/"
+                  href="/web-development/west-palm-beach"
                   className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
                 >
                   <h3 className="font-bold mb-1">Web Development</h3>

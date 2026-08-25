@@ -116,7 +116,7 @@ export default function EnterpriseSoftwareDevelopmentOrlandoPage() {
                   <p className="text-sm text-foreground/60">Custom software for Orlando businesses</p>
                 </Link>
                 <Link
-                  href="/web-development/orlando/"
+                  href="/web-development/orlando"
                   className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
                 >
                   <h3 className="font-bold mb-1">Web Development</h3>
