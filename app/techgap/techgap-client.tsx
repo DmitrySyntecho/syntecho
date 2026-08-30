@@ -209,13 +209,15 @@ export function TechGapClient() {
 
   return (
     <main className="techgap">
-      <div className="tg-grid-bg" aria-hidden />
-      <div className="tg-aurora" aria-hidden />
+      <div className="tg-backdrop" aria-hidden>
+        <div className="tg-grid-bg" />
+        <div className="tg-aurora" />
+      </div>
       <div
         style={{
           position: 'relative',
           zIndex: 1,
-          minHeight: '100dvh',
+          minHeight: '100%',
           maxWidth: 480,
           margin: '0 auto',
           display: 'flex',
@@ -474,7 +476,13 @@ function Screen({
 
   /* 2 — Contacts */
   if (current === 'contact') {
-    const valid = answers.name.trim() && answers.email.trim()
+    // Phone is required: CTM FormReactor rejects leads without one, and CTM is
+    // the pipeline this lead is delivered through (same rule as the contact and
+    // estimator forms). Without it the submission cannot be delivered anywhere.
+    const valid =
+      answers.name.trim() &&
+      answers.email.trim() &&
+      answers.phone.replace(/\D/g, '').length >= 10
     return (
       <div className="tg-stagger" style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
         <div>
@@ -494,7 +502,7 @@ function Screen({
         />
         <input
           className="tg-input"
-          placeholder="Phone"
+          placeholder="Phone (so we can send the report)"
           value={answers.phone}
           onChange={(e) => set({ phone: e.target.value })}
           inputMode="tel"
@@ -821,13 +829,15 @@ function AnalysisBurst({ checkpoints, onDone }: { checkpoints: number; onDone: (
 
   return (
     <main className="techgap">
-      <div className="tg-grid-bg" aria-hidden />
-      <div className="tg-aurora" aria-hidden />
+      <div className="tg-backdrop" aria-hidden>
+        <div className="tg-grid-bg" />
+        <div className="tg-aurora" />
+      </div>
       <div
         style={{
           position: 'relative',
           zIndex: 1,
-          minHeight: '100dvh',
+          minHeight: '100%',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',

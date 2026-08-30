@@ -49,13 +49,15 @@ export function CardClient() {
 
   return (
     <main className="techgap">
-      <div className="tg-grid-bg" aria-hidden />
-      <div className="tg-aurora" aria-hidden />
+      <div className="tg-backdrop" aria-hidden>
+        <div className="tg-grid-bg" />
+        <div className="tg-aurora" />
+      </div>
       <div
         style={{
           position: 'relative',
           zIndex: 1,
-          minHeight: '100dvh',
+          minHeight: '100%',
           maxWidth: 420,
           margin: '0 auto',
           display: 'flex',

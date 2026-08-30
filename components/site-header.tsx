@@ -332,7 +332,15 @@ export function SiteHeader() {
 
   // Standalone landing pages (e.g. the QR-scanned Technology Gap Scanner and
   // the conference contact card) render without the marketing chrome.
-  if (pathname?.startsWith('/techgap') || pathname?.startsWith('/card')) return null
+  // /pulse is a rewrite onto /techgap/scan: the server renders the rewritten
+  // path but usePathname() reports /pulse on the client, so it must be listed
+  // explicitly or the header reappears after hydration (and mismatches SSR).
+  if (
+    pathname?.startsWith('/techgap') ||
+    pathname?.startsWith('/card') ||
+    pathname === '/pulse'
+  )
+    return null
 
   return (
     <header
