@@ -1,0 +1,736 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   Technology Gap Scanner — scoped dark "diagnostic instrument" theme.
+   All rules are namespaced under .techgap so this never leaks into the rest
+   of the marketing site (which is light-themed).
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Hide the site-wide 2px brand gradient bar on this standalone page so the
+   single-accent (Syntecho violet) design stays uninterrupted. */
+body:has(.techgap)::before {
+  display: none !important;
+}
+
+.techgap {
+  --tg-bg: #06070a;
+  --tg-bg-2: #0b0e13;
+  --tg-surface: #10141b;
+  --tg-surface-2: #161b24;
+  --tg-border: rgba(255, 255, 255, 0.09);
+  --tg-border-strong: rgba(255, 255, 255, 0.16);
+  --tg-text: #f2f5f8;
+  --tg-muted: #8b96a5;
+  --tg-faint: #5b6675;
+  --tg-accent: #7c3aed;
+  --tg-accent-dim: rgba(124, 58, 237, 0.18);
+  --tg-accent-glow: rgba(124, 58, 237, 0.4);
+  --tg-danger: #ff5d5d;
+
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow-y: auto;
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(124, 58, 237, 0.08), transparent 60%),
+    var(--tg-bg);
+  color: var(--tg-text);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.techgap *,
+.techgap *::before,
+.techgap *::after {
+  box-sizing: border-box;
+}
+
+.tg-mono {
+  font-family: var(--font-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+/* Faint radar grid backdrop */
+.tg-grid-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 20%, transparent 80%);
+}
+
+/* ── Progress "closing gap" bar ─────────────────────────────────────────── */
+.tg-gapbar {
+  position: relative;
+  height: 4px;
+  width: 100%;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+/* A light reflection scanning across the progress bar. */
+.tg-gapbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.32),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: tg-gapshine 2.9s linear infinite;
+  pointer-events: none;
+}
+@keyframes tg-gapshine {
+  to { transform: translateX(100%); }
+}
+.tg-gapbar__seg {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--tg-accent), rgba(124, 58, 237, 0.55));
+  box-shadow: 0 0 12px var(--tg-accent-glow);
+  transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tg-gapbar__seg--left { left: 0; border-radius: 999px 0 0 999px; }
+.tg-gapbar__seg--right { right: 0; border-radius: 0 999px 999px 0; }
+
+/* ── Pulsing dot ────────────────────────────────────────────────────────── */
+.tg-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--tg-accent);
+  box-shadow: 0 0 0 0 var(--tg-accent-glow);
+  animation: tg-pulse 1.6s ease-out infinite;
+}
+@keyframes tg-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.5); }
+  70% { box-shadow: 0 0 0 7px rgba(124, 58, 237, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0); }
+}
+
+/* Typewriter caret */
+.tg-caret {
+  display: inline-block;
+  width: 7px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -2px;
+  background: var(--tg-accent);
+  animation: tg-blink 1s steps(2, start) infinite;
+}
+@keyframes tg-blink { 50% { opacity: 0; } }
+
+/* Console scanning sweep line */
+.tg-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(124, 58, 237, 0.06), transparent);
+  transform: translateX(-100%);
+  animation: tg-sweep 3.4s linear infinite;
+  pointer-events: none;
+}
+@keyframes tg-sweep { to { transform: translateX(100%); } }
+
+/* ── Scan beam — a bright violet "laser" sweeping across the console like a
+   physical scanner reading the page. A crisp core line rides inside a wider
+   soft glow trail. ─────────────────────────────────────────────────────── */
+.tg-scanbeam {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+  border-radius: inherit;
+  /* faint moving scanline texture under the beam */
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(124, 58, 237, 0.05) 0px,
+    rgba(124, 58, 237, 0.05) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+.tg-scanbeam::before,
+.tg-scanbeam::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  will-change: transform, opacity;
+  animation: tg-beam 2.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+/* soft glow trail */
+.tg-scanbeam::before {
+  width: 64px;
+  margin-left: -32px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(124, 58, 237, 0.28),
+    rgba(167, 139, 250, 0.22),
+    transparent
+  );
+  filter: blur(3px);
+}
+/* crisp core line */
+.tg-scanbeam::after {
+  width: 2px;
+  margin-left: -1px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    #c4b5fd 12%,
+    #ffffff 50%,
+    #c4b5fd 88%,
+    transparent
+  );
+  box-shadow:
+    0 0 8px rgba(167, 139, 250, 0.9),
+    0 0 18px var(--tg-accent-glow);
+}
+@keyframes tg-beam {
+  0% { left: 0%; opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+  }
+
+/* ── Live analysis meters — four channels computing in parallel ──────────── */
+.tg-analysis {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.6rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 0.9rem;
+}
+.tg-metric__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+.tg-metric__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--tg-muted);
+}
+.tg-metric__val {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--tg-accent);
+  font-variant-numeric: tabular-nums;
+}
+.tg-meter {
+  margin-top: 2px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.12);
+  overflow: hidden;
+}
+.tg-meter__fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--tg-accent), #c4b5fd);
+  box-shadow: 0 0 8px var(--tg-accent-glow);
+  transition: width 0.68s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Processing equalizer ───────────────────────────────────────────────── */
+.tg-eq {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.55rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+}
+.tg-eq span {
+  flex: 1;
+  min-width: 0;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #c4b5fd, var(--tg-accent));
+  transform-origin: bottom;
+  animation: tg-eq 1.1s ease-in-out infinite;
+}
+@keyframes tg-eq {
+  0%, 100% { height: 20%; opacity: 0.55; }
+  50% { height: 100%; opacity: 1; }
+  }
+
+/* ── Buttons ────────────────────────────────────────────────────────────── */
+.tg-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  width: 100%;
+  padding: 0 1.25rem;
+  border-radius: 14px;
+  border: none;
+  background: var(--tg-accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 8px 30px rgba(124, 58, 237, 0.22);
+}
+/* Moving specular highlight sweeping across the primary CTA. */
+.tg-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 45%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+  transform: translateX(-180%) skewX(-18deg);
+  animation: tg-shine 3.8s cubic-bezier(0.5, 0, 0.2, 1) infinite;
+  animation-delay: 1.1s;
+  pointer-events: none;
+}
+@keyframes tg-shine {
+  0% { transform: translateX(-180%) skewX(-18deg); }
+  55%, 100% { transform: translateX(340%) skewX(-18deg); }
+}
+.tg-btn:hover { filter: brightness(1.06); box-shadow: 0 10px 38px rgba(124, 58, 237, 0.34); }
+.tg-btn:active { transform: translateY(1px) scale(0.995); }
+.tg-btn:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+.tg-btn:disabled::after { display: none; }
+.tg-btn--ghost::after { display: none; }
+
+.tg-btn--ghost {
+  background: transparent;
+  color: var(--tg-text);
+  border: 1px solid var(--tg-border-strong);
+  box-shadow: none;
+}
+.tg-btn--ghost:hover { background: rgba(255, 255, 255, 0.04); filter: none; box-shadow: none; }
+
+/* ── Inputs ─────────────────────────────────────────────────────────────── */
+.tg-input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 1rem;
+  border-radius: 14px;
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border);
+  color: var(--tg-text);
+  font-size: 1.0625rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.tg-input::placeholder { color: var(--tg-faint); }
+.tg-input:focus {
+  border-color: var(--tg-accent);
+  box-shadow: 0 0 0 3px var(--tg-accent-dim);
+}
+textarea.tg-input { padding: 0.85rem 1rem; min-height: 120px; resize: none; line-height: 1.5; }
+
+/* Conditional field that slides in (e.g. "Which CRM?" under the tools step). */
+.tg-reveal {
+  animation: tg-reveal 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes tg-reveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Chips ──────────────────────────────────────────────────────────────── */
+.tg-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0 1.05rem;
+  border-radius: 999px;
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border);
+  color: var(--tg-text);
+  font-size: 1rem;
+  /* Constant weight in both states so selecting a chip never changes its width
+     (a 500->700 swap re-wraps the flex row = layout shift on tap). */
+  font-weight: 600;
+  cursor: pointer;
+  /* Hover/active only touch paint + GPU transform, never geometry. */
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+.tg-chip:hover { border-color: var(--tg-border-strong); }
+.tg-chip:active { transform: scale(0.97); }
+.tg-chip[data-selected="true"] {
+  background: var(--tg-accent);
+  border-color: var(--tg-accent);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.25);
+}
+.tg-chip__check {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+}
+.tg-chip__icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--tg-accent);
+  transition: color 0.15s ease;
+}
+.tg-chip[data-selected="true"] .tg-chip__icon { color: #ffffff; }
+
+/* ── Topic tile — the prominent icon beside each step's eyebrow, so the
+   subject (visibility / sales / marketing …) reads at a glance. ─────────── */
+.tg-topic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  color: var(--tg-accent);
+  background:
+    radial-gradient(120% 120% at 30% 20%, rgba(124, 58, 237, 0.22), transparent 70%),
+    var(--tg-accent-dim);
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  box-shadow: 0 0 0 0 var(--tg-accent-glow);
+  animation: tg-topic-pulse 2.6s ease-out infinite;
+}
+@keyframes tg-topic-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.4); }
+  70% { box-shadow: 0 0 0 12px rgba(124, 58, 237, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0); }
+}
+
+/* ── Centered section header — large animated icon over a bold theme label,
+   so the WHAT of every question reads at arm's length. ──────────────────── */
+.tg-secthead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+.tg-secthead__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  color: var(--tg-accent);
+  background:
+    radial-gradient(120% 120% at 30% 20%, rgba(124, 58, 237, 0.24), transparent 70%),
+    var(--tg-accent-dim);
+  border: 1px solid rgba(124, 58, 237, 0.42);
+  animation: tg-secthead-float 2s ease-in-out infinite;
+}
+.tg-secthead__label {
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--tg-accent);
+}
+@keyframes tg-secthead-float {
+  0%, 100% { transform: translateY(0); box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.35); }
+  50% { transform: translateY(-4px); box-shadow: 0 8px 22px -6px rgba(124, 58, 237, 0.5); }
+}
+
+/* ── Analysis burst — big rising number that blurs upward as it counts. ──── */
+.tg-burstnum {
+  font-size: clamp(3.75rem, 18vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--tg-accent);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  animation: tg-burstnum 0.5s ease-out infinite;
+}
+@keyframes tg-burstnum {
+  0% { transform: translateY(4px); filter: blur(2px); opacity: 0.75; }
+  60% { filter: blur(0); opacity: 1; }
+  100% { transform: translateY(-3px); filter: blur(1.5px); opacity: 0.9; }
+}
+.tg-eq--burst {
+  height: 26px;
+  gap: 4px;
+  max-width: 260px;
+  width: 100%;
+}
+.tg-eq--burst span { animation-duration: 0.7s; }
+
+/* ── 1–10 scale ─────────────────────────────────────────────────────────── */
+.tg-scale {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+@media (min-width: 420px) {
+  .tg-scale { grid-template-columns: repeat(10, 1fr); }
+}
+.tg-scale__btn {
+  aspect-ratio: 1 / 1;
+  min-height: 48px;
+  border-radius: 12px;
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border);
+  color: var(--tg-text);
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.tg-scale__btn:hover { border-color: var(--tg-accent); }
+.tg-scale__btn:active { transform: scale(0.94); }
+.tg-scale__btn[data-selected="true"] {
+  background: var(--tg-accent);
+  border-color: var(--tg-accent);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.25);
+}
+
+/* ── Entrance animation ─────────────────────────────����───────────────────── */
+.tg-enter {
+  animation: tg-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes tg-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tg-stagger > * { opacity: 0; animation: tg-enter 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.tg-stagger > *:nth-child(1) { animation-delay: 0.04s; }
+.tg-stagger > *:nth-child(2) { animation-delay: 0.09s; }
+.tg-stagger > *:nth-child(3) { animation-delay: 0.14s; }
+.tg-stagger > *:nth-child(4) { animation-delay: 0.19s; }
+.tg-stagger > *:nth-child(5) { animation-delay: 0.24s; }
+.tg-stagger > *:nth-child(6) { animation-delay: 0.29s; }
+.tg-stagger > *:nth-child(7) { animation-delay: 0.34s; }
+.tg-stagger > *:nth-child(8) { animation-delay: 0.39s; }
+
+/* Results big counter glow */
+.tg-bignum {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  text-shadow: 0 0 40px var(--tg-accent-glow);
+}
+
+/* ── Value stack ────────────────────────────────────────────────────────── */
+.tg-vstack-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed var(--tg-border);
+}
+.tg-vstack-row:last-of-type { border-bottom: none; }
+.tg-vstack-label { color: var(--tg-muted); font-size: 0.92rem; line-height: 1.4; }
+.tg-strike {
+  color: var(--tg-faint);
+  text-decoration: line-through;
+  text-decoration-color: var(--tg-danger);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tg-vstack-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--tg-border-strong);
+}
+.tg-free {
+  color: var(--tg-accent);
+  font-weight: 800;
+  font-size: 1.15rem;
+  white-space: nowrap;
+}
+
+/* ── Founder video frame ─────────────────────────────────────��──────────── */
+.tg-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--tg-border-strong);
+  background:
+    radial-gradient(80% 60% at 50% 30%, rgba(124, 58, 237, 0.14), transparent 70%),
+    linear-gradient(180deg, var(--tg-surface-2), var(--tg-bg-2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tg-video video,
+.tg-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  object-fit: cover;
+}
+.tg-video__play {
+  width: 62px;
+  height: 62px;
+  border-radius: 999px;
+  background: var(--tg-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 0 0 0 var(--tg-accent-glow);
+  animation: tg-pulse 1.8s ease-out infinite;
+}
+
+/* ── Next-steps list ────────────────────────────────────────────────────── */
+.tg-step {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  padding: 0.55rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--tg-muted);
+}
+.tg-step__icon { flex-shrink: 0; margin-top: 1px; color: var(--tg-accent); }
+
+/* Pipeline strip node */
+.tg-pipe-node {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 0.25rem;
+  color: var(--tg-muted);
+  font-size: 0.85rem;
+}
+.tg-pipe-node[data-active="true"] { color: var(--tg-accent); }
+.tg-pipe-node[data-done="true"] { color: var(--tg-text); }
+
+/* ── Drifting aurora glow (slow light reflection behind content) ─────────── */
+.tg-aurora {
+  position: absolute;
+  top: -12%;
+  left: 50%;
+  width: 130%;
+  height: 55%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background:
+    radial-gradient(45% 55% at 38% 40%, rgba(124, 58, 237, 0.22), transparent 70%),
+    radial-gradient(40% 50% at 66% 55%, rgba(167, 139, 250, 0.14), transparent 72%);
+  filter: blur(24px);
+  opacity: 0.85;
+  animation: tg-drift 13s ease-in-out infinite alternate;
+}
+@keyframes tg-drift {
+  0% { transform: translateX(-56%) translateY(-2%); opacity: 0.6; }
+  100% { transform: translateX(-44%) translateY(3%); opacity: 0.95; }
+}
+
+/* ── Headline light-sheen (a reflection sliding across the accent line) ───── */
+.tg-headline-accent {
+  background: linear-gradient(
+    100deg,
+    var(--tg-accent) 0%,
+    var(--tg-accent) 30%,
+    #c4b5fd 48%,
+    var(--tg-accent) 66%,
+    var(--tg-accent) 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: tg-textsheen 5.5s linear infinite;
+}
+@keyframes tg-textsheen {
+  to { background-position: -250% 0; }
+}
+
+/* ── Dual Readership emphasis system ────────────────────────────────────────
+   .tg-b  = benefit / logical proof (bright, bold)
+   .tg-em = emotional payoff (accent violet, bold italic)
+   .tg-u  = single critical claim (underline, used sparingly)
+   A skimmer reading only these should still get the full argument.        */
+.tg-b { color: var(--tg-text); font-weight: 700; }
+.tg-em { color: var(--tg-accent); font-weight: 700; font-style: italic; }
+.tg-u {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--tg-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .techgap * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .tg-caret { opacity: 1; }
+  .tg-headline-accent {
+    color: var(--tg-accent);
+    -webkit-text-fill-color: var(--tg-accent);
+  }
+}
+
+/* ── Card page photo ── */
+.tg-card-photo {
+  width: 168px;
+  height: 168px;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--tg-border-strong);
+  box-shadow:
+    0 0 0 6px rgba(124, 58, 237, 0.08),
+    0 18px 45px rgba(0, 0, 0, 0.55),
+    0 0 40px var(--tg-accent-glow);
+}
+.tg-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Gentle one-time shine sweeping across the portrait on load — "a premium
+   card that came alive", restrained. */
+.tg-card-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 34%,
+    rgba(255, 255, 255, 0.22) 48%,
+    transparent 60%
+  );
+  transform: translateX(-120%);
+  animation: tg-card-shine 1.5s ease-out 0.45s 1 both;
+  pointer-events: none;
+}
+@keyframes tg-card-shine {
+  to { transform: translateX(120%); }
+}

@@ -330,6 +330,10 @@ export function SiteHeader() {
     setMobileAccordion((prev) => (prev === key ? null : key))
   }
 
+  // Standalone landing pages (e.g. the QR-scanned Technology Gap Scanner and
+  // the conference contact card) render without the marketing chrome.
+  if (pathname?.startsWith('/techgap') || pathname?.startsWith('/card')) return null
+
   return (
     <header
       className={cn(

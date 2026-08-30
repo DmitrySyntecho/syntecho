@@ -57,6 +57,11 @@ const nextConfig = {
 
     return [{ source: '/(.*)', headers }]
   },
+  rewrites: async () => [
+    // Clean, memorable URL for the AI-readiness questionnaire. Keeps the
+    // browser URL as /pulse while serving the flow at /techgap/scan.
+    { source: '/pulse', destination: '/techgap/scan' },
+  ],
   redirects: async () => [
     // /sitemap → /sitemap-page (HTML sitemap)
     { source: '/sitemap', destination: '/sitemap-page', permanent: false },
