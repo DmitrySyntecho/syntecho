@@ -1,25 +1,8 @@
-import type { Metadata, Viewport } from 'next'
-import { ConferenceCard } from './conference-card'
-import './card.css'
+import { redirect } from 'next/navigation'
+import { PEOPLE } from './people'
 
-export const metadata: Metadata = {
-  title: 'Igor Ulasenka · Syntecho',
-  description: 'Save my contact and text me — Syntecho. We close the technology gap.',
-  robots: {
-    index: false,
-    follow: false,
-    googleBot: { index: false, follow: false },
-  },
-}
-
-export const viewport: Viewport = {
-  themeColor: '#08080b',
-  width: 'device-width',
-  initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
-}
-
-export default function ConferenceCardPage() {
-  return <ConferenceCard />
+// Igor's card moved to a numbered URL. Redirect the old /card so any QR/link
+// already in the wild keeps working.
+export default function LegacyCardRedirect() {
+  redirect(PEOPLE.igor.cardPath)
 }

@@ -52,6 +52,19 @@
   object-fit: cover;
   display: block;
 }
+/* Fallback when no photo is set yet: monogram on a subtle brand fill. */
+.confcard__initials {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.1rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  background: linear-gradient(150deg, rgba(124, 58, 237, 0.55), rgba(124, 58, 237, 0.15));
+}
 .confcard__photo::after {
   content: '';
   position: absolute;

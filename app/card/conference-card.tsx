@@ -13,79 +13,114 @@ import {
   ArrowRight,
   type LucideIcon,
 } from 'lucide-react'
+import type { Person } from './people'
 
-/* ── Live conference contact data — used everywhere on this card.
-   PHONE must be E.164 and match TEL in /public/igor.vcf. ── */
-const PHONE = '+18182993960'
-const EMAIL = 'igor@syntecho.com'
-const WEBSITE = 'https://syntecho.com'
-const INSTAGRAM = 'https://instagram.com/igorvlas.life'
-const LINKEDIN = 'https://linkedin.com/in/igor-ulasenka-221a5393'
 // Relative so it resolves on any deployment (preview + prod), never a dead
-// absolute link to a page that isn't live yet.
+// absolute link to a page that isn't live yet. Same pulse flow for everyone.
 const SCAN = '/pulse'
-
-/* Ends mid-sentence so they type their name and hit send — capturing THEIR
-   number. ?&body= works on both iOS and Android. */
-const SMS_HREF = `sms:${PHONE}?&body=${encodeURIComponent('Hi Igor — great meeting you! This is ')}`
 
 type Row = { icon: LucideIcon; label: string; href: string; event: string; external?: boolean }
 
-const ROWS: Row[] = [
-  { icon: Phone, label: 'Call', href: `tel:${PHONE}`, event: 'call' },
-  { icon: Mail, label: 'Email', href: `mailto:${EMAIL}`, event: 'email' },
-  { icon: Globe, label: 'syntecho.com', href: WEBSITE, event: 'website', external: true },
-  { icon: Instagram, label: 'Instagram', href: INSTAGRAM, event: 'instagram', external: true },
-  { icon: Linkedin, label: 'LinkedIn', href: LINKEDIN, event: 'linkedin', external: true },
-]
-
-function track(event: string) {
-  try {
-    fetch('/api/events', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ event, page: '/card', ts: Date.now() }),
-      keepalive: true,
-    }).catch(() => {})
-  } catch {}
+function buildRows(person: Person): Row[] {
+  const rows: Row[] = []
+  if (person.phone) {
+    rows.push({ icon: Phone, label: 'Call', href: `tel:${person.phone}`, event: 'call' })
+  }
+  rows.push({ icon: Mail, label: 'Email', href: `mailto:${person.email}`, event: 'email' })
+  rows.push({
+    icon: Globe,
+    label: person.website.replace(/^https?:\/\//, ''),
+    href: person.website,
+    event: 'website',
+    external: true,
+  })
+  if (person.instagram) {
+    rows.push({
+      icon: Instagram,
+      label: 'Instagram',
+      href: person.instagram,
+      event: 'instagram',
+      external: true,
+    })
+  }
+  if (person.linkedin) {
+    rows.push({
+      icon: Linkedin,
+      label: 'LinkedIn',
+      href: person.linkedin,
+      event: 'linkedin',
+      external: true,
+    })
+  }
+  return rows
 }
 
-export function ConferenceCard() {
+export function ConferenceCard({ person }: { person: Person }) {
   const [saved, setSaved] = useState(false)
+
+  // Per-person save flag so saving one card doesn't mark another as saved.
+  const savedKey = `card_contact_saved_${person.slug}`
 
   useEffect(() => {
     try {
-      setSaved(localStorage.getItem('card_contact_saved') === '1')
+      setSaved(localStorage.getItem(savedKey) === '1')
     } catch {}
-  }, [])
+  }, [savedKey])
+
+  function track(event: string) {
+    try {
+      fetch('/api/events', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ event, page: person.cardPath, person: person.slug, ts: Date.now() }),
+        keepalive: true,
+      }).catch(() => {})
+    } catch {}
+  }
 
   function onSave() {
     try {
-      localStorage.setItem('card_contact_saved', '1')
+      localStorage.setItem(savedKey, '1')
     } catch {}
     setSaved(true)
     track('contact_saved')
   }
 
+  // Ends mid-sentence so they type their name and hit send — capturing THEIR
+  // number. ?&body= works on both iOS and Android.
+  const smsHref = person.phone
+    ? `sms:${person.phone}?&body=${encodeURIComponent(
+        `Hi ${person.firstName} — great meeting you! This is `,
+      )}`
+    : undefined
+
+  const rows = buildRows(person)
+
   return (
     <main className="confcard">
       <div className="confcard__inner">
         <div className="confcard__photo">
-          <img
-            src="/techgap/igor.webp"
-            alt="Igor Ulasenka, Founder of Syntecho"
-            width={148}
-            height={148}
-            loading="eager"
-            decoding="async"
-          />
+          {person.photo ? (
+            <img
+              src={person.photo || '/placeholder.svg'}
+              alt={`${person.name}, Syntecho`}
+              width={148}
+              height={148}
+              loading="eager"
+              decoding="async"
+            />
+          ) : (
+            <span className="confcard__initials" aria-label={person.name}>
+              {person.initials}
+            </span>
+          )}
         </div>
 
         <div>
-          <h1 className="confcard__name">Igor Ulasenka</h1>
+          <h1 className="confcard__name">{person.name}</h1>
           <p className="confcard__org">SYNTECHO</p>
-          <p className="confcard__descriptor">Custom Software · Automation · AI Agents</p>
-          <p className="confcard__tag">Close the gaps. Control the pulse. Own your freedom.</p>
+          <p className="confcard__descriptor">{person.descriptor}</p>
+          <p className="confcard__tag">{person.tagline}</p>
         </div>
 
         <div className="confcard__actions">
@@ -96,24 +131,26 @@ export function ConferenceCard() {
           ) : (
             <a
               className="confcard__btn confcard__btn--primary"
-              href="/igor.vcf"
-              download="Igor-Ulasenka.vcf"
+              href={person.vcf}
+              download={person.vcfDownloadName}
               onClick={onSave}
             >
               <UserPlus size={20} strokeWidth={2.2} /> Save My Contact
             </a>
           )}
-          <a
-            className="confcard__btn confcard__btn--outline"
-            href={SMS_HREF}
-            onClick={() => track('text_me')}
-          >
-            <MessageSquare size={20} strokeWidth={2.2} /> Text Me — So I Have Your Number
-          </a>
+          {smsHref && (
+            <a
+              className="confcard__btn confcard__btn--outline"
+              href={smsHref}
+              onClick={() => track('text_me')}
+            >
+              <MessageSquare size={20} strokeWidth={2.2} /> Text Me — So I Have Your Number
+            </a>
+          )}
         </div>
 
         <ul className="confcard__list">
-          {ROWS.map((r) => {
+          {rows.map((r) => {
             const Icon = r.icon
             return (
               <li key={r.event}>
@@ -149,7 +186,7 @@ export function ConferenceCard() {
           </p>
         </section>
 
-        <p className="confcard__footer">SINTECRA · SYNTECHO</p>
+        <p className="confcard__footer">SYNTECHO</p>
       </div>
     </main>
   )
