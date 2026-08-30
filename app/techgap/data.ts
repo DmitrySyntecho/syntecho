@@ -5,6 +5,15 @@
 
 import { getCtmEmbedUrl, getCtmVisitorSid } from '@/lib/ctm-client'
 
+/** Browser IANA timezone, empty when unavailable. */
+function resolveTimezone(): string {
+  try {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone || ''
+  } catch {
+    return ''
+  }
+}
+
 export type Answers = {
   // Screen 1 — Website (required)
   hasWebsite: boolean
@@ -284,6 +293,8 @@ export type IntakePayload = {
     visitorSid: string
     /** Page URL the scan was completed on, for CTM embed_url attribution. */
     embedUrl: string
+    /** IANA timezone — the portal stores it on the onboarding record. */
+    timezone: string
   }
 }
 
@@ -328,6 +339,7 @@ export function buildIntakePayload(a: Answers): IntakePayload {
         typeof localStorage !== 'undefined' ? localStorage.getItem('techgap_src') || '' : '',
       visitorSid: getCtmVisitorSid() ?? '',
       embedUrl: getCtmEmbedUrl() ?? '',
+      timezone: resolveTimezone(),
     },
   }
 }

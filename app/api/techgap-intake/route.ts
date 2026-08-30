@@ -57,6 +57,37 @@ function buildMessage(body: IntakeBody): string {
   return parts.join('\n')
 }
 
+/** Trim to the portal's zod max lengths so a long answer can't 400 the call. */
+const clamp = (v: string, max: number): string | undefined =>
+  v ? v.slice(0, max) : undefined
+
+/**
+ * The portal's POST /api/v1/intake takes a flat contact plus a free-form
+ * `data` bag; the scanner's payload is nested. Map it, and keep the whole
+ * original submission in `data` — the portal stores it verbatim as a knowledge
+ * doc, which is what feeds its onboarding business analysis.
+ */
+function buildPortalBody(body: IntakeBody) {
+  const c = body.contact ?? {}
+  const b = body.business ?? {}
+  const meta = body.meta ?? {}
+
+  return {
+    email: str(c.email),
+    name: clamp(str(c.name), 120),
+    company: clamp(str(b.businessName), 160),
+    website: clamp(str(b.website), 300),
+    phone: clamp(str(c.phone).replace(/\D/g, ''), 40),
+    timezone: clamp(str(meta.timezone), 64),
+    data: {
+      source: 'techgap-scanner',
+      business: body.business ?? {},
+      assessment: body.assessment ?? {},
+      meta: body.meta ?? {},
+    },
+  }
+}
+
 async function forwardToPortal(body: IntakeBody): Promise<{
   attempted: boolean
   ok: boolean
@@ -70,6 +101,14 @@ async function forwardToPortal(body: IntakeBody): Promise<{
     return { attempted: false, ok: false, detail: 'portal env not configured' }
   }
 
+  const portalBody = buildPortalBody(body)
+
+  // The portal provisions a portal user keyed by email, so it cannot accept a
+  // phone-only lead. CTM still takes those.
+  if (!portalBody.email) {
+    return { attempted: false, ok: false, detail: 'no email — portal requires one' }
+  }
+
   try {
     const res = await fetch(url, {
       method: 'POST',
@@ -79,8 +118,15 @@ async function forwardToPortal(body: IntakeBody): Promise<{
         'X-Api-Secret': apiSecret,
         Authorization: `Basic ${Buffer.from(`${apiKey}:${apiSecret}`).toString('base64')}`,
       },
-      body: JSON.stringify(body),
+      body: JSON.stringify(portalBody),
     })
+
+    // 409 = a portal user with this email already exists. The lead is already
+    // in the portal, so this is a returning visitor, not a delivery failure.
+    if (res.status === 409) {
+      console.info('[techgap-intake] portal: lead already exists', portalBody.email)
+      return { attempted: true, ok: true, detail: 'already exists' }
+    }
 
     if (!res.ok) {
       const text = await res.text().catch(() => '')
@@ -88,7 +134,17 @@ async function forwardToPortal(body: IntakeBody): Promise<{
       return { attempted: true, ok: false, detail: `portal ${res.status}` }
     }
 
-    return { attempted: true, ok: true }
+    const created = (await res.json().catch(() => null)) as {
+      clientId?: string
+      emailSent?: boolean
+    } | null
+    if (created && created.emailSent === false) {
+      // Provisioned, but the "your report is ready" mail did not go out.
+      console.warn('[techgap-intake] portal provisioned but email failed', created.clientId)
+      return { attempted: true, ok: true, detail: 'provisioned, invite email failed' }
+    }
+
+    return { attempted: true, ok: true, detail: created?.clientId }
   } catch (err) {
     console.error('[techgap-intake] portal forward failed', (err as Error).message)
     return { attempted: true, ok: false, detail: 'portal unreachable' }
