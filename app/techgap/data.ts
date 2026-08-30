@@ -3,6 +3,8 @@
    answer PATCHes immediately in a real backend; here we persist to localStorage
    and POST the assembled payload at the end. */
 
+import { getCtmEmbedUrl, getCtmVisitorSid } from '@/lib/ctm-client'
+
 export type Answers = {
   // Screen 1 — Website (required)
   hasWebsite: boolean
@@ -278,6 +280,10 @@ export type IntakePayload = {
     userAgent: string
     screensSkipped: string[]
     cardSrc: string
+    /** CTM visitor session id — binds the lead to its Session Data (SOP §5.1). */
+    visitorSid: string
+    /** Page URL the scan was completed on, for CTM embed_url attribution. */
+    embedUrl: string
   }
 }
 
@@ -320,6 +326,8 @@ export function buildIntakePayload(a: Answers): IntakePayload {
       // QR attribution captured on the card page, read back at submit time.
       cardSrc:
         typeof localStorage !== 'undefined' ? localStorage.getItem('techgap_src') || '' : '',
+      visitorSid: getCtmVisitorSid() ?? '',
+      embedUrl: getCtmEmbedUrl() ?? '',
     },
   }
 }
