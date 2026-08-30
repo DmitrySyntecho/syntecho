@@ -57,6 +57,11 @@ const SCREENS = [
 
 const NO_SKIP = new Set(['hero', 'contact', 'industry'])
 
+/** Set once the lead has been handed over at the contact step. */
+const CAPTURED_KEY = 'techgap_captured'
+/** Token behind the "finish it any time" link in the receipt email. */
+const RESUME_KEY = 'techgap_resume_token'
+
 export function TechGapClient() {
   const [answers, setAnswers] = useState<Answers>(emptyAnswers)
   const [index, setIndex] = useState(0)
@@ -67,6 +72,9 @@ export function TechGapClient() {
   const [checkpoints, setCheckpoints] = useState(14)
   const secondsFloor = useRef(45)
   const submittedRef = useRef(false)
+  // The lead is handed over as soon as contacts exist, so an abandoned
+  // questionnaire is still a lead the receipt job can follow up on.
+  const capturedRef = useRef(false)
 
   const current = SCREENS[Math.min(index, SCREENS.length - 1)]
 
@@ -74,7 +82,39 @@ export function TechGapClient() {
     setAnswers((prev) => ({ ...prev, ...patch }))
   }, [])
 
-  const next = useCallback(() => setIndex((i) => Math.min(i + 1, SCREENS.length - 1)), [])
+  const captureContacts = useCallback((a: Answers) => {
+    if (capturedRef.current) return
+    if (!a.email.trim() || a.phone.replace(/\D/g, '').length < 10) return
+    capturedRef.current = true
+    const payload = { ...buildIntakePayload(a), stage: 'contact' as const }
+    fetch('/api/techgap-intake', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      keepalive: true,
+    })
+      .then((r) => r.json())
+      .then((r) => {
+        if (r?.ok) {
+          try {
+            localStorage.setItem(CAPTURED_KEY, '1')
+            if (r.resumeToken) localStorage.setItem(RESUME_KEY, String(r.resumeToken))
+          } catch {}
+        } else {
+          // Let the finishing call create the lead and post to CTM instead.
+          capturedRef.current = false
+        }
+      })
+      .catch(() => {
+        capturedRef.current = false
+      })
+  }, [])
+
+  // Leaving the contact screen is the moment we first have a reachable lead.
+  const next = useCallback(() => {
+    if (current === 'contact') captureContacts(answers)
+    setIndex((i) => Math.min(i + 1, SCREENS.length - 1))
+  }, [current, answers, captureContacts])
   const back = useCallback(() => setIndex((i) => Math.max(0, i - 1)), [])
 
   const skip = useCallback(() => {
@@ -86,9 +126,42 @@ export function TechGapClient() {
     next()
   }, [current, next])
 
+  /* ── Resume from the emailed link (?r=token), any device ── */
+  useEffect(() => {
+    const token = new URLSearchParams(window.location.search).get('r')
+    if (!token) return
+    let cancelled = false
+    fetch(`/api/techgap-resume?token=${encodeURIComponent(token)}`)
+      .then((r) => r.json())
+      .then((r) => {
+        if (cancelled || !r?.ok) return
+        const a = r.answers ?? {}
+        const restored: Partial<Answers> = {
+          ...(a.business ?? {}),
+          ...(a.assessment ?? {}),
+          ...(a.contact ?? {}),
+          email: r.email ?? (a.contact?.email ?? ''),
+        }
+        setAnswers((prev) => ({ ...prev, ...restored }))
+        // Contacts are already with us — this lead is captured.
+        capturedRef.current = true
+        try {
+          localStorage.setItem(CAPTURED_KEY, '1')
+          localStorage.setItem(RESUME_KEY, token)
+        } catch {}
+        // Straight past the screens they already answered.
+        setIndex(SCREENS.indexOf('industry'))
+      })
+      .catch(() => {})
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
   /* ── Resume from localStorage (24h) ── */
   useEffect(() => {
     try {
+      if (localStorage.getItem(CAPTURED_KEY) === '1') capturedRef.current = true
       const raw = localStorage.getItem(STORAGE_KEY)
       if (raw) {
         const parsed = JSON.parse(raw)
@@ -156,8 +229,12 @@ export function TechGapClient() {
     // Fire the lead into the portal exactly once; never block on the network.
     if (!submittedRef.current) {
       submittedRef.current = true
-      const payload = buildIntakePayload(answers)
-      console.log('[v0] techgap intake payload', payload)
+      const base = buildIntakePayload(answers)
+      const payload = {
+        ...base,
+        stage: 'complete' as const,
+        meta: { ...base.meta, earlyCaptured: capturedRef.current },
+      }
       fetch('/api/techgap-intake', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -165,8 +242,7 @@ export function TechGapClient() {
         keepalive: true,
       })
         .then((r) => r.json())
-        .then((r) => console.log('[v0] techgap intake result', r))
-        .catch((e) => console.log('[v0] techgap intake error', e?.message))
+        .catch(() => null)
     }
     setAnalyzing(true)
   }, [answers])
@@ -174,7 +250,10 @@ export function TechGapClient() {
   const restart = useCallback(() => {
     try {
       localStorage.removeItem(STORAGE_KEY)
+      localStorage.removeItem(CAPTURED_KEY)
+      localStorage.removeItem(RESUME_KEY)
     } catch {}
+    capturedRef.current = false
     setAnswers(emptyAnswers)
     setIndex(0)
     setCheckpoints(14)

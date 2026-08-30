@@ -1,5 +1,5 @@
 import { type NextRequest, NextResponse } from 'next/server'
-import { sendToCtm } from '@/lib/ctm-server'
+import { sendToCtm, type CtmSendResult } from '@/lib/ctm-server'
 
 export const runtime = 'nodejs'
 
@@ -24,6 +24,13 @@ export const runtime = 'nodejs'
 type Contact = { name?: string; email?: string; phone?: string }
 
 type IntakeBody = {
+  /**
+   * 'contact' — the visitor has just handed over contacts (screen 2). Capture
+   * them now so an abandoned questionnaire is still a lead.
+   * 'complete' — the questionnaire is finished; the answers join the lead
+   * created earlier. Absent means a single all-at-once submit.
+   */
+  stage?: 'contact' | 'complete'
   contact?: Contact
   business?: Record<string, unknown>
   assessment?: Record<string, unknown>
@@ -88,11 +95,74 @@ function buildPortalBody(body: IntakeBody) {
   }
 }
 
-async function forwardToPortal(body: IntakeBody): Promise<{
+type PortalResult = {
   attempted: boolean
   ok: boolean
   detail?: string
-}> {
+  resumeToken?: string
+}
+
+function portalCreds(): { url: string; apiKey: string; apiSecret: string } | null {
+  const url = process.env.SYNTECH_PORTAL_INTAKE_URL
+  const apiKey = process.env.SYNTECH_PORTAL_API_KEY
+  const apiSecret = process.env.SYNTECH_PORTAL_API_SECRET
+  if (!url || !apiKey || !apiSecret) return null
+  return { url, apiKey, apiSecret }
+}
+
+function portalHeaders(apiKey: string, apiSecret: string): Record<string, string> {
+  return {
+    'Content-Type': 'application/json',
+    'X-Api-Key': apiKey,
+    'X-Api-Secret': apiSecret,
+    Authorization: `Basic ${Buffer.from(`${apiKey}:${apiSecret}`).toString('base64')}`,
+  }
+}
+
+/**
+ * Hand the finished questionnaire to a lead the portal already has. Returns
+ * null when there is no such lead, so the caller can fall back to creating one
+ * (the early capture can fail — offline, ad blocker, portal hiccup).
+ */
+async function patchPortal(body: IntakeBody): Promise<PortalResult | null> {
+  const creds = portalCreds()
+  if (!creds) return { attempted: false, ok: false, detail: 'portal env not configured' }
+
+  const email = str(body.contact?.email)
+  if (!email) return { attempted: false, ok: false, detail: 'no email — portal requires one' }
+
+  try {
+    const res = await fetch(creds.url, {
+      method: 'PATCH',
+      headers: portalHeaders(creds.apiKey, creds.apiSecret),
+      body: JSON.stringify({
+        email,
+        data: {
+          source: 'techgap-scanner',
+          contact: body.contact ?? {},
+          business: body.business ?? {},
+          assessment: body.assessment ?? {},
+          meta: body.meta ?? {},
+        },
+      }),
+    })
+
+    if (res.status === 404) return null // no lead yet — caller creates one
+
+    if (!res.ok) {
+      const text = await res.text().catch(() => '')
+      console.error('[techgap-intake] portal PATCH rejected', res.status, text.slice(0, 500))
+      return { attempted: true, ok: false, detail: `portal PATCH ${res.status}` }
+    }
+
+    return { attempted: true, ok: true, detail: 'questionnaire attached' }
+  } catch (err) {
+    console.error('[techgap-intake] portal PATCH failed', (err as Error).message)
+    return { attempted: true, ok: false, detail: 'portal unreachable' }
+  }
+}
+
+async function forwardToPortal(body: IntakeBody, complete: boolean): Promise<PortalResult> {
   const url = process.env.SYNTECH_PORTAL_INTAKE_URL
   const apiKey = process.env.SYNTECH_PORTAL_API_KEY
   const apiSecret = process.env.SYNTECH_PORTAL_API_SECRET
@@ -118,7 +188,7 @@ async function forwardToPortal(body: IntakeBody): Promise<{
         'X-Api-Secret': apiSecret,
         Authorization: `Basic ${Buffer.from(`${apiKey}:${apiSecret}`).toString('base64')}`,
       },
-      body: JSON.stringify(portalBody),
+      body: JSON.stringify({ ...portalBody, complete }),
     })
 
     // 409 = a portal user with this email already exists. The lead is already
@@ -137,14 +207,9 @@ async function forwardToPortal(body: IntakeBody): Promise<{
     const created = (await res.json().catch(() => null)) as {
       clientId?: string
       emailSent?: boolean
+      resumeToken?: string
     } | null
-    if (created && created.emailSent === false) {
-      // Provisioned, but the "your report is ready" mail did not go out.
-      console.warn('[techgap-intake] portal provisioned but email failed', created.clientId)
-      return { attempted: true, ok: true, detail: 'provisioned, invite email failed' }
-    }
-
-    return { attempted: true, ok: true, detail: created?.clientId }
+    return { attempted: true, ok: true, detail: created?.clientId, resumeToken: created?.resumeToken }
   } catch (err) {
     console.error('[techgap-intake] portal forward failed', (err as Error).message)
     return { attempted: true, ok: false, detail: 'portal unreachable' }
@@ -171,10 +236,17 @@ export async function POST(req: NextRequest) {
   const meta = body?.meta ?? {}
   const business = body?.business ?? {}
   const assessment = body?.assessment ?? {}
+  const stage = body?.stage ?? 'complete'
 
-  // Both sinks get the same lead; neither blocks the other.
-  const [ctm, portal] = await Promise.all([
-    sendToCtm({
+  // CTM takes the lead exactly once, when contacts first arrive — one lead per
+  // person in reporting, and nothing lost when the questionnaire is abandoned.
+  // The finishing call only tops up the portal, which is where the report is
+  // built. When the early call never landed, the finishing call covers for it.
+  const earlyCaptured = meta.earlyCaptured === true
+  const sendCtm = stage === 'contact' || !earlyCaptured
+
+  const ctmPromise: Promise<CtmSendResult> = sendCtm
+    ? sendToCtm({
       caller_name: name,
       email,
       phone_number: phone,
@@ -195,9 +267,17 @@ export async function POST(req: NextRequest) {
         job_value: str(assessment.jobValue),
         card_src: str(meta.cardSrc),
       },
-    }),
-    forwardToPortal(body),
-  ])
+      })
+    : Promise.resolve({ ok: false, error: 'skipped — captured at contact step' })
+
+  // 'complete' tops up the lead created at the contact step; if the portal has
+  // no such lead (early call failed), fall back to creating it outright.
+  const portalPromise: Promise<PortalResult> =
+    stage === 'complete'
+      ? patchPortal(body).then((r) => r ?? forwardToPortal(body, true))
+      : forwardToPortal(body, false)
+
+  const [ctm, portal] = await Promise.all([ctmPromise, portalPromise])
 
   const delivered: string[] = []
   if (ctm.ok) delivered.push('ctm')
@@ -227,11 +307,18 @@ export async function POST(req: NextRequest) {
     console.warn('[techgap-intake] portal leg failed:', portal.detail)
   }
 
-  console.info('[techgap-intake] lead delivered via', delivered.join('+'), email || phone)
+  console.info(
+    `[techgap-intake] ${stage} lead delivered via`,
+    delivered.join('+'),
+    email || phone,
+  )
 
   return NextResponse.json({
     ok: true,
+    stage,
     delivered,
+    // The site stores this and puts it behind the "finish it any time" link.
+    resumeToken: portal.resumeToken,
     ctm: ctm.ok ? { refId: ctm.refId, sessionBound: ctm.sessionBound } : { error: ctm.error },
     portal: portal.attempted ? { ok: portal.ok, detail: portal.detail } : { skipped: true },
   })
