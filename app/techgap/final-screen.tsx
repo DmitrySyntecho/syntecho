@@ -166,13 +166,13 @@ export function FinalScreen({
           <div className="tg-step">
             <Check size={18} className="tg-step__icon" />
             <span>
-              <span className="tg-b">Report in your inbox within the hour</span> — sent to {email}.
+              <span className="tg-b">Report in your inbox within one business day</span> — sent to {email}. We go through your answers personally first.
             </span>
           </div>
           <div className="tg-step">
             <MessageCircleWarning size={18} className="tg-step__icon" />
             <span>
-              Not there in 60 minutes? Check spam — then call us, that means{' '}
+              Nothing within a business day? Check spam — then call us, that means{' '}
               <span className="tg-em">our own system has a gap.</span>
             </span>
           </div>

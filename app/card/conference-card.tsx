@@ -182,7 +182,7 @@ export function ConferenceCard({ person }: { person: Person }) {
             Get My Free Pulse Check <ArrowRight size={20} strokeWidth={2.2} />
           </a>
           <p className="confcard__bridge-micro">
-            Takes about 90 seconds · Report in your inbox within the hour
+            Takes about 90 seconds · Report in your inbox within one business day
           </p>
         </section>
 

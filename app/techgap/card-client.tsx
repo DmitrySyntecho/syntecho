@@ -183,7 +183,7 @@ export function CardClient() {
               color: 'var(--tg-faint)',
             }}
           >
-            <Clock size={13} /> Takes about 90 seconds · Free report within the hour
+            <Clock size={13} /> Takes about 90 seconds · Free report within one business day
           </span>
         </div>
 

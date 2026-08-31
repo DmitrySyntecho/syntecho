@@ -568,8 +568,8 @@ function Screen({
           <Eyebrow icon={Building2}>About your business</Eyebrow>
           <Title>Where should we send your report?</Title>
           <Desc>
-            We already started scanning. Tell us where to send it — your full report lands in{' '}
-            <span className="tg-b">your inbox within the hour.</span>
+            We already started scanning. Tell us where to send it — we review your answers personally and{' '}
+            <span className="tg-b">come back within one business day.</span>
           </Desc>
         </div>
         <input
@@ -1027,7 +1027,7 @@ function Hero({
         >
           Answer a few questions. We&apos;ll map the manual work, the disconnected systems, and{' '}
           <span className="tg-em">what it costs you every month</span> —{' '}
-          <span className="tg-b">free report in your inbox within the hour.</span>
+          <span className="tg-b">free report in your inbox within one business day.</span>
         </p>
       </div>
 
