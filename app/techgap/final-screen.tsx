@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Check, MessageCircleWarning, PhoneCall, ArrowRight, UserPlus } from 'lucide-react'
 import MuxPlayer from '@mux/mux-player-react'
 import { Answers, VALUE_STACK, VALUE_STACK_TOTAL } from './data'
@@ -44,14 +44,9 @@ export function FinalScreen({
   answers: Answers
   onRestart: () => void
 }) {
-  const [contactSaved, setContactSaved] = useState(false)
-
-  // Reflect a Save that happened on the Card Page (Saved ✓).
-  useEffect(() => {
-    try {
-      setContactSaved(localStorage.getItem('techgap_contact_saved') === '1')
-    } catch {}
-  }, [])
+  // Transient "Saved ✓" confirmation only — the button stays usable so the
+  // contact can be saved again on every tap.
+  const [justSaved, setJustSaved] = useState(false)
 
   const email = answers.email?.trim() || 'your inbox'
 
@@ -69,10 +64,8 @@ export function FinalScreen({
       a.remove()
       setTimeout(() => URL.revokeObjectURL(url), 1000)
     }
-    try {
-      localStorage.setItem('techgap_contact_saved', '1')
-    } catch {}
-    setContactSaved(true)
+    setJustSaved(true)
+    window.setTimeout(() => setJustSaved(false), 2500)
   }
 
   const openBooking = () => {
@@ -314,13 +307,8 @@ Marc LoPresti, CEO of Market Rebellion — on working with Syntecho.
             <span className="tg-em">We&apos;ve already done the homework.</span>
           </p>
 
-          <button
-            className="tg-btn tg-btn--ghost"
-            onClick={saveContact}
-            disabled={contactSaved}
-            style={{ opacity: contactSaved ? 0.7 : 1 }}
-          >
-            {contactSaved ? (
+          <button className="tg-btn tg-btn--ghost" onClick={saveContact} aria-live="polite">
+            {justSaved ? (
               <>
                 <Check size={18} /> Saved
               </>

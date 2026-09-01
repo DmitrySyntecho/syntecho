@@ -290,6 +290,16 @@ export function TechGapClient() {
     <main className="techgap">
       <div className="tg-backdrop" aria-hidden>
         <div className="tg-grid-bg" />
+        {showConsole && (
+          <div className="tg-radar">
+            <div className="tg-radar__rings" />
+            <div className="tg-radar__beam" />
+            {/* Remounts on every question change → replays the ping animation.
+                This is the one intentional "signal" moment; the sweep behind it
+                is kept very faint so the form stays the focus. */}
+            <span key={index} className="tg-ping" />
+          </div>
+        )}
         <div className="tg-aurora" />
       </div>
       <div
@@ -382,10 +392,10 @@ export function TechGapClient() {
               flex: 1,
               display: 'flex',
               flexDirection: 'column',
-              /* Anchor to top, not center: centering re-positions every step to
-                 its own height, so a short->tall step (or the animated console
-                 changing height) visibly jumps the buttons. Top-align is stable. */
-              justifyContent: 'flex-start',
+              /* Center the question in the remaining space so it reads as the
+                 main element on every step. The console above is now a slim
+                 fixed strip, so centering no longer causes the old jitter. */
+              justifyContent: 'center',
               paddingBottom: '1rem',
             }}
           >

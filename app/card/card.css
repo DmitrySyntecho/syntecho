@@ -6,6 +6,10 @@
   --cc-faint: #6b6b74;
   --cc-accent: #7c3aed;
   --cc-accent-hi: #9f67ff;
+  /* Secondary accent — used only for the Pulse Check CTA so it reads as a
+     distinct "next step" apart from the violet contact actions. */
+  --cc-cyan: #22d3ee;
+  --cc-cyan-deep: #0891b2;
   --cc-border: rgba(255, 255, 255, 0.09);
 
   min-height: 100dvh;
@@ -142,6 +146,13 @@
 }
 .confcard__btn--primary:hover { filter: brightness(1.06); }
 
+.confcard__btn--pulse {
+  background: linear-gradient(180deg, var(--cc-cyan), var(--cc-cyan-deep));
+  color: #04141a;
+  box-shadow: 0 12px 30px -10px rgba(34, 211, 238, 0.6);
+}
+.confcard__btn--pulse:hover { filter: brightness(1.06); }
+
 .confcard__btn--saved {
   background: rgba(124, 58, 237, 0.14);
   color: var(--cc-accent-hi);
@@ -203,12 +214,12 @@
 /* AI-readiness bridge — visually distinct block */
 .confcard__bridge {
   width: 100%;
-  margin-top: 0.5rem;
+  margin-top: 0.25rem;
   padding: 1.25rem 1.1rem 1.35rem;
   border-radius: 18px;
-  border: 1px solid rgba(124, 58, 237, 0.35);
+  border: 1px solid rgba(34, 211, 238, 0.4);
   background:
-    radial-gradient(120% 120% at 50% 0%, rgba(124, 58, 237, 0.16), transparent 65%),
+    radial-gradient(120% 120% at 50% 0%, rgba(34, 211, 238, 0.14), transparent 65%),
     var(--cc-surface);
   display: flex;
   flex-direction: column;
@@ -222,6 +233,13 @@
   line-height: 1.4;
   color: var(--cc-text);
   text-wrap: balance;
+}
+.confcard__bridge-sub {
+  margin: -0.35rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--cc-muted);
+  text-wrap: pretty;
 }
 .confcard__bridge-micro {
   margin: 0;

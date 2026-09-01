@@ -1,71 +1,19 @@
 'use client'
 
-import { useEffect, useState } from 'react'
-import {
-  Check,
-  UserPlus,
-  MessageSquare,
-  Phone,
-  Mail,
-  Globe,
-  Instagram,
-  Linkedin,
-  ArrowRight,
-  type LucideIcon,
-} from 'lucide-react'
+import { useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { Check, UserPlus, ArrowRight } from 'lucide-react'
 import type { Person } from './people'
 
 // Relative so it resolves on any deployment (preview + prod), never a dead
 // absolute link to a page that isn't live yet. Same pulse flow for everyone.
 const SCAN = '/pulse'
 
-type Row = { icon: LucideIcon; label: string; href: string; event: string; external?: boolean }
-
-function buildRows(person: Person): Row[] {
-  const rows: Row[] = []
-  if (person.phone) {
-    rows.push({ icon: Phone, label: 'Call', href: `tel:${person.phone}`, event: 'call' })
-  }
-  rows.push({ icon: Mail, label: 'Email', href: `mailto:${person.email}`, event: 'email' })
-  rows.push({
-    icon: Globe,
-    label: person.website.replace(/^https?:\/\//, ''),
-    href: person.website,
-    event: 'website',
-    external: true,
-  })
-  if (person.instagram) {
-    rows.push({
-      icon: Instagram,
-      label: 'Instagram',
-      href: person.instagram,
-      event: 'instagram',
-      external: true,
-    })
-  }
-  if (person.linkedin) {
-    rows.push({
-      icon: Linkedin,
-      label: 'LinkedIn',
-      href: person.linkedin,
-      event: 'linkedin',
-      external: true,
-    })
-  }
-  return rows
-}
-
 export function ConferenceCard({ person }: { person: Person }) {
-  const [saved, setSaved] = useState(false)
-
-  // Per-person save flag so saving one card doesn't mark another as saved.
-  const savedKey = `card_contact_saved_${person.slug}`
-
-  useEffect(() => {
-    try {
-      setSaved(localStorage.getItem(savedKey) === '1')
-    } catch {}
-  }, [savedKey])
+  const router = useRouter()
+  // Transient "Saved ✓" confirmation only — the button always stays a working
+  // download link so the contact can be saved again on every visit/tap.
+  const [justSaved, setJustSaved] = useState(false)
 
   function track(event: string) {
     try {
@@ -79,22 +27,16 @@ export function ConferenceCard({ person }: { person: Person }) {
   }
 
   function onSave() {
-    try {
-      localStorage.setItem(savedKey, '1')
-    } catch {}
-    setSaved(true)
+    // Let the vCard download / contact sheet fire first, flash "Saved ✓", then
+    // send them straight to the Pulse Check so they can't miss it (the CTA can
+    // sit below the fold). Returning to the card resets the button, so saving
+    // again always works.
+    setJustSaved(true)
     track('contact_saved')
+    window.setTimeout(() => {
+      router.push(SCAN)
+    }, 900)
   }
-
-  // Ends mid-sentence so they type their name and hit send — capturing THEIR
-  // number. ?&body= works on both iOS and Android.
-  const smsHref = person.phone
-    ? `sms:${person.phone}?&body=${encodeURIComponent(
-        `Hi ${person.firstName} — great meeting you! This is `,
-      )}`
-    : undefined
-
-  const rows = buildRows(person)
 
   return (
     <main className="confcard">
@@ -124,62 +66,39 @@ export function ConferenceCard({ person }: { person: Person }) {
         </div>
 
         <div className="confcard__actions">
-          {saved ? (
-            <span className="confcard__btn confcard__btn--saved" aria-live="polite">
-              <Check size={20} strokeWidth={2.5} /> Saved
-            </span>
-          ) : (
-            <a
-              className="confcard__btn confcard__btn--primary"
-              href={person.vcf}
-              download={person.vcfDownloadName}
-              onClick={onSave}
-            >
-              <UserPlus size={20} strokeWidth={2.2} /> Save My Contact
-            </a>
-          )}
-          {smsHref && (
-            <a
-              className="confcard__btn confcard__btn--outline"
-              href={smsHref}
-              onClick={() => track('text_me')}
-            >
-              <MessageSquare size={20} strokeWidth={2.2} /> Text Me — So I Have Your Number
-            </a>
-          )}
+          <a
+            className="confcard__btn confcard__btn--primary"
+            href={person.vcf}
+            download={person.vcfDownloadName}
+            onClick={onSave}
+            aria-live="polite"
+          >
+            {justSaved ? (
+              <>
+                <Check size={20} strokeWidth={2.5} /> Saved
+              </>
+            ) : (
+              <>
+                <UserPlus size={20} strokeWidth={2.2} /> Save My Contact
+              </>
+            )}
+          </a>
         </div>
-
-        <ul className="confcard__list">
-          {rows.map((r) => {
-            const Icon = r.icon
-            return (
-              <li key={r.event}>
-                <a
-                  className="confcard__row"
-                  href={r.href}
-                  onClick={() => track(r.event)}
-                  {...(r.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                >
-                  <span className="confcard__row-icon" aria-hidden>
-                    <Icon size={20} strokeWidth={2} />
-                  </span>
-                  <span className="confcard__row-label">{r.label}</span>
-                </a>
-              </li>
-            )
-          })}
-        </ul>
 
         <section className="confcard__bridge">
           <p className="confcard__bridge-line">How ready is your business for AI?</p>
+          <p className="confcard__bridge-sub">
+            Most aren&apos;t — their data lives in inboxes, spreadsheets, and someone&apos;s head.
+            Find out where you stand.
+          </p>
           <a
-            className="confcard__btn confcard__btn--primary"
+            className="confcard__btn confcard__btn--pulse"
             href={SCAN}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => track('pulse_check')}
           >
-            Get My Free Pulse Check <ArrowRight size={20} strokeWidth={2.2} />
+            Get My AI Readiness Score <ArrowRight size={20} strokeWidth={2.2} />
           </a>
           <p className="confcard__bridge-micro">
             Takes about 90 seconds · Report in your inbox within one business day
