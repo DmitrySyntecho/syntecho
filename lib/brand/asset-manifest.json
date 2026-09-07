@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "generator": "scripts/generate-brand-assets.mjs",
+    "note": "Generated file — do not edit by hand."
+  },
+  "banners": [
+    {
+      "id": "banner-16x9-infrastructure",
+      "kind": "banner",
+      "label": "Leaderboard / YouTube pre-roll",
+      "ratio": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "src": "/brand/banners/banner-16x9-infrastructure.png",
+      "plate": "/brand/banners/plates/plate-16x9-infrastructure.jpg",
+      "content": {
+        "eyebrow": "Enterprise software",
+        "headline": "Systems that hold\nwhen you scale",
+        "body": "Custom software, integrations and AI infrastructure — built by senior engineers who stay accountable through delivery.",
+        "offer": "Free architecture review — 45 minutes",
+        "cta": "Get a Quote"
+      },
+      "bytes": 2114726
+    },
+    {
+      "id": "banner-1x1-consulting",
+      "kind": "banner",
+      "label": "Feed square",
+      "ratio": "1:1",
+      "width": 1080,
+      "height": 1080,
+      "src": "/brand/banners/banner-1x1-consulting.png",
+      "plate": "/brand/banners/plates/plate-1x1-portrait.jpg",
+      "content": {
+        "eyebrow": "IT consulting",
+        "headline": "Your stack\nshouldn’t need\na babysitter",
+        "body": "We audit, integrate and automate the systems you already run.",
+        "offer": "Free 45-min technology gap review",
+        "cta": "Book a Call"
+      },
+      "bytes": 911985
+    },
+    {
+      "id": "banner-4x5-analytics",
+      "kind": "banner",
+      "label": "Portrait feed post",
+      "ratio": "4:5",
+      "width": 1080,
+      "height": 1350,
+      "src": "/brand/banners/banner-4x5-analytics.png",
+      "plate": "/brand/banners/plates/plate-4x5-product.jpg",
+      "content": {
+        "eyebrow": "Data & analytics",
+        "headline": "From scattered data\nto decisions",
+        "body": "One dashboard for the numbers your team actually acts on — wired to the tools you already pay for.",
+        "offer": "First dashboard live in 30 days",
+        "cta": "See How It Works"
+      },
+      "bytes": 633075
+    },
+    {
+      "id": "banner-9x16-automation",
+      "kind": "banner",
+      "label": "Story / Reel",
+      "ratio": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "src": "/brand/banners/banner-9x16-automation.png",
+      "plate": "/brand/banners/plates/plate-9x16-abstract.jpg",
+      "content": {
+        "eyebrow": "AI automation",
+        "headline": "Automate the work\nnobody wants",
+        "body": "AI agents that handle intake, routing and follow-up — inside the tools your team already opens every morning.",
+        "offer": "Free automation scan",
+        "cta": "Start the Scan"
+      },
+      "bytes": 797087
+    }
+  ],
+  "social": [
+    {
+      "id": "social-1080x1080-automation",
+      "kind": "social",
+      "label": "Instagram / LinkedIn feed square",
+      "ratio": "1080×1080",
+      "width": 1080,
+      "height": 1080,
+      "src": "/brand/social/social-1080x1080-automation.png",
+      "plate": "/brand/banners/plates/plate-1x1-abstract.jpg",
+      "content": {
+        "eyebrow": "AI automation",
+        "headline": "Automate the work\nnobody wants",
+        "body": "AI agents for intake, routing and follow-up.",
+        "offer": "Free automation scan",
+        "cta": "Start the Scan"
+      },
+      "note": "Headline drops to two lines, body to one sentence. CTA stays a full pill.",
+      "bytes": 448128
+    },
+    {
+      "id": "social-1080x1350-automation",
+      "kind": "social",
+      "label": "Instagram portrait (4:5)",
+      "ratio": "1080×1350",
+      "width": 1080,
+      "height": 1350,
+      "src": "/brand/social/social-1080x1350-automation.png",
+      "plate": "/brand/banners/plates/plate-4x5-abstract.jpg",
+      "content": {
+        "eyebrow": "AI automation",
+        "headline": "Automate the work\nnobody wants",
+        "body": "AI agents that handle intake, routing and follow-up — inside the tools your team already opens every morning.",
+        "offer": "Free automation scan",
+        "cta": "Start the Scan"
+      },
+      "note": "The extra height buys back the full body copy and a larger headline.",
+      "bytes": 645070
+    },
+    {
+      "id": "social-1080x1920-automation",
+      "kind": "social",
+      "label": "Story / Reel — safe-zone aware",
+      "ratio": "1080×1920",
+      "width": 1080,
+      "height": 1920,
+      "src": "/brand/social/social-1080x1920-automation.png",
+      "plate": "/brand/banners/plates/plate-9x16-abstract.jpg",
+      "content": {
+        "eyebrow": "AI automation",
+        "headline": "Automate the work\nnobody wants",
+        "body": "AI agents that handle intake, routing and follow-up — inside the tools your team already opens every morning.",
+        "offer": "Free automation scan",
+        "cta": "Start the Scan"
+      },
+      "note": "Stack lifted clear of the bottom 250 px so the platform UI never covers the CTA.",
+      "bytes": 797834
+    },
+    {
+      "id": "social-1200x628-automation",
+      "kind": "social",
+      "label": "Link preview / LinkedIn single image",
+      "ratio": "1200×628",
+      "width": 1200,
+      "height": 628,
+      "src": "/brand/social/social-1200x628-automation.png",
+      "plate": "/brand/banners/plates/plate-16x9-abstract.jpg",
+      "content": {
+        "eyebrow": "AI automation",
+        "headline": "Automate the work\nnobody wants",
+        "body": "AI agents for intake, routing and follow-up — in the tools you already use.",
+        "offer": "Free automation scan",
+        "cta": "Start the Scan"
+      },
+      "note": "Rotated to a left column — a centre-cropped square would lose the CTA entirely.",
+      "bytes": 475584
+    }
+  ],
+  "plates": [
+    {
+      "slug": "plate-16x9-abstract",
+      "src": "/brand/banners/plates/plate-16x9-abstract.jpg",
+      "preview": "/brand/banners/plates/preview/plate-16x9-abstract.webp",
+      "width": 2752,
+      "height": 1536,
+      "ratio": "16:9"
+    },
+    {
+      "slug": "plate-16x9-infrastructure",
+      "src": "/brand/banners/plates/plate-16x9-infrastructure.jpg",
+      "preview": "/brand/banners/plates/preview/plate-16x9-infrastructure.webp",
+      "width": 2752,
+      "height": 1536,
+      "ratio": "16:9"
+    },
+    {
+      "slug": "plate-1x1-abstract",
+      "src": "/brand/banners/plates/plate-1x1-abstract.jpg",
+      "preview": "/brand/banners/plates/preview/plate-1x1-abstract.webp",
+      "width": 2048,
+      "height": 2048,
+      "ratio": "1:1"
+    },
+    {
+      "slug": "plate-1x1-portrait",
+      "src": "/brand/banners/plates/plate-1x1-portrait.jpg",
+      "preview": "/brand/banners/plates/preview/plate-1x1-portrait.webp",
+      "width": 2048,
+      "height": 2048,
+      "ratio": "1:1"
+    },
+    {
+      "slug": "plate-4x5-abstract",
+      "src": "/brand/banners/plates/plate-4x5-abstract.jpg",
+      "preview": "/brand/banners/plates/preview/plate-4x5-abstract.webp",
+      "width": 1856,
+      "height": 2304,
+      "ratio": "4:5"
+    },
+    {
+      "slug": "plate-4x5-product",
+      "src": "/brand/banners/plates/plate-4x5-product.jpg",
+      "preview": "/brand/banners/plates/preview/plate-4x5-product.webp",
+      "width": 1856,
+      "height": 2304,
+      "ratio": "4:5"
+    },
+    {
+      "slug": "plate-9x16-abstract",
+      "src": "/brand/banners/plates/plate-9x16-abstract.jpg",
+      "preview": "/brand/banners/plates/preview/plate-9x16-abstract.webp",
+      "width": 1536,
+      "height": 2752,
+      "ratio": "9:16"
+    }
+  ],
+  "kit": {
+    "src": "/brand/syntecho-brand-kit.zip",
+    "bytes": 10871502,
+    "count": 74
+  }
+}

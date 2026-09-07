@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-  generator: 'v0.app',
   metadataBase: new URL('https://www.syntecho.com'),
   alternates: {
     canonical: '/',

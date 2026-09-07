@@ -304,6 +304,10 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
             <Link href="/sitemap-page" className="text-foreground/40 transition-colors hover:text-primary">
               Sitemap
             </Link>
+            <span className="text-foreground/20">|</span>
+            <Link href="/styleguide" className="text-foreground/40 transition-colors hover:text-primary">
+              Style Guide
+            </Link>
           </div>
         </div>
       </div>

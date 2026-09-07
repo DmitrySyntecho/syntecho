@@ -1,0 +1,162 @@
+/**
+ * Syntecho design tokens
+ *
+ * Generated from app/globals.css by scripts/generate-design-tokens.mjs.
+ * Drop-in for any surface that needs the brand outside this Next app
+ * (email, Framer, a partner site). Colours keep their authored oklch()
+ * values; the sRGB hex equivalent is in the trailing comment.
+ */
+
+:root {
+  /* ── Typography ── */
+  --syntecho-font-sans: 'Geist', 'Geist Fallback';
+  --syntecho-font-mono: 'Geist Mono', 'Geist Mono Fallback';
+
+  /* ── Colour · light ── */
+  /* Primary */
+  --primary: #7C3AED;
+  --primary-foreground: oklch(0.99 0 0); /* #FCFCFC */
+  --ring: #7C3AED;
+  /* Surface & Neutrals */
+  --background: oklch(0.985 0.002 285); /* #FAFAFB */
+  --foreground: oklch(0.15 0.02 285); /* #0A0A13 */
+  --card: oklch(1 0 0); /* #FFFFFF */
+  --card-foreground: oklch(0.15 0.02 285); /* #0A0A13 */
+  --popover: oklch(1 0 0); /* #FFFFFF */
+  --secondary: oklch(0.96 0.005 285); /* #F1F1F5 */
+  --secondary-foreground: oklch(0.25 0.02 285); /* #20202B */
+  --muted: oklch(0.96 0.005 285); /* #F1F1F5 */
+  --muted-foreground: oklch(0.45 0.015 285); /* #54545E */
+  --border: oklch(0.9 0.01 285); /* #DDDDE5 */
+  --input: oklch(0.95 0.005 285); /* #EEEEF2 */
+  /* Accent & Data */
+  --accent: #7C3AED;
+  --accent-foreground: oklch(0.99 0 0); /* #FCFCFC */
+  --chart-1: #7C3AED;
+  --chart-2: oklch(0.65 0.18 195); /* #00AEB1 */
+  --chart-3: oklch(0.58 0.22 310); /* #A245D9 */
+  --chart-4: oklch(0.62 0.2 250); /* #0087F8 */
+  --chart-5: oklch(0.55 0.18 340); /* #B13B92 */
+  /* Status */
+  --destructive: oklch(0.55 0.25 27); /* #DF0000 */
+  --destructive-foreground: oklch(0.99 0 0); /* #FCFCFC */
+
+  /* ── Radius ── */
+  --radius: 0.75rem;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* ── Logo palette (from the mark itself) ── */
+  --syntecho-logo-d28aff: #D28AFF; /* Orchid — the mark’s brightest facet and the wordmark “ntecho” */
+  --syntecho-logo-7122a3: #7122A3; /* Royal purple — the deep core facet */
+  --syntecho-logo-835a9d: #835A9D; /* Muted plum — mid-tone facets */
+  --syntecho-logo-0cd8d8: #0CD8D8; /* Electric cyan — the accent facet */
+  --syntecho-logo-8860f6: #8860F6; /* Periwinkle — lower wing facet */
+  --syntecho-logo-0db1b1: #0DB1B1; /* Deep teal — the tail facet */
+  --syntecho-logo-89cee2: #89CEE2; /* Ice blue — the highest tip */
+  --syntecho-logo-8d7eff: #8D7EFF; /* Wordmark violet — the “Sy” lockup */
+  --syntecho-logo-8274ea: #8274EA; /* Tagline violet — the sub-line under the wordmark */
+  --syntecho-logo-0d0b1a: #0D0B1A; /* Ink — the favicon tile and darkest brand ground */
+
+  /* ── Gradients ── */
+  --syntecho-brand-hairline: linear-gradient(90deg, oklch(0.65 0.18 195), oklch(0.52 0.24 290), oklch(0.58 0.22 310));
+  --syntecho-gradient-text: linear-gradient(135deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310));
+  --syntecho-gradient-text-purple: linear-gradient(135deg, oklch(0.58 0.23 290), oklch(0.65 0.2 310));
+  --syntecho-gradient-text-bright: linear-gradient(135deg, oklch(0.78 0.18 220), oklch(0.65 0.28 290), oklch(0.72 0.22 310));
+}
+
+.dark {
+  /* ── Colour · dark ── */
+  /* Primary */
+  --primary: #7C3AED;
+  --primary-foreground: oklch(0.99 0 0); /* #FCFCFC */
+  --ring: #7C3AED;
+  /* Surface & Neutrals */
+  --background: oklch(0.985 0.002 285); /* #FAFAFB */
+  --foreground: oklch(0.15 0.02 285); /* #0A0A13 */
+  --card: oklch(1 0 0); /* #FFFFFF */
+  --card-foreground: oklch(0.15 0.02 285); /* #0A0A13 */
+  --popover: oklch(1 0 0); /* #FFFFFF */
+  --secondary: oklch(0.96 0.005 285); /* #F1F1F5 */
+  --secondary-foreground: oklch(0.25 0.02 285); /* #20202B */
+  --muted: oklch(0.96 0.005 285); /* #F1F1F5 */
+  --muted-foreground: oklch(0.45 0.015 285); /* #54545E */
+  --border: oklch(0.9 0.01 285); /* #DDDDE5 */
+  --input: oklch(0.95 0.005 285); /* #EEEEF2 */
+  /* Accent & Data */
+  --accent: #7C3AED;
+  --accent-foreground: oklch(0.99 0 0); /* #FCFCFC */
+  --chart-1: #7C3AED;
+  --chart-2: oklch(0.65 0.18 195); /* #00AEB1 */
+  --chart-3: oklch(0.58 0.22 310); /* #A245D9 */
+  --chart-4: oklch(0.62 0.2 250); /* #0087F8 */
+  --chart-5: oklch(0.55 0.18 340); /* #B13B92 */
+  /* Status */
+  --destructive: oklch(0.55 0.25 27); /* #DF0000 */
+  --destructive-foreground: oklch(0.99 0 0); /* #FCFCFC */
+}
+
+/* ── Signature effects ── */
+
+/* Sticky header, mega-menu panels and the mobile drawer. */
+.glass {
+  background: oklch(0.98 0.002 285 / 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Static double-radius violet halo for featured cards. */
+.glow-purple {
+  box-shadow: 0 0 24px oklch(0.58 0.23 290 / 0.15), 0 0 48px oklch(0.58 0.23 290 / 0.05);
+}
+
+/* 1px violet border at 30% for outlined panels. */
+.glow-border {
+  border: 1px solid oklch(0.58 0.23 290 / 0.3);
+}
+
+/* Dark-section card hover — border warms, halo blooms. */
+.card-glow:hover {
+  border-color: oklch(0.58 0.23 290 / 0.4);
+  box-shadow: 0 0 24px oklch(0.58 0.23 290 / 0.12), 0 0 48px oklch(0.58 0.23 290 / 0.04);
+}
+
+/* Light-section card hover — a single softer shadow. */
+.card-light-glow:hover {
+  border-color: oklch(0.58 0.23 290 / 0.4);
+  box-shadow: 0 4px 24px oklch(0.58 0.23 290 / 0.1);
+}
+
+/* 4rem engineering graph paper behind hero sections. */
+.grid-pattern {
+  background-image:
+  linear-gradient(to right, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px),
+  linear-gradient(to bottom, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}
+
+/* 20px dot field — the quieter background texture. */
+.dot-grid {
+  background-image: radial-gradient(circle, oklch(0.7 0.02 285 / 0.4) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Radial fade that dissolves imagery into the page background. */
+.vignette {
+  background: radial-gradient(ellipse at center, transparent 0%, var(--background) 70%);
+}
+
+/* ── Keyframes ── */
+
+@keyframes cta-attention {
+  0%   { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0.5); }
+  70%  { box-shadow: 0 0 0 10px oklch(0.58 0.23 290 / 0); }
+  100% { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0); }
+}
+
+@keyframes hero-connector-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

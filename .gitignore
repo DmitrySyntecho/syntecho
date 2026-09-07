@@ -14,3 +14,6 @@ node_modules/
 
 # Build artifacts
 *.tsbuildinfo
+
+# Local dev artifacts (font cache, verification screenshots)
+scripts/.cache/

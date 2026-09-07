@@ -44,7 +44,7 @@ export function ConferenceCard({ person }: { person: Person }) {
         <div className="confcard__photo">
           {person.photo ? (
             <img
-              src={person.photo || '/placeholder.svg'}
+              src={person.photo}
               alt={`${person.name}, Syntecho`}
               width={148}
               height={148}

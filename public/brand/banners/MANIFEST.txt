@@ -1,0 +1,10 @@
+Generated banners
+
+- /brand/banners/banner-16x9-infrastructure.png  1920×1080  Leaderboard / YouTube pre-roll
+- /brand/banners/banner-1x1-consulting.png  1080×1080  Feed square
+- /brand/banners/banner-4x5-analytics.png  1080×1350  Portrait feed post
+- /brand/banners/banner-9x16-automation.png  1080×1920  Story / Reel
+- /brand/social/social-1080x1080-automation.png  1080×1080  Instagram / LinkedIn feed square
+- /brand/social/social-1080x1350-automation.png  1080×1350  Instagram portrait (4:5)
+- /brand/social/social-1080x1920-automation.png  1080×1920  Story / Reel — safe-zone aware
+- /brand/social/social-1200x628-automation.png  1200×628  Link preview / LinkedIn single image

@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "brand": "Syntecho",
+    "tagline": "Custom Software Development Company",
+    "generatedFrom": [
+      "app/globals.css",
+      "public/images/syntecho-logo.svg",
+      "app/icon.svg",
+      "app/layout.tsx"
+    ],
+    "generator": "scripts/generate-design-tokens.mjs",
+    "note": "Generated file — do not edit by hand. Change globals.css and re-run the generator."
+  },
+  "palette": [
+    {
+      "id": "primary",
+      "name": "Primary",
+      "blurb": "The violet the whole brand leans on — every CTA, link, active state and focus ring.",
+      "tokens": [
+        "--primary",
+        "--primary-foreground",
+        "--ring"
+      ],
+      "colors": [
+        {
+          "token": "--primary",
+          "light": {
+            "name": "--primary",
+            "css": "var(--primary)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 5.46
+          },
+          "dark": {
+            "name": "--primary",
+            "css": "var(--primary)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 5.46
+          }
+        },
+        {
+          "token": "--primary-foreground",
+          "light": {
+            "name": "--primary-foreground",
+            "css": "var(--primary-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.02
+          },
+          "dark": {
+            "name": "--primary-foreground",
+            "css": "var(--primary-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.02
+          }
+        },
+        {
+          "token": "--ring",
+          "light": {
+            "name": "--ring",
+            "css": "var(--ring)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 5.46
+          },
+          "dark": {
+            "name": "--ring",
+            "css": "var(--ring)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 5.46
+          }
+        }
+      ]
+    },
+    {
+      "id": "surface",
+      "name": "Surface & Neutrals",
+      "blurb": "The page, the cards and the text on them. Near-neutral with a constant 285° violet cast.",
+      "tokens": [
+        "--background",
+        "--foreground",
+        "--card",
+        "--card-foreground",
+        "--popover",
+        "--secondary",
+        "--secondary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--border",
+        "--input"
+      ],
+      "colors": [
+        {
+          "token": "--background",
+          "light": {
+            "name": "--background",
+            "css": "var(--background)",
+            "raw": "oklch(0.985 0.002 285)",
+            "hex": "#FAFAFB",
+            "rgb": "rgb(250, 250, 251)",
+            "hsl": "hsl(240, 11%, 98%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1
+          },
+          "dark": {
+            "name": "--background",
+            "css": "var(--background)",
+            "raw": "oklch(0.985 0.002 285)",
+            "hex": "#FAFAFB",
+            "rgb": "rgb(250, 250, 251)",
+            "hsl": "hsl(240, 11%, 98%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1
+          }
+        },
+        {
+          "token": "--foreground",
+          "light": {
+            "name": "--foreground",
+            "css": "var(--foreground)",
+            "raw": "oklch(0.15 0.02 285)",
+            "hex": "#0A0A13",
+            "rgb": "rgb(10, 10, 19)",
+            "hsl": "hsl(240, 31%, 6%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 18.89
+          },
+          "dark": {
+            "name": "--foreground",
+            "css": "var(--foreground)",
+            "raw": "oklch(0.15 0.02 285)",
+            "hex": "#0A0A13",
+            "rgb": "rgb(10, 10, 19)",
+            "hsl": "hsl(240, 31%, 6%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 18.89
+          }
+        },
+        {
+          "token": "--card",
+          "light": {
+            "name": "--card",
+            "css": "var(--card)",
+            "raw": "oklch(1 0 0)",
+            "hex": "#FFFFFF",
+            "rgb": "rgb(255, 255, 255)",
+            "hsl": "hsl(0, 0%, 100%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.04
+          },
+          "dark": {
+            "name": "--card",
+            "css": "var(--card)",
+            "raw": "oklch(1 0 0)",
+            "hex": "#FFFFFF",
+            "rgb": "rgb(255, 255, 255)",
+            "hsl": "hsl(0, 0%, 100%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.04
+          }
+        },
+        {
+          "token": "--card-foreground",
+          "light": {
+            "name": "--card-foreground",
+            "css": "var(--card-foreground)",
+            "raw": "oklch(0.15 0.02 285)",
+            "hex": "#0A0A13",
+            "rgb": "rgb(10, 10, 19)",
+            "hsl": "hsl(240, 31%, 6%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 18.89
+          },
+          "dark": {
+            "name": "--card-foreground",
+            "css": "var(--card-foreground)",
+            "raw": "oklch(0.15 0.02 285)",
+            "hex": "#0A0A13",
+            "rgb": "rgb(10, 10, 19)",
+            "hsl": "hsl(240, 31%, 6%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 18.89
+          }
+        },
+        {
+          "token": "--popover",
+          "light": {
+            "name": "--popover",
+            "css": "var(--popover)",
+            "raw": "oklch(1 0 0)",
+            "hex": "#FFFFFF",
+            "rgb": "rgb(255, 255, 255)",
+            "hsl": "hsl(0, 0%, 100%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.04
+          },
+          "dark": {
+            "name": "--popover",
+            "css": "var(--popover)",
+            "raw": "oklch(1 0 0)",
+            "hex": "#FFFFFF",
+            "rgb": "rgb(255, 255, 255)",
+            "hsl": "hsl(0, 0%, 100%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.04
+          }
+        },
+        {
+          "token": "--secondary",
+          "light": {
+            "name": "--secondary",
+            "css": "var(--secondary)",
+            "raw": "oklch(0.96 0.005 285)",
+            "hex": "#F1F1F5",
+            "rgb": "rgb(241, 241, 245)",
+            "hsl": "hsl(240, 17%, 95%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.08
+          },
+          "dark": {
+            "name": "--secondary",
+            "css": "var(--secondary)",
+            "raw": "oklch(0.96 0.005 285)",
+            "hex": "#F1F1F5",
+            "rgb": "rgb(241, 241, 245)",
+            "hsl": "hsl(240, 17%, 95%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.08
+          }
+        },
+        {
+          "token": "--secondary-foreground",
+          "light": {
+            "name": "--secondary-foreground",
+            "css": "var(--secondary-foreground)",
+            "raw": "oklch(0.25 0.02 285)",
+            "hex": "#20202B",
+            "rgb": "rgb(32, 32, 43)",
+            "hsl": "hsl(240, 15%, 15%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 15.45
+          },
+          "dark": {
+            "name": "--secondary-foreground",
+            "css": "var(--secondary-foreground)",
+            "raw": "oklch(0.25 0.02 285)",
+            "hex": "#20202B",
+            "rgb": "rgb(32, 32, 43)",
+            "hsl": "hsl(240, 15%, 15%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 15.45
+          }
+        },
+        {
+          "token": "--muted",
+          "light": {
+            "name": "--muted",
+            "css": "var(--muted)",
+            "raw": "oklch(0.96 0.005 285)",
+            "hex": "#F1F1F5",
+            "rgb": "rgb(241, 241, 245)",
+            "hsl": "hsl(240, 17%, 95%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.08
+          },
+          "dark": {
+            "name": "--muted",
+            "css": "var(--muted)",
+            "raw": "oklch(0.96 0.005 285)",
+            "hex": "#F1F1F5",
+            "rgb": "rgb(241, 241, 245)",
+            "hsl": "hsl(240, 17%, 95%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.08
+          }
+        },
+        {
+          "token": "--muted-foreground",
+          "light": {
+            "name": "--muted-foreground",
+            "css": "var(--muted-foreground)",
+            "raw": "oklch(0.45 0.015 285)",
+            "hex": "#54545E",
+            "rgb": "rgb(84, 84, 94)",
+            "hsl": "hsl(240, 6%, 35%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 7.17
+          },
+          "dark": {
+            "name": "--muted-foreground",
+            "css": "var(--muted-foreground)",
+            "raw": "oklch(0.45 0.015 285)",
+            "hex": "#54545E",
+            "rgb": "rgb(84, 84, 94)",
+            "hsl": "hsl(240, 6%, 35%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 7.17
+          }
+        },
+        {
+          "token": "--border",
+          "light": {
+            "name": "--border",
+            "css": "var(--border)",
+            "raw": "oklch(0.9 0.01 285)",
+            "hex": "#DDDDE5",
+            "rgb": "rgb(221, 221, 229)",
+            "hsl": "hsl(240, 13%, 88%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.29
+          },
+          "dark": {
+            "name": "--border",
+            "css": "var(--border)",
+            "raw": "oklch(0.9 0.01 285)",
+            "hex": "#DDDDE5",
+            "rgb": "rgb(221, 221, 229)",
+            "hsl": "hsl(240, 13%, 88%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.29
+          }
+        },
+        {
+          "token": "--input",
+          "light": {
+            "name": "--input",
+            "css": "var(--input)",
+            "raw": "oklch(0.95 0.005 285)",
+            "hex": "#EEEEF2",
+            "rgb": "rgb(238, 238, 242)",
+            "hsl": "hsl(240, 13%, 94%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.11
+          },
+          "dark": {
+            "name": "--input",
+            "css": "var(--input)",
+            "raw": "oklch(0.95 0.005 285)",
+            "hex": "#EEEEF2",
+            "rgb": "rgb(238, 238, 242)",
+            "hsl": "hsl(240, 13%, 94%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.11
+          }
+        }
+      ]
+    },
+    {
+      "id": "accent",
+      "name": "Accent & Data",
+      "blurb": "Cyan counterweight to the violet, plus the five-step series used for charts and icon coding.",
+      "tokens": [
+        "--accent",
+        "--accent-foreground",
+        "--chart-1",
+        "--chart-2",
+        "--chart-3",
+        "--chart-4",
+        "--chart-5"
+      ],
+      "colors": [
+        {
+          "token": "--accent",
+          "light": {
+            "name": "--accent",
+            "css": "var(--accent)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 5.46
+          },
+          "dark": {
+            "name": "--accent",
+            "css": "var(--accent)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 5.46
+          }
+        },
+        {
+          "token": "--accent-foreground",
+          "light": {
+            "name": "--accent-foreground",
+            "css": "var(--accent-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.02
+          },
+          "dark": {
+            "name": "--accent-foreground",
+            "css": "var(--accent-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.02
+          }
+        },
+        {
+          "token": "--chart-1",
+          "light": {
+            "name": "--chart-1",
+            "css": "var(--chart-1)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 5.46
+          },
+          "dark": {
+            "name": "--chart-1",
+            "css": "var(--chart-1)",
+            "raw": "#7C3AED",
+            "hex": "#7C3AED",
+            "rgb": "rgb(124, 58, 237)",
+            "hsl": "hsl(262, 83%, 58%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 5.46
+          }
+        },
+        {
+          "token": "--chart-2",
+          "light": {
+            "name": "--chart-2",
+            "css": "var(--chart-2)",
+            "raw": "oklch(0.65 0.18 195)",
+            "hex": "#00AEB1",
+            "rgb": "rgb(0, 174, 177)",
+            "hsl": "hsl(181, 100%, 35%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 2.62
+          },
+          "dark": {
+            "name": "--chart-2",
+            "css": "var(--chart-2)",
+            "raw": "oklch(0.65 0.18 195)",
+            "hex": "#00AEB1",
+            "rgb": "rgb(0, 174, 177)",
+            "hsl": "hsl(181, 100%, 35%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 2.62
+          }
+        },
+        {
+          "token": "--chart-3",
+          "light": {
+            "name": "--chart-3",
+            "css": "var(--chart-3)",
+            "raw": "oklch(0.58 0.22 310)",
+            "hex": "#A245D9",
+            "rgb": "rgb(162, 69, 217)",
+            "hsl": "hsl(278, 66%, 56%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 4.59
+          },
+          "dark": {
+            "name": "--chart-3",
+            "css": "var(--chart-3)",
+            "raw": "oklch(0.58 0.22 310)",
+            "hex": "#A245D9",
+            "rgb": "rgb(162, 69, 217)",
+            "hsl": "hsl(278, 66%, 56%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 4.59
+          }
+        },
+        {
+          "token": "--chart-4",
+          "light": {
+            "name": "--chart-4",
+            "css": "var(--chart-4)",
+            "raw": "oklch(0.62 0.2 250)",
+            "hex": "#0087F8",
+            "rgb": "rgb(0, 135, 248)",
+            "hsl": "hsl(207, 100%, 49%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 3.46
+          },
+          "dark": {
+            "name": "--chart-4",
+            "css": "var(--chart-4)",
+            "raw": "oklch(0.62 0.2 250)",
+            "hex": "#0087F8",
+            "rgb": "rgb(0, 135, 248)",
+            "hsl": "hsl(207, 100%, 49%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 3.46
+          }
+        },
+        {
+          "token": "--chart-5",
+          "light": {
+            "name": "--chart-5",
+            "css": "var(--chart-5)",
+            "raw": "oklch(0.55 0.18 340)",
+            "hex": "#B13B92",
+            "rgb": "rgb(177, 59, 146)",
+            "hsl": "hsl(316, 50%, 46%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 5.15
+          },
+          "dark": {
+            "name": "--chart-5",
+            "css": "var(--chart-5)",
+            "raw": "oklch(0.55 0.18 340)",
+            "hex": "#B13B92",
+            "rgb": "rgb(177, 59, 146)",
+            "hsl": "hsl(316, 50%, 46%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 5.15
+          }
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "blurb": "Destructive / error state. Form validation also uses Tailwind red-500 directly.",
+      "tokens": [
+        "--destructive",
+        "--destructive-foreground"
+      ],
+      "colors": [
+        {
+          "token": "--destructive",
+          "light": {
+            "name": "--destructive",
+            "css": "var(--destructive)",
+            "raw": "oklch(0.55 0.25 27)",
+            "hex": "#DF0000",
+            "rgb": "rgb(223, 0, 0)",
+            "hsl": "hsl(0, 100%, 44%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 4.87
+          },
+          "dark": {
+            "name": "--destructive",
+            "css": "var(--destructive)",
+            "raw": "oklch(0.55 0.25 27)",
+            "hex": "#DF0000",
+            "rgb": "rgb(223, 0, 0)",
+            "hsl": "hsl(0, 100%, 44%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 4.87
+          }
+        },
+        {
+          "token": "--destructive-foreground",
+          "light": {
+            "name": "--destructive-foreground",
+            "css": "var(--destructive-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "light",
+            "contrastOnBackground": 1.02
+          },
+          "dark": {
+            "name": "--destructive-foreground",
+            "css": "var(--destructive-foreground)",
+            "raw": "oklch(0.99 0 0)",
+            "hex": "#FCFCFC",
+            "rgb": "rgb(252, 252, 252)",
+            "hsl": "hsl(0, 0%, 99%)",
+            "alpha": 1,
+            "mode": "dark",
+            "contrastOnBackground": 1.02
+          }
+        }
+      ]
+    }
+  ],
+  "logoPalette": [
+    {
+      "hex": "#D28AFF",
+      "rgb": "rgb(210, 138, 255)",
+      "hsl": "hsl(277, 100%, 77%)",
+      "role": "Orchid — the mark’s brightest facet and the wordmark “ntecho”",
+      "inMark": true
+    },
+    {
+      "hex": "#7122A3",
+      "rgb": "rgb(113, 34, 163)",
+      "hsl": "hsl(277, 65%, 39%)",
+      "role": "Royal purple — the deep core facet",
+      "inMark": true
+    },
+    {
+      "hex": "#835A9D",
+      "rgb": "rgb(131, 90, 157)",
+      "hsl": "hsl(277, 27%, 48%)",
+      "role": "Muted plum — mid-tone facets",
+      "inMark": true
+    },
+    {
+      "hex": "#0CD8D8",
+      "rgb": "rgb(12, 216, 216)",
+      "hsl": "hsl(180, 89%, 45%)",
+      "role": "Electric cyan — the accent facet",
+      "inMark": true
+    },
+    {
+      "hex": "#8860F6",
+      "rgb": "rgb(136, 96, 246)",
+      "hsl": "hsl(256, 89%, 67%)",
+      "role": "Periwinkle — lower wing facet",
+      "inMark": true
+    },
+    {
+      "hex": "#0DB1B1",
+      "rgb": "rgb(13, 177, 177)",
+      "hsl": "hsl(180, 86%, 37%)",
+      "role": "Deep teal — the tail facet",
+      "inMark": true
+    },
+    {
+      "hex": "#89CEE2",
+      "rgb": "rgb(137, 206, 226)",
+      "hsl": "hsl(193, 61%, 71%)",
+      "role": "Ice blue — the highest tip",
+      "inMark": true
+    },
+    {
+      "hex": "#8D7EFF",
+      "rgb": "rgb(141, 126, 255)",
+      "hsl": "hsl(247, 100%, 75%)",
+      "role": "Wordmark violet — the “Sy” lockup",
+      "inMark": false
+    },
+    {
+      "hex": "#8274EA",
+      "rgb": "rgb(130, 116, 234)",
+      "hsl": "hsl(247, 74%, 69%)",
+      "role": "Tagline violet — the sub-line under the wordmark",
+      "inMark": false
+    },
+    {
+      "hex": "#0D0B1A",
+      "rgb": "rgb(13, 11, 26)",
+      "hsl": "hsl(248, 41%, 7%)",
+      "role": "Ink — the favicon tile and darkest brand ground",
+      "inMark": false
+    }
+  ],
+  "logoGeometry": {
+    "viewBox": {
+      "width": 162,
+      "height": 65
+    },
+    "markBox": {
+      "x": 4.547,
+      "y": 5.033,
+      "width": 50.289,
+      "height": 54.454
+    },
+    "aspect": 2.4923,
+    "clearSpaceRatio": 0.8378,
+    "minSize": {
+      "lockupScreenPx": 120,
+      "lockupPrintMm": 30,
+      "markScreenPx": 24
+    },
+    "headerRenderedHeightPx": 40
+  },
+  "gradients": [
+    {
+      "id": "brand-hairline",
+      "name": "Brand hairline",
+      "usage": "The 2px bar pinned to the top of every page (body::before).",
+      "css": "linear-gradient(90deg, oklch(0.65 0.18 195), oklch(0.52 0.24 290), oklch(0.58 0.22 310))",
+      "cssDark": "linear-gradient(90deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310))",
+      "direction": "90deg"
+    },
+    {
+      "id": "gradient-text",
+      "name": ".gradient-text",
+      "usage": "Cyan → violet → magenta. Full-spectrum brand sweep for section headings.",
+      "css": "linear-gradient(135deg, oklch(0.72 0.15 195), oklch(0.58 0.23 290), oklch(0.65 0.2 310))",
+      "direction": "135deg"
+    },
+    {
+      "id": "gradient-text-purple",
+      "name": ".gradient-text-purple",
+      "usage": "Violet → magenta. The tighter, more corporate variant.",
+      "css": "linear-gradient(135deg, oklch(0.58 0.23 290), oklch(0.65 0.2 310))",
+      "direction": "135deg"
+    },
+    {
+      "id": "gradient-text-bright",
+      "name": ".gradient-text-bright",
+      "usage": "Lifted for dark hero video backgrounds — the homepage stat counters.",
+      "css": "linear-gradient(135deg, oklch(0.78 0.18 220), oklch(0.65 0.28 290), oklch(0.72 0.22 310))",
+      "direction": "135deg"
+    }
+  ],
+  "effects": [
+    {
+      "id": "glass",
+      "name": ".glass",
+      "usage": "Sticky header, mega-menu panels and the mobile drawer.",
+      "css": "background: oklch(0.98 0.002 285 / 0.85);\nbackdrop-filter: blur(16px);\n-webkit-backdrop-filter: blur(16px);",
+      "cssDark": "background: oklch(0.11 0.025 285 / 0.85);"
+    },
+    {
+      "id": "glow-purple",
+      "name": ".glow-purple",
+      "usage": "Static double-radius violet halo for featured cards.",
+      "css": "box-shadow: 0 0 24px oklch(0.58 0.23 290 / 0.15), 0 0 48px oklch(0.58 0.23 290 / 0.05);"
+    },
+    {
+      "id": "glow-border",
+      "name": ".glow-border",
+      "usage": "1px violet border at 30% for outlined panels.",
+      "css": "border: 1px solid oklch(0.58 0.23 290 / 0.3);"
+    },
+    {
+      "id": "card-glow",
+      "name": ".card-glow:hover",
+      "usage": "Dark-section card hover — border warms, halo blooms.",
+      "css": "border-color: oklch(0.58 0.23 290 / 0.4);\nbox-shadow: 0 0 24px oklch(0.58 0.23 290 / 0.12), 0 0 48px oklch(0.58 0.23 290 / 0.04);"
+    },
+    {
+      "id": "card-light-glow",
+      "name": ".card-light-glow:hover",
+      "usage": "Light-section card hover — a single softer shadow.",
+      "css": "border-color: oklch(0.58 0.23 290 / 0.4);\nbox-shadow: 0 4px 24px oklch(0.58 0.23 290 / 0.1);"
+    },
+    {
+      "id": "grid-pattern",
+      "name": ".grid-pattern",
+      "usage": "4rem engineering graph paper behind hero sections.",
+      "css": "background-image:\nlinear-gradient(to right, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px),\nlinear-gradient(to bottom, oklch(0.85 0.01 285 / 0.5) 1px, transparent 1px);\nbackground-size: 4rem 4rem;",
+      "cssDark": "background-image:\nlinear-gradient(to right, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px),\nlinear-gradient(to bottom, oklch(0.22 0.04 285 / 0.4) 1px, transparent 1px);"
+    },
+    {
+      "id": "dot-grid",
+      "name": ".dot-grid",
+      "usage": "20px dot field — the quieter background texture.",
+      "css": "background-image: radial-gradient(circle, oklch(0.7 0.02 285 / 0.4) 1px, transparent 1px);\nbackground-size: 20px 20px;",
+      "cssDark": "background-image: radial-gradient(circle, oklch(0.4 0.06 285 / 0.6) 1px, transparent 1px);"
+    },
+    {
+      "id": "vignette",
+      "name": ".vignette",
+      "usage": "Radial fade that dissolves imagery into the page background.",
+      "css": "background: radial-gradient(ellipse at center, transparent 0%, var(--background) 70%);"
+    }
+  ],
+  "radius": {
+    "base": "0.75rem",
+    "scale": [
+      {
+        "key": "sm",
+        "value": "calc(var(--radius) - 4px)",
+        "formula": "calc(var(--radius) - 4px)",
+        "note": "Tightest — inline code, tiny chips.",
+        "base": "0.75rem",
+        "uses": 0
+      },
+      {
+        "key": "md",
+        "value": "calc(var(--radius) - 2px)",
+        "formula": "calc(var(--radius) - 2px)",
+        "note": "Compact controls.",
+        "base": "0.75rem",
+        "uses": 5
+      },
+      {
+        "key": "DEFAULT",
+        "value": "0.25rem",
+        "formula": "0.25rem",
+        "note": "Tailwind default — rarely used bare.",
+        "base": "0.75rem",
+        "uses": 509
+      },
+      {
+        "key": "lg",
+        "value": "var(--radius)",
+        "formula": "var(--radius)",
+        "note": "The workhorse: nav items, icon tiles, buttons.",
+        "base": "0.75rem",
+        "uses": 1443
+      },
+      {
+        "key": "xl",
+        "value": "calc(var(--radius) + 4px)",
+        "formula": "calc(var(--radius) + 4px)",
+        "note": "Cards, dropdown panels, inputs.",
+        "base": "0.75rem",
+        "uses": 365
+      },
+      {
+        "key": "2xl",
+        "value": "1rem",
+        "formula": "1rem",
+        "note": "Form shells and large surfaces.",
+        "base": "0.75rem",
+        "uses": 106
+      },
+      {
+        "key": "3xl",
+        "value": "1.5rem",
+        "formula": "1.5rem",
+        "note": "Hero-scale containers.",
+        "base": "0.75rem",
+        "uses": 1
+      },
+      {
+        "key": "full",
+        "value": "9999px",
+        "formula": "9999px",
+        "note": "Pills — every .btn-primary and badge.",
+        "base": "0.75rem",
+        "uses": 131
+      }
+    ]
+  },
+  "spacing": {
+    "step": "0.25rem",
+    "scale": [
+      {
+        "step": "0",
+        "rem": "0",
+        "px": 0,
+        "uses": 14
+      },
+      {
+        "step": "0.5",
+        "rem": "0.125rem",
+        "px": 2,
+        "uses": 90
+      },
+      {
+        "step": "1",
+        "rem": "0.25rem",
+        "px": 4,
+        "uses": 902
+      },
+      {
+        "step": "1.5",
+        "rem": "0.375rem",
+        "px": 6,
+        "uses": 56
+      },
+      {
+        "step": "2",
+        "rem": "0.5rem",
+        "px": 8,
+        "uses": 1671
+      },
+      {
+        "step": "2.5",
+        "rem": "0.625rem",
+        "px": 10,
+        "uses": 64
+      },
+      {
+        "step": "3",
+        "rem": "0.75rem",
+        "px": 12,
+        "uses": 1110
+      },
+      {
+        "step": "3.5",
+        "rem": "0.875rem",
+        "px": 14,
+        "uses": 74
+      },
+      {
+        "step": "4",
+        "rem": "1rem",
+        "px": 16,
+        "uses": 3816
+      },
+      {
+        "step": "5",
+        "rem": "1.25rem",
+        "px": 20,
+        "uses": 88
+      },
+      {
+        "step": "6",
+        "rem": "1.5rem",
+        "px": 24,
+        "uses": 2660
+      },
+      {
+        "step": "7",
+        "rem": "1.75rem",
+        "px": 28,
+        "uses": 68
+      },
+      {
+        "step": "8",
+        "rem": "2rem",
+        "px": 32,
+        "uses": 1563
+      },
+      {
+        "step": "10",
+        "rem": "2.5rem",
+        "px": 40,
+        "uses": 77
+      },
+      {
+        "step": "11",
+        "rem": "2.75rem",
+        "px": 44,
+        "uses": 2
+      },
+      {
+        "step": "12",
+        "rem": "3rem",
+        "px": 48,
+        "uses": 795
+      },
+      {
+        "step": "14",
+        "rem": "3.5rem",
+        "px": 56,
+        "uses": 40
+      },
+      {
+        "step": "16",
+        "rem": "4rem",
+        "px": 64,
+        "uses": 200
+      },
+      {
+        "step": "20",
+        "rem": "5rem",
+        "px": 80,
+        "uses": 236
+      },
+      {
+        "step": "24",
+        "rem": "6rem",
+        "px": 96,
+        "uses": 397
+      },
+      {
+        "step": "28",
+        "rem": "7rem",
+        "px": 112,
+        "uses": 54
+      },
+      {
+        "step": "32",
+        "rem": "8rem",
+        "px": 128,
+        "uses": 28
+      },
+      {
+        "step": "36",
+        "rem": "9rem",
+        "px": 144,
+        "uses": 16
+      },
+      {
+        "step": "40",
+        "rem": "10rem",
+        "px": 160,
+        "uses": 2
+      },
+      {
+        "step": "44",
+        "rem": "11rem",
+        "px": 176,
+        "uses": 13
+      }
+    ]
+  },
+  "containers": [
+    {
+      "key": "max-w-4xl",
+      "value": "56rem",
+      "uses": 364
+    },
+    {
+      "key": "max-w-7xl",
+      "value": "80rem",
+      "uses": 260
+    },
+    {
+      "key": "max-w-none",
+      "value": "none",
+      "uses": 235
+    },
+    {
+      "key": "max-w-3xl",
+      "value": "48rem",
+      "uses": 115
+    },
+    {
+      "key": "max-w-2xl",
+      "value": "42rem",
+      "uses": 95
+    },
+    {
+      "key": "max-w-xl",
+      "value": "36rem",
+      "uses": 37
+    },
+    {
+      "key": "max-w-5xl",
+      "value": "64rem",
+      "uses": 36
+    },
+    {
+      "key": "max-w-6xl",
+      "value": "72rem",
+      "uses": 25
+    }
+  ],
+  "breakpoints": [
+    {
+      "key": "sm",
+      "min": "40rem",
+      "px": 640,
+      "uses": 103
+    },
+    {
+      "key": "md",
+      "min": "48rem",
+      "px": 768,
+      "uses": 1034
+    },
+    {
+      "key": "lg",
+      "min": "64rem",
+      "px": 1024,
+      "uses": 441
+    },
+    {
+      "key": "xl",
+      "min": "80rem",
+      "px": 1280,
+      "uses": 8
+    },
+    {
+      "key": "2xl",
+      "min": "96rem",
+      "px": 1536,
+      "uses": 0
+    }
+  ],
+  "shadows": [
+    {
+      "key": "shadow-sm",
+      "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "uses": 8
+    },
+    {
+      "key": "shadow-md",
+      "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+      "uses": 3
+    },
+    {
+      "key": "shadow-lg",
+      "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "uses": 132
+    },
+    {
+      "key": "shadow-xl",
+      "value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+      "uses": 22
+    },
+    {
+      "key": "shadow-2xl",
+      "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+      "uses": 6
+    }
+  ],
+  "typography": {
+    "families": [
+      {
+        "name": "Geist",
+        "token": "--font-sans",
+        "stack": "'Geist', 'Geist Fallback'",
+        "loader": "next/font/google — Geist({ subsets: ['latin'] }) in app/layout.tsx",
+        "role": "Everything: headings, body, UI, numerals.",
+        "weights": [
+          400,
+          500,
+          600,
+          700,
+          800
+        ]
+      },
+      {
+        "name": "Geist Mono",
+        "token": "--font-mono",
+        "stack": "'Geist Mono', 'Geist Mono Fallback'",
+        "loader": "next/font/google — Geist_Mono({ subsets: ['latin'] }) in app/layout.tsx",
+        "role": "Code, token values and tabular figures.",
+        "weights": [
+          400,
+          500,
+          600
+        ]
+      }
+    ],
+    "scale": [
+      {
+        "key": "Display",
+        "sample": "Systems that scale",
+        "classes": "text-5xl md:text-7xl font-bold tracking-tight",
+        "size": "3rem → 4.5rem",
+        "lineHeight": "1",
+        "weight": 700,
+        "tracking": "-0.025em",
+        "usage": "Homepage / city hero headlines."
+      },
+      {
+        "key": "H1",
+        "sample": "Custom software development",
+        "classes": "text-4xl md:text-5xl font-bold tracking-tight",
+        "size": "2.25rem → 3rem",
+        "lineHeight": "2.5rem → 1",
+        "weight": 700,
+        "tracking": "-0.025em",
+        "usage": "Service and industry page titles."
+      },
+      {
+        "key": "H2",
+        "sample": "Why projects fail",
+        "classes": "text-3xl font-bold",
+        "size": "1.875rem",
+        "lineHeight": "2.25rem",
+        "weight": 700,
+        "tracking": "0",
+        "usage": "Section headings. Base rule sets mb-6."
+      },
+      {
+        "key": "H2 · large",
+        "sample": "What we build",
+        "classes": "text-4xl font-bold",
+        "size": "2.25rem",
+        "lineHeight": "2.5rem",
+        "weight": 700,
+        "tracking": "0",
+        "usage": "The `h2.text-4xl` escape hatch in globals.css."
+      },
+      {
+        "key": "H3",
+        "sample": "Discovery and scoping",
+        "classes": "text-2xl font-semibold",
+        "size": "1.5rem",
+        "lineHeight": "2rem",
+        "weight": 600,
+        "tracking": "0",
+        "usage": "Card and sub-section titles. Base rule sets mb-4."
+      },
+      {
+        "key": "H4",
+        "sample": "Services",
+        "classes": "text-sm font-semibold",
+        "size": "0.875rem",
+        "lineHeight": "1.25rem",
+        "weight": 600,
+        "tracking": "0",
+        "usage": "Footer column heads, dense labels."
+      },
+      {
+        "key": "Body",
+        "sample": "We build custom software, automation systems, and AI-driven infrastructure for growing businesses.",
+        "classes": "text-lg leading-relaxed",
+        "size": "1.125rem",
+        "lineHeight": "1.625",
+        "weight": 400,
+        "tracking": "0",
+        "usage": "The body default — set on <body> and <p>, capped at max-w-3xl."
+      },
+      {
+        "key": "Body · prose",
+        "sample": "Long-form article copy runs one step down at a tighter leading.",
+        "classes": "text-base leading-7 text-foreground/70",
+        "size": "1rem",
+        "lineHeight": "1.75rem",
+        "weight": 400,
+        "tracking": "0",
+        "usage": ".prose-custom p — blog and resource articles."
+      },
+      {
+        "key": "Small",
+        "sample": "Senior engineers stay on the project.",
+        "classes": "text-sm",
+        "size": "0.875rem",
+        "lineHeight": "1.25rem",
+        "weight": 400,
+        "tracking": "0",
+        "usage": "Nav links, footer links, form labels."
+      },
+      {
+        "key": "Eyebrow",
+        "sample": "GET IN TOUCH",
+        "classes": "text-sm font-medium uppercase tracking-[0.2em] text-primary",
+        "size": "0.875rem",
+        "lineHeight": "1.25rem",
+        "weight": 500,
+        "tracking": "0.2em",
+        "usage": "The violet kicker above section titles."
+      },
+      {
+        "key": "Caption",
+        "sample": "No spam. We respond within 24 hours.",
+        "classes": ".microcopy — text-sm text-slate-500 mt-2",
+        "size": "0.875rem",
+        "lineHeight": "1.25rem",
+        "weight": 400,
+        "tracking": "0",
+        "usage": "Reassurance copy under buttons and inputs."
+      }
+    ]
+  },
+  "motion": {
+    "durations": [
+      {
+        "ms": 200,
+        "uses": 33
+      },
+      {
+        "ms": 300,
+        "uses": 23
+      },
+      {
+        "ms": 500,
+        "uses": 7
+      },
+      {
+        "ms": 700,
+        "uses": 1
+      }
+    ],
+    "easings": [
+      {
+        "key": "ease-linear",
+        "value": "linear",
+        "uses": 0
+      },
+      {
+        "key": "ease-in",
+        "value": "cubic-bezier(0.4, 0, 1, 1)",
+        "uses": 0
+      },
+      {
+        "key": "ease-out",
+        "value": "cubic-bezier(0, 0, 0.2, 1)",
+        "uses": 3
+      },
+      {
+        "key": "ease-in-out",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "uses": 0
+      }
+    ],
+    "keyframes": [
+      {
+        "name": "cta-attention",
+        "css": "@keyframes cta-attention {\r\n  0%   { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0.5); }\r\n  70%  { box-shadow: 0 0 0 10px oklch(0.58 0.23 290 / 0); }\r\n  100% { box-shadow: 0 0 0 0 oklch(0.58 0.23 290 / 0); }\r\n}"
+      },
+      {
+        "name": "hero-connector-in",
+        "css": "@keyframes hero-connector-in {\r\n  from { opacity: 0; }\r\n  to   { opacity: 1; }\r\n}"
+      }
+    ],
+    "patterns": [
+      {
+        "name": "FadeIn on scroll",
+        "spec": "transition-all duration-700 ease-out · translate-y-8 → 0 · opacity-0 → 100",
+        "trigger": "IntersectionObserver, threshold 0.1, fires once",
+        "file": "components/fade-in.tsx"
+      },
+      {
+        "name": "Stagger",
+        "spec": "transitionDelay = index × 100ms via the FadeIn `delay` prop",
+        "trigger": "Applied per card in a grid",
+        "file": "components/home/*-section.tsx"
+      },
+      {
+        "name": "Dropdown open",
+        "spec": "transition-all duration-200 · -translate-y-2 → 0 · opacity-0 → 100 · pointer-events flip",
+        "trigger": "onMouseEnter on the nav item",
+        "file": "components/site-header.tsx"
+      },
+      {
+        "name": "Chevron flip",
+        "spec": "transition-transform · rotate-0 → rotate-180",
+        "trigger": "Open state on dropdowns and accordions",
+        "file": "components/service-faq.tsx"
+      },
+      {
+        "name": "Accordion",
+        "spec": "overflow-hidden · transition-all duration-300 · max-h-0 → max-h-[32rem]",
+        "trigger": "Click",
+        "file": "components/service-faq.tsx"
+      },
+      {
+        "name": "Header condense",
+        "spec": "transition-all duration-300 → .glass + border + shadow-lg",
+        "trigger": "window.scrollY > 10",
+        "file": "components/site-header.tsx"
+      },
+      {
+        "name": "Button lift",
+        "spec": "transition-all · hover:-translate-y-0.5 + background darkens one step",
+        "trigger": "Hover on .btn-primary",
+        "file": "app/globals.css"
+      },
+      {
+        "name": "CTA attention pulse",
+        "spec": "cta-attention 2.6s ease-out infinite — expanding 10px violet ring",
+        "trigger": "Always on, on the hero CTA",
+        "file": "app/globals.css"
+      },
+      {
+        "name": "Stat count-up",
+        "spec": "requestAnimationFrame, 1400ms, easeOutCubic, 400ms start delay",
+        "trigger": "Hero mount",
+        "file": "components/home/hero-section.tsx"
+      }
+    ],
+    "reducedMotion": "globals.css disables .cta-attention and pins .hero-connector to opacity 1 under prefers-reduced-motion: reduce. hero-section.tsx additionally checks the media query in JS to stop the background video and snap counters to their final value."
+  },
+  "raw": {
+    "light": {
+      "--background": "oklch(0.985 0.002 285)",
+      "--foreground": "oklch(0.15 0.02 285)",
+      "--card": "oklch(1 0 0)",
+      "--card-foreground": "oklch(0.15 0.02 285)",
+      "--popover": "oklch(1 0 0)",
+      "--popover-foreground": "oklch(0.15 0.02 285)",
+      "--primary": "#7C3AED",
+      "--primary-foreground": "oklch(0.99 0 0)",
+      "--secondary": "oklch(0.96 0.005 285)",
+      "--secondary-foreground": "oklch(0.25 0.02 285)",
+      "--muted": "oklch(0.96 0.005 285)",
+      "--muted-foreground": "oklch(0.45 0.015 285)",
+      "--accent": "#7C3AED",
+      "--accent-foreground": "oklch(0.99 0 0)",
+      "--destructive": "oklch(0.55 0.25 27)",
+      "--destructive-foreground": "oklch(0.99 0 0)",
+      "--border": "oklch(0.9 0.01 285)",
+      "--input": "oklch(0.95 0.005 285)",
+      "--ring": "#7C3AED",
+      "--radius": "0.75rem",
+      "--chart-1": "#7C3AED",
+      "--chart-2": "oklch(0.65 0.18 195)",
+      "--chart-3": "oklch(0.58 0.22 310)",
+      "--chart-4": "oklch(0.62 0.2 250)",
+      "--chart-5": "oklch(0.55 0.18 340)",
+      "--sidebar": "oklch(0.98 0.003 285)",
+      "--sidebar-foreground": "oklch(0.15 0.02 285)",
+      "--sidebar-primary": "oklch(0.52 0.24 290)",
+      "--sidebar-primary-foreground": "oklch(0.99 0 0)",
+      "--sidebar-accent": "oklch(0.96 0.005 285)",
+      "--sidebar-accent-foreground": "oklch(0.25 0.02 285)",
+      "--sidebar-border": "oklch(0.9 0.01 285)",
+      "--sidebar-ring": "oklch(0.52 0.24 290)"
+    },
+    "dark": {
+      "--background": "oklch(0.985 0.002 285)",
+      "--foreground": "oklch(0.15 0.02 285)",
+      "--card": "oklch(1 0 0)",
+      "--card-foreground": "oklch(0.15 0.02 285)",
+      "--popover": "oklch(1 0 0)",
+      "--popover-foreground": "oklch(0.15 0.02 285)",
+      "--primary": "#7C3AED",
+      "--primary-foreground": "oklch(0.99 0 0)",
+      "--secondary": "oklch(0.96 0.005 285)",
+      "--secondary-foreground": "oklch(0.25 0.02 285)",
+      "--muted": "oklch(0.96 0.005 285)",
+      "--muted-foreground": "oklch(0.45 0.015 285)",
+      "--accent": "#7C3AED",
+      "--accent-foreground": "oklch(0.99 0 0)",
+      "--destructive": "oklch(0.55 0.25 27)",
+      "--destructive-foreground": "oklch(0.99 0 0)",
+      "--border": "oklch(0.9 0.01 285)",
+      "--input": "oklch(0.95 0.005 285)",
+      "--ring": "#7C3AED",
+      "--radius": "0.75rem",
+      "--chart-1": "#7C3AED",
+      "--chart-2": "oklch(0.65 0.18 195)",
+      "--chart-3": "oklch(0.58 0.22 310)",
+      "--chart-4": "oklch(0.62 0.2 250)",
+      "--chart-5": "oklch(0.55 0.18 340)",
+      "--sidebar": "oklch(0.98 0.003 285)",
+      "--sidebar-foreground": "oklch(0.15 0.02 285)",
+      "--sidebar-primary": "oklch(0.52 0.24 290)",
+      "--sidebar-primary-foreground": "oklch(0.99 0 0)",
+      "--sidebar-accent": "oklch(0.96 0.005 285)",
+      "--sidebar-accent-foreground": "oklch(0.25 0.02 285)",
+      "--sidebar-border": "oklch(0.9 0.01 285)",
+      "--sidebar-ring": "oklch(0.52 0.24 290)"
+    },
+    "theme": {
+      "--font-sans": "'Geist', 'Geist Fallback'",
+      "--font-mono": "'Geist Mono', 'Geist Mono Fallback'",
+      "--color-background": "var(--background)",
+      "--color-foreground": "var(--foreground)",
+      "--color-card": "var(--card)",
+      "--color-card-foreground": "var(--card-foreground)",
+      "--color-popover": "var(--popover)",
+      "--color-popover-foreground": "var(--popover-foreground)",
+      "--color-primary": "var(--primary)",
+      "--color-primary-foreground": "var(--primary-foreground)",
+      "--color-secondary": "var(--secondary)",
+      "--color-secondary-foreground": "var(--secondary-foreground)",
+      "--color-muted": "var(--muted)",
+      "--color-muted-foreground": "var(--muted-foreground)",
+      "--color-accent": "var(--accent)",
+      "--color-accent-foreground": "var(--accent-foreground)",
+      "--color-destructive": "var(--destructive)",
+      "--color-destructive-foreground": "var(--destructive-foreground)",
+      "--color-border": "var(--border)",
+      "--color-input": "var(--input)",
+      "--color-ring": "var(--ring)",
+      "--color-chart-1": "var(--chart-1)",
+      "--color-chart-2": "var(--chart-2)",
+      "--color-chart-3": "var(--chart-3)",
+      "--color-chart-4": "var(--chart-4)",
+      "--color-chart-5": "var(--chart-5)",
+      "--radius-sm": "calc(var(--radius) - 4px)",
+      "--radius-md": "calc(var(--radius) - 2px)",
+      "--radius-lg": "var(--radius)",
+      "--radius-xl": "calc(var(--radius) + 4px)",
+      "--color-sidebar": "var(--sidebar)",
+      "--color-sidebar-foreground": "var(--sidebar-foreground)",
+      "--color-sidebar-primary": "var(--sidebar-primary)",
+      "--color-sidebar-primary-foreground": "var(--sidebar-primary-foreground)",
+      "--color-sidebar-accent": "var(--sidebar-accent)",
+      "--color-sidebar-accent-foreground": "var(--sidebar-accent-foreground)",
+      "--color-sidebar-border": "var(--sidebar-border)",
+      "--color-sidebar-ring": "var(--sidebar-ring)"
+    }
+  }
+}

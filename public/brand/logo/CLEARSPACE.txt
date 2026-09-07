@@ -1,0 +1,14 @@
+Syntecho logo — construction notes (generated)
+
+Lockup artboard      162 × 65
+Mark bounding box    50.29 × 54.45 at (4.55, 5.03)
+Lockup aspect ratio  2.4923 : 1
+
+Clear space: keep a margin equal to the height of the mark (x) on all
+four sides of the lockup. Nothing — type, image edge, button, another
+logo — enters that margin.
+
+Minimum size:
+  Lockup, screen   120 px wide  (the header renders it at 40 px tall)
+  Lockup, print     30 mm wide
+  Mark only, screen 24 px       (below this use the ink tile version)

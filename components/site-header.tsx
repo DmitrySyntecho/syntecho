@@ -335,9 +335,12 @@ export function SiteHeader() {
   // /pulse is a rewrite onto /techgap/scan: the server renders the rewritten
   // path but usePathname() reports /pulse on the client, so it must be listed
   // explicitly or the header reappears after hydration (and mismatches SSR).
+  // /styleguide brings its own sticky bar and sidebar, so the marketing header
+  // would fight it for the top of the viewport.
   if (
     pathname?.startsWith('/techgap') ||
     pathname?.startsWith('/card') ||
+    pathname?.startsWith('/styleguide') ||
     pathname === '/pulse'
   )
     return null
