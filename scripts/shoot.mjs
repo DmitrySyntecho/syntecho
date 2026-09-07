@@ -11,6 +11,7 @@
  *
  *   --targets=a,b,c     element ids to scroll to, one PNG each
  *   --scrolls=0,2000    absolute scroll offsets in px, one PNG each
+ *   --click=<selector>  click an element before capturing (drawers, toggles)
  *   --width=1600 --height=1000
  *   --dark              force the .dark theme
  *   --wait=2500         ms to settle after navigation
@@ -50,6 +51,7 @@ const dark = has('dark')
 const wait = Number(flag('wait', 2500))
 const offset = Number(flag('offset', 56))
 const targets = (flag('targets', '') || '').split(',').filter(Boolean)
+const click = flag('click', null)
 const scrolls = (flag('scrolls', '') || '').split(',').filter(Boolean).map(Number)
 
 const port = await freePort()
@@ -160,6 +162,15 @@ async function run(ws) {
   await sleep(1200)
   await evaluate(`window.scrollTo(0, 0); true`)
   await sleep(600)
+
+  if (click) {
+    const hit = await evaluate(
+      `(() => { const el = document.querySelector(${JSON.stringify(click)});
+         if (!el) return false; el.click(); return true; })()`
+    )
+    if (!hit) console.error(`  ! nothing matched ${click}`)
+    await sleep(700)
+  }
 
   fs.mkdirSync(outDir, { recursive: true })
 
