@@ -89,11 +89,13 @@ const config = {
       {
         title: 'Data Analytics',
         description: 'Clinical, operational, and population health reporting.',
+        href: '/data-analytics/healthcare-software',
         icon: BarChart3,
       },
       {
         title: 'IT Outsourcing',
         description: 'Dedicated engineering teams experienced in healthcare delivery.',
+        href: '/it-outsourcing/healthcare-software',
         icon: Users,
       },
       {
@@ -111,6 +113,7 @@ const config = {
       {
         title: 'ERP for Healthcare',
         description: 'Unify clinical operations, finance, and supply on one system.',
+        href: '/erp/healthcare-software',
         icon: Shield,
       },
     ],

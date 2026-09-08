@@ -83,31 +83,37 @@ const config = {
       {
         title: 'Cloud Migration',
         description: 'Plan and execute a move to affordable, low-maintenance cloud.',
+        href: '/cloud-migration/small-business',
         icon: Cloud,
       },
       {
         title: 'Data Analytics',
         description: 'Turn your business data into clear, decision-ready reporting.',
+        href: '/data-analytics/small-business',
         icon: BarChart3,
       },
       {
         title: 'AI Consulting',
         description: 'Practical, low-risk ways to put AI to work in your business.',
+        href: '/ai-consulting/small-business',
         icon: Bot,
       },
       {
         title: 'Odoo Integration',
         description: 'Connect CRM, inventory, and accounting on one affordable platform.',
+        href: '/odoo-integration/small-business',
         icon: Settings,
       },
       {
         title: 'IT Outsourcing',
         description: 'Dedicated teams to execute your technology plan without hiring.',
+        href: '/it-outsourcing/small-business',
         icon: Users,
       },
       {
         title: 'IT Support',
         description: 'Ongoing technical support to keep your systems running.',
+        href: '/it-support/small-business',
         icon: Headset,
       },
     ],

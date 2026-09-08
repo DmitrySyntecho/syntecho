@@ -83,6 +83,7 @@ const config = {
       {
         title: 'Software Consulting',
         description: 'Architecture, technology selection, and delivery planning.',
+        href: '/software-consulting/chicago',
         icon: Lightbulb,
       },
       {
@@ -94,21 +95,25 @@ const config = {
       {
         title: 'Cloud Migration',
         description: 'Plan and execute your move to modern cloud infrastructure.',
+        href: '/cloud-migration/chicago',
         icon: Cloud,
       },
       {
         title: 'Data Analytics',
         description: 'Turn data into dashboards, insights, and decision-ready reporting.',
+        href: '/data-analytics/chicago',
         icon: BarChart3,
       },
       {
         title: 'IT Security Services',
         description: 'Assess and strengthen your security posture end to end.',
+        href: '/it-security-services/chicago',
         icon: Shield,
       },
       {
         title: 'IT Outsourcing',
         description: 'Dedicated teams to execute your technology roadmap.',
+        href: '/it-outsourcing/chicago',
         icon: Users,
       },
     ],
