@@ -327,6 +327,7 @@ export const aiConsultingSmallBusinessPageConfig = buildPage({
       {
         title: 'IT Support',
         description: 'Ongoing support to keep tools, systems, users, and automations running smoothly.',
+        href: '/it-support/small-business',
         icon: Users,
       },
     ],

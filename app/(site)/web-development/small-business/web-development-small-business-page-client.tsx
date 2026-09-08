@@ -96,24 +96,25 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Cloud Migration',
         description: 'Move to the cloud and cut hosting and maintenance overhead.',
-        href: '/cloud-migration',
+        href: '/cloud-migration/small-business',
         icon: Sparkles,
       },
       {
         title: 'Odoo Integration',
         description: 'Connect your website to CRM, inventory, and accounting on one platform.',
-        href: '/odoo-integration',
+        href: '/odoo-integration/small-business',
         icon: Building2,
       },
       {
         title: 'IT Outsourcing',
         description: 'A dedicated team to build and maintain your web products affordably.',
-        href: '/it-outsourcing',
+        href: '/it-outsourcing/small-business',
         icon: ShoppingCart,
       },
       {
         title: 'AI Consulting',
         description: 'Practical, low-risk ways to add AI to your business.',
+        href: '/ai-consulting/small-business',
         icon: Bot,
       },
     ],

@@ -1215,6 +1215,7 @@ export const dataAnalyticsConsultingSmallBusinessPageConfig = buildPage({
       {
         title: 'AI Consulting',
         description: 'Practical, low-risk ways to put your data to work with AI.',
+        href: '/ai-consulting/small-business',
         icon: Briefcase,
       },
       {
@@ -1238,6 +1239,7 @@ export const dataAnalyticsConsultingSmallBusinessPageConfig = buildPage({
       {
         title: 'IT Support',
         description: 'Ongoing technical support to keep your data systems running.',
+        href: '/it-support/small-business',
         icon: Settings2,
       },
     ],

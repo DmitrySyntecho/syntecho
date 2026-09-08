@@ -99,7 +99,7 @@ function cityServices(citySlug: string) {
     {
       title: 'IT Security Services',
       description: 'Protect business systems, data access, audit trails, and integration points.',
-      href: '/it-security-services',
+      href: `/it-security-services/${citySlug}`,
       icon: Shield,
     },
     {

@@ -108,7 +108,7 @@ const config = {
       {
         title: 'Ecommerce Software Development',
         description: 'Mobile commerce, checkout, and storefront platforms.',
-        href: '/ecommerce-software-development',
+        href: '/ecommerce-software-development/new-york',
         icon: ShoppingCart,
       },
       {

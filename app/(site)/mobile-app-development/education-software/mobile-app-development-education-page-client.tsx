@@ -96,6 +96,7 @@ const config = {
       {
         title: 'Data Analytics',
         description: 'Learning outcomes, engagement, and institutional reporting.',
+        href: '/data-analytics/education-software',
         icon: BarChart3,
       },
       {
@@ -113,6 +114,7 @@ const config = {
       {
         title: 'Custom CRM Development',
         description: 'Student, enrollment, and admissions relationship management.',
+        href: '/custom-crm-development',
         icon: Users,
       },
     ],

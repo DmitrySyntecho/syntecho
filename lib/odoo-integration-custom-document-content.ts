@@ -295,7 +295,7 @@ export const odooIntegrationHubspotPageConfig = buildPage({
       'Beyond Odoo HubSpot integration — the CRM, ERP, data, cloud, and automation services that help sales and operations stay connected.',
     items: [
       { title: 'Odoo Integration', description: 'Connect Odoo with CRM, inventory, accounting, sales, and operational workflows.', href: '/odoo-integration', icon: Database },
-      { title: 'Custom CRM Development', description: 'Lead, contact, pipeline, customer, and sales workflow management built around your process.', icon: Users },
+      { title: 'Custom CRM Development', description: 'Lead, contact, pipeline, customer, and sales workflow management built around your process.', href: '/custom-crm-development', icon: Users },
       { title: 'ERP Software Development', description: 'Custom ERP workflows and integrations for sales, finance, inventory, and operations.', href: '/erp-software-development', icon: Building2 },
       { title: 'Data Analytics', description: 'Sales, pipeline, customer, revenue, inventory, and operations reporting across connected systems.', href: '/data-analytics', icon: BarChart3 },
       { title: 'Cloud Migration', description: 'Scalable cloud infrastructure for CRM, ERP, integrations, and business data.', href: '/cloud-migration', icon: Cloud },

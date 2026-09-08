@@ -722,7 +722,7 @@ export const itSupportCityPages = {
           title: 'IT Outsourcing',
           description:
             'Dedicated engineering and support teams to extend your technical capacity.',
-          href: '/it-outsourcing',
+          href: '/it-outsourcing/dallas',
           icon: Briefcase,
         },
         {

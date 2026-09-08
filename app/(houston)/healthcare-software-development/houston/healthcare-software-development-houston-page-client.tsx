@@ -55,10 +55,10 @@ const config = {
     items: [
       { title: 'Web Development', description: 'Patient portals, provider dashboards, and care-team web platforms.', href: '/web-development/houston', icon: Globe },
       { title: 'Mobile App Development', description: 'Patient, provider, and care-team apps built for healthcare.', href: '/mobile-app-development/houston', icon: Smartphone },
-      { title: 'Telemedicine Software Development', description: 'Virtual care, scheduling, and remote patient monitoring platforms.', href: '/telemedicine-software-development', icon: Video },
+      { title: 'Telemedicine Software Development', description: 'Virtual care, scheduling, and remote patient monitoring platforms.', href: '/telemedicine-software-development/houston', icon: Video },
       { title: 'Data Analytics', description: 'Clinical, operational, and population health reporting.', href: '/data-analytics/houston', icon: BarChart3 },
       { title: 'AI Software Development', description: 'Clinical decision support, triage, and intelligent automation.', href: '/ai-software-development/houston', icon: Bot },
-      { title: 'IT Security Services', description: 'Protect patient data and meet HIPAA and compliance demands.', href: '/it-security-services', icon: Shield },
+      { title: 'IT Security Services', description: 'Protect patient data and meet HIPAA and compliance demands.', href: '/it-security-services/houston', icon: Shield },
     ],
   },
   differentiators: {

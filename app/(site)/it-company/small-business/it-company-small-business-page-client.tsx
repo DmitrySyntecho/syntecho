@@ -55,23 +55,25 @@ const services = [
   {
     title: 'IT Outsourcing',
     description: 'Dedicated engineers that extend your team without the overhead of hiring.',
-    href: '/it-outsourcing',
+    href: '/it-outsourcing/small-business',
     icon: Users,
   },
   {
     title: 'IT Support',
     description: 'Ongoing technical support to keep your day-to-day systems running.',
+    href: '/it-support/small-business',
     icon: Headphones,
   },
   {
     title: 'IT Security',
     description: 'Practical protection for your applications, data, and accounts.',
+    href: '/it-security/small-business',
     icon: ShieldCheck,
   },
   {
     title: 'Cloud Migration',
     description: 'Move to the cloud and cut infrastructure cost and maintenance.',
-    href: '/cloud-migration',
+    href: '/cloud-migration/small-business',
     icon: Cloud,
   },
   {
@@ -83,7 +85,7 @@ const services = [
   {
     title: 'Odoo Integration',
     description: 'Connect and automate your business apps on one affordable platform.',
-    href: '/odoo-integration',
+    href: '/odoo-integration/small-business',
     icon: Link2,
   },
 ]

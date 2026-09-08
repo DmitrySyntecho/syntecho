@@ -108,6 +108,7 @@ export const erpIndustryPages = {
         {
           title: 'IT Support',
           description: 'Ongoing technical support to keep ERP workflows and daily systems running.',
+          href: '/it-support/small-business',
           icon: Shield,
         },
         {
@@ -119,6 +120,7 @@ export const erpIndustryPages = {
         {
           title: 'AI Consulting',
           description: 'Practical automation ideas for finance, inventory, sales, support, and reporting.',
+          href: '/ai-consulting/small-business',
           icon: Bot,
         },
       ],
@@ -548,6 +550,7 @@ export const erpIndustryPages = {
         {
           title: 'Custom CRM Development',
           description: 'Lead, contact, tenant, broker, and deal management for real estate workflows.',
+          href: '/custom-crm-development',
           icon: UserRound,
         },
         {
@@ -1413,6 +1416,7 @@ export const erpIndustryPages = {
         {
           title: 'Custom CRM Development',
           description: 'Policyholder, lead, broker, and customer relationship management workflows.',
+          href: '/custom-crm-development',
           icon: UserRound,
         },
         {

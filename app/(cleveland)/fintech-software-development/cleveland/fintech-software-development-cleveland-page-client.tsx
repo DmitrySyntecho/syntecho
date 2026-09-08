@@ -56,8 +56,8 @@ const config = {
       { title: 'Mobile App Development', description: 'Payment, wallet, and banking apps for the Cleveland market.', href: '/mobile-app-development/cleveland', icon: Smartphone },
       { title: 'AI Software Development', description: 'Fraud detection, credit scoring, and intelligent automation.', href: '/ai-software-development/cleveland', icon: Bot },
       { title: 'Data Analytics', description: 'Transaction, risk, and portfolio performance reporting.', href: '/data-analytics/cleveland', icon: BarChart3 },
-      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services', icon: Shield },
-      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development', icon: Lock },
+      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services/cleveland', icon: Shield },
+      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development/cleveland', icon: Lock },
     ],
   },
   differentiators: {

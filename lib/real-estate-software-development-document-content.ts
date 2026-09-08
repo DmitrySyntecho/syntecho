@@ -41,13 +41,14 @@ function cityServices(citySlug: string) {
       title: 'Custom CRM Development',
       description:
         'Lead, contact, tenant, broker, and deal management for real estate workflows.',
+      href: '/custom-crm-development',
       icon: Users,
     },
     {
       title: 'ERP for Real Estate',
       description:
         'Unify property, finance, leasing, and operations on one connected system.',
-      href: '/erp-software-development',
+      href: '/erp/real-estate-software',
       icon: Building2,
     },
     {

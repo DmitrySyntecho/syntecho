@@ -56,8 +56,8 @@ const config = {
       { title: 'Mobile App Development', description: 'Payment, wallet, and banking apps for the Houston market.', href: '/mobile-app-development/houston', icon: Smartphone },
       { title: 'AI Software Development', description: 'Fraud detection, credit scoring, and intelligent automation.', href: '/ai-software-development/houston', icon: Bot },
       { title: 'Data Analytics', description: 'Transaction, risk, and portfolio performance reporting.', href: '/data-analytics/houston', icon: BarChart3 },
-      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services', icon: Shield },
-      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development', icon: Lock },
+      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services/houston', icon: Shield },
+      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development/houston', icon: Lock },
     ],
   },
   differentiators: {

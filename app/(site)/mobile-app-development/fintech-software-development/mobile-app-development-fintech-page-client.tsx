@@ -95,6 +95,7 @@ const config = {
       {
         title: 'Data Analytics for FinTech',
         description: 'Transaction, risk, and portfolio performance reporting.',
+        href: '/data-analytics/fintech-software-development',
         icon: BarChart3,
       },
       {

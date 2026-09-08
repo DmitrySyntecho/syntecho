@@ -60,7 +60,7 @@ const newYorkTechStack = {
 
 function mainServices() {
   return [
-    { title: 'ERP for Energy', description: 'Unify assets, field service, finance, and operations on one connected system.', href: '/erp-software-development', icon: Building2 },
+    { title: 'ERP for Energy', description: 'Unify assets, field service, finance, and operations on one connected system.', href: '/erp/energy-software', icon: Building2 },
     { title: 'Data Analytics', description: 'Consumption, grid, asset, and operational reporting for better energy decisions.', href: '/data-analytics', icon: BarChart3 },
     { title: 'AI Software Development', description: 'Demand forecasting, predictive maintenance, grid optimization, and intelligent automation.', href: '/ai-software-development', icon: Bot },
     { title: 'Mobile App Development', description: 'Field technician, inspection, asset management, and operations apps.', href: '/mobile-app-development', icon: Smartphone },
@@ -71,12 +71,12 @@ function mainServices() {
 
 function cityServices(citySlug: string) {
   return [
-    { title: 'ERP for Energy', description: 'Unify assets, field service, finance, and operations on one connected system.', href: '/erp-software-development', icon: Building2 },
+    { title: 'ERP for Energy', description: 'Unify assets, field service, finance, and operations on one connected system.', href: '/erp/energy-software', icon: Building2 },
     { title: 'Data Analytics', description: 'Consumption, grid, asset, and operational reporting for better energy decisions.', href: `/data-analytics/${citySlug}`, icon: BarChart3 },
     { title: 'AI Software Development', description: 'Demand forecasting, predictive maintenance, grid optimization, and intelligent automation.', href: `/ai-software-development/${citySlug}`, icon: Bot },
     { title: 'Mobile App Development', description: 'Field technician, inspection, asset management, and operations apps.', href: `/mobile-app-development/${citySlug}`, icon: Smartphone },
     { title: 'Cloud Migration', description: 'Modern cloud infrastructure for energy platforms, data systems, and field operations.', href: `/cloud-migration/${citySlug}`, icon: Cloud },
-    { title: 'IT Security Services', description: 'Protect critical infrastructure, operational technology, applications, and data.', href: '/it-security-services', icon: Shield },
+    { title: 'IT Security Services', description: 'Protect critical infrastructure, operational technology, applications, and data.', href: `/it-security-services/${citySlug}`, icon: Shield },
   ]
 }
 

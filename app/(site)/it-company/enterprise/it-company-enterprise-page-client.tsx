@@ -60,6 +60,7 @@ const services = [
   {
     title: 'IT Security Services',
     description: 'Protect applications, data, and infrastructure across the enterprise.',
+    href: '/it-security/enterprise',
     icon: ShieldCheck,
   },
   {

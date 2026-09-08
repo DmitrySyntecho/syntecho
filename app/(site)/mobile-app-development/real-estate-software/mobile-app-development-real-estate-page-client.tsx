@@ -89,12 +89,13 @@ const config = {
       {
         title: 'Web Development',
         description: 'Web apps and dashboards that pair with your financial products.',
-        href: '/web-development/real-estate-software',
+        href: '/web-development',
         icon: Globe,
       },
       {
         title: 'Data Analytics for FinTech',
         description: 'Transaction, risk, and portfolio performance reporting.',
+        href: '/data-analytics/fintech-software-development',
         icon: BarChart3,
       },
       {

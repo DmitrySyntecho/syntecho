@@ -101,11 +101,13 @@ const config = {
       {
         title: 'Ecommerce Software Development',
         description: 'Mobile commerce, checkout, and storefront platforms.',
+        href: '/ecommerce-software-development/cleveland',
         icon: ShoppingCart,
       },
       {
         title: 'FinTech Software Development',
         description: 'Payments, wallets, and financial apps for the Cleveland market.',
+        href: '/fintech-software-development/cleveland',
         icon: Landmark,
       },
       {

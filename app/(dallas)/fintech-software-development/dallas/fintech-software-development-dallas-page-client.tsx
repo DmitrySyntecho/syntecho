@@ -55,8 +55,8 @@ const config = {
       { title: 'Mobile App Development', description: 'Payment, wallet, and banking apps for the Dallas market.', href: '/mobile-app-development/dallas', icon: Smartphone },
       { title: 'AI Software Development', description: 'Fraud detection, credit scoring, and intelligent automation.', href: '/ai-software-development/dallas', icon: Bot },
       { title: 'Data Analytics', description: 'Transaction, risk, and portfolio performance reporting.', href: '/data-analytics/dallas', icon: BarChart3 },
-      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services', icon: Shield },
-      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development', icon: Lock },
+      { title: 'IT Security Services', description: 'Protect financial data and meet regulatory and compliance demands.', href: '/it-security-services/dallas', icon: Shield },
+      { title: 'Ecommerce Software Development', description: 'Payments, checkout, and embedded commerce platforms.', href: '/ecommerce-software-development/dallas', icon: Lock },
     ],
   },
   differentiators: {

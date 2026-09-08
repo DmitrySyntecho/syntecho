@@ -72,12 +72,13 @@ const services = [
   {
     title: 'Mobile App Development',
     description: 'Apps for agents, tenants, and on-the-go property management.',
-    href: '/mobile-app-development/real-estate-software',
+    href: '/mobile-app-development',
     icon: Smartphone,
   },
   {
     title: 'Custom CRM Development',
     description: 'Lead, contact, and deal management built for real estate workflows.',
+    href: '/custom-crm-development',
     icon: Waypoints,
   },
   {
@@ -89,6 +90,7 @@ const services = [
   {
     title: 'ERP for Real Estate',
     description: 'Unify property, finance, and operations on one system.',
+    href: '/erp/real-estate-software',
     icon: Database,
   },
 ]

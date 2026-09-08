@@ -97,7 +97,7 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'Ecommerce Software Development',
         description: 'Custom storefronts, checkout, and commerce platforms.',
-        href: '/ecommerce-software-development',
+        href: '/ecommerce-software-development/houston',
         icon: ShoppingCart,
       },
       {

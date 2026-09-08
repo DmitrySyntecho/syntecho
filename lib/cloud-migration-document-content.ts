@@ -82,14 +82,13 @@ const CITY_CLOUD_PAIN_ITEMS = [
 ]
 
 function cityServices(citySlug: string) {
-  const itOutsourcingHref = citySlug === 'dallas' ? '/it-outsourcing' : `/it-outsourcing/${citySlug}`
   return [
     { title: 'Enterprise Software Development', description: 'Modernize large-scale systems and integrations for cloud-ready operations.', href: `/enterprise-software-development/${citySlug}`, icon: Building2 },
     { title: 'Data Analytics', description: 'Build cloud data platforms, dashboards, and decision-ready reporting.', href: `/data-analytics/${citySlug}`, icon: Database },
-    { title: 'IT Security Services', description: 'Protect cloud applications, infrastructure, identities, and data.', href: '/it-security-services', icon: Shield },
+    { title: 'IT Security Services', description: 'Protect cloud applications, infrastructure, identities, and data.', href: `/it-security-services/${citySlug}`, icon: Shield },
     { title: 'SaaS & Product Engineering', description: 'Build scalable multi-tenant products on reliable cloud infrastructure.', href: `/saas-development/${citySlug}`, icon: Layers3 },
     { title: 'IT Consulting', description: 'Plan cloud architecture, migration roadmaps, and modernization strategy.', href: `/it-consulting/${citySlug}`, icon: Briefcase },
-    { title: 'IT Outsourcing', description: 'Dedicated engineering teams to migrate, maintain, and optimize cloud systems.', href: itOutsourcingHref, icon: Users },
+    { title: 'IT Outsourcing', description: 'Dedicated engineering teams to migrate, maintain, and optimize cloud systems.', href: `/it-outsourcing/${citySlug}`, icon: Users },
   ]
 }
 
@@ -103,12 +102,12 @@ const mainServices = [
 ]
 
 const smallBusinessServices = [
-  { title: 'IT Support', description: 'Ongoing technical support to keep cloud systems, tools, and teams running.', icon: Briefcase },
+  { title: 'IT Support', description: 'Ongoing technical support to keep cloud systems, tools, and teams running.', href: '/it-support/small-business', icon: Briefcase },
   { title: 'Data Analytics', description: 'Turn cloud-hosted business data into clear dashboards and reporting.', href: '/data-analytics/small-business', icon: Database },
-  { title: 'Odoo Integration', description: 'Connect CRM, inventory, accounting, and operations on one affordable platform.', href: '/odoo-integration', icon: Building2 },
+  { title: 'Odoo Integration', description: 'Connect CRM, inventory, accounting, and operations on one affordable platform.', href: '/odoo-integration/small-business', icon: Building2 },
   { title: 'IT Outsourcing', description: 'Dedicated engineers to migrate, maintain, and optimize your cloud systems.', href: '/it-outsourcing/small-business', icon: Users },
   { title: 'Web Development', description: 'Build or improve web platforms on scalable, lower-maintenance cloud infrastructure.', href: '/web-development/small-business', icon: Building2 },
-  { title: 'AI Consulting', description: 'Practical ways to automate workflows and put cloud data to work.', icon: Briefcase },
+  { title: 'AI Consulting', description: 'Practical ways to automate workflows and put cloud data to work.', href: '/ai-consulting/small-business', icon: Briefcase },
 ]
 
 export const cloudMigrationMainFaqs = [

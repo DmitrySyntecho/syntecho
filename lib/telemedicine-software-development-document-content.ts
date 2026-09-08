@@ -55,7 +55,7 @@ function cityServices(citySlug: string) {
     {
       title: 'IT Security Services',
       description: 'Protect patient data, virtual care workflows, access controls, and compliance-sensitive systems.',
-      href: '/it-security-services',
+      href: `/it-security-services/${citySlug}`,
       icon: Shield,
     },
   ]
