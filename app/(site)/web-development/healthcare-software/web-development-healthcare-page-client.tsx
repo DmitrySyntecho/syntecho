@@ -108,7 +108,7 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'IT Outsourcing',
         description: 'Dedicated engineering teams experienced in healthcare delivery.',
-        href: '/it-outsourcing',
+        href: '/it-outsourcing/healthcare-software',
         icon: ShoppingCart,
       },
       {

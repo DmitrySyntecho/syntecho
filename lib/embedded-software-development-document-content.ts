@@ -1,5 +1,6 @@
 import {
   Bot,
+  Briefcase,
   Cloud,
   Cpu,
   Database,
@@ -49,12 +50,12 @@ function mainServices() {
 
 function cityServices(citySlug: string) {
   return [
-    { title: 'IoT Software Development', description: 'Connected device platforms, firmware-connected applications, and device management systems.', href: '/iot-software-development', icon: Wifi },
+    { title: 'Software Consulting', description: 'Architecture, technical planning, and delivery guidance for embedded and connected-product initiatives.', href: `/software-consulting/${citySlug}`, icon: Briefcase },
     { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations that connect embedded products to business operations.', href: `/enterprise-software-development/${citySlug}`, icon: Cpu },
     { title: 'Cloud Migration', description: 'Cloud infrastructure for device data, remote monitoring, updates, and connected product platforms.', href: `/cloud-migration/${citySlug}`, icon: Cloud },
     { title: 'Data Analytics', description: 'Device telemetry, performance monitoring, diagnostics, and operational reporting.', href: `/data-analytics/${citySlug}`, icon: Database },
     { title: 'AI Software Development', description: 'Predictive maintenance, anomaly detection, and intelligent automation for connected devices.', href: `/ai-software-development/${citySlug}`, icon: Bot },
-    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: '/it-security-services', icon: Shield },
+    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: `/it-security-services/${citySlug}`, icon: Shield },
   ]
 }
 

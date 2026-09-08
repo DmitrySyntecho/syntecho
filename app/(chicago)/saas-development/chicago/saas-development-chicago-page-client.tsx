@@ -108,7 +108,7 @@ const config = {
       {
         title: 'Cloud Migration',
         description: 'Reliable, scalable cloud infrastructure for multi-tenant products.',
-        href: '/cloud-migration',
+        href: '/cloud-migration/chicago',
         icon: Cloud,
       },
       {

@@ -56,7 +56,7 @@ function offshoreServices(citySlug?: string, cityName?: string) {
     : 'Architecture, delivery planning, and technical guidance for distributed software projects.'
 
   return [
-    { title: 'IT Outsourcing', description: 'Dedicated engineering teams that extend your capacity without expanding in-house headcount.', href: '/it-outsourcing', icon: Users },
+    { title: 'IT Outsourcing', description: 'Dedicated engineering teams that extend your capacity without expanding in-house headcount.', href: `/it-outsourcing${suffix}`, icon: Users },
     { title: 'Web Development', description: 'Web applications, portals, and platforms delivered by experienced remote teams.', href: `/web-development${suffix}`, icon: Globe },
     { title: 'Mobile App Development', description: 'Native and cross-platform apps built with scalable offshore delivery.', href: `/mobile-app-development${suffix}`, icon: Smartphone },
     { title: 'SaaS & Product Engineering', description: 'Product teams for MVPs, multi-tenant platforms, and long-term SaaS growth.', href: `/saas-development${suffix}`, icon: Layers3 },

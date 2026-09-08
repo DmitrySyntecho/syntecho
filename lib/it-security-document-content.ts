@@ -71,6 +71,7 @@ export const itSecuritySmallBusinessPageConfig = buildPage({
       {
         title: 'IT Support',
         description: 'Ongoing technical support to keep devices, accounts, systems, and users protected.',
+        href: '/it-support/small-business',
         icon: Users,
       },
       {

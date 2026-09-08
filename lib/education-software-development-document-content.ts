@@ -108,7 +108,7 @@ function mainServices() {
     { title: 'Data Analytics', description: 'Learning outcomes, engagement, progress tracking, and institutional reporting.', href: '/data-analytics/education-software', icon: Database },
     { title: 'AI Software Development', description: 'Adaptive learning, tutoring assistants, intelligent grading, and student support automation.', href: '/ai-software-development', icon: Bot },
     { title: 'SaaS & Product Engineering', description: 'Multi-tenant edtech platforms built to scale across schools and institutions.', href: '/saas-development', icon: Layers3 },
-    { title: 'Custom CRM Development', description: 'Student, admissions, donor, and enrollment relationship management.', icon: Users },
+    { title: 'Custom CRM Development', description: 'Student, admissions, donor, and enrollment relationship management.', href: '/custom-crm-development', icon: Users },
   ]
 }
 
@@ -119,7 +119,7 @@ function cityServices(citySlug: string) {
     { title: 'Data Analytics', description: 'Learning outcomes, engagement, progress tracking, and institutional reporting.', href: `/data-analytics/${citySlug}`, icon: Database },
     { title: 'AI Software Development', description: 'Adaptive learning, tutoring assistants, intelligent grading, and student support automation.', href: `/ai-software-development/${citySlug}`, icon: Bot },
     { title: 'SaaS & Product Engineering', description: 'Multi-tenant edtech platforms built to scale across schools and institutions.', href: `/saas-development/${citySlug}`, icon: Layers3 },
-    { title: 'Custom CRM Development', description: 'Student, admissions, donor, and enrollment relationship management.', icon: Users },
+    { title: 'Custom CRM Development', description: 'Student, admissions, donor, and enrollment relationship management.', href: '/custom-crm-development', icon: Users },
   ]
 }
 

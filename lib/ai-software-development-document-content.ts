@@ -141,10 +141,10 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       cards: [
         { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/chicago' },
         { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/chicago' },
-        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics/chicago' },
         { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/chicago' },
         { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/chicago' },
-        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development/chicago' },
       ],
     },
     solutionFeatures: {
@@ -246,10 +246,10 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       cards: [
         { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/cleveland' },
         { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/cleveland' },
-        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics/cleveland' },
         { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/cleveland' },
         { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/cleveland' },
-        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development/cleveland' },
       ],
     },
     solutionFeatures: {
@@ -351,10 +351,10 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       cards: [
         { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/dallas' },
         { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/dallas' },
-        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics/dallas' },
         { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/dallas' },
         { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/dallas' },
-        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development/dallas' },
       ],
     },
     solutionFeatures: {
@@ -456,10 +456,10 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       cards: [
         { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/houston' },
         { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/houston' },
-        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics/houston' },
         { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/houston' },
         { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/houston' },
-        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development/houston' },
       ],
     },
     solutionFeatures: {
@@ -561,10 +561,10 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       cards: [
         { title: 'Web Development', description: 'Web applications and platforms to deploy your AI features.', href: '/web-development/new-york' },
         { title: 'Mobile App Development', description: 'Native and cross-platform apps powered by intelligent features.', href: '/mobile-app-development/new-york' },
-        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics' },
+        { title: 'Data Analytics', description: 'The data foundation behind every AI and ML use case.', href: '/data-analytics/new-york' },
         { title: 'SaaS & Product Engineering', description: 'Multi-tenant products with AI built into the core.', href: '/saas-development/new-york' },
         { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for AI at enterprise scale.', href: '/enterprise-software-development/new-york' },
-        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development' },
+        { title: 'FinTech Software Development', description: 'AI-driven fraud detection, scoring, and financial products.', href: '/fintech-software-development/new-york' },
       ],
     },
     solutionFeatures: {

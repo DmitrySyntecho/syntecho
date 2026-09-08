@@ -204,7 +204,7 @@ const smallBusinessServices = {
     {
       title: 'ERP for Small Businesses',
       description: 'Unify finance, inventory, sales, and operations on one business management system.',
-      href: '/erp-software-development',
+      href: '/erp/small-business',
       icon: Building2,
     },
     {
@@ -228,11 +228,13 @@ const smallBusinessServices = {
     {
       title: 'AI Consulting',
       description: 'Identify practical ways to automate routine work and improve business processes with AI.',
+      href: '/ai-consulting/small-business',
       icon: Brain,
     },
     {
       title: 'IT Support',
       description: 'Keep Odoo and your connected day-to-day systems stable, secure, and available.',
+      href: '/it-support/small-business',
       icon: Shield,
     },
   ],

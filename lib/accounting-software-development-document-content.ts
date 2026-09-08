@@ -126,12 +126,12 @@ function mainServices() {
 
 function cityServices(citySlug: string) {
   return [
-    { title: 'ERP Software Development', description: 'Unify finance, operations, inventory, and reporting on one connected business platform.', href: '/erp-software-development', icon: Building2 },
+    { title: 'ERP Software Development', description: 'Unify finance, operations, inventory, and reporting on one connected business platform.', href: `/erp-software-development/${citySlug}`, icon: Building2 },
     { title: 'Data Analytics', description: 'Turn accounting, cash flow, and operational data into clear dashboards and reports.', href: `/data-analytics/${citySlug}`, icon: Database },
     { title: 'AI Software Development', description: 'Automate invoice processing, reconciliation, forecasting, and finance workflows.', href: `/ai-software-development/${citySlug}`, icon: Bot },
     { title: 'Cloud Migration', description: 'Move accounting systems and financial data to secure, scalable cloud infrastructure.', href: `/cloud-migration/${citySlug}`, icon: Cloud },
     { title: 'Enterprise Software Development', description: 'Build large-scale finance systems, integrations, and workflow automation.', href: `/enterprise-software-development/${citySlug}`, icon: Building2 },
-    { title: 'IT Security Services', description: 'Protect financial data, access controls, and compliance-sensitive business systems.', href: '/it-security-services', icon: Shield },
+    { title: 'IT Security Services', description: 'Protect financial data, access controls, and compliance-sensitive business systems.', href: `/it-security-services/${citySlug}`, icon: Shield },
   ]
 }
 

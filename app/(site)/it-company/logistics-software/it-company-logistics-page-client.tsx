@@ -65,6 +65,7 @@ const services = [
   {
     title: 'ERP for Logistics',
     description: 'Unify inventory, orders, and operations on one system.',
+    href: '/erp/logistics-software',
     icon: Boxes,
   },
   {

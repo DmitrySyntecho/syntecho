@@ -61,25 +61,25 @@ const services = [
   {
     title: 'IT Outsourcing',
     description: 'Dedicated engineering teams that extend your in-house capacity.',
-    href: '/it-outsourcing',
+    href: '/it-outsourcing/new-york',
     icon: Users,
   },
   {
     title: 'IT Support',
     description: 'Ongoing technical support to keep your systems running.',
-    href: '/it-services',
+    href: '/it-support/new-york',
     icon: Headphones,
   },
   {
     title: 'IT Security Services',
     description: 'Protect your applications, data, and infrastructure end to end.',
-    href: '/it-security-services',
+    href: '/it-security-services/new-york',
     icon: ShieldCheck,
   },
   {
     title: 'Cloud Migration',
     description: 'Move workloads to the cloud and modernize your infrastructure.',
-    href: '/cloud-migration',
+    href: '/cloud-migration/new-york',
     icon: Cloud,
   },
   {
@@ -91,7 +91,7 @@ const services = [
   {
     title: 'ERP Software Development',
     description: 'Custom ERP systems and integrations for core business operations.',
-    href: '/erp-software-development',
+    href: '/erp-software-development/new-york',
     icon: Database,
   },
 ]

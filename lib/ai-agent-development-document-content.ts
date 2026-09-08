@@ -109,6 +109,7 @@ const mainServices = [
   {
     title: 'AI Consulting',
     description: 'Strategy and roadmap for putting AI agents to work.',
+    href: '/ai-consulting',
     icon: Lightbulb,
   },
   {

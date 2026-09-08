@@ -162,7 +162,7 @@ const smallBusinessServices = [
   {
     title: 'ERP Software Development',
     description: 'Custom business workflows when you need more than standard NetSuite configuration.',
-    href: '/erp-software-development',
+    href: '/erp/small-business',
     icon: Building2,
   },
   {
@@ -180,6 +180,7 @@ const smallBusinessServices = [
   {
     title: 'IT Support',
     description: 'Ongoing technical support to keep NetSuite workflows and daily business systems running.',
+    href: '/it-support/small-business',
     icon: Shield,
   },
   {
@@ -191,6 +192,7 @@ const smallBusinessServices = [
   {
     title: 'AI Consulting',
     description: 'Practical automation ideas for finance, sales, inventory, support, and reporting.',
+    href: '/ai-consulting/small-business',
     icon: Brain,
   },
 ]

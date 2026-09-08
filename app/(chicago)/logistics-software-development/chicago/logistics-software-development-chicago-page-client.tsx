@@ -56,7 +56,7 @@ const config = {
       { title: 'AI Software Development', description: 'Route optimization, demand forecasting, and intelligent dispatch.', href: '/ai-software-development/chicago', icon: Bot },
       { title: 'Data Analytics', description: 'Route, cost, and delivery performance reporting in real time.', href: '/data-analytics/chicago', icon: BarChart3 },
       { title: 'Enterprise Software Development', description: 'Large-scale systems and integrations for complex supply chains.', href: '/enterprise-software-development/chicago', icon: Building2 },
-      { title: 'Cloud Migration', description: 'Scale and modernize logistics infrastructure with reliability.', href: '/cloud-migration', icon: Cloud },
+      { title: 'Cloud Migration', description: 'Scale and modernize logistics infrastructure with reliability.', href: '/cloud-migration/chicago', icon: Cloud },
     ],
   },
   differentiators: {

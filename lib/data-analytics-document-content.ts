@@ -39,8 +39,8 @@ const commonTechStack = {
 function cityAnalyticsServices(citySlug: string, cityName: string): CityHubServiceCard[] {
   return [
     { title: 'AI Software Development', description: 'Turn your data into predictions, automation, and intelligent products.', href: `/ai-software-development/${citySlug}`, icon: Bot },
-    { title: 'Data Analytics Consulting', description: 'Data strategy, governance, and analytics roadmap advisory.', href: '/data-analytics-consulting', icon: Briefcase },
-    { title: 'Cloud Migration', description: 'Modern cloud data platforms, warehouses, and pipelines.', href: '/cloud-migration', icon: Cloud },
+    { title: 'Data Analytics Consulting', description: 'Data strategy, governance, and analytics roadmap advisory.', href: `/data-analytics-consulting/${citySlug}`, icon: Briefcase },
+    { title: 'Cloud Migration', description: 'Modern cloud data platforms, warehouses, and pipelines.', href: `/cloud-migration/${citySlug}`, icon: Cloud },
     { title: 'Enterprise Software Development', description: 'Integrate analytics into large-scale systems and operations.', href: `/enterprise-software-development/${citySlug}`, icon: Building2 },
     { title: 'SaaS & Product Engineering', description: 'Embed dashboards and analytics into your product.', href: `/saas-development/${citySlug}`, icon: Layers3 },
     { title: 'IT Consulting', description: `Technology strategy and architecture for ${cityName.toLowerCase()} data-driven operations.`, href: `/it-consulting/${citySlug}`, icon: Briefcase },
@@ -760,10 +760,10 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
     [
       { title: 'Web Development for Automotive', description: 'The dealer, inventory, and telematics platforms that generate your data.', href: '/web-development', icon: Globe },
       { title: 'AI Software Development', description: 'Predictive maintenance, demand forecasting, and connected-vehicle intelligence.', href: '/ai-software-development', icon: Bot },
-      { title: 'ERP for Automotive', description: 'Unify inventory, parts, service, and sales data on one system.', href: '/erp-software-development', icon: Building2 },
+      { title: 'ERP for Automotive', description: 'Unify inventory, parts, service, and sales data on one system.', href: '/erp/automotive-software-development', icon: Building2 },
       { title: 'Mobile App Development', description: 'Real-time telemetry and connected-vehicle data from the field.', href: '/mobile-app-development', icon: Smartphone },
       { title: 'Embedded Software Development', description: 'In-vehicle systems and firmware that stream operational data.', href: '/embedded-software-development', icon: Bot },
-      { title: 'Custom CRM Development', description: 'Lead, customer, and dealership data management.', icon: Users },
+      { title: 'Custom CRM Development', description: 'Lead, customer, and dealership data management.', href: '/custom-crm-development', icon: Users },
     ],
     'Why Automotive Companies Choose Our Data Analytics Services',
     [
@@ -862,11 +862,11 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
     'Our Data Analytics Services for Small Business',
     'Turn your data into decisions — reporting, cloud, and practical AI sized for growing businesses.',
     [
-      { title: 'Data Analytics Consulting', description: 'Data strategy and reporting roadmap for small teams.', href: '/data-analytics-consulting', icon: Briefcase },
-      { title: 'Cloud Migration', description: 'Affordable cloud data storage, warehouses, and pipelines.', href: '/cloud-migration', icon: Cloud },
-      { title: 'AI Consulting', description: 'Practical, low-risk ways to put your data to work with AI.', icon: Bot },
-      { title: 'Odoo Integration', description: 'Bring CRM, inventory, and accounting data onto one platform.', icon: Building2 },
-      { title: 'IT Outsourcing', description: 'A dedicated team to build and maintain your reporting affordably.', href: '/it-outsourcing', icon: Users },
+      { title: 'Data Analytics Consulting', description: 'Data strategy and reporting roadmap for small teams.', href: '/data-analytics-consulting/small-business', icon: Briefcase },
+      { title: 'Cloud Migration', description: 'Affordable cloud data storage, warehouses, and pipelines.', href: '/cloud-migration/small-business', icon: Cloud },
+      { title: 'AI Consulting', description: 'Practical, low-risk ways to put your data to work with AI.', href: '/ai-consulting/small-business', icon: Bot },
+      { title: 'Odoo Integration', description: 'Bring CRM, inventory, and accounting data onto one platform.', href: '/odoo-integration/small-business', icon: Building2 },
+      { title: 'IT Outsourcing', description: 'A dedicated team to build and maintain your reporting affordably.', href: '/it-outsourcing/small-business', icon: Users },
       { title: 'IT Consulting', description: 'Technology strategy for data-driven small businesses.', href: '/it-consulting/small-business', icon: Briefcase },
     ],
     'Why Small Businesses Choose Our Data Analytics Services',
@@ -969,9 +969,9 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
       { title: 'Healthcare Software Development', description: 'The clinical and operational platforms that generate your data.', href: '/healthcare-software-development', icon: HeartPulse },
       { title: 'AI Software Development', description: 'Clinical decision support, risk prediction, and intelligent triage.', href: '/ai-software-development', icon: Bot },
       { title: 'IT Consulting', description: 'Compliance-aware data strategy and analytics architecture.', href: '/it-consulting/healthcare-software', icon: Briefcase },
-      { title: 'ERP for Healthcare', description: 'Unify clinical, finance, and supply data on one system.', href: '/erp-software-development', icon: Building2 },
+      { title: 'ERP for Healthcare', description: 'Unify clinical, finance, and supply data on one system.', href: '/erp/healthcare-software', icon: Building2 },
       { title: 'Web Development', description: 'Provider dashboards and reporting portals for care teams.', href: '/web-development/healthcare-software', icon: Globe },
-      { title: 'IT Outsourcing', description: 'Dedicated data and healthcare engineering teams.', href: '/it-outsourcing', icon: Users },
+      { title: 'IT Outsourcing', description: 'Dedicated data and healthcare engineering teams.', href: '/it-outsourcing/healthcare-software', icon: Users },
     ],
     'Why Healthcare Organizations Choose Our Data Analytics Services',
     [
@@ -1176,10 +1176,10 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
     [
       { title: 'Real Estate Software Development', description: 'The listing and property platforms that generate your data.', href: '/real-estate-software-development', icon: Building },
       { title: 'AI Software Development', description: 'Automated valuations, lead scoring, and price prediction.', href: '/ai-software-development', icon: Bot },
-      { title: 'ERP for Real Estate', description: 'Unify property, finance, and operations data on one system.', href: '/erp-software-development', icon: Building2 },
+      { title: 'ERP for Real Estate', description: 'Unify property, finance, and operations data on one system.', href: '/erp/real-estate-software', icon: Building2 },
       { title: 'Web Development', description: 'Market dashboards and portfolio reporting portals.', href: '/web-development/real-estate-software', icon: Globe },
       { title: 'Mobile App Development', description: 'Analytics and insights inside agent and tenant apps.', href: '/mobile-app-development/real-estate-software', icon: Smartphone },
-      { title: 'Custom CRM Development', description: 'Lead and deal data management for real estate teams.', icon: Users },
+      { title: 'Custom CRM Development', description: 'Lead and deal data management for real estate teams.', href: '/custom-crm-development', icon: Users },
     ],
     'Why Real Estate Companies Choose Syntecho',
     [
@@ -1283,7 +1283,7 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
       { title: 'Mobile App Development', description: 'Analytics and progress tracking inside learning apps.', href: '/mobile-app-development/education-software', icon: Smartphone },
       { title: 'Web Development', description: 'Institutional dashboards and student reporting portals.', href: '/web-development', icon: Globe },
       { title: 'SaaS & Product Engineering', description: 'Embed analytics into multi-tenant edtech platforms.', href: '/saas-development', icon: Layers3 },
-      { title: 'Custom CRM Development', description: 'Student, enrollment, and admissions data management.', icon: Users },
+      { title: 'Custom CRM Development', description: 'Student, enrollment, and admissions data management.', href: '/custom-crm-development', icon: Users },
     ],
     'Why Institutions Choose Our Data Analytics Services for Education',
     [
@@ -1384,7 +1384,7 @@ export const dataAnalyticsIndustryPages: Record<string, DataAnalyticsPageConfig>
     [
       { title: 'Logistics Software Development', description: 'The fleet and freight platforms that generate your data.', href: '/logistics-software-development', icon: Truck },
       { title: 'AI Software Development', description: 'Route optimization, demand forecasting, and predictive ETAs.', href: '/ai-software-development', icon: Bot },
-      { title: 'ERP for Logistics', description: 'Unify inventory, orders, and operations data on one system.', href: '/erp-software-development', icon: Building2 },
+      { title: 'ERP for Logistics', description: 'Unify inventory, orders, and operations data on one system.', href: '/erp/logistics-software', icon: Building2 },
       { title: 'Mobile App Development', description: 'Real-time tracking and delivery data from the field.', href: '/mobile-app-development', icon: Smartphone },
       { title: 'Enterprise Software Development', description: 'Integrate analytics into large-scale supply chain systems.', href: '/enterprise-software-development', icon: Building2 },
       { title: 'Cloud Migration', description: 'Scalable data platforms for high-volume logistics workloads.', href: '/cloud-migration', icon: Cloud },

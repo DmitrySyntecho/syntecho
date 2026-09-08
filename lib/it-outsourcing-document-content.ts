@@ -221,12 +221,13 @@ function smallBusinessServices() {
     {
       title: 'IT Support',
       description: 'Ongoing technical support to keep day-to-day systems and teams running.',
+      href: '/it-support/small-business',
       icon: Briefcase,
     },
     {
       title: 'Cloud Migration',
       description: 'Move systems to the cloud and reduce infrastructure cost and maintenance.',
-      href: '/cloud-migration',
+      href: '/cloud-migration/small-business',
       icon: Cloud,
     },
     {
@@ -238,7 +239,7 @@ function smallBusinessServices() {
     {
       title: 'Odoo Integration',
       description: 'Connect CRM, inventory, accounting, and operations on one affordable platform.',
-      href: '/odoo-integration',
+      href: '/odoo-integration/small-business',
       icon: Building2,
     },
     {
@@ -250,6 +251,7 @@ function smallBusinessServices() {
     {
       title: 'AI Consulting',
       description: 'Practical, low-risk ways to automate repetitive work and improve operations.',
+      href: '/ai-consulting/small-business',
       icon: Briefcase,
     },
   ];
@@ -290,7 +292,7 @@ function healthcareServices() {
     {
       title: 'ERP for Healthcare',
       description: 'Unify clinical operations, finance, and supply on one system.',
-      href: '/erp-software-development',
+      href: '/erp/healthcare-software',
       icon: Building2,
     },
   ];

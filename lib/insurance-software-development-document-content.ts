@@ -220,7 +220,7 @@ function mainServices() {
     {
       title: 'ERP for Insurance',
       description: 'Unify policy, finance, claims, and operations on one connected system.',
-      href: '/erp-software-development',
+      href: '/erp/insurance-software',
       icon: Building2,
     },
     {
@@ -238,6 +238,7 @@ function mainServices() {
     {
       title: 'Custom CRM Development',
       description: 'Policyholder, lead, broker, and customer relationship management workflows.',
+      href: '/custom-crm-development',
       icon: Users,
     },
     {
@@ -260,7 +261,7 @@ function cityServices(citySlug: string) {
     {
       title: 'ERP for Insurance',
       description: 'Unify policy, finance, claims, and operations on one connected system.',
-      href: '/erp-software-development',
+      href: '/erp/insurance-software',
       icon: Building2,
     },
     {
@@ -278,6 +279,7 @@ function cityServices(citySlug: string) {
     {
       title: 'Custom CRM Development',
       description: 'Policyholder, lead, broker, and customer relationship management workflows.',
+      href: '/custom-crm-development',
       icon: Users,
     },
     {
@@ -289,7 +291,7 @@ function cityServices(citySlug: string) {
     {
       title: 'IT Security Services',
       description: 'Protect policyholder data, financial records, access controls, and compliance-sensitive systems.',
-      href: '/it-security-services',
+      href: `/it-security-services/${citySlug}`,
       icon: Shield,
     },
   ]

@@ -175,6 +175,7 @@ export const itSecurityServicesCityPages = {
         {
           title: 'IT Support',
           description: 'Ongoing monitoring and support to keep systems secure and running.',
+          href: '/it-support/new-york',
           icon: LifeBuoy,
         },
         {
@@ -364,6 +365,7 @@ export const itSecurityServicesCityPages = {
         {
           title: 'IT Support',
           description: 'Ongoing monitoring and support to keep systems secure and running.',
+          href: '/it-support/chicago',
           icon: LifeBuoy,
         },
         {
@@ -961,6 +963,7 @@ export const itSecurityServicesCityPages = {
         {
           title: 'IT Outsourcing',
           description: 'Dedicated engineers to maintain, monitor, and improve secure systems.',
+          href: '/it-outsourcing/dallas',
           icon: Briefcase,
         },
         {

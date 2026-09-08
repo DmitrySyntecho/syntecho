@@ -67,6 +67,7 @@ const services = [
   {
     title: 'ERP for Insurance',
     description: 'Unify policy, finance, and operations on one system.',
+    href: '/erp/insurance-software',
     icon: Workflow,
   },
   {
@@ -84,6 +85,7 @@ const services = [
   {
     title: 'Custom CRM Development',
     description: 'Policyholder, lead, and broker relationship management.',
+    href: '/custom-crm-development',
     icon: Users,
   },
   {

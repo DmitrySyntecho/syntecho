@@ -66,6 +66,7 @@ const services = [
   {
     title: 'ERP for Energy',
     description: 'Unify assets, field service, and operations on one system.',
+    href: '/erp/energy-software',
     icon: BatteryCharging,
   },
   {

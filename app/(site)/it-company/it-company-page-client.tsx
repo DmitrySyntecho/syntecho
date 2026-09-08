@@ -61,7 +61,7 @@ const services = [
   {
     title: 'IT Support',
     description: 'Ongoing technical support to keep your systems running.',
-    href: '/it-services',
+    href: '/it-support',
     icon: Headphones,
   },
   {

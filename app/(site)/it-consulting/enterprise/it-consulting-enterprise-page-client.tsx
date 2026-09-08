@@ -83,31 +83,37 @@ const config = {
       {
         title: 'Enterprise Software Development',
         description: 'Turn strategy into large-scale systems, integrations, and modernization.',
+        href: '/enterprise-software-development',
         icon: Building2,
       },
       {
         title: 'IT Security Services',
         description: 'Assess and strengthen security posture across the enterprise.',
+        href: '/it-security/enterprise',
         icon: Shield,
       },
       {
         title: 'Cloud Migration',
         description: 'Plan and execute enterprise-grade cloud modernization.',
+        href: '/cloud-migration',
         icon: Cloud,
       },
       {
         title: 'ERP Software Development',
         description: 'Unify core business operations on a custom ERP platform.',
+        href: '/erp-software-development',
         icon: Workflow,
       },
       {
         title: 'Data Analytics',
         description: 'Enterprise reporting, governance, and decision intelligence.',
+        href: '/data-analytics',
         icon: BarChart3,
       },
       {
         title: 'IT Outsourcing',
         description: 'Dedicated teams to execute your enterprise technology roadmap.',
+        href: '/it-outsourcing',
         icon: Users,
       },
     ],

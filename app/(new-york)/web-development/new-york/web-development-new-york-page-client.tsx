@@ -80,7 +80,7 @@ const services = [
   {
     title: 'Ecommerce Software Development',
     description: 'Custom storefronts, checkout, and commerce platforms.',
-    href: '/ecommerce-software-development',
+    href: '/ecommerce-software-development/new-york',
     icon: ShoppingCart,
   },
   {

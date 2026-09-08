@@ -89,26 +89,31 @@ const config = {
       {
         title: 'Data Analytics',
         description: 'Turn app and customer data into clear, actionable reporting.',
+        href: '/data-analytics/small-business',
         icon: BarChart3,
       },
       {
         title: 'Cloud Migration',
         description: 'Reliable, low-maintenance cloud hosting for your app backend.',
+        href: '/cloud-migration/small-business',
         icon: Cloud,
       },
       {
         title: 'Odoo Integration',
         description: 'Connect your app to CRM, inventory, and accounting on one platform.',
+        href: '/odoo-integration/small-business',
         icon: Settings,
       },
       {
         title: 'IT Outsourcing',
         description: 'A dedicated team to build and maintain your apps affordably.',
+        href: '/it-outsourcing/small-business',
         icon: Users,
       },
       {
         title: 'AI Consulting',
         description: 'Practical, low-risk ways to add AI to your app and business.',
+        href: '/ai-consulting/small-business',
         icon: Bot,
       },
     ],

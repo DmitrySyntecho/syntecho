@@ -108,11 +108,13 @@ const config: WebDevelopmentPageConfig = {
       {
         title: 'ERP for Real Estate',
         description: 'Unify property, finance, and operations on one system.',
+        href: '/erp/real-estate-software',
         icon: Sparkles,
       },
       {
         title: 'Custom CRM Development',
         description: 'Lead, contact, and deal management built for real estate workflows.',
+        href: '/custom-crm-development',
         icon: ShoppingCart,
       },
       {

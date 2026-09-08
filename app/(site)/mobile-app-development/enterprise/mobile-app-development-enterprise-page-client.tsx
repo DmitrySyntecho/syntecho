@@ -102,11 +102,13 @@ const config = {
       {
         title: 'IT Consulting',
         description: 'Technology strategy, architecture, and delivery advisory.',
+        href: '/it-consulting/enterprise',
         icon: Users,
       },
       {
         title: 'IT Security Services',
         description: 'Protect mobile apps, APIs, and data across the enterprise.',
+        href: '/it-security/enterprise',
         icon: Shield,
       },
       {
