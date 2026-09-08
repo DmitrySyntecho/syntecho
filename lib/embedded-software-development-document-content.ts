@@ -43,7 +43,7 @@ function mainServices() {
     { title: 'Cloud Migration', description: 'Cloud infrastructure for device data, remote monitoring, updates, and connected product platforms.', href: '/cloud-migration', icon: Cloud },
     { title: 'Data Analytics', description: 'Device telemetry, performance monitoring, diagnostics, and operational reporting.', href: '/data-analytics', icon: Database },
     { title: 'AI Software Development', description: 'Predictive maintenance, anomaly detection, and intelligent automation for connected devices.', href: '/ai-software-development', icon: Bot },
-    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: `/it-security-services/${citySlug}`, icon: Shield },
+    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: '/it-security-services', icon: Shield },
   ]
 }
 
@@ -54,7 +54,7 @@ function cityServices(citySlug: string) {
     { title: 'Cloud Migration', description: 'Cloud infrastructure for device data, remote monitoring, updates, and connected product platforms.', href: `/cloud-migration/${citySlug}`, icon: Cloud },
     { title: 'Data Analytics', description: 'Device telemetry, performance monitoring, diagnostics, and operational reporting.', href: `/data-analytics/${citySlug}`, icon: Database },
     { title: 'AI Software Development', description: 'Predictive maintenance, anomaly detection, and intelligent automation for connected devices.', href: `/ai-software-development/${citySlug}`, icon: Bot },
-    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: '/it-security-services', icon: Shield },
+    { title: 'IT Security Services', description: 'Protect device data, infrastructure, access, and connected product ecosystems.', href: `/it-security-services/${citySlug}`, icon: Shield },
   ]
 }
 
