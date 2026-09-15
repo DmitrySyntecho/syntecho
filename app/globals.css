@@ -379,3 +379,44 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-connector { opacity: 1; animation: none; }
 }
+
+/* ── Team marquee (/careers) ───────────────────────────────────────────────
+   Each track holds two identical copies of its row and travels to -50%, so the
+   loop point lands exactly on the start of copy two and the reset is invisible.
+   The bottom row plays the same keyframes in reverse to travel right. */
+@keyframes team-marquee {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-50%, 0, 0); }
+}
+
+.team-marquee {
+  /* How many cards span the container. Desktop shows six edge to edge. */
+  --team-cards: 2.2;
+}
+@media (min-width: 640px)  { .team-marquee { --team-cards: 3.2; } }
+@media (min-width: 768px)  { .team-marquee { --team-cards: 4.2; } }
+@media (min-width: 1024px) { .team-marquee { --team-cards: 6; } }
+
+.team-marquee__track {
+  animation-name: team-marquee;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+.team-marquee__track--reverse {
+  animation-direction: reverse;
+}
+.team-marquee:hover .team-marquee__track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-marquee__track {
+    animation: none;
+    transform: none;
+  }
+  /* Without the scroll the rest of the row would be unreachable. */
+  .team-marquee__viewport {
+    overflow-x: auto;
+  }
+}

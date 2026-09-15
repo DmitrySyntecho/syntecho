@@ -1,286 +1,278 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import {
-  ArrowRight,
-  BadgeCheck,
-  BriefcaseBusiness,
-  CheckCircle2,
-  Eye,
-  Gem,
-  Lightbulb,
-  Megaphone,
-  Shield,
-  Sparkles,
-  Target,
-  Users,
-} from 'lucide-react'
+import { ArrowRight, Mail, MapPin } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
+import { TeamMarquee } from '@/components/careers/team-marquee'
+import {
+  ROLES,
+  MILESTONES,
+  PERKS,
+  VALUES,
+  TEAM,
+  CAREERS_EMAIL,
+  applyMailto,
+} from '@/lib/careers'
 
 export const metadata: Metadata = {
-  alternates: {
-    canonical: '/careers',
-  },
-  title: 'Careers at Syntecho | Remote Software, Design, and Marketing Roles',
+  alternates: { canonical: '/careers' },
+  title: 'Careers at Syntecho | Remote Software, AI, and Marketing Roles',
   description:
-    'Join the Syntecho team. Explore remote roles across software development, UI/UX design, marketing, paid media, and account management.',
+    'Join Syntecho and work across software, automation, and digital marketing solutions designed to help businesses scale into million-dollar companies. Fully remote roles.',
 }
-
-const highlights = [
-  'Remote-first positions with direct ownership',
-  'Development, design, and marketing roles',
-  'Work tied to measurable client outcomes',
-  'Small team, fast decisions, real responsibility',
-]
-
-const capabilities = [
-  {
-    title: 'Custom software',
-    description: 'Production-grade systems, portals, dashboards, and internal tools built around how clients actually operate.',
-  },
-  {
-    title: 'AI automation',
-    description: 'Automations that eliminate manual work, connect data, and help teams move faster without adding complexity.',
-  },
-  {
-    title: 'Growth marketing',
-    description: 'Omni-channel campaigns, paid media, and performance reporting designed to move pipeline and revenue.',
-  },
-]
-
-const roles = [
-  {
-    title: 'PPC Specialist',
-    description:
-      'Manage paid campaigns across Google Ads, Microsoft Ads, and social platforms with testing, tracking, and ROI reporting.',
-  },
-  {
-    title: 'AI Agent & VoIP Telephony Specialist',
-    description:
-      'Build AI-driven call flows, agent automations, and VoIP integrations that improve communication workflows and response speed.',
-  },
-  {
-    title: 'Video Editor / Content Creator',
-    description:
-      'Create and edit video content for marketing campaigns, social channels, and brand storytelling across client accounts.',
-  },
-  {
-    title: 'Senior Full-Stack Web Developer',
-    description:
-      'Lead development of modern web applications across frontend and backend, from architecture and APIs to deployment and support.',
-  },
-  {
-    title: 'Business Analyst',
-    description:
-      'Translate business needs into clear requirements, process improvements, and technical direction that support delivery and growth.',
-  },
-]
-
-const missionVision = [
-  {
-    icon: Eye,
-    eyebrow: 'Our Vision',
-    title: 'To empower growing businesses through intelligent systems, automation, and scalable technology solutions.',
-  },
-  {
-    icon: Target,
-    eyebrow: 'Our Mission',
-    title: 'To build systems, not just software.',
-    description:
-      'Through custom development, AI automation, and business process integration that drive measurable outcomes.',
-  },
-]
-
-const values = [
-  {
-    icon: Target,
-    title: 'Result-Oriented',
-    description:
-      "We focus on measurable success, ensuring our clients' goals become our own, with strategies designed for growth and impact.",
-  },
-  {
-    icon: Shield,
-    title: 'Transparency',
-    description:
-      'Honesty and openness are the foundation of trust. We tackle both challenges and successes with the same level of integrity.',
-  },
-  {
-    icon: Lightbulb,
-    title: 'Innovation',
-    description:
-      'We embrace continuous learning, quickly adapting to new trends to provide cost-efficient, cutting-edge solutions.',
-  },
-  {
-    icon: Users,
-    title: 'Accountability',
-    description:
-      'Excellence starts with owning our actions. We take full responsibility and hold each other to the highest standards.',
-  },
-  {
-    icon: BadgeCheck,
-    title: 'Integrity',
-    description:
-      'Strong ethics guide everything we do. We act as trusted partners, maintaining credibility and doing the right thing even when no one is watching.',
-  },
-  {
-    icon: BriefcaseBusiness,
-    title: 'Ethics',
-    description:
-      "We apply the same strategies and tools to our clients' businesses that we use for our own: honest, proven, and results-driven.",
-  },
-  {
-    icon: Gem,
-    title: 'Professionalism',
-    description:
-      'We get the job done right, never compromise on quality, and always deliver on our promises with precision and dedication.',
-  },
-]
-
-const primaryValues = values.slice(0, 4)
-const secondaryValues = values.slice(4)
 
 export default function CareersPage() {
   return (
     <>
-      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div
-            className="absolute inset-x-0 top-0 h-full"
-            style={{
-              background:
-                'radial-gradient(ellipse 70% 55% at 50% 20%, oklch(0.58 0.23 290 / 0.16) 0%, transparent 72%)',
-            }}
-          />
-        </div>
+      {/* ── Hero ─────────────────────────────────────────────────────────── */}
+      <section className="relative isolate overflow-hidden bg-[#0D0B1A]">
+        <Image
+          src="/images/careers/hero-workspace.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-right"
+        />
+        {/* Readability scrim — the plate was composed with the left side empty. */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(90deg, rgba(13,11,26,0.97) 0%, rgba(13,11,26,0.86) 42%, rgba(13,11,26,0.35) 72%, rgba(13,11,26,0.15) 100%)',
+          }}
+        />
+        <div className="absolute inset-0 bg-[#0D0B1A]/25 md:bg-transparent" />
 
-        <div className="relative mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
-            <div className="flex flex-col gap-5">
-              <FadeIn>
-                <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium uppercase tracking-[0.2em] text-primary">
-                  <Sparkles className="h-4 w-4" />
-                  We&apos;re hiring
+        <div className="relative mx-auto max-w-7xl px-6 pb-24 pt-36 lg:pb-36 lg:pt-44">
+          <div className="max-w-3xl">
+            <FadeIn>
+              <span className="inline-flex items-center gap-2.5 text-sm font-medium uppercase tracking-[0.2em] text-[#D28AFF]">
+                <span className="h-px w-8 bg-[#D28AFF]" />
+                Careers at Syntecho
+              </span>
+            </FadeIn>
+            <FadeIn delay={90}>
+              <h1 className="mt-5 text-balance text-4xl font-bold leading-[1.06] tracking-tight text-white md:text-5xl lg:text-[3.6rem]">
+                Build systems businesses can&apos;t grow without
+              </h1>
+            </FadeIn>
+            <FadeIn delay={170}>
+              <p className="mb-0 mt-6 max-w-2xl text-lg leading-relaxed text-white/75">
+                Join Syntecho and work across software, automation, and digital marketing solutions
+                designed to help businesses scale into million-dollar companies.
+              </p>
+            </FadeIn>
+            <FadeIn delay={250}>
+              <div className="mt-10 flex flex-wrap items-center gap-4">
+                <Link href="#open-roles" className="btn-primary cta-attention">
+                  See our open roles
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+                <span className="inline-flex items-center gap-2 text-sm text-white/55">
+                  <MapPin className="h-4 w-4" />
+                  100% remote, worldwide
                 </span>
-              </FadeIn>
-              <FadeIn delay={100}>
-                <h1 className="max-w-3xl text-4xl font-bold leading-[1.05] tracking-tight text-balance text-foreground md:text-5xl lg:text-[3.4rem]">
-                  Join the Syntecho team
-                </h1>
-              </FadeIn>
-              <FadeIn delay={180}>
-                <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-                  Build the systems that power business growth. Syntecho is a remote-first software development and digital marketing company building custom software, automation, and campaigns that move real numbers.
-                </p>
-              </FadeIn>
-              <FadeIn delay={250}>
-                <ul className="space-y-2.5">
-                  {highlights.map((item) => (
-                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/75">
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-              <FadeIn delay={320}>
-                <div className="flex flex-wrap gap-4 pt-2">
-                  <Link
-                    href="#open-roles"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-                  >
-                    View open roles <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <a
-                    href="mailto:hello@syntecho.com?subject=Application%20for%20Syntecho"
-                    className="inline-flex items-center gap-2 rounded-xl border border-primary/25 bg-white/80 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-                  >
-                    Email your application
-                  </a>
-                </div>
-              </FadeIn>
-            </div>
-
-            <FadeIn delay={220} className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-[2rem] border border-primary/15 bg-white/85 p-6 shadow-[0_30px_80px_-40px_rgba(124,58,237,0.45)] backdrop-blur-sm sm:col-span-2">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                    <Users className="h-6 w-6" />
-                  </div>
-                  <div>
-                    <p className="mb-0 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Remote Positions</p>
-                    <p className="mb-0 text-base text-foreground/70">Across development, design, and marketing.</p>
-                  </div>
-                </div>
               </div>
-              {capabilities.map((capability) => (
-                <div
-                  key={capability.title}
-                  className="rounded-[1.75rem] border border-border/60 bg-white/85 p-6 shadow-[0_24px_60px_-44px_rgba(76,29,149,0.45)] backdrop-blur-sm"
-                >
-                  <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{capability.title}</p>
-                  <p className="mb-0 text-base leading-relaxed text-foreground/70">{capability.description}</p>
-                </div>
-              ))}
             </FadeIn>
           </div>
         </div>
       </section>
 
-      <section className="section-light py-24">
-        <div className="mx-auto grid max-w-7xl items-start gap-12 px-6 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20">
+      {/* ── Who we are ───────────────────────────────────────────────────── */}
+      <section className="pb-16 pt-24 lg:pb-20 lg:pt-28">
+        <div className="mx-auto grid max-w-7xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-20">
           <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">We are Syntecho</span>
-            <h2 className="mt-4 text-balance text-3xl font-bold md:text-4xl" style={{ color: 'oklch(0.15 0.02 285)' }}>
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              Who we are
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
               We build systems, not just software.
             </h2>
           </FadeIn>
-          <FadeIn delay={140}>
-            <div className="space-y-5">
-              <p className="max-w-none text-lg leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-                Syntecho engineers custom software, AI automation, and business-process integrations for growing companies across the United States and runs the omni-channel marketing that helps them grow.
+          <FadeIn delay={130}>
+            <div className="flex flex-col gap-5">
+              <p className="mb-0 max-w-none text-lg leading-relaxed text-muted-foreground">
+                Syntecho builds custom software, AI automation, and business-process integrations for
+                growing companies across the United States — and runs the omni-channel marketing that
+                helps them grow. Our clients are growing companies that have outgrown off-the-shelf
+                tools and need software designed around the way they actually operate.
               </p>
-              <p className="max-w-none text-lg leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-                Our developers, designers, and marketers focus on one thing: results that grow our clients&apos; businesses. That means practical systems, clean execution, and people who care about outcomes rather than activity.
+              <p className="mb-0 max-w-none text-lg leading-relaxed text-muted-foreground">
+                Our developers, designers, and marketers focus on one thing:{' '}
+                <span className="font-semibold text-foreground">
+                  results that grow our clients&apos; businesses.
+                </span>
               </p>
             </div>
           </FadeIn>
         </div>
+
+        {/* Team — full-bleed so the rows run edge to edge. */}
+        <div className="mt-16 lg:mt-20">
+          <FadeIn>
+            <div className="mx-auto mb-8 max-w-7xl px-6">
+              <h3 className="mb-0 text-sm font-semibold uppercase tracking-[0.16em] text-foreground/70">
+                The team
+                <span className="ml-3 font-mono text-xs font-normal normal-case tracking-normal text-muted-foreground">
+                  {TEAM.length} people, {new Set(TEAM.map((m) => m.department)).size} disciplines
+                </span>
+              </h3>
+            </div>
+          </FadeIn>
+          <TeamMarquee />
+        </div>
       </section>
 
-      <section id="open-roles" className="py-24">
+      {/* ── History ──────────────────────────────────────────────────────── */}
+      <section className="border-y border-border/50 bg-secondary/30 py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn className="max-w-3xl">
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Careers · Open roles</span>
-            <h2 className="mt-4 text-balance text-3xl font-bold text-foreground md:text-4xl">
-              Come build with us
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              How we got here
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Our history
             </h2>
-            <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Remote positions across development, design, and marketing. Found a good fit? Click apply to start the conversation.
-            </p>
           </FadeIn>
 
-          <div className="mt-14 grid gap-6 lg:grid-cols-2 xl:grid-cols-3">
-            {roles.map((role, index) => (
-              <FadeIn key={role.title} delay={index * 70}>
-                <article className="flex h-full flex-col rounded-[1.75rem] border border-border/60 bg-card p-7 shadow-[0_24px_64px_-46px_rgba(124,58,237,0.45)] transition-all hover:-translate-y-1 hover:border-primary/25">
-                  <div className="mb-5 flex items-center justify-between gap-3">
-                    <span className="inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-primary">
-                      Fully remote
-                    </span>
-                    <Megaphone className="h-4 w-4 text-primary/50" />
-                  </div>
-                  <h3 className="mb-3 text-2xl font-semibold text-foreground">{role.title}</h3>
-                  <p className="mb-0 max-w-none flex-1 text-base leading-relaxed text-foreground/70">
-                    {role.description}
-                  </p>
-                  <div className="mt-6">
+          <ol className="mt-14 space-y-6 lg:space-y-8">
+            {MILESTONES.map((milestone, index) => (
+              <li key={milestone.year}>
+                <FadeIn delay={index * 80}>
+                  <article
+                    className={`card-light-glow grid overflow-hidden rounded-[1.75rem] border border-border bg-card lg:grid-cols-2 ${
+                      index % 2 === 1 ? 'lg:[&>figure]:order-last' : ''
+                    }`}
+                  >
+                    <figure className="relative m-0 aspect-[4/3] bg-[#0D0B1A] lg:aspect-auto lg:min-h-[19rem]">
+                      <Image
+                        src={milestone.image}
+                        alt={milestone.imageAlt}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        className="object-cover"
+                      />
+                    </figure>
+                    <div className="flex flex-col justify-center p-7 md:p-10">
+                      <div className="mb-4 flex items-center gap-3">
+                        <span className="inline-flex items-center rounded-full bg-primary/10 px-3.5 py-1.5 font-mono text-sm font-bold tracking-wide text-primary">
+                          {milestone.year}
+                        </span>
+                        <span className="h-px flex-1 bg-border" />
+                      </div>
+                      <h3 className="mb-0 text-2xl font-semibold tracking-tight text-foreground">
+                        {milestone.title}
+                      </h3>
+                      <p className="mb-0 mt-3 max-w-none text-base leading-relaxed text-muted-foreground">
+                        {milestone.body}
+                      </p>
+                    </div>
+                  </article>
+                </FadeIn>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* ── Open roles ───────────────────────────────────────────────────── */}
+      <section id="open-roles" className="scroll-mt-24 py-24 lg:py-28">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn className="max-w-3xl">
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              We&apos;re hiring
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Open roles at Syntecho
+            </h2>
+          </FadeIn>
+
+          {ROLES.length > 0 ? (
+            <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {ROLES.map((role, index) => (
+                <FadeIn key={role.title} delay={index * 70}>
+                  <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
+                    <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
+                      {role.title}
+                    </h3>
+
+                    <dl className="mt-5 space-y-1.5 text-sm">
+                      {[
+                        ['Department', role.department],
+                        ['Location', role.location],
+                        ['Employment type', role.employmentType],
+                      ].map(([label, value]) => (
+                        <div key={label} className="flex gap-2">
+                          <dt className="shrink-0 text-muted-foreground">{label}:</dt>
+                          <dd className="font-medium text-foreground/85">{value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+
+                    <p className="mb-0 mt-5 max-w-none flex-1 text-base leading-relaxed text-muted-foreground">
+                      {role.description}
+                    </p>
+
                     <a
-                      href={`mailto:hello@syntecho.com?subject=${encodeURIComponent(`Application - ${role.title}`)}`}
-                      className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:bg-primary/90"
+                      href={applyMailto(role.title)}
+                      className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
                     >
-                      Apply <ArrowRight className="h-4 w-4" />
+                      Click to apply
+                      <ArrowRight className="h-4 w-4" />
                     </a>
-                  </div>
+                  </article>
+                </FadeIn>
+              ))}
+            </div>
+          ) : (
+            <FadeIn delay={80}>
+              <div className="mt-12 rounded-2xl border border-dashed border-border bg-card/60 p-10 text-center md:p-14">
+                <h3 className="mb-0 text-xl font-semibold text-foreground">
+                  No open roles at this time
+                </h3>
+                <p className="mx-auto mb-0 mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
+                  We hire selectively. If you&apos;re an experienced software engineer, AI developer,
+                  or digital marketer and want to explore working together, reach out directly at{' '}
+                  <a
+                    href={applyMailto()}
+                    className="font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
+                  >
+                    {CAREERS_EMAIL}
+                  </a>
+                  .
+                </p>
+              </div>
+            </FadeIn>
+          )}
+        </div>
+      </section>
+
+      {/* ── Perks ────────────────────────────────────────────────────────── */}
+      <section className="border-y border-border/50 bg-secondary/30 py-24 lg:py-28">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn className="max-w-3xl">
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              What you get
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Perks of working with us
+            </h2>
+          </FadeIn>
+
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {PERKS.map((perk, index) => (
+              <FadeIn key={perk.title} delay={index * 70}>
+                <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
+                  <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <perk.icon className="h-5 w-5" />
+                  </span>
+                  <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
+                    {perk.title}
+                  </h3>
+                  <p className="mb-0 mt-3 max-w-none text-base leading-relaxed text-muted-foreground">
+                    {perk.body}
+                  </p>
                 </article>
               </FadeIn>
             ))}
@@ -288,147 +280,114 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="section-light py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="relative">
-              <div className="mx-auto max-w-3xl text-center">
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">What drives us</span>
-                <h2 className="mt-4 text-balance text-3xl font-bold md:text-4xl" style={{ color: 'oklch(0.15 0.02 285)' }}>
-                  Our mission, vision, and core values
-                </h2>
-                <p className="mx-auto max-w-2xl text-lg leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-                  These principles shape how we build, communicate, and deliver. They are the operating system behind every decision at Syntecho.
+      {/* ── Mission ──────────────────────────────────────────────────────── */}
+      <section className="relative isolate overflow-hidden bg-[#0D0B1A] py-24 lg:py-32">
+        <Image
+          src="/images/careers/mission-lattice.webp"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover object-right"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(90deg, rgba(13,11,26,0.97) 0%, rgba(13,11,26,0.9) 45%, rgba(13,11,26,0.45) 78%, rgba(13,11,26,0.2) 100%)',
+          }}
+        />
+        <div className="absolute inset-0 bg-[#0D0B1A]/35 lg:bg-transparent" />
+
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="max-w-3xl">
+            <FadeIn>
+              <span className="inline-flex items-center gap-2.5 text-sm font-medium uppercase tracking-[0.2em] text-[#D28AFF]">
+                <span className="h-px w-8 bg-[#D28AFF]" />
+                Our mission
+              </span>
+            </FadeIn>
+            <FadeIn delay={90}>
+              <h2 className="mb-0 mt-5 text-balance text-3xl font-bold leading-[1.15] tracking-tight text-white md:text-4xl">
+                Build technology around how businesses actually work
+              </h2>
+            </FadeIn>
+            <FadeIn delay={160}>
+              <div className="mt-6 flex flex-col gap-5">
+                <p className="mb-0 max-w-none text-lg leading-relaxed text-white/75">
+                  Our mission is to bring the technology a business needs together instead of treating
+                  every problem as a separate project.
+                </p>
+                <p className="mb-0 max-w-none text-lg leading-relaxed text-white/75">
+                  Marketing creates attention. Growth creates new demands. Software gives businesses
+                  the tools to handle those demands, and AI opens new ways to make those systems
+                  smarter and more efficient.
+                </p>
+                <p className="mb-0 max-w-none text-lg leading-relaxed text-white/75">
+                  At Syntecho, we bring those pieces together. Our work solves real-life problems and
+                  makes a measurable difference to the businesses using it.
                 </p>
               </div>
-
-              <div className="mt-12 space-y-12">
-                {missionVision.map((item, index) => (
-                  <FadeIn key={item.eyebrow} delay={index * 90}>
-                    <div className="rounded-[2rem] border border-primary/12 bg-white/80 px-5 py-6 shadow-[0_24px_60px_-46px_rgba(124,58,237,0.18)] backdrop-blur-sm sm:px-8 sm:py-8">
-                      <div className="mx-auto flex max-w-5xl flex-col items-center text-center">
-                        <div className="relative mb-6 flex items-center justify-center">
-                          <div className="absolute left-1/2 top-1/2 h-16 w-16 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-md" />
-                          <div className="relative z-10 flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full border border-primary/15 bg-white shadow-[0_14px_34px_-20px_rgba(124,58,237,0.65)]">
-                            <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[inset_0_1px_0_rgba(255,255,255,0.3)]">
-                              <item.icon className="h-7 w-7" />
-                            </div>
-                          </div>
-                        </div>
-
-                        <div className="relative mb-7 inline-flex w-full max-w-[30rem] items-center justify-center">
-                          <div className="absolute left-0 right-0 top-1/2 h-px -translate-y-1/2 bg-primary/20" />
-                          <div className="relative inline-flex items-center rounded-full bg-[linear-gradient(135deg,rgba(124,58,237,1),rgba(109,40,217,0.95),rgba(139,92,246,0.92))] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.1em] text-white shadow-[0_18px_40px_-20px_rgba(124,58,237,0.8)] sm:px-8 sm:text-base">
-                            {item.eyebrow}
-                          </div>
-                        </div>
-
-                        <div className="max-w-4xl text-center">
-                          {item.eyebrow === 'Our Vision' ? (
-                            <p className="mb-0 max-w-none text-xl leading-relaxed text-foreground sm:text-2xl sm:leading-[1.55]">
-                              To empower growing businesses through{' '}
-                              <span className="font-semibold text-primary">intelligent systems, automation,</span> and scalable technology solutions.
-                            </p>
-                          ) : (
-                            <p className="mb-0 max-w-none text-xl leading-relaxed text-foreground sm:text-2xl sm:leading-[1.55]">
-                              To build systems, not just software, through{' '}
-                              <span className="font-semibold text-primary">custom development, AI automation,</span> and{' '}
-                              <span className="font-semibold text-primary">business process integration</span> that drive measurable outcomes.
-                            </p>
-                          )}
-                        </div>
-                      </div>
-                    </div>
-                  </FadeIn>
-                ))}
-
-                <FadeIn delay={180}>
-                  <div className="rounded-[2rem] border border-primary/12 bg-white/80 px-5 py-8 shadow-[0_24px_60px_-46px_rgba(124,58,237,0.18)] backdrop-blur-sm sm:px-8">
-                    <div className="mx-auto max-w-5xl">
-                      <div className="mb-8 flex flex-col items-center text-center">
-                        <div className="relative mb-6 flex items-center justify-center">
-                          <div className="absolute left-1/2 top-1/2 h-16 w-16 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-md" />
-                          <div className="relative z-10 flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full border border-primary/15 bg-white shadow-[0_14px_34px_-20px_rgba(124,58,237,0.65)]">
-                            <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[inset_0_1px_0_rgba(255,255,255,0.3)]">
-                              <Gem className="h-7 w-7" />
-                            </div>
-                          </div>
-                        </div>
-
-                        <div className="relative mb-6 inline-flex w-full max-w-[36rem] items-center justify-center">
-                          <div className="absolute left-0 right-0 top-1/2 h-px -translate-y-1/2 bg-primary/20" />
-                          <div className="relative inline-flex items-center rounded-full bg-[linear-gradient(135deg,rgba(124,58,237,1),rgba(109,40,217,0.95),rgba(139,92,246,0.92))] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.1em] text-white shadow-[0_18px_40px_-20px_rgba(124,58,237,0.8)] sm:px-8 sm:text-base">
-                            Our Core Values
-                          </div>
-                        </div>
-
-                        <p className="max-w-4xl text-base leading-relaxed text-foreground/75 sm:text-lg">
-                          These principles are not aspirational posters on a wall. They are the operating system behind every decision, every line of code, and every client engagement at Syntecho.
-                        </p>
-                      </div>
-
-                      <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
-                        {primaryValues.map((value, index) => (
-                          <FadeIn key={value.title} delay={240 + index * 55}>
-                            <div className="flex h-full flex-col rounded-[1.6rem] border border-border/60 bg-card/95 p-6 text-center shadow-[0_24px_64px_-48px_rgba(124,58,237,0.35)]">
-                              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary shadow-[0_10px_30px_-18px_rgba(124,58,237,0.7)]">
-                                <value.icon className="h-6 w-6" />
-                              </div>
-                              <h3 className="mb-3 text-lg font-semibold text-foreground sm:text-xl">{value.title}</h3>
-                              <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-primary/25" />
-                              <p className="mb-0 max-w-none text-base leading-relaxed text-foreground/70">{value.description}</p>
-                            </div>
-                          </FadeIn>
-                        ))}
-                      </div>
-
-                      <div className="mt-6 grid gap-6 md:grid-cols-2 xl:mx-auto xl:max-w-[78%] xl:grid-cols-3">
-                        {secondaryValues.map((value, index) => (
-                          <FadeIn key={value.title} delay={460 + index * 55}>
-                            <div className="flex h-full flex-col rounded-[1.6rem] border border-border/60 bg-card/95 p-6 text-center shadow-[0_24px_64px_-48px_rgba(124,58,237,0.35)]">
-                              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary shadow-[0_10px_30px_-18px_rgba(124,58,237,0.7)]">
-                                <value.icon className="h-6 w-6" />
-                              </div>
-                              <h3 className="mb-3 text-lg font-semibold text-foreground sm:text-xl">{value.title}</h3>
-                              <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-primary/25" />
-                              <p className="mb-0 max-w-none text-base leading-relaxed text-foreground/70">{value.description}</p>
-                            </div>
-                          </FadeIn>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </FadeIn>
-              </div>
-            </div>
-          </FadeIn>
+            </FadeIn>
+          </div>
         </div>
       </section>
 
-      <section className="py-24">
-        <div className="mx-auto max-w-4xl px-6 text-center">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Ready to join Syntecho?</span>
-            <h2 className="mt-4 text-balance text-3xl font-bold text-foreground md:text-4xl">
-              Pick the role that fits and send your application.
+      {/* ── Values ───────────────────────────────────────────────────────── */}
+      <section className="py-24 lg:py-28">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn className="max-w-3xl">
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              How we work
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              The values behind how we work
             </h2>
-            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              We review every submission and follow up when there&apos;s a match. If you don&apos;t see the exact title but your background is relevant, email us anyway.
+          </FadeIn>
+
+          <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {VALUES.map((value, index) => (
+              <FadeIn key={value.title} delay={index * 70}>
+                <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
+                  <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <value.icon className="h-5 w-5" />
+                  </span>
+                  <h3 className="mb-0 text-lg font-semibold tracking-tight text-foreground">
+                    {value.title}
+                  </h3>
+                  <p className="mb-0 mt-3 max-w-none text-sm leading-relaxed text-muted-foreground">
+                    {value.body}
+                  </p>
+                </article>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Open application ─────────────────────────────────────────────── */}
+      <section className="border-t border-border/50 bg-secondary/30 py-24 lg:py-28">
+        <div className="mx-auto max-w-3xl px-6 text-center">
+          <FadeIn>
+            <h2 className="mb-0 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Don&apos;t see your role?
+            </h2>
+            <p className="mx-auto mb-0 mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              Send us your CV anyway. We built this company by spotting the right people before we had
+              the perfect title for them. Tell us what you do best, and we&apos;ll tell you if
+              there&apos;s a place for it here.
             </p>
           </FadeIn>
           <FadeIn delay={120}>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="#open-roles"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                View open roles <ArrowRight className="h-4 w-4" />
-              </Link>
+            <div className="mt-9 flex flex-col items-center gap-4">
+              <a href={applyMailto()} className="btn-primary">
+                <Mail className="mr-2 h-4 w-4" />
+                Click to send a message
+              </a>
               <a
-                href="mailto:hello@syntecho.com?subject=Application%20for%20Syntecho"
+                href={applyMailto()}
                 className="text-sm font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
               >
-                hello@syntecho.com
+                {CAREERS_EMAIL}
               </a>
             </div>
           </FadeIn>
