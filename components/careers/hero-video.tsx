@@ -44,12 +44,26 @@ export function HeroVideo({
     video.addEventListener('loadeddata', reveal)
     video.addEventListener('playing', reveal)
 
-    // A blocked autoplay is not a failure here: the still image stays put.
-    void video.play().catch(() => {})
+    // Autoplay can still be refused by a policy, an extension or battery
+    // saver. Retry once on the first interaction, which always counts as a
+    // user gesture — and until then the still image is showing anyway.
+    const retriggers = ['pointerdown', 'keydown', 'touchstart', 'scroll'] as const
+    const retry = () => {
+      void video.play().catch(() => {})
+    }
+    const attemptPlay = () => {
+      void video.play().catch(() => {
+        retriggers.forEach((e) =>
+          window.addEventListener(e, retry, { once: true, passive: true })
+        )
+      })
+    }
+    attemptPlay()
 
     return () => {
       video.removeEventListener('loadeddata', reveal)
       video.removeEventListener('playing', reveal)
+      retriggers.forEach((e) => window.removeEventListener(e, retry))
     }
   }, [])
 
