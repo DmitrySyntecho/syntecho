@@ -408,18 +408,10 @@
 }
 /* Pause only the hovered row. Pausing the whole block meant a cursor resting
    anywhere over this full-bleed section froze both rows, which reads as broken
-   rather than as a deliberate pause. */
+   rather than as a deliberate pause. Hovering is also the pause mechanism for
+   this auto-moving content, since the rows are not gated on
+   prefers-reduced-motion (product decision — the client wants the motion to
+   play for every visitor). */
 .team-marquee__viewport:hover .team-marquee__track {
   animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .team-marquee__track {
-    animation: none;
-    transform: none;
-  }
-  /* Without the scroll the rest of the row would be unreachable. */
-  .team-marquee__viewport {
-    overflow-x: auto;
-  }
 }

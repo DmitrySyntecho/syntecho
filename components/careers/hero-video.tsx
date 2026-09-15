@@ -7,12 +7,12 @@ import { cn } from '@/lib/utils'
  * Ambient background video for the careers hero.
  *
  * Layers on top of the still hero image rather than replacing it, so the image
- * is the poster, the fallback and the reduced-motion experience all at once —
- * there is never a blank frame or a flash.
+ * is the poster and the fallback at once — there is never a blank frame. If
+ * autoplay is refused or the file fails to decode, the still simply stays.
  *
- * It opts out entirely (and downloads nothing) when the visitor asks for
- * reduced motion, or on narrow screens where a multi-megabyte loop is not worth
- * the data for a background that sits mostly under a scrim.
+ * The loop plays for everyone, by product decision: it is deliberately slow,
+ * sits under a heavy scrim, and weighs ~110 KB. It is not gated on
+ * prefers-reduced-motion.
  */
 export function HeroVideo({
   webm,
@@ -23,27 +23,10 @@ export function HeroVideo({
   mp4: string
   className?: string
 }) {
-  const [allowed, setAllowed] = React.useState(false)
   const [visible, setVisible] = React.useState(false)
   const ref = React.useRef<HTMLVideoElement>(null)
 
   React.useEffect(() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const wide = window.matchMedia('(min-width: 768px)')
-
-    const decide = () => setAllowed(!reduced.matches && wide.matches)
-    decide()
-
-    reduced.addEventListener('change', decide)
-    wide.addEventListener('change', decide)
-    return () => {
-      reduced.removeEventListener('change', decide)
-      wide.removeEventListener('change', decide)
-    }
-  }, [])
-
-  React.useEffect(() => {
-    if (!allowed) return
     const video = ref.current
     if (!video) return
 
@@ -52,14 +35,23 @@ export function HeroVideo({
     video.muted = true
 
     const reveal = () => setVisible(true)
-    video.addEventListener('canplay', reveal, { once: true })
+
+    // On a warm cache the video can be ready before this effect runs, so the
+    // events below would never fire and the element would stay at opacity 0
+    // while happily playing underneath. Check the current state first.
+    if (video.readyState >= 2 /* HAVE_CURRENT_DATA */) reveal()
+
+    video.addEventListener('loadeddata', reveal)
+    video.addEventListener('playing', reveal)
+
     // A blocked autoplay is not a failure here: the still image stays put.
     void video.play().catch(() => {})
 
-    return () => video.removeEventListener('canplay', reveal)
-  }, [allowed])
-
-  if (!allowed) return null
+    return () => {
+      video.removeEventListener('loadeddata', reveal)
+      video.removeEventListener('playing', reveal)
+    }
+  }, [])
 
   return (
     <video
