@@ -6,6 +6,8 @@
 
 export type Role = {
   title: string
+  /** 3D rendered icon on the brand ink tile, matching the perks/values set. */
+  icon: string
   department: string
   /** Every Syntecho role is remote; kept explicit so the card can state it. */
   location: string
@@ -23,6 +25,7 @@ export type Role = {
 export const ROLES: Role[] = [
   {
     title: 'Senior Full-Stack Web Developer',
+    icon: '/images/careers/icons/role-fullstack.webp',
     department: 'Engineering',
     location: 'Remote',
     employmentType: 'Full-time',
@@ -31,6 +34,7 @@ export const ROLES: Role[] = [
   },
   {
     title: 'AI Agent & VoIP Telephony Specialist',
+    icon: '/images/careers/icons/role-ai-voip.webp',
     department: 'Engineering',
     location: 'Remote',
     employmentType: 'Full-time',
@@ -39,6 +43,7 @@ export const ROLES: Role[] = [
   },
   {
     title: 'PPC Specialist',
+    icon: '/images/careers/icons/role-ppc.webp',
     department: 'Marketing',
     location: 'Remote',
     employmentType: 'Full-time',
@@ -47,6 +52,7 @@ export const ROLES: Role[] = [
   },
   {
     title: 'Video Editor / Content Creator',
+    icon: '/images/careers/icons/role-video.webp',
     department: 'Marketing',
     location: 'Remote',
     employmentType: 'Full-time',
@@ -55,6 +61,7 @@ export const ROLES: Role[] = [
   },
   {
     title: 'Business Analyst',
+    icon: '/images/careers/icons/role-analyst.webp',
     department: 'Operations',
     location: 'Remote',
     employmentType: 'Full-time',

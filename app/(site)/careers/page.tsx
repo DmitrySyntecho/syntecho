@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { ArrowRight, Mail, MapPin } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { TeamMarquee } from '@/components/careers/team-marquee'
+import { HeroVideo } from '@/components/careers/hero-video'
 import {
   ROLES,
   MILESTONES,
@@ -26,6 +27,7 @@ export default function CareersPage() {
     <>
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <section className="relative isolate overflow-hidden bg-[#0D0B1A]">
+        {/* The still is the poster, the fallback and the reduced-motion view. */}
         <Image
           src="/images/careers/hero-workspace.webp"
           alt=""
@@ -33,6 +35,10 @@ export default function CareersPage() {
           priority
           sizes="100vw"
           className="object-cover object-right"
+        />
+        <HeroVideo
+          webm="/video/careers-hero.webm"
+          mp4="/video/careers-hero.mp4"
         />
         {/* Readability scrim — the plate was composed with the left side empty. */}
         <div
@@ -193,6 +199,14 @@ export default function CareersPage() {
               {ROLES.map((role, index) => (
                 <FadeIn key={role.title} delay={index * 70}>
                   <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
+                    <Image
+                      src={role.icon}
+                      alt=""
+                      width={256}
+                      height={256}
+                      sizes="64px"
+                      className="mb-5 h-16 w-16 rounded-2xl"
+                    />
                     <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
                       {role.title}
                     </h3>
