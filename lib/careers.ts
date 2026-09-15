@@ -2,19 +2,6 @@
    Everything editable on /careers lives here so copy changes never require
    touching JSX. */
 
-import {
-  BadgeCheck,
-  Globe2,
-  Gem,
-  GraduationCap,
-  HeartPulse,
-  Palmtree,
-  ShieldCheck,
-  Target,
-  Users,
-  type LucideIcon,
-} from 'lucide-react'
-
 /* ── Open roles ──────────────────────────────────────────────────────────── */
 
 export type Role = {
@@ -120,34 +107,35 @@ export const MILESTONES: Milestone[] = [
 /* ── Perks ───────────────────────────────────────────────────────────────── */
 
 export type Perk = {
-  icon: LucideIcon
+  /** 3D rendered icon on the brand ink tile — reads on light and dark cards. */
+  icon: string
   title: string
   body: string
 }
 
 export const PERKS: Perk[] = [
   {
-    icon: Globe2,
+    icon: '/images/careers/icons/remote.webp',
     title: 'Fully remote',
     body: 'Work from wherever you do your best work. Our team is located all over the world, and every role at Syntecho is 100% remote. We collaborate in real time, with structured weekly syncs and clear expectations.',
   },
   {
-    icon: Users,
+    icon: '/images/careers/icons/team.webp',
     title: 'Small, senior team',
     body: 'No bloated hierarchies. Work directly with experienced specialists and client stakeholders on every project. Management is always within reach, so decisions get made in a conversation, not an approval chain.',
   },
   {
-    icon: GraduationCap,
+    icon: '/images/careers/icons/training.webp',
     title: 'Internal trainings',
     body: 'You will get direct training from our CEO on the newest AI tools, the latest marketing strategies, and best practices learned directly from top marketing executives at prestigious tech conferences.',
   },
   {
-    icon: Palmtree,
+    icon: '/images/careers/icons/vacation.webp',
     title: 'Paid vacation time',
     body: 'Our team members enjoy paid vacation days every year, because good work needs real rest. When you take time off, we want you to actually switch off and come back recharged.',
   },
   {
-    icon: HeartPulse,
+    icon: '/images/careers/icons/sick.webp',
     title: 'Paid sick time',
     body: 'On top of paid vacation, you also get paid sick days off, no doctor’s note or proof required. When you are sick, your only job is to get better.',
   },
@@ -156,29 +144,30 @@ export const PERKS: Perk[] = [
 /* ── Values ──────────────────────────────────────────────────────────────── */
 
 export type Value = {
-  icon: LucideIcon
+  /** 3D rendered icon on the brand ink tile — reads on light and dark cards. */
+  icon: string
   title: string
   body: string
 }
 
 export const VALUES: Value[] = [
   {
-    icon: Target,
+    icon: '/images/careers/icons/result.webp',
     title: 'Result-oriented',
     body: 'We measure success by client outcomes, not hours logged. We keep learning, adapt to new tools fast, and choose the most cost-efficient path to real, measurable growth.',
   },
   {
-    icon: ShieldCheck,
+    icon: '/images/careers/icons/integrity.webp',
     title: 'Integrity',
     body: 'Honesty runs through everything we do. We communicate openly about wins and setbacks and we use the same proven strategies for clients that we use for ourselves.',
   },
   {
-    icon: BadgeCheck,
+    icon: '/images/careers/icons/accountability.webp',
     title: 'Accountability',
     body: 'Excellence starts with owning your work. We take full responsibility for what we deliver and hold each other to the highest standard, without excuses.',
   },
   {
-    icon: Gem,
+    icon: '/images/careers/icons/professionalism.webp',
     title: 'Professionalism',
     body: 'We get the job done right. We deliver on our promises with precision, and we hold our work to a high standard because our clients build their businesses on it.',
   },

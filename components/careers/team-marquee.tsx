@@ -86,7 +86,11 @@ function MemberCard({
   return (
     <div
       className="shrink-0 px-1.5 md:px-2"
-      style={{ width: 'calc(100cqw / var(--team-cards))' }}
+      // The fallback matters: without it, a missing --team-cards makes the
+      // whole calc() invalid, width falls back to `auto`, and every card sizes
+      // itself to its own caption — long names get wide cards and the row turns
+      // into a ragged staircase.
+      style={{ width: 'calc(100cqw / var(--team-cards, 6))' }}
       aria-hidden={ariaHidden}
     >
       <figure className="group relative overflow-hidden rounded-2xl border border-border/60 bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-[0_24px_60px_-40px_rgba(124,58,237,0.6)]">

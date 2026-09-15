@@ -264,9 +264,14 @@ export default function CareersPage() {
             {PERKS.map((perk, index) => (
               <FadeIn key={perk.title} delay={index * 70}>
                 <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
-                  <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
-                    <perk.icon className="h-5 w-5" />
-                  </span>
+                  <Image
+                    src={perk.icon}
+                    alt=""
+                    width={256}
+                    height={256}
+                    sizes="64px"
+                    className="mb-5 h-16 w-16 rounded-2xl"
+                  />
                   <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
                     {perk.title}
                   </h3>
@@ -348,9 +353,14 @@ export default function CareersPage() {
             {VALUES.map((value, index) => (
               <FadeIn key={value.title} delay={index * 70}>
                 <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
-                  <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
-                    <value.icon className="h-5 w-5" />
-                  </span>
+                  <Image
+                    src={value.icon}
+                    alt=""
+                    width={256}
+                    height={256}
+                    sizes="64px"
+                    className="mb-5 h-16 w-16 rounded-2xl"
+                  />
                   <h3 className="mb-0 text-lg font-semibold tracking-tight text-foreground">
                     {value.title}
                   </h3>

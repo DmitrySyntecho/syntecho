@@ -406,7 +406,10 @@
 .team-marquee__track--reverse {
   animation-direction: reverse;
 }
-.team-marquee:hover .team-marquee__track {
+/* Pause only the hovered row. Pausing the whole block meant a cursor resting
+   anywhere over this full-bleed section froze both rows, which reads as broken
+   rather than as a deliberate pause. */
+.team-marquee__viewport:hover .team-marquee__track {
   animation-play-state: paused;
 }
 
