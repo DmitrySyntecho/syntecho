@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { cn } from '@/lib/utils'
-import { TEAM, type TeamMember } from '@/lib/careers'
+import { MARQUEE_TEAM, type TeamMember } from '@/lib/careers'
 
 /**
  * Two counter-scrolling rows of team headshots.
@@ -17,9 +17,9 @@ import { TEAM, type TeamMember } from '@/lib/careers'
  * That makes "six across the screen" exact rather than approximate.
  */
 
-const half = Math.ceil(TEAM.length / 2)
-const ROW_TOP = TEAM.slice(0, half)
-const ROW_BOTTOM = TEAM.slice(half)
+const half = Math.ceil(MARQUEE_TEAM.length / 2)
+const ROW_TOP = MARQUEE_TEAM.slice(0, half)
+const ROW_BOTTOM = MARQUEE_TEAM.slice(half)
 
 export function TeamMarquee() {
   return (

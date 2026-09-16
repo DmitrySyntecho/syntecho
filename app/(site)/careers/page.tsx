@@ -4,15 +4,16 @@ import Link from 'next/link'
 import { ArrowRight, Mail, MapPin } from 'lucide-react'
 import { FadeIn } from '@/components/fade-in'
 import { TeamMarquee } from '@/components/careers/team-marquee'
+import { TeamLeadership } from '@/components/careers/team-leadership'
 import { HeroVideo } from '@/components/careers/hero-video'
 import {
   ROLES,
   MILESTONES,
   PERKS,
   VALUES,
-  TEAM,
+  MARQUEE_TEAM,
   CAREERS_EMAIL,
-  applyMailto,
+  applyHref,
 } from '@/lib/careers'
 
 export const metadata: Metadata = {
@@ -48,7 +49,10 @@ export default function CareersPage() {
               'linear-gradient(90deg, rgba(13,11,26,0.97) 0%, rgba(13,11,26,0.86) 42%, rgba(13,11,26,0.35) 72%, rgba(13,11,26,0.15) 100%)',
           }}
         />
-        <div className="absolute inset-0 bg-[#0D0B1A]/25 md:bg-transparent" />
+        {/* Narrow screens crop to the right — the bright half of the frame — so
+            the horizontal gradient above does nothing there. This carries the
+            contrast on mobile instead. */}
+        <div className="absolute inset-0 bg-[#0D0B1A]/60 md:bg-transparent" />
 
         <div className="relative mx-auto max-w-7xl px-6 pb-24 pt-36 lg:pb-36 lg:pt-44">
           <div className="max-w-3xl">
@@ -60,7 +64,7 @@ export default function CareersPage() {
             </FadeIn>
             <FadeIn delay={90}>
               <h1 className="mt-5 text-balance text-4xl font-bold leading-[1.06] tracking-tight text-white md:text-5xl lg:text-[3.6rem]">
-                Build systems businesses can&apos;t grow without
+                Be part of the circle
               </h1>
             </FadeIn>
             <FadeIn delay={170}>
@@ -85,7 +89,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── Who we are ───────────────────────────────────────────────────── */}
+{/* ── Who we are ───────────────────────────────────────────────────── */}
       <section className="pb-16 pt-24 lg:pb-20 lg:pt-28">
         <div className="mx-auto grid max-w-7xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-20">
           <FadeIn>
@@ -113,24 +117,128 @@ export default function CareersPage() {
             </div>
           </FadeIn>
         </div>
+      </section>
 
-        {/* Team — full-bleed so the rows run edge to edge. */}
-        <div className="mt-16 lg:mt-20">
-          <FadeIn>
-            <div className="mx-auto mb-8 max-w-7xl px-6">
-              <h3 className="mb-0 text-sm font-semibold uppercase tracking-[0.16em] text-foreground/70">
-                The team
-                <span className="ml-3 font-mono text-xs font-normal normal-case tracking-normal text-muted-foreground">
-                  {TEAM.length} people, {new Set(TEAM.map((m) => m.department)).size} disciplines
-                </span>
-              </h3>
-            </div>
+{/* ── Open roles ───────────────────────────────────────────────────── */}
+      <section id="open-roles" className="scroll-mt-24 border-y border-border/50 bg-secondary/30 py-24 lg:py-28">
+        <div className="mx-auto max-w-7xl px-6">
+          <FadeIn className="max-w-3xl">
+            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
+              We&apos;re hiring
+            </span>
+            <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Open roles at Syntecho
+            </h2>
           </FadeIn>
-          <TeamMarquee />
+
+          {ROLES.length > 0 ? (
+            <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {ROLES.map((role, index) => (
+                <FadeIn key={role.title} delay={index * 70}>
+                  <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
+                    <Image
+                      src={role.icon}
+                      alt=""
+                      width={256}
+                      height={256}
+                      sizes="64px"
+                      className="mb-5 h-16 w-16 rounded-2xl"
+                    />
+                    <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
+                      {role.title}
+                    </h3>
+
+                    <dl className="mt-5 space-y-1.5 text-sm">
+                      {[
+                        ['Department', role.department],
+                        ['Location', role.location],
+                        ['Employment type', role.employmentType],
+                      ].map(([label, value]) => (
+                        <div key={label} className="flex gap-2">
+                          <dt className="shrink-0 text-muted-foreground">{label}:</dt>
+                          <dd className="font-medium text-foreground/85">{value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+
+                    <p className="mb-0 mt-5 max-w-none flex-1 text-base leading-relaxed text-muted-foreground">
+                      {role.description}
+                    </p>
+
+                    <a
+                      href={applyHref(role.title)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
+                    >
+                      Click to apply
+                      <ArrowRight className="h-4 w-4" />
+                    </a>
+                  </article>
+                </FadeIn>
+              ))}
+            </div>
+          ) : (
+            <FadeIn delay={80}>
+              <div className="mt-12 rounded-2xl border border-dashed border-border bg-card/60 p-10 text-center md:p-14">
+                <h3 className="mb-0 text-xl font-semibold text-foreground">
+                  No open roles at this time
+                </h3>
+                <p className="mx-auto mb-0 mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
+                  We hire selectively. If you&apos;re an experienced software engineer, AI developer,
+                  or digital marketer and want to explore working together, reach out directly at{' '}
+                  <a
+                    href={applyHref()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
+                  >
+                    {CAREERS_EMAIL}
+                  </a>
+                  .
+                </p>
+              </div>
+            </FadeIn>
+          )}
         </div>
       </section>
 
-      {/* ── History ──────────────────────────────────────────────────────── */}
+{/* ── Open application ─────────────────────────────────────────────── */}
+      <section className="py-24 lg:py-28">
+        <div className="mx-auto max-w-3xl px-6 text-center">
+          <FadeIn>
+            <h2 className="mb-0 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+              Don&apos;t see your role?
+            </h2>
+            <p className="mx-auto mb-0 mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              Send us your CV anyway. We built this company by spotting the right people before we had
+              the perfect title for them. Tell us what you do best, and we&apos;ll tell you if
+              there&apos;s a place for it here.
+            </p>
+          </FadeIn>
+          <FadeIn delay={120}>
+            <div className="mt-9 flex flex-col items-center gap-4">
+              <a
+                href={applyHref()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                <Mail className="mr-2 h-4 w-4" />
+                Click to send a message
+              </a>
+              <a
+                href={`mailto:${CAREERS_EMAIL}`}
+                className="text-sm font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
+              >
+                {CAREERS_EMAIL}
+              </a>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+{/* ── History ──────────────────────────────────────────────────────── */}
       <section className="border-y border-border/50 bg-secondary/30 py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn className="max-w-3xl">
@@ -182,87 +290,32 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── Open roles ───────────────────────────────────────────────────── */}
-      <section id="open-roles" className="scroll-mt-24 py-24 lg:py-28">
+      {/* ── Team ─────────────────────────────────────────────────────────── */}
+      <section className="py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn className="max-w-3xl">
             <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              We&apos;re hiring
+              Who you&apos;ll work with
             </span>
             <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
-              Open roles at Syntecho
+              The team
             </h2>
           </FadeIn>
 
-          {ROLES.length > 0 ? (
-            <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-              {ROLES.map((role, index) => (
-                <FadeIn key={role.title} delay={index * 70}>
-                  <article className="card-light-glow flex h-full flex-col rounded-2xl border border-border bg-card p-7">
-                    <Image
-                      src={role.icon}
-                      alt=""
-                      width={256}
-                      height={256}
-                      sizes="64px"
-                      className="mb-5 h-16 w-16 rounded-2xl"
-                    />
-                    <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
-                      {role.title}
-                    </h3>
-
-                    <dl className="mt-5 space-y-1.5 text-sm">
-                      {[
-                        ['Department', role.department],
-                        ['Location', role.location],
-                        ['Employment type', role.employmentType],
-                      ].map(([label, value]) => (
-                        <div key={label} className="flex gap-2">
-                          <dt className="shrink-0 text-muted-foreground">{label}:</dt>
-                          <dd className="font-medium text-foreground/85">{value}</dd>
-                        </div>
-                      ))}
-                    </dl>
-
-                    <p className="mb-0 mt-5 max-w-none flex-1 text-base leading-relaxed text-muted-foreground">
-                      {role.description}
-                    </p>
-
-                    <a
-                      href={applyMailto(role.title)}
-                      className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-                    >
-                      Click to apply
-                      <ArrowRight className="h-4 w-4" />
-                    </a>
-                  </article>
-                </FadeIn>
-              ))}
-            </div>
-          ) : (
-            <FadeIn delay={80}>
-              <div className="mt-12 rounded-2xl border border-dashed border-border bg-card/60 p-10 text-center md:p-14">
-                <h3 className="mb-0 text-xl font-semibold text-foreground">
-                  No open roles at this time
-                </h3>
-                <p className="mx-auto mb-0 mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
-                  We hire selectively. If you&apos;re an experienced software engineer, AI developer,
-                  or digital marketer and want to explore working together, reach out directly at{' '}
-                  <a
-                    href={applyMailto()}
-                    className="font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
-                  >
-                    {CAREERS_EMAIL}
-                  </a>
-                  .
-                </p>
-              </div>
-            </FadeIn>
-          )}
+          <div className="mt-14">
+            <TeamLeadership />
+          </div>
         </div>
+
+        {/* The rest of the roster, when there is one — full-bleed. */}
+        {MARQUEE_TEAM.length > 0 && (
+          <div className="mt-16 lg:mt-20">
+            <TeamMarquee />
+          </div>
+        )}
       </section>
 
-      {/* ── Perks ────────────────────────────────────────────────────────── */}
+{/* ── Perks ────────────────────────────────────────────────────────── */}
       <section className="border-y border-border/50 bg-secondary/30 py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn className="max-w-3xl">
@@ -299,7 +352,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── Mission ──────────────────────────────────────────────────────── */}
+{/* ── Mission ──────────────────────────────────────────────────────── */}
       <section className="relative isolate overflow-hidden bg-[#0D0B1A] py-24 lg:py-32">
         <Image
           src="/images/careers/mission-lattice.webp"
@@ -351,7 +404,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── Values ───────────────────────────────────────────────────────── */}
+{/* ── Values ───────────────────────────────────────────────────────── */}
       <section className="py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <FadeIn className="max-w-3xl">
@@ -388,35 +441,6 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* ── Open application ─────────────────────────────────────────────── */}
-      <section className="border-t border-border/50 bg-secondary/30 py-24 lg:py-28">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="mb-0 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
-              Don&apos;t see your role?
-            </h2>
-            <p className="mx-auto mb-0 mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Send us your CV anyway. We built this company by spotting the right people before we had
-              the perfect title for them. Tell us what you do best, and we&apos;ll tell you if
-              there&apos;s a place for it here.
-            </p>
-          </FadeIn>
-          <FadeIn delay={120}>
-            <div className="mt-9 flex flex-col items-center gap-4">
-              <a href={applyMailto()} className="btn-primary">
-                <Mail className="mr-2 h-4 w-4" />
-                Click to send a message
-              </a>
-              <a
-                href={applyMailto()}
-                className="text-sm font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary"
-              >
-                {CAREERS_EMAIL}
-              </a>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
     </>
   )
 }
