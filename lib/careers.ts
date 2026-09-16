@@ -237,7 +237,7 @@ export const TEAM: TeamMember[] = [
     photo: '/images/team/igor-ulasenka.webp',
     featured: {
       title: 'CEO',
-      bio: "Igor sets Syntecho's direction across marketing, software and AI, and runs the internal trainings the rest of the team learns from. He stays close to the work, which is why decisions here get made in a conversation rather than an approval chain.",
+      bio: "Igor sets Syntecho's direction across marketing, software and AI, and runs the internal trainings the rest of the team learns from.",
     },
   },
   {
@@ -246,7 +246,7 @@ export const TEAM: TeamMember[] = [
     photo: '/images/team/halina-drankovich.webp',
     featured: {
       title: 'CEO & Lead of HR Department',
-      bio: "Halina shares the CEO seat and leads the HR side of Syntecho, from the first conversation to your first month. If you apply, she is the person who reads it and the one who makes sure your onboarding is not a guessing game.",
+      bio: "Halina shares the CEO seat and leads the HR side of Syntecho — if you apply, she is the person who reads it.",
     },
   },
   { name: 'Aleh Barzavets', department: 'Engineering', photo: '/images/team/aleh-barzavets.webp', hidden: true },
@@ -269,7 +269,7 @@ export const TEAM: TeamMember[] = [
     photo: '/images/team/sergey-dvoezhonov.webp',
     featured: {
       title: 'Head of Technology',
-      bio: "Sergey owns the technical side of everything Syntecho ships, from architecture decisions to the standards the engineering team works to. He is who you scope a project with and who reviews how it actually gets built.",
+      bio: "Sergey owns the technical side of everything Syntecho ships, from architecture decisions to the standards the engineering team works to.",
     },
   },
   { name: 'Viktor Ivanov', department: 'Engineering', photo: '/images/team/viktor-ivanov.webp', hidden: true },

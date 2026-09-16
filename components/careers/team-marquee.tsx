@@ -94,13 +94,14 @@ function MemberCard({
       aria-hidden={ariaHidden}
     >
       <figure className="group relative overflow-hidden rounded-2xl border border-border/60 bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-[0_24px_60px_-40px_rgba(124,58,237,0.6)]">
-        <div className="relative aspect-[4/5] overflow-hidden bg-secondary/40">
+        {/* 5:6 matches the source exactly, so object-cover crops nothing. */}
+        <div className="relative aspect-[5/6] overflow-hidden bg-secondary/40">
           <Image
             src={member.photo}
             alt={member.name}
             fill
             sizes="(max-width: 640px) 46vw, (max-width: 768px) 32vw, (max-width: 1024px) 23vw, 17vw"
-            className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+            className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
           />
           <div
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"

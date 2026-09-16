@@ -16,13 +16,14 @@ export function TeamLeadership() {
           key={member.name}
           className="card-light-glow flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card"
         >
-          <div className="relative aspect-[4/3] bg-secondary/40">
+          {/* 5:6 matches the source exactly, so object-cover crops nothing. */}
+          <div className="relative aspect-[5/6] bg-secondary/40">
             <Image
               src={member.photo}
               alt={member.name}
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              className="object-cover object-top"
+              className="object-cover"
             />
           </div>
           <div className="flex flex-1 flex-col p-6 md:p-7">
