@@ -298,7 +298,7 @@ export default function CareersPage() {
               Who you&apos;ll work with
             </span>
             <h2 className="mb-0 mt-4 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
-              The team
+              Meet the leadership team
             </h2>
           </FadeIn>
 

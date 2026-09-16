@@ -139,7 +139,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
               <label htmlFor="cf-phone" className={labelClass}>
                 Phone <span className="text-red-500">*</span>
               </label>
-              <input id="cf-phone" name="phone" type="tel" inputMode="tel" required autoComplete="tel" placeholder="(347) 878-4663" className={inputClass} onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }} />
+              <input id="cf-phone" name="phone" type="tel" inputMode="tel" required autoComplete="tel" placeholder="(561) 555-0142" className={inputClass} onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }} />
             </div>
             <div>
               <label htmlFor="cf-company" className={labelClass}>Company</label>
@@ -186,7 +186,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
               inputMode="tel"
               required
               autoComplete="tel"
-              placeholder="(347) 878-4663"
+              placeholder="(561) 555-0142"
               className={inputClass}
               onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }}
             />

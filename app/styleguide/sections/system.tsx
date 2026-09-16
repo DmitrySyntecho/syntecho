@@ -415,7 +415,7 @@ const labelClass = 'mb-1.5 block text-sm font-medium text-foreground/80'
 
               <div className="max-w-sm space-y-4">
                 {[
-                  { icon: Phone, label: '(347) 878-4663' },
+                  { icon: Phone, label: '(888) 807-8315' },
                   { icon: MapPin, label: '700 S. Rosemary Ave, Suite 204' },
                   { icon: Clock, label: 'We respond within 24 hours' },
                 ].map((r) => (
