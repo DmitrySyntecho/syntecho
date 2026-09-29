@@ -83,6 +83,7 @@ const resourcesItems = [
 
 const companyItems = [
   { name: 'About Us', href: '/about', icon: Users, color: 'oklch(0.72 0.15 195)' },
+  { name: 'Team', href: '/team', icon: Users, color: 'oklch(0.72 0.19 145)' },
   { name: 'Careers', href: '/careers', icon: Briefcase, color: 'oklch(0.72 0.19 145)' },
   { name: 'Contact', href: '/contact', icon: Mail, color: 'oklch(0.75 0.18 60)' },
   { name: 'Privacy Policy', href: '/privacy-policy', icon: Lock, color: 'oklch(0.58 0.23 290)' },
