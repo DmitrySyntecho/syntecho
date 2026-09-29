@@ -157,6 +157,14 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
+        <noscript>
+          <style>{`
+            .fade-in-nojs {
+              opacity: 1 !important;
+              transform: none !important;
+            }
+          `}</style>
+        </noscript>
       </head>
       <body className="font-sans antialiased">
         {gtmId && (

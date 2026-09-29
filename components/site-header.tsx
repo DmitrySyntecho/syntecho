@@ -123,7 +123,7 @@ interface DesktopDropdownProps {
 function MegaMenuDropdown({ label, id, icon: Icon, itemsColumn1, itemsColumn2, hubHref, openDropdown, setOpenDropdown, lightMode }: DesktopDropdownProps & { itemsColumn1: NavDropdownItem[], itemsColumn2: NavDropdownItem[] }) {
   return (
     <div
-      className="relative"
+      className="group relative"
       onMouseEnter={() => setOpenDropdown(id)}
       onMouseLeave={() => setOpenDropdown(null)}
     >
@@ -133,11 +133,16 @@ function MegaMenuDropdown({ label, id, icon: Icon, itemsColumn1, itemsColumn2, h
       >
         <Icon className="h-4 w-4 shrink-0 text-primary" />
         <span>{label}</span>
-        <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+        <ChevronDown
+          className={cn(
+            'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
+            openDropdown === id && 'rotate-180'
+          )}
+        />
       </Link>
       <div
         className={cn(
-          'absolute top-full left-0 pt-2 transition-all duration-200',
+          'absolute top-full left-0 pt-2 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:translate-y-0 group-focus-within:opacity-100',
           openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
         )}
       >
@@ -189,7 +194,7 @@ function MegaMenuDropdown({ label, id, icon: Icon, itemsColumn1, itemsColumn2, h
 function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, setOpenDropdown, wide, lightMode }: DesktopDropdownProps) {
   return (
     <div
-      className="relative"
+      className="group relative"
       onMouseEnter={() => setOpenDropdown(id)}
       onMouseLeave={() => setOpenDropdown(null)}
     >
@@ -200,20 +205,31 @@ function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, 
         >
           <Icon className="h-4 w-4 shrink-0 text-primary" />
           <span>{label}</span>
-          <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+          <ChevronDown
+            className={cn(
+              'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
+              openDropdown === id && 'rotate-180'
+            )}
+          />
         </Link>
       ) : (
         <button
+          type="button"
           className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
         >
           <Icon className="h-4 w-4 shrink-0 text-primary" />
           <span>{label}</span>
-          <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', openDropdown === id && 'rotate-180')} />
+          <ChevronDown
+            className={cn(
+              'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
+              openDropdown === id && 'rotate-180'
+            )}
+          />
         </button>
       )}
       <div
         className={cn(
-          'absolute top-full left-0 pt-2 transition-all duration-200',
+          'absolute top-full left-0 pt-2 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:translate-y-0 group-focus-within:opacity-100',
           openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
         )}
       >
@@ -255,12 +271,14 @@ interface MobileAccordionProps {
   items: NavDropdownItem[]
   openKey: string | null
   toggle: (key: string) => void
+  onNavigate: () => void
 }
 
-function MobileAccordion({ label, id, items, openKey, toggle }: MobileAccordionProps) {
+function MobileAccordion({ label, id, items, openKey, toggle, onNavigate }: MobileAccordionProps) {
   return (
     <div className="space-y-1">
       <button
+        type="button"
         onClick={() => toggle(id)}
         className="flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-foreground/90"
       >
@@ -272,6 +290,7 @@ function MobileAccordion({ label, id, items, openKey, toggle }: MobileAccordionP
           <Link
             key={item.href}
             href={item.href}
+            onClick={onNavigate}
             className="flex items-center gap-3 rounded-lg py-2 pl-6 pr-3 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
           >
             <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
@@ -313,6 +332,10 @@ export function SiteHeader() {
     setMobileMenuOpen(false)
     setOpenDropdown(null)
     setMobileAccordion(null)
+
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur()
+    }
   }, [pathname])
 
   // CTM swap when mobile menu opens (late DOM missed by initial scan)
@@ -328,6 +351,11 @@ export function SiteHeader() {
 
   const toggleMobileAccordion = (key: string) => {
     setMobileAccordion((prev) => (prev === key ? null : key))
+  }
+
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false)
+    setMobileAccordion(null)
   }
 
   // Standalone landing pages (e.g. the QR-scanned Technology Gap Scanner and
@@ -356,7 +384,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center">
+        <Link href="/" onClick={closeMobileMenu} className="flex items-center">
           <Image
             src="/images/syntecho-logo.svg"
             alt="Syntecho"
@@ -421,16 +449,17 @@ export function SiteHeader() {
             <div className="mb-1 border-b border-border/30 pb-2">
               <RegionSwitcher />
             </div>
-            <MobileAccordion label="Services" id="services" items={withCity(servicesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Solutions" id="solutions" items={solutionsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Industries" id="industries" items={withCity(industriesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
-            <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} />
+            <MobileAccordion label="Services" id="services" items={withCity(servicesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} onNavigate={closeMobileMenu} />
+            <MobileAccordion label="Solutions" id="solutions" items={solutionsItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} onNavigate={closeMobileMenu} />
+            <MobileAccordion label="Industries" id="industries" items={withCity(industriesItems)} openKey={mobileAccordion} toggle={toggleMobileAccordion} onNavigate={closeMobileMenu} />
+            <MobileAccordion label="Resources" id="resources" items={resourcesItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} onNavigate={closeMobileMenu} />
+            <MobileAccordion label="Company" id="company" items={companyItems} openKey={mobileAccordion} toggle={toggleMobileAccordion} onNavigate={closeMobileMenu} />
 
             {/* Mobile CTA */}
             <div className="pt-4">
               <Link
                 href="/contact"
+                onClick={closeMobileMenu}
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-medium text-primary-foreground"
               >
                 Get a Quote <ArrowRight className="h-4 w-4" />
