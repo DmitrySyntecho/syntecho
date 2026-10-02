@@ -74,6 +74,25 @@ export function TeamCertifications({ certificates, memberName }: TeamCertificati
         {visibleCertificates.length} {visibleCertificates.length === 1 ? 'Certification' : 'Certifications'}
       </button>
 
+      <details className="mt-1.5 text-[10px] leading-relaxed text-foreground/45">
+        <summary className="w-fit cursor-pointer list-none select-none transition-colors hover:text-foreground/65">
+          Certificate files
+        </summary>
+        <div className="mt-1.5 flex flex-col items-start gap-1">
+          {visibleCertificates.map((certificate) => (
+            <a
+              key={`${memberName}-file-${certificate.provider}-${certificate.name}`}
+              href={certificate.image}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-border underline-offset-3 transition-colors hover:text-primary hover:decoration-primary/40"
+            >
+              {certificate.name}
+            </a>
+          ))}
+        </div>
+      </details>
+
       {mounted && isOpen
         ? createPortal(
             <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6">

@@ -1,21 +1,21 @@
 export interface TeamCertificate {
-  provider: string
-  name: string
-  tag?: string
-  issuer?: string
-  year?: string
-  credentialUrl?: string
-  image?: string
+  provider: string;
+  name: string;
+  tag?: string;
+  issuer?: string;
+  year?: string;
+  credentialUrl?: string;
+  image?: string;
 }
 
 export interface TeamMember {
-  name: string
-  role: string
-  yearsOfExperience: string
-  linkedinUrl: string
-  image?: string
-  imageObjectPosition?: string
-  certifications: TeamCertificate[]
+  name: string;
+  role: string;
+  yearsOfExperience: string;
+  linkedinUrl: string;
+  image?: string;
+  imageObjectPosition?: string;
+  certifications: TeamCertificate[];
 }
 
 export const TEAM_MEMBERS: TeamMember[] = [
@@ -138,7 +138,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       {
         provider: 'QWAY',
         tag: 'QA',
-        name: 'QA',
+        name: 'Foundations of Software Testing',
         issuer: 'QWay',
         image: '/images/team/certificates/Ekaterina Chertkova/QA — QWay.webp',
       },
@@ -244,16 +244,14 @@ export const TEAM_MEMBERS: TeamMember[] = [
         tag: 'Content',
         name: 'Content Writing Master Course',
         issuer: 'IIM SKILLS',
-        image:
-          '/images/team/certificates/Amalik Baghdasaryan/Content Writing Master Course — IIM SKILLS.webp',
+        image: '/images/team/certificates/Amalik Baghdasaryan/Content Writing Master Course — IIM SKILLS.webp',
       },
       {
         provider: 'SEMR',
         tag: 'SEO',
         name: 'SEO Crash Course with Brian Dean',
         issuer: 'Semrush Academy',
-        image:
-          '/images/team/certificates/Amalik Baghdasaryan/SEO Crash Course with Brian Dean — Semrush Academy.webp',
+        image: '/images/team/certificates/Amalik Baghdasaryan/SEO Crash Course with Brian Dean — Semrush Academy.webp',
       },
       {
         provider: 'SEMR',
@@ -268,8 +266,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
         tag: 'Social Media',
         name: 'Social Media Marketing',
         issuer: "Dream's Marketing",
-        image:
-          "/images/team/certificates/Amalik Baghdasaryan/Social Media Marketing — Dream's Marketing.webp",
+        image: "/images/team/certificates/Amalik Baghdasaryan/Social Media Marketing — Dream's Marketing.webp",
       },
     ],
   },
@@ -320,16 +317,14 @@ export const TEAM_MEMBERS: TeamMember[] = [
         tag: 'Backlinks',
         name: 'Backlink Management Course with Greg Gifford',
         issuer: 'Semrush',
-        image:
-          '/images/team/certificates/Saqib Liaquat/Backlink Management Course with Greg Gifford.webp',
+        image: '/images/team/certificates/Saqib Liaquat/Backlink Management Course with Greg Gifford.webp',
       },
       {
         provider: 'SEMR',
         tag: 'Technical SEO',
         name: 'Navigating On-Page and Technical SEO: A Semrush Deep Dive',
         issuer: 'Semrush',
-        image:
-          '/images/team/certificates/Saqib Liaquat/Navigating OnPage and Technical SEO A Semrush Deep.webp',
+        image: '/images/team/certificates/Saqib Liaquat/Navigating OnPage and Technical SEO A Semrush Deep.webp',
       },
       {
         provider: 'SEMR',
@@ -355,4 +350,4 @@ export const TEAM_MEMBERS: TeamMember[] = [
     image: '/images/team/nastassia-pashkevich.webp',
     certifications: [],
   },
-]
+];
