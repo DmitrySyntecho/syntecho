@@ -129,8 +129,12 @@ export default function TeamPage() {
 
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {TEAM_MEMBERS.map((member, index) => (
-              <FadeIn key={member.name} delay={Math.min(index * 35, 240)}>
-                <article className="flex h-full flex-col overflow-hidden rounded-[1.6rem] border border-border/50 bg-card shadow-[0_24px_80px_-48px_rgba(15,23,42,0.45)] transition-transform duration-300 hover:-translate-y-1">
+              <FadeIn
+                key={member.name}
+                delay={Math.min(index * 35, 240)}
+                className="relative z-0 hover:z-30 focus-within:z-30"
+              >
+                <article className="relative z-0 flex h-full flex-col overflow-visible rounded-[1.6rem] border border-border/50 bg-card shadow-[0_24px_80px_-48px_rgba(15,23,42,0.45)] transition-transform duration-300 hover:z-20 hover:-translate-y-1 focus-within:z-20">
                   <div className="relative aspect-[5/6] max-h-[21rem] overflow-hidden bg-secondary/40">
                     {member.image ? (
                         <Image
