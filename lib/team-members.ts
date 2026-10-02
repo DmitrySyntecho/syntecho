@@ -1,9 +1,11 @@
 export interface TeamCertificate {
   provider: string
   name: string
+  tag?: string
   issuer?: string
   year?: string
   credentialUrl?: string
+  image?: string
 }
 
 export interface TeamMember {
@@ -45,8 +47,11 @@ export const TEAM_MEMBERS: TeamMember[] = [
     certifications: [
       {
         provider: 'USAII',
+        tag: 'AI',
         name: 'Certified Artificial Intelligence Scientist (CAIS™)',
         issuer: 'United States Artificial Intelligence Institute (USAII®)',
+        image:
+          '/images/team/certificates/Artem Skryba/Certified Artificial Intelligence Scientist (CAIS™) — United States Artificial Intelligence Institute (USAII®).webp',
       },
       {
         provider: 'PSPO',
@@ -77,13 +82,17 @@ export const TEAM_MEMBERS: TeamMember[] = [
     certifications: [
       {
         provider: 'APP',
+        tag: 'Marketing',
         name: 'Mobile Marketing',
         issuer: 'Appbooster Academy',
+        image: '/images/team/certificates/Ivan Volkau/Mobile Marketing — Appbooster Academy.webp',
       },
       {
         provider: 'GOOG',
+        tag: 'Analytics',
         name: 'Dashboards and Reports with Google Data Studio Basic Course',
         issuer: 'Google Analytics Academy',
+        image: '/images/team/certificates/Ivan Volkau/Dashboards and Reports with Google Data Studio.webp',
       },
     ],
   },
@@ -120,13 +129,18 @@ export const TEAM_MEMBERS: TeamMember[] = [
     certifications: [
       {
         provider: 'SMS',
+        tag: 'Management',
         name: 'Management Foundation',
         issuer: 'Stratoplan Management School',
+        image:
+          '/images/team/certificates/Ekaterina Chertkova/Management Foundation — Stratoplan Management School.webp',
       },
       {
         provider: 'QWAY',
+        tag: 'QA',
         name: 'QA',
         issuer: 'QWay',
+        image: '/images/team/certificates/Ekaterina Chertkova/QA — QWay.webp',
       },
     ],
   },
@@ -155,8 +169,10 @@ export const TEAM_MEMBERS: TeamMember[] = [
     certifications: [
       {
         provider: 'UX',
+        tag: 'UI/UX',
         name: 'UX/UI Designer',
         issuer: 'Itlogia',
+        image: '/images/team/certificates/Nino Shulaia/UX-UI Designer - Itlogia.webp',
       },
     ],
   },
@@ -217,28 +233,43 @@ export const TEAM_MEMBERS: TeamMember[] = [
     certifications: [
       {
         provider: 'IBMI',
+        tag: 'Marketing',
         name: 'Marketing Essentials',
         issuer: 'IBMI (International Business Management Institute), Berlin, Germany',
+        image:
+          '/images/team/certificates/Amalik Baghdasaryan/Marketing Essentials — IBMI (International Business Management Institute), Berlin, Germany.webp',
       },
       {
         provider: 'IIM',
+        tag: 'Content',
         name: 'Content Writing Master Course',
         issuer: 'IIM SKILLS',
+        image:
+          '/images/team/certificates/Amalik Baghdasaryan/Content Writing Master Course — IIM SKILLS.webp',
       },
       {
         provider: 'SEMR',
+        tag: 'SEO',
         name: 'SEO Crash Course with Brian Dean',
         issuer: 'Semrush Academy',
+        image:
+          '/images/team/certificates/Amalik Baghdasaryan/SEO Crash Course with Brian Dean — Semrush Academy.webp',
       },
       {
         provider: 'SEMR',
+        tag: 'Content',
         name: 'Advanced Content Marketing with Brian Dean',
         issuer: 'Semrush Academy',
+        image:
+          '/images/team/certificates/Amalik Baghdasaryan/Advanced Content Marketing with Brian Dean — Semrush Academy.webp',
       },
       {
         provider: 'DREA',
+        tag: 'Social Media',
         name: 'Social Media Marketing',
         issuer: "Dream's Marketing",
+        image:
+          "/images/team/certificates/Amalik Baghdasaryan/Social Media Marketing — Dream's Marketing.webp",
       },
     ],
   },
@@ -249,34 +280,70 @@ export const TEAM_MEMBERS: TeamMember[] = [
     linkedinUrl: 'https://www.linkedin.com/in/saqibbalochh/',
     image: '/images/team/saqib-liaquat.webp',
     certifications: [
-      { provider: 'SEMR', name: 'Backlink Management Exam', issuer: 'Semrush' },
-      { provider: 'SEMR', name: 'Keyword Research Exam', issuer: 'Semrush' },
-      { provider: 'SEMR', name: 'SEO Fundamentals Exam', issuer: 'Semrush' },
       {
         provider: 'SEMR',
+        tag: 'Backlinks',
+        name: 'Backlink Management Exam',
+        issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/Backlink Management Exam — Semrush.webp',
+      },
+      {
+        provider: 'SEMR',
+        tag: 'Keyword Research',
+        name: 'Keyword Research Exam',
+        issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/Keyword Research Exam — Semrush.webp',
+      },
+      {
+        provider: 'SEMR',
+        tag: 'SEO',
+        name: 'SEO Fundamentals Exam',
+        issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/SEO Fundamentals Exam — Semrush.webp',
+      },
+      {
+        provider: 'SEMR',
+        tag: 'Content',
         name: 'Advanced Content Marketing with Brian Dean',
         issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/Advanced Content Marketing with Brian Dean.webp',
       },
-      { provider: 'SEMR', name: 'Local SEO', issuer: 'Semrush' },
       {
         provider: 'SEMR',
+        tag: 'Local SEO',
+        name: 'Local SEO',
+        issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/Local SEO Course with Greg Gifford.webp',
+      },
+      {
+        provider: 'SEMR',
+        tag: 'Backlinks',
         name: 'Backlink Management Course with Greg Gifford',
         issuer: 'Semrush',
+        image:
+          '/images/team/certificates/Saqib Liaquat/Backlink Management Course with Greg Gifford.webp',
       },
       {
         provider: 'SEMR',
+        tag: 'Technical SEO',
         name: 'Navigating On-Page and Technical SEO: A Semrush Deep Dive',
         issuer: 'Semrush',
+        image:
+          '/images/team/certificates/Saqib Liaquat/Navigating OnPage and Technical SEO A Semrush Deep.webp',
       },
       {
         provider: 'SEMR',
+        tag: 'Technical SEO',
         name: 'Technical SEO course with Bastian Grimm',
         issuer: 'Semrush',
+        image: '/images/team/certificates/Saqib Liaquat/Technical SEO course with Bastian Grimm.webp',
       },
       {
         provider: 'NEOD',
+        tag: 'Digital Marketing',
         name: 'Digital Marketing Expert Program',
         issuer: 'NeoDoc',
+        image: '/images/team/certificates/Saqib Liaquat/Digital Marketing Expert Program — NeoDoc.webp',
       },
     ],
   },
