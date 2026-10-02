@@ -1,7 +1,7 @@
-import Link from 'next/link'
-import { ArrowRight, Phone, MapPin } from 'lucide-react'
-import { ContactForm } from '@/components/contact-form'
-import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
+import Link from 'next/link';
+import { ArrowRight, Phone, MapPin } from 'lucide-react';
+import { ContactForm } from '@/components/contact-form';
+import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
 
 const footerColumns = {
   Services: [
@@ -47,16 +47,16 @@ const footerColumns = {
     { name: 'Chicago', href: '/chicago' },
     { name: 'New York', href: '/new-york' },
   ],
-}
+};
 
 export interface FooterContactContent {
-  eyebrow: string
-  title: string
-  description: string
-  phoneDisplay?: string
-  phoneHref?: string
-  addressHref?: string
-  addressLines?: string[]
+  eyebrow: string;
+  title: string;
+  description: string;
+  phoneDisplay?: string;
+  phoneHref?: string;
+  addressHref?: string;
+  addressLines?: string[];
 }
 
 export const defaultFooterContactContent: FooterContactContent = {
@@ -67,7 +67,7 @@ export const defaultFooterContactContent: FooterContactContent = {
   phoneHref: PHONE_TEL,
   addressHref: 'https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401',
   addressLines: ['700 S. Rosemary Ave, Suite 204', 'West Palm Beach, FL, US'],
-}
+};
 
 export const newYorkFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
@@ -76,7 +76,7 @@ export const newYorkFooterContactContent: FooterContactContent = {
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or SaaS product before we prepare a proposal.',
   phoneDisplay: PHONE_DISPLAY,
   phoneHref: PHONE_TEL,
-}
+};
 
 export const chicagoFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
@@ -85,7 +85,7 @@ export const chicagoFooterContactContent: FooterContactContent = {
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or enterprise product before we prepare a proposal.',
   phoneDisplay: PHONE_DISPLAY,
   phoneHref: PHONE_TEL,
-}
+};
 
 export const houstonFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
@@ -94,7 +94,7 @@ export const houstonFooterContactContent: FooterContactContent = {
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
   phoneDisplay: PHONE_DISPLAY,
   phoneHref: PHONE_TEL,
-}
+};
 
 export const clevelandFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
@@ -103,7 +103,7 @@ export const clevelandFooterContactContent: FooterContactContent = {
     'Tell us what you are building. Senior engineers will help define the scope for a web, mobile, or platform product before we prepare a proposal.',
   phoneDisplay: PHONE_DISPLAY,
   phoneHref: PHONE_TEL,
-}
+};
 
 export const dallasFooterContactContent: FooterContactContent = {
   eyebrow: 'Get in Touch',
@@ -112,10 +112,10 @@ export const dallasFooterContactContent: FooterContactContent = {
     'Tell us what you are building. Senior engineers who remain accountable for delivery will help define the scope for a web, mobile, or enterprise product before we prepare a proposal.',
   phoneDisplay: PHONE_DISPLAY,
   phoneHref: PHONE_TEL,
-}
+};
 
 interface SiteFooterProps {
-  contactContent?: FooterContactContent
+  contactContent?: FooterContactContent;
 }
 
 export function SiteFooter({ contactContent = defaultFooterContactContent }: SiteFooterProps) {
@@ -128,12 +128,8 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
               <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
                 {contactContent.eyebrow}
               </span>
-              <h2 className="mt-3 text-2xl font-bold text-foreground">
-                {contactContent.title}
-              </h2>
-              <p className="mt-3 max-w-md text-muted-foreground">
-                {contactContent.description}
-              </p>
+              <h2 className="mt-3 text-2xl font-bold text-foreground">{contactContent.title}</h2>
+              <p className="mt-3 max-w-md text-muted-foreground">{contactContent.description}</p>
 
               <div className="mt-8 space-y-4">
                 {contactContent.phoneDisplay && contactContent.phoneHref && (
@@ -266,12 +262,24 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
             <strong>Leading Software Development Company in the USA</strong>
             <br />
             <br />
-            Syntecho is a full-cycle software development company specializing in custom software development, AI software development, web development, mobile app development, IT consulting, and enterprise solutions for businesses across the United States.
+            Syntecho is a full-cycle software development company specializing in custom software development, AI
+            software development, web development, mobile app development, IT consulting, and enterprise solutions for
+            businesses across the United States.
           </p>
         </div>
 
-        {(contactContent.phoneDisplay && contactContent.phoneHref) ||
-        contactContent.addressLines?.length ? (
+        <div className="mt-5">
+          <a
+            href="https://www.designrush.com/agency/software-development/us"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-foreground/60 transition-colors hover:text-primary"
+          >
+            Designrush verified
+          </a>
+        </div>
+
+        {(contactContent.phoneDisplay && contactContent.phoneHref) || contactContent.addressLines?.length ? (
           <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
             {contactContent.phoneDisplay && contactContent.phoneHref && (
               <a
@@ -282,9 +290,7 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
                 <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
               </a>
             )}
-            {contactContent.addressLines?.length && (
-              <span>{contactContent.addressLines.join(', ')}</span>
-            )}
+            {contactContent.addressLines?.length && <span>{contactContent.addressLines.join(', ')}</span>}
           </div>
         ) : null}
 
@@ -312,5 +318,5 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
         </div>
       </div>
     </footer>
-  )
+  );
 }
