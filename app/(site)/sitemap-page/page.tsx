@@ -119,6 +119,7 @@ const sections = [
     title: 'Company',
     links: [
       { name: 'About', href: '/about' },
+      { name: 'Team', href: '/team' },
       { name: 'How We Work', href: '/how-we-work' },
       { name: 'Platforms', href: '/platforms' },
       { name: 'Careers', href: '/careers' },
