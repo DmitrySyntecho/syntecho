@@ -12,13 +12,21 @@ export interface TeamMember {
   name: string;
   role: string;
   yearsOfExperience: string;
-  linkedinUrl: string;
+  linkedinUrl?: string;
   image?: string;
   imageObjectPosition?: string;
   certifications: TeamCertificate[];
 }
 
 export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    name: 'Igor Ulasenka',
+    role: 'CEO',
+    yearsOfExperience: '10',
+    linkedinUrl: 'https://www.linkedin.com/in/igor-ulasenka-221a5393/',
+    image: '/images/team/igor-ulasenka.webp',
+    certifications: [],
+  },
   {
     name: 'Halina Drankovich',
     role: 'CEO & Lead of HR Department / Founder',

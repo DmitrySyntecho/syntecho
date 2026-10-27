@@ -135,7 +135,7 @@ export default function TeamPage() {
                 className="relative z-0 hover:z-30 focus-within:z-30"
               >
                 <article className="relative z-0 flex h-full flex-col overflow-visible rounded-[1.6rem] border border-border/50 bg-card shadow-[0_24px_80px_-48px_rgba(15,23,42,0.45)] transition-transform duration-300 hover:z-20 hover:-translate-y-1 focus-within:z-20">
-                  <div className="relative aspect-[5/6] max-h-[21rem] overflow-hidden bg-secondary/40">
+                  <div className="relative aspect-[5/6] overflow-hidden bg-secondary/40">
                     {member.image ? (
                         <Image
                           src={member.image}
@@ -163,20 +163,24 @@ export default function TeamPage() {
                           {member.role}
                         </p>
                       </div>
-                      <a
-                        href={member.linkedinUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`${member.name} on LinkedIn`}
-                        className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#0A66C2]/20 bg-[#0A66C2]/8 text-[#0A66C2] transition-colors hover:border-[#0A66C2]/35 hover:bg-[#0A66C2]/12"
-                      >
-                        <Linkedin className="h-4 w-4" />
-                      </a>
+                      {member.linkedinUrl ? (
+                        <a
+                          href={member.linkedinUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} on LinkedIn`}
+                          className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#0A66C2]/20 bg-[#0A66C2]/8 text-[#0A66C2] transition-colors hover:border-[#0A66C2]/35 hover:bg-[#0A66C2]/12"
+                        >
+                          <Linkedin className="h-4 w-4" />
+                        </a>
+                      ) : null}
                     </div>
 
-                    <p className="mt-3 text-xl font-semibold tracking-tight text-foreground/88">
-                      {getExperienceLabel(member.yearsOfExperience)}
-                    </p>
+                    {member.yearsOfExperience ? (
+                      <p className="mt-3 text-xl font-semibold tracking-tight text-foreground/88">
+                        {getExperienceLabel(member.yearsOfExperience)}
+                      </p>
+                    ) : null}
 
                     <TeamCertifications
                       certificates={member.certifications}
