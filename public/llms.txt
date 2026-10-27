@@ -1,0 +1,105 @@
+# Syntecho
+
+> Syntecho is a US custom software development company headquartered in West Palm Beach, Florida. It designs and builds custom software, AI automation, ERP and CRM integrations (Odoo, NetSuite, HubSpot, Salesforce, QuickBooks), client portals and dashboards for growing businesses across the United States.
+
+Key facts:
+- Typical clients: growing companies with roughly $5M to $50M+ in revenue, professional services firms (law, consulting, accounting), and organizations that have outgrown off-the-shelf platforms. Also works with funded startups and with enterprises modernizing legacy systems.
+- 50+ projects delivered, 98% client retention, 4.9/5 average client satisfaction (as reported on the site).
+- Delivery process: Discovery, Architecture, Build and Integrate, Test and Launch, Support and Improve. Agile sprints with continuous demos.
+- Typical timelines: discovery 2 to 4 weeks; focused integrations or automations 4 to 6 weeks; full custom platforms 3 to 6 months. Most projects start within 1 to 2 weeks of signing.
+- Typical budgets: from about $15k for focused integrations to $150k+ for full platform builds; a detailed estimate is given after discovery.
+- Every project includes 30 days of post-launch support; ongoing support and maintenance packages are available.
+- Code, data and IP ownership transfer to the client as defined in the project agreement; no vendor lock-in.
+- Integrates with Salesforce, HubSpot, Odoo, NetSuite, QuickBooks, Xero, Stripe, Shopify, Slack, AWS, Azure, Google Cloud, OpenAI and other business tools.
+- Contact: (888) 807-8315, 700 S. Rosemary Ave, Suite 204, West Palm Beach, FL 33401. Response within 24 hours.
+- Serves clients nationwide, with location pages for New York, Chicago, Houston, Dallas, Cleveland, Orlando, Tampa, West Palm Beach, Raleigh and Nashville. City-specific service pages follow the pattern https://www.syntecho.com/{service}/{city}.
+
+## Core services
+- [Custom Software Development](https://www.syntecho.com/): custom software, internal systems and integrations built around a company's workflows
+- [Web Development](https://www.syntecho.com/web-development): web applications and platforms built with modern frameworks
+- [Mobile App Development](https://www.syntecho.com/mobile-app-development): native and cross-platform iOS and Android apps
+- [SaaS Development](https://www.syntecho.com/saas-development): multi-tenant SaaS products with subscription billing, from MVP to growth
+- [Enterprise Software Development](https://www.syntecho.com/enterprise-software-development): large-scale systems and integrations for enterprise environments
+- [Offshore Software Development](https://www.syntecho.com/offshore-software-development): dedicated offshore engineering capacity managed by Syntecho
+- [Software Consulting](https://www.syntecho.com/software-consulting): architecture, technology selection and software strategy advice
+- [All Services](https://www.syntecho.com/services): full list of Syntecho services
+
+## AI services
+- [AI Software Development](https://www.syntecho.com/ai-software-development): custom AI and machine learning features and products
+- [AI Automation](https://www.syntecho.com/ai-automation): automation of repetitive business processes with AI
+- [AI Integration](https://www.syntecho.com/ai-integration): connecting AI models and LLMs to existing business systems
+- [AI Agent Development](https://www.syntecho.com/ai-agent-development): AI agents that carry out multi-step business tasks
+- [AI Consulting](https://www.syntecho.com/ai-consulting): AI strategy, use-case selection and readiness assessment
+
+## ERP, CRM and integrations
+- [ERP Software Development](https://www.syntecho.com/erp-software-development): custom ERP development, implementation and integration
+- [NetSuite Development](https://www.syntecho.com/netsuite-development): NetSuite customization, integration and development
+- [Odoo Development](https://www.syntecho.com/odoo-development): custom Odoo modules and configuration
+- [Odoo Integration](https://www.syntecho.com/odoo-integration): connecting Odoo with ecommerce, accounting, CRM and communication tools
+- [Custom CRM Development](https://www.syntecho.com/custom-crm-development): CRM systems built around a company's sales process
+- [API Integration Services](https://www.syntecho.com/services/api-integration-services): connecting business systems through APIs so data moves without manual entry
+- [ERP Implementation Services](https://www.syntecho.com/services/erp-implementation-services): planning and rollout of ERP systems
+- [Odoo vs NetSuite](https://www.syntecho.com/comparisons/odoo-vs-netsuite): comparison of the two ERP platforms
+
+## IT services
+- [IT Services](https://www.syntecho.com/it-services): overview of managed IT and technology services
+- [IT Consulting](https://www.syntecho.com/it-consulting): IT strategy, architecture, roadmaps and vendor selection
+- [IT Support](https://www.syntecho.com/it-support): helpdesk, remote and onsite support, monitoring and maintenance
+- [IT Outsourcing](https://www.syntecho.com/it-outsourcing): outsourced IT and engineering teams
+- [IT Security Services](https://www.syntecho.com/it-security-services): security assessments, authorized penetration testing and compliance readiness
+- [Cloud Migration](https://www.syntecho.com/cloud-migration): assessment, planning and migration to AWS, Azure or Google Cloud
+- [Data Analytics](https://www.syntecho.com/data-analytics): data engineering, BI dashboards and analytics
+
+## Industries
+- [Healthcare Software Development](https://www.syntecho.com/healthcare-software-development): EHR/EMR integration, patient portals and practice management, built with HIPAA requirements in mind
+- [EHR Software Development](https://www.syntecho.com/ehr-software-development): custom EHR systems and EHR integrations
+- [Telemedicine Software Development](https://www.syntecho.com/telemedicine-software-development): telehealth platforms and virtual care tools
+- [Fintech Software Development](https://www.syntecho.com/fintech-software-development): payments, lending, banking and KYC/AML software
+- [Accounting Software Development](https://www.syntecho.com/accounting-software-development): custom accounting and financial operations software
+- [Insurance Software Development](https://www.syntecho.com/insurance-software-development): policy administration, claims and insurance workflows
+- [Real Estate Software Development](https://www.syntecho.com/real-estate-software-development): property management, listings and real estate platforms
+- [Ecommerce Software Development](https://www.syntecho.com/ecommerce-software-development): stores, headless commerce, checkout and order management integrations
+- [Logistics Software Development](https://www.syntecho.com/logistics-software-development): WMS, TMS, fleet and supply chain software
+- [Education Software Development](https://www.syntecho.com/education-software-development): LMS, e-learning and student information systems
+- [Energy Software Development](https://www.syntecho.com/energy-software-development): energy management and asset operations software
+- [Automotive Software Development](https://www.syntecho.com/automotive-software-development): dealer websites, DMS and inventory integrations, customer portals
+- [Travel Software Development](https://www.syntecho.com/travel-software-development): booking engines and travel management platforms
+- [Embedded Software Development](https://www.syntecho.com/embedded-software-development): firmware and embedded systems development
+- [All Industries](https://www.syntecho.com/industries): professional services, marketing agencies, construction, events, finance and logistics
+
+## Solutions
+- [Sales Automation System](https://www.syntecho.com/solutions/sales-automation-system): automated lead-to-cash and CRM pipelines
+- [Operations Management System](https://www.syntecho.com/solutions/operations-management-system): unified operations, scheduling and workflow software
+- [Business Intelligence Dashboard](https://www.syntecho.com/solutions/business-intelligence-dashboard): real-time reporting across business systems
+- [AI Business Automation System](https://www.syntecho.com/solutions/ai-business-automation-system): AI-driven routing, document processing and decision automation
+- [Client Portal System](https://www.syntecho.com/solutions/client-portal-system): secure portals for clients and vendors
+- [ERP System Implementation](https://www.syntecho.com/solutions/erp-system-implementation): end-to-end ERP rollout
+
+## Company
+- [About Syntecho](https://www.syntecho.com/about): company approach, principles and engagement model
+- [How We Work](https://www.syntecho.com/how-we-work): delivery process from discovery to support
+- [Case Studies](https://www.syntecho.com/work): examples of delivered projects
+- [Locations](https://www.syntecho.com/locations): all US cities Syntecho serves
+- [Contact](https://www.syntecho.com/contact): request a consultation or quote
+
+## Resources
+- [Software Development Cost](https://www.syntecho.com/resources/software-development-cost): what drives the cost of custom software
+- [Software Cost Calculator](https://www.syntecho.com/tools/software-cost-calculator): estimate the budget for a software project
+- [Custom Software vs SaaS](https://www.syntecho.com/comparisons/custom-software-vs-saas): when to build custom software and when to buy SaaS
+
+## Optional
+- [Blog and Resources](https://www.syntecho.com/resources): articles, guides and tools
+- [Platforms](https://www.syntecho.com/platforms): implementation and integration of Odoo, NetSuite, Salesforce, HubSpot, Stripe and QuickBooks
+- [For Consulting Firms](https://www.syntecho.com/for-consulting-firms): referral, co-delivery, embedded team and white-label partnership models for consulting firms
+- [Careers](https://www.syntecho.com/careers): open positions
+- [Team](https://www.syntecho.com/team): team members
+- [New York](https://www.syntecho.com/new-york): software development services in New York
+- [Chicago](https://www.syntecho.com/chicago): software development services in Chicago
+- [Houston](https://www.syntecho.com/houston): software development services in Houston
+- [Dallas](https://www.syntecho.com/dallas): software development services in Dallas
+- [Cleveland](https://www.syntecho.com/cleveland): software development services in Cleveland
+- [Orlando](https://www.syntecho.com/orlando): software development services in Orlando
+- [Tampa](https://www.syntecho.com/tampa): software development services in Tampa
+- [West Palm Beach](https://www.syntecho.com/west-palm-beach): software development services in West Palm Beach (headquarters)
+- [Raleigh](https://www.syntecho.com/raleigh): software development services in Raleigh
+- [Nashville](https://www.syntecho.com/nashville): software development services in Nashville
