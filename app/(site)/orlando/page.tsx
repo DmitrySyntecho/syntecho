@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { orlandoCityHubContent } from '@/app/(site)/city-hub-pages-content'
 import { CityHubPage } from '@/components/city/city-hub-page'
 
 export const metadata: Metadata = {
@@ -19,14 +20,7 @@ export const metadata: Metadata = {
 export default function OrlandoPage() {
   return (
     <main>
-      <CityHubPage
-        city="Orlando"
-        state="Florida"
-        region="Central Florida"
-        slug="orlando"
-        h1="Software Development Company in Orlando, FL"
-        description="Orlando is one of Florida's fastest-growing tech and business hubs, with thriving industries across tourism, hospitality, healthcare, and logistics. Syntecho delivers custom software, AI solutions, and IT consulting to businesses throughout Orlando, Kissimmee, and Central Florida."
-      />
+      <CityHubPage content={orlandoCityHubContent} />
     </main>
   )
 }

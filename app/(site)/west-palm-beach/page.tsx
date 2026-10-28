@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { westPalmBeachCityHubContent } from '@/app/(site)/city-hub-pages-content'
 import { CityHubPage } from '@/components/city/city-hub-page'
 
 export const metadata: Metadata = {
@@ -19,14 +20,7 @@ export const metadata: Metadata = {
 export default function WestPalmBeachPage() {
   return (
     <main>
-      <CityHubPage
-        city="West Palm Beach"
-        state="Florida"
-        region="South Florida"
-        slug="west-palm-beach"
-        h1="Software Development Company in West Palm Beach, FL"
-        description="West Palm Beach is a thriving business hub in South Florida, home to a growing technology sector across finance, healthcare, and real estate. Syntecho delivers custom software, AI solutions, and IT consulting to businesses throughout West Palm Beach, Boca Raton, and South Florida."
-      />
+      <CityHubPage content={westPalmBeachCityHubContent} />
     </main>
   )
 }

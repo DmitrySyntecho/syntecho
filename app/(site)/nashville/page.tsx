@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { nashvilleCityHubContent } from '@/app/(site)/city-hub-pages-content'
 import { CityHubPage } from '@/components/city/city-hub-page'
 
 export const metadata: Metadata = {
@@ -19,14 +20,7 @@ export const metadata: Metadata = {
 export default function NashvillePage() {
   return (
     <main>
-      <CityHubPage
-        city="Nashville"
-        state="Tennessee"
-        region="Middle Tennessee"
-        slug="nashville"
-        h1="Software Development Company in Nashville, TN"
-        description="Nashville is one of the South's fastest-growing cities, with a booming healthcare IT sector, logistics industry, and a thriving entrepreneurial ecosystem. Syntecho delivers custom software, AI solutions, and IT consulting to businesses throughout Nashville, Brentwood, and Middle Tennessee."
-      />
+      <CityHubPage content={nashvilleCityHubContent} />
     </main>
   )
 }

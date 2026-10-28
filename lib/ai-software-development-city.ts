@@ -249,6 +249,7 @@ export const aiSoftwareCityPages: Record<string, AICityPageConfig> = {
     metadataDescription:
       'Syntecho specializes in AI software development in Tampa, offering innovative solutions tailored to your business and growth goals.',
     keywords: 'ai software development Tampa, ai software development Florida, machine learning Tampa Bay',
+    documentContent: aiSoftwareDocumentContentBySlug.tampa,
     introTitle: 'AI Software Development for Tampa Businesses',
     introParagraphs: [
       'Tampa is home to growing companies across finance, cybersecurity, and logistics. Syntecho builds custom AI software that addresses the operational challenges of these industries, from fraud detection and risk scoring to intelligent routing, automation, and anomaly review.',
@@ -290,6 +291,7 @@ export const aiSoftwareCityPages: Record<string, AICityPageConfig> = {
     metadataDescription:
       'Syntecho specializes in AI software development in Orlando, helping Central Florida businesses build practical AI systems and automations.',
     keywords: 'ai software development Orlando, AI development Central Florida, machine learning Orlando',
+    documentContent: aiSoftwareDocumentContentBySlug.orlando,
     introTitle: 'AI Software Development for Orlando Businesses',
     introParagraphs: [
       'Orlando is home to growing companies across tourism, hospitality, and simulation technology. Syntecho builds custom AI software that addresses the distinct challenges of these industries, from recommendation engines and pricing workflows to AI-driven training systems and predictive analytics.',
@@ -331,6 +333,7 @@ export const aiSoftwareCityPages: Record<string, AICityPageConfig> = {
     metadataDescription:
       'Syntecho specializes in AI software development in Nashville, helping healthcare, logistics, and product teams ship real AI systems.',
     keywords: 'AI software development Nashville, machine learning Tennessee, AI development Nashville',
+    documentContent: aiSoftwareDocumentContentBySlug.nashville,
     introTitle: 'AI Software Development for Nashville Businesses',
     introParagraphs: [
       'Nashville sits at the intersection of healthcare, entertainment, and commerce. Syntecho builds production-ready AI systems for organizations that need more than prototypes, including workflow support, predictive models, internal copilots, and AI-enabled product features.',
@@ -372,6 +375,7 @@ export const aiSoftwareCityPages: Record<string, AICityPageConfig> = {
     metadataDescription:
       'Syntecho specializes in AI software development in Raleigh, helping Research Triangle teams build applied AI systems beyond proofs of concept.',
     keywords: 'AI software development Raleigh, AI development North Carolina, machine learning Raleigh',
+    documentContent: aiSoftwareDocumentContentBySlug.raleigh,
     introTitle: 'AI Software Development for Raleigh Businesses',
     introParagraphs: [
       'Raleigh sits inside one of the most concentrated technology and research ecosystems in the country. Syntecho builds production-ready AI systems for organizations that need real-world performance, including NLP pipelines, predictive analytics, internal copilots, and workflow automation.',
@@ -414,6 +418,7 @@ export const aiSoftwareCityPages: Record<string, AICityPageConfig> = {
       'Syntecho specializes in AI software development in West Palm Beach, helping South Florida businesses deploy practical AI systems and automations.',
     keywords:
       'ai software development West Palm Beach, ai software development South Florida, ai development Boca Raton, ai development Fort Lauderdale',
+    documentContent: aiSoftwareDocumentContentBySlug['west-palm-beach'],
     introTitle: 'AI Software Development for South Florida Businesses',
     introParagraphs: [
       'Artificial intelligence is reshaping how West Palm Beach businesses operate, compete, and serve customers. Syntecho designs and builds custom AI-powered software, including machine learning models, intelligent automation systems, document workflows, and predictive analytics tools tailored to real business needs.',

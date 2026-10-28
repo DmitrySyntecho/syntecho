@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { tampaCityHubContent } from '@/app/(site)/city-hub-pages-content'
 import { CityHubPage } from '@/components/city/city-hub-page'
 
 export const metadata: Metadata = {
@@ -19,14 +20,7 @@ export const metadata: Metadata = {
 export default function TampaPage() {
   return (
     <main>
-      <CityHubPage
-        city="Tampa"
-        state="Florida"
-        region="the Tampa Bay Area"
-        slug="tampa"
-        h1="Software Development Company in Tampa, FL"
-        description="Tampa is a rapidly growing business center in Florida, with a strong presence in finance, healthcare, logistics, and technology sectors. Syntecho delivers custom software, AI solutions, and IT consulting to businesses throughout Tampa, St. Petersburg, and the Tampa Bay Area."
-      />
+      <CityHubPage content={tampaCityHubContent} />
     </main>
   )
 }

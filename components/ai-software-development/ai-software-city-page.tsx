@@ -6,6 +6,7 @@ import {
   Brain,
   Building2,
   CheckCircle2,
+  Cloud,
   Database,
   Landmark,
   Lightbulb,
@@ -99,11 +100,17 @@ function getDocumentServiceIcon(title: string) {
   if (title === 'SaaS & Product Engineering') return Zap;
   if (title === 'Enterprise Software Development') return Building2;
   if (title === 'FinTech Software Development') return Landmark;
+  if (title === 'Cloud Migration') return Cloud;
+  if (title === 'Software Consulting') return Lightbulb;
 
   return Brain;
 }
 
 function getAiTrustStats(config: AICityPageConfig): CityHubTrustStat[] {
+  if (config.documentContent?.heroTrustStats?.length) {
+    return config.documentContent.heroTrustStats
+  }
+
   const capabilityStat = config.documentContent?.trustBar.stats[2] ?? 'LLM · ML · Computer Vision · NLP';
 
   const marketFocus =
