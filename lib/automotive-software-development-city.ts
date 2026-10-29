@@ -1,12 +1,11 @@
-import {
-  Brain,
-  Cloud,
-  Shield,
-  Smartphone,
-  Truck,
-  BarChart3,
-} from 'lucide-react'
-import type { AutomotiveSoftwareDevelopmentPageConfig } from '@/components/automotive-software-development/automotive-software-development-page'
+import type {
+  AutomotiveServiceIconKey,
+  AutomotiveSoftwareDevelopmentPageConfig,
+} from '@/components/automotive-software-development/automotive-software-development-page'
+
+function serviceIcon(icon: AutomotiveServiceIconKey) {
+  return icon
+}
 
 function buildAutomotiveCityPage({
   city,
@@ -85,42 +84,42 @@ function buildAutomotiveCityPage({
           description:
             'Build mobile applications for drivers, customers, fleet operators, dealers, and automotive service teams.',
           href: `/mobile-app-development/${slug}`,
-          icon: Smartphone,
+          icon: serviceIcon('smartphone'),
         },
         {
           title: 'AI Software Development',
           description:
             'Add intelligent automation, predictive capabilities, and AI-powered features to automotive platforms.',
           href: `/ai-software-development/${slug}`,
-          icon: Brain,
+          icon: serviceIcon('brain'),
         },
         {
           title: 'Data Analytics',
           description:
             'Transform vehicle, fleet, customer, and operational data into actionable business insights.',
           href: `/data-analytics/${slug}`,
-          icon: BarChart3,
+          icon: serviceIcon('bar-chart-3'),
         },
         {
           title: 'Logistics Software Development',
           description:
             'Develop fleet, routing, transportation, and supply-chain systems for connected mobility operations.',
           href: `/logistics-software-development/${slug}`,
-          icon: Truck,
+          icon: serviceIcon('truck'),
         },
         {
           title: 'IT Security Services',
           description:
             'Protect connected applications, infrastructure, vehicle data, and automotive business systems.',
           href: `/it-security-services/${slug}`,
-          icon: Shield,
+          icon: serviceIcon('shield'),
         },
         {
           title: 'Cloud Migration',
           description:
             'Move automotive platforms and data to secure, scalable cloud infrastructure.',
           href: `/cloud-migration/${slug}`,
-          icon: Cloud,
+          icon: serviceIcon('cloud'),
         },
       ],
     },
@@ -196,6 +195,9 @@ function buildAutomotiveCityPage({
       ],
     },
     caseStudy: {
+      title: 'Review Automotive Software Delivery Across Dealer Platforms and Connected Systems',
+      description:
+        'See how we approach automotive software delivery for dealer websites, connected platforms, operational integrations, and modernization work shaped around real business systems.',
       href: '/work',
       ctaLabel: 'View Case Studies',
     },

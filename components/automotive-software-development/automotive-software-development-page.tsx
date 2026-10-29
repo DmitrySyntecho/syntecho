@@ -1,7 +1,15 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import {
+  ArrowRight,
+  BarChart3,
+  Brain,
+  Cloud,
+  Shield,
+  Smartphone,
+  Truck,
+} from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import { CityHubCaseStudies, type CityHubCaseStudiesProps } from '@/components/city/city-hub-case-studies'
 import { CityHubDifferentiators, type CityHubDifferentiator } from '@/components/city/city-hub-differentiators'
@@ -13,6 +21,27 @@ import { CityHubTechStack, type CityHubTechTab } from '@/components/city/city-hu
 import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
 import { FadeIn } from '@/components/fade-in'
+
+export type AutomotiveServiceIconKey =
+  | 'smartphone'
+  | 'brain'
+  | 'bar-chart-3'
+  | 'truck'
+  | 'shield'
+  | 'cloud'
+
+interface AutomotiveServiceCard extends Omit<CityHubServiceCard, 'icon'> {
+  icon: AutomotiveServiceIconKey
+}
+
+const automotiveServiceIcons = {
+  smartphone: Smartphone,
+  brain: Brain,
+  'bar-chart-3': BarChart3,
+  truck: Truck,
+  shield: Shield,
+  cloud: Cloud,
+} satisfies Record<AutomotiveServiceIconKey, CityHubServiceCard['icon']>
 
 export interface AutomotiveSoftwareDevelopmentPageConfig {
   hero: {
@@ -35,7 +64,7 @@ export interface AutomotiveSoftwareDevelopmentPageConfig {
   services: {
     title: string
     description: string
-    items: CityHubServiceCard[]
+    items: AutomotiveServiceCard[]
   }
   differentiators: {
     title: string
@@ -66,6 +95,11 @@ export function AutomotiveSoftwareDevelopmentPage({
 }: {
   config: AutomotiveSoftwareDevelopmentPageConfig
 }) {
+  const services = config.services.items.map((service) => ({
+    ...service,
+    icon: automotiveServiceIcons[service.icon],
+  }))
+
   return (
     <>
       <ITCompanyHero {...config.hero} />
@@ -74,7 +108,7 @@ export function AutomotiveSoftwareDevelopmentPage({
       <CityHubServices
         title={config.services.title}
         description={config.services.description}
-        services={config.services.items}
+        services={services}
       />
       <CityHubDifferentiators
         title={config.differentiators.title}
