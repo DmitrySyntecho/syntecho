@@ -105,6 +105,265 @@ function buildPage(config: DataAnalyticsPageConfig): DataAnalyticsPageConfig {
   return config;
 }
 
+function buildNextCityPage(config: {
+  citySlug: string
+  cityName: string
+  regionLabel: string
+  heroBadge?: string
+  heroHeading?: string
+  heroDescription?: string
+  thirdBullet?: string
+  ctaMicrocopy?: string
+  trustStat1?: string
+  trustStat2?: string
+  trustStat4?: string
+  trustSummary: string
+  trustLine: string
+  painTitle?: string
+  painDescription?: string
+  painItem4Title?: string
+  painItem4Description?: string
+  painFooter?: string
+  servicesTitle: string
+  servicesDescription: string
+  differentiator1Title?: string
+  differentiator1Description: string
+  differentiator3Title?: string
+  differentiator3Description?: string
+  processStep1?: string
+  processStep2?: string
+  processStep5?: string
+  techDataScience?: string[]
+  techGovernance?: string[]
+  faqIntro: string
+  faqStack: string
+  faqRoi: string
+  faqBusinessCaseQuestion: string
+  faqBusinessCaseAnswer: string
+  faqWorkAnswer: string
+  faqTimeline?: string
+  faqFix?: string
+  ctaTitle: string
+  ctaDescription: string
+}) {
+  return buildPage({
+    hero: {
+      breadcrumbLabel: `Data Analytics Consulting in ${config.cityName}`,
+      badge: config.heroBadge ?? `Data Analytics Consulting · ${config.cityName}`,
+      heading: config.heroHeading ?? `Data Analytics Consultants in ${config.cityName}`,
+      description:
+        config.heroDescription ??
+        `Many ${config.cityName} companies have plenty of data but still make decisions from spreadsheets and gut feel: reports nobody fully trusts, numbers that do not match, and dashboards no one uses. Syntecho is a data analytics consultancy in ${config.cityName} that helps prioritize the clearest business case first, from strategy and data engineering to BI, data science, and governance.`,
+      bullets: [
+        'Data strategy, engineering, and pipelines: warehouse, ELT, and modeling',
+        'BI, dashboards, and data science tied to the decisions you actually make',
+        config.thirdBullet ?? 'Scoped around business value: we start with the analytics work most likely to justify its cost',
+      ],
+      ctaLabel,
+      ctaMicrocopy: config.ctaMicrocopy ?? 'Data & analytics consultants · Tool-agnostic · Advisory and build support',
+      trustStats: [
+        { value: config.trustStat1 ?? '50+ Data & Analytics Engagements Delivered', valueClassName: 'text-xl md:text-2xl' },
+        { value: config.trustStat2 ?? 'Business-Value · Analytics Scoped Around Business Value', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Stack · Strategy · Engineering · BI · Data Science', valueClassName: 'text-base md:text-lg' },
+        { value: config.trustStat4 ?? 'Tool-Agnostic · Snowflake · dbt · Power BI', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: config.painTitle ?? 'Why Your Data Does Not Drive Decisions',
+      description:
+        config.painDescription ??
+        'Most companies collect plenty of data. It works until leaders cannot trust the numbers, data sits siloed across tools, and reports look backward instead of guiding the next decision. Here is where that gap costs you.',
+      items: [
+        {
+          title: 'Dashboards nobody trusts.',
+          description:
+            'Metrics are defined differently in each tool, so numbers disagree and teams fall back on their own spreadsheets.',
+        },
+        {
+          title: 'Data siloed across tools.',
+          description:
+            'Without a warehouse and pipelines, data is scattered and re-keyed, so there is no single version of the numbers.',
+        },
+        {
+          title: 'Reports look backward, not forward.',
+          description:
+            'Analytics describe what happened but do not inform the decision in front of you, so they do not change what you do.',
+        },
+        {
+          title: config.painItem4Title ?? 'Analytics costs more than it returns.',
+          description:
+            config.painItem4Description ??
+            'Tools get bought and dashboards get built without a business case, so a lean team ends up funding work that never earns its keep.',
+        },
+      ],
+      footer:
+        config.painFooter ??
+        'Strong data analytics consulting closes the gap: a warehouse, trusted metrics, and decision-focused analytics turn scattered data into decisions your team can act on, starting where the business case is clearest.',
+    },
+    services: {
+      title: config.servicesTitle,
+      description: config.servicesDescription,
+      items: [
+        {
+          title: 'Data Analytics',
+          description: 'Build reporting systems, data pipelines, dashboards, and analytics platforms for actionable business intelligence.',
+          href: `/data-analytics/${config.citySlug}`,
+          icon: BarChart3,
+        },
+        {
+          title: 'AI Software Development',
+          description: 'Turn business data into predictive models, intelligent automation, and AI-powered applications.',
+          href: `/ai-software-development/${config.citySlug}`,
+          icon: Bot,
+        },
+        {
+          title: 'Cloud Migration',
+          description: 'Move data platforms and analytics workloads to secure, scalable cloud infrastructure.',
+          href: `/cloud-migration/${config.citySlug}`,
+          icon: Cloud,
+        },
+        {
+          title: 'Enterprise Software Development',
+          description: 'Connect data solutions with large-scale applications, workflows, and business systems.',
+          href: `/enterprise-software-development/${config.citySlug}`,
+          icon: Building2,
+        },
+        {
+          title: 'Software Consulting',
+          description: 'Plan the architecture, integrations, and implementation approach for complex data initiatives.',
+          href: `/software-consulting/${config.citySlug}`,
+          icon: Settings2,
+        },
+        {
+          title: 'IT Consulting',
+          description: 'Align data programs with infrastructure, security, technology strategy, and operational requirements.',
+          href: `/it-consulting/${config.citySlug}`,
+          icon: Briefcase,
+        },
+      ],
+    },
+    differentiators: {
+      title: 'Why Teams Bring In Syntecho',
+      items: [
+        {
+          title: config.differentiator1Title ?? `Data & Analytics Consultants in ${config.cityName}.`,
+          description: config.differentiator1Description,
+        },
+        {
+          title: 'Decision-Focused.',
+          description:
+            'Analytics tied to the decisions and metrics that matter, not vanity dashboards.',
+        },
+        {
+          title: config.differentiator3Title ?? 'Scoped for Business Value.',
+          description:
+            config.differentiator3Description ??
+            'We prioritize analytics with a clear business case, such as hours saved, fewer reporting errors, or better operating decisions, before nice-to-haves.',
+        },
+        {
+          title: 'Tool-Agnostic.',
+          description:
+            'The right stack for your data and team, not a one-vendor pitch.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Data Assessment',
+          description:
+            config.processStep1 ?? 'current data, tools, and decisions the business needs to make. Deliverable: assessment and analytics roadmap.',
+        },
+        {
+          number: '02',
+          title: 'Prioritize & Design',
+          description:
+            config.processStep2 ?? 'use-case prioritization by business value, data architecture, and metric definitions. Deliverable: design and prioritized backlog.',
+        },
+        {
+          number: '03',
+          title: 'Build in Sprints',
+          description:
+            'Pipelines, models, and dashboards built in sprints. Deliverable: tested analytics increments each sprint.',
+        },
+        {
+          number: '04',
+          title: 'Validate & Enable',
+          description:
+            'Validate analytics against real decisions and enable the team. Deliverable: validated analytics and enablement.',
+        },
+        {
+          number: '05',
+          title: 'Support & Evolve',
+          description:
+            config.processStep5 ?? 'ongoing analytics, governance, and roadmap updates. Deliverable: support plan and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Tech Stack',
+      tabs: [
+        { label: 'Warehouse / Lakehouse', items: ['Snowflake', 'BigQuery', 'Redshift', 'Databricks'] },
+        { label: 'Transformation / Modeling', items: ['dbt', 'SQL', 'Python', 'Airflow', 'orchestration'] },
+        { label: 'BI / Visualization', items: ['Power BI', 'Tableau', 'Looker', 'Metabase'] },
+        { label: 'Data Science / ML', items: config.techDataScience ?? ['Python', 'scikit-learn', 'notebooks', 'MLflow (advisory)'] },
+        { label: 'Ingestion / Integration', items: ['Fivetran/Airbyte-class ELT', 'APIs', 'connectors'] },
+        { label: 'Governance / Security', items: config.techGovernance ?? ['Cataloging', 'lineage', 'access controls', 'PII handling', 'audit logging'] },
+      ],
+    },
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'FAQ',
+      items: [
+        {
+          question: 'What does data analytics consulting include, and how is it different from software development or AI integration?',
+          answer: config.faqIntro,
+        },
+        {
+          question: 'What data analytics work can you do?',
+          answer:
+            'Data strategy and maturity, warehouse/lakehouse and pipelines (ELT, dbt, modeling), BI and dashboards, data science and forecasting, governance and quality, and enablement.',
+        },
+        {
+          question: 'Can you work with our existing data stack?',
+          answer: config.faqStack,
+        },
+        {
+          question: 'Do you guarantee specific results or ROI?',
+          answer: config.faqRoi,
+        },
+        {
+          question: config.faqBusinessCaseQuestion,
+          answer: config.faqBusinessCaseAnswer,
+        },
+        {
+          question: `Do you work with ${config.cityName} companies?`,
+          answer: config.faqWorkAnswer,
+        },
+        {
+          question: 'How long does an engagement take?',
+          answer:
+            config.faqTimeline ?? 'It is phased: an assessment and roadmap first, then sprints on pipelines, BI, and models. The timeline depends on scope and the state of your data.',
+        },
+        {
+          question: 'Can you fix dashboards or pipelines we do not trust?',
+          answer:
+            config.faqFix ?? 'Yes. We audit data quality, align metric definitions, and rebuild pipelines and dashboards around the decisions they are meant to support.',
+        },
+      ],
+    },
+    finalCta: {
+      title: config.ctaTitle,
+      description: config.ctaDescription,
+      ctaLabel,
+    },
+  });
+}
+
 export const dataAnalyticsConsultingCityPages = {
   chicago: buildPage({
     hero: {
@@ -521,6 +780,195 @@ export const dataAnalyticsConsultingCityPages = {
         'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or analytics you are trying to scale. We will scope the work with analytics consultants who tie it to the decisions your team needs to make.',
       ctaLabel,
     },
+  }),
+  orlando: buildNextCityPage({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    trustSummary:
+      'Data analytics consulting for Orlando companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics consulting firm in Orlando that scopes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'Orlando teams run lean and cannot fund analytics work with no clear business case. As analytics consultants in Orlando, we scope the pipelines, models, and dashboards that support a clear business case.',
+    servicesTitle: 'Data Strategy & Engineering Services in Orlando',
+    servicesDescription:
+      'Beyond data analytics consulting — the analytics, AI, cloud, enterprise, and technology services that help Orlando businesses put their data strategy into operation.',
+    differentiator1Description:
+      'Strategy, engineering, BI, and data science sit under one team, so the work starts from business context instead of another slide deck.',
+    faqIntro:
+      'Data analytics consulting is advisory work plus hands-on planning for your data: strategy, data engineering, BI, data science, and dashboards aimed at better decisions. It is not building your software product, and it is not embedding AI features into that product. Here, data science means advisory analytics like forecasts and models, not AI shipped inside your app.',
+    faqStack:
+      'Yes. We work across Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoi:
+      'No. Outcomes depend on data quality, business context, and adoption, so we scope and advise without invented percentages. Governance and privacy are handled through PII controls, access controls, and audit logging, and we do not claim official tool-partner status without confirmation.',
+    faqBusinessCaseQuestion: 'How do we know analytics work will support the business case?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clearest: hours of manual reporting, the cost of errors, and decisions that can improve with trusted numbers. We phase and estimate before the build, then expand based on what is actually useful, without promising a savings percentage or a payback date.',
+    faqWorkAnswer:
+      'Yes. We work with Orlando and Central Florida teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    ctaTitle: 'Turn Data Into Decisions in Orlando',
+    ctaDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  tampa: buildNextCityPage({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    trustSummary:
+      'Data analytics consulting for Tampa companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics consulting firm in Tampa that scopes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'Tampa teams run lean and cannot fund analytics work with no clear business case. As analytics consultants in Tampa, we scope the pipelines, models, and dashboards that support a clear business case.',
+    servicesTitle: 'Data Analytics Consulting & Strategy Services in Tampa',
+    servicesDescription:
+      'Beyond data advisory — the analytics, AI, cloud, enterprise, and technology services that help Tampa businesses turn data strategy into scalable operational solutions.',
+    differentiator1Description:
+      'Strategy, engineering, BI, and data science sit under one team, so the work starts from business context instead of another slide deck.',
+    faqIntro:
+      'Data analytics consulting is advisory work plus hands-on planning for your data: strategy, data engineering, BI, data science, and dashboards aimed at better decisions. It is not building your software product, and it is not embedding AI features into that product. Here, data science means advisory analytics like forecasts and models, not AI shipped inside your app.',
+    faqStack:
+      'Yes. We work across Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoi:
+      'No. Outcomes depend on data quality, business context, and adoption, so we scope and advise without invented percentages. Governance and privacy are handled through PII controls, access controls, and audit logging, and we do not claim official tool-partner status without confirmation.',
+    faqBusinessCaseQuestion: 'How do we know analytics work will support the business case?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clearest: hours of manual reporting, the cost of errors, and decisions that can improve with trusted numbers. We phase and estimate before the build, then expand based on what is actually useful, without promising a savings percentage or a payback date.',
+    faqWorkAnswer:
+      'Yes. We work with Tampa and Tampa Bay teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    ctaTitle: 'Turn Data Into Decisions in Tampa',
+    ctaDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  raleigh: buildNextCityPage({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    trustStat1: '50+ · Data & Analytics Engagements Delivered',
+    trustSummary:
+      'Data analytics consulting for Raleigh companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics consulting firm in Raleigh that scopes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'Raleigh teams run lean and cannot fund analytics work with no clear business case. As analytics consultants in Raleigh, we scope the pipelines, models, and dashboards that support a clear business case.',
+    servicesTitle: 'Data Analytics Consulting & Strategy Services in Raleigh',
+    servicesDescription:
+      'Beyond data advisory — the analytics, AI, cloud, enterprise, and technology services that help Raleigh businesses turn data strategy into scalable operational solutions.',
+    differentiator1Description:
+      'Strategy, engineering, BI, and data science sit under one team, so the work starts from business context instead of another slide deck.',
+    faqIntro:
+      'Data analytics consulting is advisory work plus hands-on planning for your data: strategy, data engineering, BI, data science, and dashboards aimed at better decisions. It is not building your software product, and it is not embedding AI features into that product. Here, data science means advisory analytics like forecasts and models, not AI shipped inside your app.',
+    faqStack:
+      'Yes. We work across Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoi:
+      'No. Outcomes depend on data quality, business context, and adoption, so we scope and advise without invented percentages. Governance and privacy are handled through PII controls, access controls, and audit logging, and we do not claim official tool-partner status without confirmation.',
+    faqBusinessCaseQuestion: 'How do we know analytics work will support the business case?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clearest: hours of manual reporting, the cost of errors, and decisions that can improve with trusted numbers. We phase and estimate before the build, then expand based on what is actually useful, without promising a savings percentage or a payback date.',
+    faqWorkAnswer:
+      'Yes. We work with Raleigh and Research Triangle teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    ctaTitle: 'Turn Data Into Decisions in Raleigh',
+    ctaDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  nashville: buildNextCityPage({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    heroDescription:
+      'Most Nashville companies have plenty of data but still make decisions on gut and spreadsheets: reports nobody trusts, numbers that disagree, dashboards no one uses. Syntecho is a data analytics consultancy in Nashville that focuses on advisory work plus hands-on planning for your data, from strategy and data engineering to BI, data science, and governance.',
+    thirdBullet:
+      'Prioritized around business value: we start with the work most likely to justify its cost',
+    ctaMicrocopy: 'Data & analytics consultants · Tool-agnostic',
+    trustStat1: '50+ · Data & Analytics Engagements Delivered',
+    trustStat2: 'Business-Case First · Analytics Prioritized by Business Value',
+    trustStat4: 'Tool-Agnostic · Snowflake · dbt · Power BI · PII handling, access controls, and audit logging',
+    trustSummary:
+      'Data analytics consulting for Nashville companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics consulting firm in Nashville that prioritizes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'Nashville teams run lean and cannot fund analytics without a clear business case. As analytics consultants in Nashville, we prioritize pipelines, models, and dashboards around business value.',
+    painTitle: "Why Your Data Doesn't Drive Decisions",
+    painDescription:
+      'Most companies collect plenty of data. It works until leaders cannot trust the numbers, data sits siloed across tools, and reports look backward instead of guiding the next decision. Here is where that gap costs you.',
+    painItem4Title: 'Analytics lacks a clear business case:',
+    painItem4Description:
+      'Tools get bought and dashboards get built without a clear business case, so a lean team ends up funding work that may not justify its cost.',
+    painFooter:
+      'Proper data analytics consulting closes the gap: a warehouse, trusted metrics, and decision-focused analytics turn scattered data into decisions your team acts on, starting where the business case is clearest.',
+    servicesTitle: 'Data Analytics Consulting & Strategy Services in Nashville',
+    servicesDescription:
+      'Beyond data advisory — the analytics, AI, cloud, enterprise, and technology services that help Nashville businesses businesses turn data strategy into scalable operational solutions.',
+    differentiator1Title: 'Data & Analytics Consultants in Nashville:',
+    differentiator1Description:
+      'Advisory work plus hands-on planning for your data across strategy, data architecture, metric definitions, BI, data engineering, and data science.',
+    differentiator3Description:
+      'We prioritize analytics with a clear business case, based on hours saved and decisions improved, before the nice-to-haves.',
+    processStep1:
+      'Current data, tools, and the decisions the business needs to make. Deliverable: assessment and analytics roadmap.',
+    processStep2:
+      'Use-case prioritization by business value, data architecture, and metric definitions. Deliverable: design and prioritized backlog.',
+    processStep5:
+      'Ongoing analytics, governance, and roadmap. Deliverable: SLA and roadmap.',
+    techDataScience: ['Python', 'scikit-learn', 'notebooks', 'MLflow (advisory)'],
+    techGovernance: ['Cataloging', 'lineage', 'access controls', 'PII handling', 'audit logging'],
+    faqIntro:
+      'Data analytics consulting is advisory work plus hands-on planning for your data: strategy, roadmap, prioritization, data architecture, metric definitions, BI and data engineering planning, and data science. It is not building your software product, and it is not embedding AI features into that product. Here, data science means advisory analytics such as forecasts and models, not AI shipped inside your app, which are separate services.',
+    faqStack:
+      'Yes, we are tool-agnostic: Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoi:
+      'No. Outcomes depend on data quality and adoption, so we scope and advise without promising specific percentages. Governance and privacy focus on PII handling, access controls, and audit logging.',
+    faqBusinessCaseQuestion: 'How do we evaluate the business case for analytics work?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clear: hours of manual reporting, the cost of errors in real numbers, and which decisions improve. We phase and estimate before the build, then expand based on business value, without promising a savings percentage or a payback date.',
+    faqWorkAnswer:
+      'Yes. We work with Nashville and Middle Tennessee teams across SaaS and product, healthcare, hospitality and tourism-tech, and other industries, with lean teams, priorities tied to business value, and a security review.',
+    ctaTitle: 'Focus Analytics on Business Value, in Nashville',
+    ctaDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope it around the work most likely to justify its cost.',
+  }),
+  'west-palm-beach': buildNextCityPage({
+    citySlug: 'west-palm-beach',
+    cityName: 'West Palm Beach',
+    heroDescription:
+      'Most West Palm Beach companies have plenty of data but still make decisions on gut and spreadsheets: reports nobody trusts, numbers that disagree, dashboards no one uses. Syntecho is a data analytics consultancy in West Palm Beach that focuses on advisory work plus hands-on planning for your data, from strategy and data engineering to BI, data science, and governance.',
+    thirdBullet:
+      'Prioritized around business value: we start with the work most likely to justify its cost',
+    ctaMicrocopy: 'Data & analytics consultants · Tool-agnostic',
+    trustStat2: 'Business-Case First · Analytics Prioritized by Business Value',
+    trustStat4: 'Tool-Agnostic · Snowflake · dbt · Power BI · PII handling, access controls, and audit logging',
+    trustSummary:
+      'Data analytics consulting for West Palm Beach companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics consulting firm in West Palm Beach that prioritizes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'West Palm Beach teams run lean and cannot fund analytics without a clear business case. As analytics consultants in West Palm Beach, we prioritize pipelines, models, and dashboards around business value.',
+    painTitle: "Why Your Data Doesn't Drive Decisions",
+    painDescription:
+      'Most companies collect plenty of data. It works until leaders cannot trust the numbers, data sits siloed across tools, and reports look backward instead of guiding the next decision. Here is where that gap costs you.',
+    painItem4Title: 'Analytics lacks a clear business case:',
+    painItem4Description:
+      'Tools get bought and dashboards get built without a clear business case, so a lean team ends up funding work that may not justify its cost.',
+    painFooter:
+      'Proper data analytics consulting closes the gap: a warehouse, trusted metrics, and decision-focused analytics turn scattered data into decisions your team acts on, starting where the business case is clearest.',
+    servicesTitle: 'Data Analytics Consulting & Strategy Services in West Palm Beach',
+    servicesDescription:
+      'Beyond data advisory — the analytics, AI, cloud, enterprise, and technology services that help West Palm Beach businesses turn data strategy into scalable operational solutions.',
+    differentiator1Title: 'Data & Analytics Consultants in West Palm Beach:',
+    differentiator1Description:
+      'Advisory work plus hands-on planning for your data across strategy, data architecture, metric definitions, BI, data engineering, and data science.',
+    differentiator3Description:
+      'We prioritize analytics with a clear business case, based on hours saved and decisions improved, before the nice-to-haves.',
+    processStep1:
+      'Current data, tools, and the decisions the business needs to make. Deliverable: assessment and analytics roadmap.',
+    processStep2:
+      'Use-case prioritization by business value, data architecture, and metric definitions. Deliverable: design and prioritized backlog.',
+    processStep5:
+      'Ongoing analytics, governance, and roadmap. Deliverable: SLA and roadmap.',
+    techDataScience: ['Python', 'scikit-learn', 'notebooks', 'MLflow (advisory)'],
+    techGovernance: ['Cataloging', 'lineage', 'access controls', 'PII handling', 'audit logging'],
+    faqIntro:
+      'Data analytics consulting is advisory work plus hands-on planning for your data: strategy, roadmap, prioritization, data architecture, metric definitions, BI and data engineering planning, and data science. It is not building your software product, and it is not embedding AI features into that product. Here, data science means advisory analytics such as forecasts and models, not AI shipped inside your app, which are separate services.',
+    faqStack:
+      'Yes, we are tool-agnostic: Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoi:
+      'No. Outcomes depend on data quality and adoption, so we scope and advise without promising specific percentages. Governance and privacy focus on PII handling, access controls, and audit logging.',
+    faqBusinessCaseQuestion: 'How do we evaluate the business case for analytics work?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clear: hours of manual reporting, the cost of errors in real numbers, and which decisions improve. We phase and estimate before the build, then expand based on business value, without promising a savings percentage or a payback date.',
+    faqWorkAnswer:
+      'Yes. We work with West Palm Beach and South Florida teams across SaaS and product, healthcare, hospitality and tourism-tech, and other industries, with lean teams, priorities tied to business value, and a security review.',
+    ctaTitle: 'Focus Analytics on Business Value, in West Palm Beach',
+    ctaDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope it around the work most likely to justify its cost.',
   }),
   houston: buildPage({
     hero: {
