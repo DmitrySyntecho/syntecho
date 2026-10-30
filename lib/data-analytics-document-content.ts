@@ -338,6 +338,123 @@ export const dataAnalyticsCityPages: Record<string, DataAnalyticsPageConfig> = {
       ctaLabel: 'Talk to Our Data Team',
     },
   },
+  orlando: buildNextDataAnalyticsCityPage({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    regionLabel: 'Orlando and Central Florida',
+    trustSummary:
+      'Data analytics for Orlando companies: strategy, data engineering, BI, and data science for teams tired of dashboards nobody trusts. Syntecho scopes analytics around business value and works across your existing stack.',
+    trustLine:
+      'Orlando teams run lean and cannot fund analytics work with no clear business case. As a data and analytics company in Orlando, we scope pipelines, models, and dashboards around decisions, adoption, and measurable operating value.',
+    workWithAnswer:
+      'Yes. We work with Orlando and Central Florida teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    finalTitle: 'Turn Data Into Decisions in Orlando',
+    finalDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  tampa: buildNextDataAnalyticsCityPage({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    regionLabel: 'Tampa and Tampa Bay',
+    trustSummary:
+      'Data analytics for Tampa companies: strategy, data engineering, BI, and data science for teams tired of dashboards nobody trusts. Syntecho scopes analytics around business value and works across your existing stack.',
+    trustLine:
+      'Tampa teams run lean and cannot fund analytics work with no clear business case. As a data and analytics company in Tampa, we scope pipelines, models, and dashboards around decisions, adoption, and measurable operating value.',
+    workWithAnswer:
+      'Yes. We work with Tampa and Tampa Bay teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    finalTitle: 'Turn Data Into Decisions in Tampa',
+    finalDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  raleigh: buildNextDataAnalyticsCityPage({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    regionLabel: 'Raleigh and Research Triangle',
+    trustStat1: '50+ · Data & Analytics Engagements Delivered',
+    trustSummary:
+      'Data analytics for Raleigh companies: strategy, data engineering, BI, and data science for teams tired of dashboards nobody trusts. Syntecho scopes analytics around business value and works across your existing stack.',
+    trustLine:
+      'Raleigh teams run lean and cannot fund analytics work with no clear business case. As a data and analytics company in Raleigh, we scope pipelines, models, and dashboards around decisions, adoption, and measurable operating value.',
+    workWithAnswer:
+      'Yes. We work with Raleigh and Research Triangle teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    finalTitle: 'Turn Data Into Decisions in Raleigh',
+    finalDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+  }),
+  nashville: buildNextDataAnalyticsCityPage({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    regionLabel: 'Nashville and Middle Tennessee',
+    heroDescription:
+      'Most Nashville companies have plenty of data but still make decisions on gut and spreadsheets: reports nobody trusts, numbers that disagree, dashboards no one uses. Syntecho is a data analytics company in Nashville that does the work on your data, from strategy and data engineering to BI, data science, and governance.',
+    trustSummary:
+      'Data analytics for Nashville companies: strategy, data engineering, BI, and data science instead of dashboards nobody trusts. A data analytics services company in Nashville that prioritizes analytics around business value, tool-agnostic across your stack.',
+    trustLine:
+      'Nashville teams run lean and cannot fund analytics without a clear business case. As a data and analytics company in Nashville, we prioritize pipelines, models, and dashboards around business value.',
+    workWithAnswer:
+      'Yes. We work with Nashville and Middle Tennessee teams across SaaS and product, healthcare, hospitality and tourism-tech, and other industries, with lean teams, priorities tied to business value, and a security review.',
+    finalTitle: 'Focus Analytics on Business Value, in Nashville',
+    finalDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope it around the work most likely to justify its cost.',
+    ctaMicrocopy: 'Data analytics company · Tool-agnostic',
+    thirdBullet:
+      'Prioritized around business value: we start with the work most likely to justify its cost',
+    trustStat2: 'Business-Case First · Analytics Prioritized by Business Value',
+    trustStat4:
+      'Tool-Agnostic · Snowflake · dbt · Power BI · PII handling, access controls, and audit logging',
+    differentiator1Title: 'Among Data Analytics Services Companies in Nashville:',
+    differentiator1Description:
+      'Strategy, engineering, BI, and data science under one team, so discovery starts from context, not zero. A data analytics services company in Nashville that does the build, not only the deck.',
+    differentiator3Title: 'Scoped for Business Value:',
+    differentiator3Description:
+      'We prioritize analytics with a clear business case, based on hours saved and decisions improved, before the nice-to-haves.',
+    painTitle: "Why Your Data Doesn't Drive Decisions",
+    painDescription:
+      'Most companies collect plenty of data. It works until leaders cannot trust the numbers, data sits siloed across tools, and reports look backward instead of guiding the next decision. Here is where that gap costs you.',
+    painItem4Title: 'Analytics lacks a clear business case.',
+    painItem4Description:
+      'Tools get bought and dashboards get built without a clear business case, so a lean team ends up funding work that may not justify its cost.',
+    painFooter:
+      'The right data analytics company closes the gap: a warehouse, trusted metrics, and decision-focused analytics turn scattered data into decisions your team acts on, starting where the business case is clearest.',
+    faqIntroAnswer:
+      'As a data analytics company, we do the work on your data: data engineering, BI, data science, and dashboards. Data analytics consulting leans more toward advisory and strategy. Here, data science means advisory analytics, not AI features inside your product.',
+    faqStackAnswer:
+      'Yes, we are tool-agnostic: Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+    faqRoiAnswer:
+      'No. Outcomes depend on data quality and adoption, so we scope and advise without promising specific percentages. Governance and privacy focus on PII handling, access controls, and audit logging.',
+    faqBusinessCaseQuestion: 'How do we evaluate the business case for analytics work?',
+    faqBusinessCaseAnswer:
+      'We start where the business case is clear: hours of manual reporting, the cost of errors in real numbers, and which decisions improve. We phase and estimate before the build, then expand based on business value, without promising a savings percentage or a payback date.',
+    faqTimelineAnswer:
+      'It is phased: an assessment and roadmap first, then sprints on pipelines, BI, and models. The timeline depends on scope and the state of your data.',
+    faqFixAnswer:
+      "Yes. We audit data quality, align metric definitions, and rebuild the pipelines and dashboards around the decisions they are meant to support.",
+    processStep1Description:
+      'Current data, tools, and the decisions the business needs to make. Deliverable: assessment and analytics roadmap.',
+    processStep2Description:
+      'Use-case prioritization by business value, data architecture, and metric definitions. Deliverable: design and prioritized backlog.',
+    processStep4Description:
+      'Validate analytics against real decisions and enable the team. Deliverable: validated analytics and enablement.',
+    processStep5Description:
+      'Ongoing analytics, governance, and roadmap. Deliverable: SLA and roadmap.',
+    techStackDataScience: ['Python', 'scikit-learn', 'notebooks', 'MLflow (advisory)'],
+    techStackGovernance: ['Cataloging', 'lineage', 'access controls', 'PII handling', 'audit logging'],
+  }),
+  'west-palm-beach': buildNextDataAnalyticsCityPage({
+    citySlug: 'west-palm-beach',
+    cityName: 'West Palm Beach',
+    regionLabel: 'West Palm Beach and South Florida',
+    trustSummary:
+      'Data analytics for West Palm Beach companies: strategy, data engineering, BI, and data science for teams tired of dashboards nobody trusts. Syntecho scopes analytics around business value and works across your existing stack.',
+    trustLine:
+      'West Palm Beach teams run lean and cannot fund analytics work with no clear business case. As a data and analytics company in West Palm Beach, we scope pipelines, models, and dashboards around decisions, adoption, and measurable operating value.',
+    workWithAnswer:
+      'Yes. We work with West Palm Beach and South Florida teams across SaaS and product, healthcare, hospitality, and other industries, with lean teams, business-value priorities, and a security review.',
+    finalTitle: 'Turn Data Into Decisions in West Palm Beach',
+    finalDescription:
+      'Tell us where you are with data: no warehouse yet, dashboards nobody trusts, or scaling analytics. We will scope the work around the clearest business case first.',
+    techStackDataScience: ['Python', 'scikit-learn', 'notebooks', 'MLflow (advisory)'],
+  }),
   houston: {
     hero: {
       breadcrumbLabel: 'Data Analytics Services in Houston',
@@ -650,6 +767,255 @@ export const dataAnalyticsCityPages: Record<string, DataAnalyticsPageConfig> = {
       ctaLabel: 'Talk to Our Data Team',
     },
   },
+}
+
+function buildNextDataAnalyticsCityPage(config: {
+  citySlug: string
+  cityName: string
+  regionLabel: string
+  heroDescription?: string
+  trustSummary: string
+  trustLine: string
+  workWithAnswer: string
+  finalTitle: string
+  finalDescription: string
+  ctaMicrocopy?: string
+  trustStat1?: string
+  thirdBullet?: string
+  trustStat2?: string
+  trustStat4?: string
+  differentiator1Title?: string
+  differentiator1Description?: string
+  differentiator3Title?: string
+  differentiator3Description?: string
+  painTitle?: string
+  painDescription?: string
+  painItem4Title?: string
+  painItem4Description?: string
+  painFooter?: string
+  faqIntroAnswer?: string
+  faqStackAnswer?: string
+  faqRoiAnswer?: string
+  faqBusinessCaseQuestion?: string
+  faqBusinessCaseAnswer?: string
+  faqTimelineAnswer?: string
+  faqFixAnswer?: string
+  processStep1Description?: string
+  processStep2Description?: string
+  processStep4Description?: string
+  processStep5Description?: string
+  techStackDataScience?: string[]
+  techStackGovernance?: string[]
+}) {
+  return {
+    hero: {
+      breadcrumbLabel: `Data Analytics Services in ${config.cityName}`,
+      badge: `Data Analytics Services · ${config.cityName}`,
+      heading: `Data Analytics Company in ${config.cityName}`,
+      description:
+        config.heroDescription ??
+        `Many ${config.cityName} companies have plenty of data but still make decisions from spreadsheets and gut feel: reports nobody fully trusts, numbers that do not match, and dashboards no one uses. Syntecho is a data analytics company in ${config.cityName} that starts with the clearest business case first, from strategy and data engineering to BI, data science, and governance.`,
+      bullets: [
+        'Data strategy, engineering, and pipelines: warehouse, ELT, and modeling',
+        'BI, dashboards, and data science tied to the decisions you actually make',
+        config.thirdBullet ?? 'Scoped around business value: we start with analytics work most likely to justify its cost',
+      ],
+      ctaLabel: 'Talk to Us About Your Data',
+      ctaMicrocopy: config.ctaMicrocopy ?? 'Data analytics company · Tool-agnostic · Build and support',
+      trustStats: [
+        { value: config.trustStat1 ?? '50+ Data & Analytics Engagements Delivered', valueClassName: 'text-lg md:text-xl' },
+        { value: config.trustStat2 ?? 'Payback-First · Analytics Scoped Around Business Value', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Stack · Strategy · Engineering · BI · Data Science', valueClassName: 'text-base md:text-lg' },
+        { value: config.trustStat4 ?? 'Tool-Agnostic · Snowflake · dbt · Power BI', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: config.painTitle ?? 'Why Your Data Does Not Drive Decisions',
+      description:
+        config.painDescription ??
+        'Most companies collect plenty of data. The problem starts when leaders cannot trust the numbers, data sits siloed across tools, and reports look backward instead of guiding the next decision. Here is where that gap costs you.',
+      items: [
+        {
+          title: 'Dashboards nobody trusts.',
+          description:
+            'Metrics are defined differently in each tool, so numbers disagree and teams fall back on their own spreadsheets.',
+        },
+        {
+          title: 'Data siloed across tools.',
+          description:
+            'Without a warehouse and pipelines, data is scattered and re-keyed, so there is no single version of the numbers.',
+        },
+        {
+          title: 'Reports look backward, not forward.',
+          description:
+            'Analytics describe what happened but do not inform the decision in front of you, so they do not change what you do.',
+        },
+        {
+          title: config.painItem4Title ?? 'Analytics costs more than it returns.',
+          description:
+            config.painItem4Description ??
+            'Tools get bought and dashboards get built without a business case, so a lean team ends up funding work that never earns its keep.',
+        },
+      ],
+      footer:
+        config.painFooter ??
+        'The right data analytics company closes the gap: a warehouse, trusted metrics, and decision-focused analytics turn scattered data into decisions your team can act on, starting where the business case is clearest.',
+    },
+    services: {
+      title: `Data, AI & Technology Services in ${config.cityName}`,
+      description:
+        `Beyond data analytics — the consulting, AI, cloud, enterprise, and software services that help ${config.cityName} businesses turn data into scalable operational capabilities.`,
+      items: [
+        { title: 'Data Analytics Consulting', description: 'Define data strategy, architecture, governance, reporting priorities, and an actionable analytics roadmap.', href: `/data-analytics-consulting/${config.citySlug}`, icon: Briefcase },
+        { title: 'AI Software Development', description: 'Build intelligent applications, predictive models, and automation powered by business data.', href: `/ai-software-development/${config.citySlug}`, icon: Bot },
+        { title: 'Cloud Migration', description: 'Move data platforms and analytics workloads to secure, scalable cloud infrastructure.', href: `/cloud-migration/${config.citySlug}`, icon: Cloud },
+        { title: 'Enterprise Software Development', description: 'Connect analytics with large-scale applications, workflows, and organization-wide business systems.', href: `/enterprise-software-development/${config.citySlug}`, icon: Building2 },
+        { title: 'Software Consulting', description: 'Plan the architecture, integrations, and implementation approach for complex data-driven solutions.', href: `/software-consulting/${config.citySlug}`, icon: Briefcase },
+        { title: 'IT Consulting', description: 'Align analytics initiatives with infrastructure, security, technology strategy, and operational requirements.', href: `/it-consulting/${config.citySlug}`, icon: Briefcase },
+      ],
+    },
+    differentiators: {
+      title: 'Why Teams Run Their Analytics With Syntecho',
+      items: [
+        {
+          title: config.differentiator1Title ?? 'Full-Stack Analytics Delivery.',
+          description:
+            config.differentiator1Description ??
+            'Strategy, engineering, BI, and data science sit under one delivery team, so the work starts from business context instead of another slide deck.',
+        },
+        {
+          title: 'Decision-Focused.',
+          description:
+            'Analytics tied to the decisions and metrics that matter, not vanity dashboards.',
+        },
+        {
+          title: config.differentiator3Title ?? 'Scoped for Business Value.',
+          description:
+            config.differentiator3Description ??
+            'We prioritize analytics with a clear business case, such as hours saved, fewer reporting errors, or better operating decisions, before nice-to-haves.',
+        },
+        {
+          title: 'Tool-Agnostic.',
+          description:
+            'The right stack for your data and team, not a one-vendor pitch.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Data Assessment',
+          description:
+            config.processStep1Description ??
+            'current data, tools, and decisions the business needs to make. Deliverable: assessment and analytics roadmap.',
+        },
+        {
+          number: '02',
+          title: 'Prioritize & Design',
+          description:
+            config.processStep2Description ??
+            'use-case prioritization by business value, data architecture, and metric definitions. Deliverable: design and prioritized backlog.',
+        },
+        {
+          number: '03',
+          title: 'Build in Sprints',
+          description:
+            'pipelines, models, and dashboards built in sprints. Deliverable: tested analytics increments each sprint.',
+        },
+        {
+          number: '04',
+          title: 'Validate & Enable',
+          description:
+            config.processStep4Description ??
+            'validate analytics against real decisions and enable the team. Deliverable: validated analytics and enablement.',
+        },
+        {
+          number: '05',
+          title: 'Support & Evolve',
+          description:
+            config.processStep5Description ??
+            'ongoing analytics, governance, and roadmap updates. Deliverable: support plan and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Tech Stack',
+      tabs: [
+        { label: 'Warehouse / Lakehouse', items: ['Snowflake', 'BigQuery', 'Redshift', 'Databricks'] },
+        { label: 'Transformation / Modeling', items: ['dbt', 'SQL', 'Python', 'Airflow', 'orchestration'] },
+        { label: 'BI / Visualization', items: ['Power BI', 'Tableau', 'Looker', 'Metabase'] },
+        { label: 'Data Science / ML', items: config.techStackDataScience ?? ['Python', 'scikit-learn', 'notebooks', 'MLflow'] },
+        { label: 'Ingestion / Integration', items: ['Fivetran/Airbyte-class ELT', 'APIs', 'connectors'] },
+        { label: 'Governance / Security', items: config.techStackGovernance ?? ['cataloging', 'lineage', 'access controls', 'PII handling', 'audit logging'] },
+      ],
+    },
+    caseStudy: {
+      title: `Review Analytics Delivery and BI Platform Work in ${config.cityName}`,
+      description:
+        'See how Syntecho supports teams with data engineering, trustworthy reporting, warehouse architecture, and analytics ownership.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: `Questions About Data Analytics Services in ${config.cityName}`,
+      items: [
+        {
+          question: 'What does a data analytics company do, and how is it different from data analytics consulting?',
+          answer:
+            config.faqIntroAnswer ??
+            'As a data analytics company, we work directly with your data: data engineering, BI, data science, and dashboards. Data analytics consulting leans more toward advisory and strategy, which is a related service we can link to rather than duplicate here. In practice, the two scopes often overlap. Here, data science means advisory analytics, not AI features inside your product.',
+        },
+        {
+          question: 'What data analytics work can you do?',
+          answer:
+            'Data strategy and maturity, warehouse/lakehouse and pipelines (ELT, dbt, modeling), BI and dashboards, data science and forecasting, governance and quality, and enablement.',
+        },
+        {
+          question: 'Can you work with our existing data stack?',
+          answer:
+            config.faqStackAnswer ??
+            'Yes. We work across Snowflake, BigQuery, Redshift, or Databricks; dbt and Airflow; Power BI, Tableau, or Looker. We connect to what you already run, or recommend a stack for the job.',
+        },
+        {
+          question: 'Do you guarantee specific results or ROI?',
+          answer:
+            config.faqRoiAnswer ??
+            'No. Outcomes depend on data quality, business context, and adoption, so we scope and advise without invented percentages. Governance and privacy are handled through PII controls, access controls, and audit logging, and we do not claim official tool-partner status without confirmation.',
+        },
+        {
+          question: config.faqBusinessCaseQuestion ?? 'How do we know analytics work will pay off?',
+          answer:
+            config.faqBusinessCaseAnswer ??
+            'We start where the business case is clearest: hours of manual reporting, the cost of errors, and decisions that can improve with trusted numbers. We phase and estimate before the build, then expand based on what is actually useful, without promising a savings percentage or a payback date.',
+        },
+        {
+          question: `Do you work with ${config.cityName} companies?`,
+          answer: config.workWithAnswer,
+        },
+        {
+          question: 'How long does an engagement take?',
+          answer:
+            config.faqTimelineAnswer ??
+            'It is phased: assessment and roadmap first, then sprints on pipelines, BI, and models. The timeline depends on scope and the state of your data.',
+        },
+        {
+          question: 'Can you fix dashboards or pipelines we do not trust?',
+          answer:
+            config.faqFixAnswer ??
+            'Yes. We audit data quality, align metric definitions, and rebuild pipelines and dashboards around the decisions they are meant to support.',
+        },
+      ],
+    },
+    finalCta: {
+      title: config.finalTitle,
+      description: config.finalDescription,
+      ctaLabel: 'Talk to Us About Your Data',
+    },
+  } satisfies DataAnalyticsPageConfig
 }
 
 function industryPage(
