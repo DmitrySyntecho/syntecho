@@ -529,112 +529,114 @@ export const raleighCityHubContent = buildSoftwareCityContent({
 export const nashvilleCityHubContent: CityHubPageContent = {
   hero: {
     city: 'Nashville',
-    badge: 'Ecommerce Software · Nashville',
-    heading: 'Ecommerce Software Development in Nashville',
+    badge: 'Software Development · Nashville',
+    heading: 'Software Development Company in Nashville',
     description:
-      'A rigid template store works against how you actually sell. Syntecho is a Nashville ecommerce software development company that builds custom stores and headless commerce: your catalog, your checkout, and the integrations behind them.',
+      'Most packaged tools handle common cases well. Your business runs on the less common ones. Syntecho provides custom software development in Nashville: web and mobile apps and the integrations behind them, built around how your team actually works.',
     bullets: [
-      'Custom online stores and headless commerce, not a rigid template',
-      'Cart, checkout, and payment integrations that fit your flow',
-      'From build to launch and optimization',
+      'Web and mobile software shaped around your real workflow',
+      'APIs and integrations with the systems you already use',
+      'One delivery team from discovery through launch and support',
     ],
-    ctaLabel: 'Talk to Us About Your Ecommerce Build',
-    ctaMicrocopy: 'Ecommerce engineers',
+    ctaLabel: 'Talk to Us About Your Project',
+    ctaMicrocopy: 'Custom build · Integration-ready',
     trustStats: [
-      { value: '50+', label: 'Ecommerce Builds Delivered' },
-      { value: 'Built to Sell', label: 'Store Shaped Around Your Flow' },
-      { value: 'Full-Cycle', label: 'Discovery, Build, Integrate, Launch' },
-      { value: 'Platform-Agnostic', label: 'Custom or Headless' },
+      { value: '50+', label: 'Projects Delivered' },
+      { value: 'Process-First', label: 'Built Around How You Work' },
+      { value: 'Full-Stack', label: 'Web · Mobile · Backend · APIs' },
+      { value: 'Integration-Ready', label: 'Your CRM · ERP · Payments · Data' },
     ],
+    trustSummary:
+      'We build software for the part of your business that no subscription tool was designed for.',
   },
   trustLine:
-    'A template store you cannot change becomes the ceiling. As a Nashville ecommerce software development company, we build custom software so the store fits your business, not the other way around.',
+    'Estimates follow discovery, not guesswork, and ownership of the code we write is defined in your contract.',
   painPoints: {
-    title: 'Why Template Stores Hit a Ceiling',
+    title: 'Where Off-the-Shelf Software Falls Short',
     description:
-      'A template store is quick to launch but hard to adapt. It falls short when your flow does not fit the theme, integrations are not supported, and checkout cannot be changed. This is where template stores hit a ceiling.',
+      'Picture a music publishing company that pays royalties to a few hundred songwriters. Statements arrive from distributors and collection societies, each in its own format. The royalty software it licensed cannot handle co-writer splits that change by territory, so two people rebuild the numbers in spreadsheets every quarter. Writers email to ask why a payment looks low, and the answer takes days to find.',
     items: [
       {
-        title: 'The theme is the ceiling',
+        title: 'Does not fit your process.',
         description:
-          'Your flow does not fit the template, so you work around the store instead of in it.',
+          'The tool sets the workflow, so your team covers the gaps with spreadsheets and manual steps.',
       },
       {
-        title: 'Integrations not supported',
+        title: 'Systems do not connect.',
         description:
-          'The payment, OMS, or ERP connection you need is not available, so data stays manual.',
+          'Data is re-entered between tools that were never designed to work together.',
       },
       {
-        title: 'Checkout you cannot change',
+        title: 'Cannot customize the core.',
         description:
-          'The one flow that drives revenue is locked, so you cannot fix what loses customers.',
+          'You can change settings at the edges, but not the rules your business actually runs on.',
       },
       {
-        title: 'Growth hits a wall',
+        title: 'Legacy slows you down.',
         description:
-          'Catalog, traffic, or B2B rules outgrow the platform, and there is no room to extend.',
+          'An aging system blocks new features and becomes riskier to change each year.',
       },
     ],
     footer:
-      'Custom ecommerce software development closes the gap: a store built around your catalog, a checkout you control, and integrations that connect.',
+      'Custom software closes that gap. It follows your rules and can evolve as the business does.',
   },
   services: softwareServices('nashville', 'Nashville'),
   differentiators: {
-    title: 'Why Teams Build Their Store With Syntecho',
+    title: 'Why Build With Syntecho',
     items: [
       {
-        title: 'Custom Ecommerce Builders',
+        title: 'A Software Development Company in Nashville',
         description:
-          'We do custom ecommerce software development in Nashville, not just theme tweaks.',
+          'Frontend and backend work are handled by one team, so changes to the data model are reflected correctly across the applications that use it.',
       },
       {
         title: 'Flow-First',
         description:
-          'We build around your catalog, checkout, and fulfillment, not a fixed template.',
+          'We learn how your team works before designing a screen, then test the designs with the people who will use them.',
       },
       {
         title: 'Integration-Ready',
         description:
-          'Payment, PIM, OMS, and ERP are connected, so the store is not isolated.',
+          'APIs and connectors link the new software to the CRM, ERP, payment, and data systems you already use.',
       },
       {
-        title: 'Platform-Agnostic',
+        title: 'Designed to Evolve',
         description:
-          'We build custom or headless solutions, or use the platform that fits your needs, rather than pushing a single vendor.',
+          'Ownership of the code and roadmap is defined in your contract, so the product can keep evolving with or without us.',
       },
     ],
   },
   process: {
-    title: 'How We Build',
+    title: 'How We Work',
     steps: [
       {
         number: '01',
-        title: 'Discovery',
-        description: 'Your catalog, flow, integrations, and goals. Deliverable: scope and requirements.',
+        title: 'Discovery & Scope',
+        description: 'We review how your team works today and which systems the software must connect to. Deliverable: scope and requirements.',
       },
       {
         number: '02',
         title: 'Design & Architecture',
         description:
-          'Storefront UX and commerce architecture (custom or headless). Deliverable: designs and architecture.',
+          'We test screens with real users and define the technical architecture behind them. Deliverable: designs and architecture.',
       },
       {
         number: '03',
         title: 'Build in Sprints',
         description:
-          'We build the store, cart, and checkout in sprints. Deliverable: working increments each sprint.',
+          'We deliver working software in each sprint and show it in a demo. Deliverable: working increments.',
       },
       {
         number: '04',
-        title: 'Integrate',
+        title: 'Integrate & Test',
         description:
-          'Connect payment, PIM, OMS, ERP, and shipping, then migrate catalog and orders. Deliverable: integrated store and data.',
+          'We connect your systems and APIs, then test them end to end. Deliverable: an integrated, tested product.',
       },
       {
         number: '05',
-        title: 'Launch & Optimize',
+        title: 'Launch & Support',
         description:
-          'Deploy, monitor, and improve. Deliverable: live store, monitoring, and roadmap.',
+          'We handle release, monitoring, and continued work on a shared roadmap. Deliverable: live product and support.',
       },
     ],
   },
@@ -642,89 +644,89 @@ export const nashvilleCityHubContent: CityHubPageContent = {
     title: 'Technologies We Use',
     tabs: [
       {
-        label: 'Frontend / Storefront',
-        items: ['React', 'Next.js', 'TypeScript', 'Responsive UI'],
+        label: 'Frontend',
+        items: ['React', 'Next.js', 'TypeScript', 'Vue'],
       },
       {
-        label: 'Commerce Platforms',
-        items: ['Shopify', 'Magento', 'BigCommerce', 'commercetools'],
+        label: 'Backend',
+        items: ['Node.js', 'Python', 'Java', 'Go', '.NET', 'REST/GraphQL'],
       },
       {
-        label: 'Backend / API',
-        items: ['Node.js', 'Python', '.NET', 'REST/GraphQL', 'PostgreSQL'],
+        label: 'Mobile',
+        items: ['Swift', 'Kotlin', 'React Native', 'Flutter'],
       },
       {
-        label: 'Payments / Checkout',
-        items: ['Stripe', 'PayPal', 'Adyen-class', 'Cart and checkout flows'],
+        label: 'Data / Integrations',
+        items: ['PostgreSQL', 'APIs', 'webhooks', 'ERP/CRM/payment connectors'],
       },
       {
-        label: 'Integrations',
-        items: ['PIM', 'OMS', 'ERP', 'Shipping', 'Tax', 'Webhooks/queues'],
+        label: 'Cloud / DevOps',
+        items: ['AWS', 'Azure', 'GCP', 'Docker', 'CI/CD'],
       },
       {
-        label: 'Cloud / Security',
-        items: ['AWS/Azure/GCP', 'PII handling', 'Access controls', 'Audit logging'],
+        label: 'Security / Quality',
+        items: ['Automated testing', 'code review', 'encryption'],
       },
     ],
   },
   caseStudies: {
-    title: 'Review Ecommerce Platform and Commerce Delivery Work for Nashville',
+    title: 'See How We Deliver Across Industries',
     description:
-      'See how Syntecho supports ecommerce teams with custom storefronts, integrations, and headless architectures built for scale.',
+      'Review our software delivery work to see how we approach product engineering, business systems, and platform modernization.',
     href: '/work',
     ctaLabel: 'View Case Studies',
   },
   faq: {
-    title: 'Questions About Working With a Nashville Ecommerce Development Team',
+    title: 'Frequently Asked Questions',
     items: [
       {
-        question: 'What is ecommerce software development, and how is it different from using a template store?',
+        question: 'What does a custom software partner do?',
         answer:
-          'It means we build custom ecommerce software around your process: stores and headless commerce, cart and checkout, and the integrations behind them. A template store is a ready-made theme with limitations. Custom software is useful when the ready-made option does not fit your flow, checkout, or integrations.',
+          'We design and build software around your process: web and mobile apps, backends, APIs, integrations, and SaaS products. Work runs from discovery and design through sprint-based development, launch, and ongoing support. Industry-specific software is covered on the dedicated industry pages.',
       },
       {
-        question: 'What can you build for an ecommerce business?',
+        question: 'What can you build?',
         answer:
-          'Custom stores and storefronts, headless and API commerce, cart, checkout, and payments, marketplaces, and PIM, OMS, ERP, and shipping integrations, plus custom features and modules.',
+          'Web applications, portals, and internal tools; iOS and Android apps; backends and APIs; SaaS products from MVP to scale; integrations with CRM, ERP, payment, and data systems; and continued development after launch.',
       },
       {
-        question: 'Custom, headless, or a platform like Shopify or Magento?',
+        question: 'Do you build for a specific industry?',
         answer:
-          'We are platform-agnostic. We build custom or headless solutions, or use the platform that fits your catalog, budget, and team.',
+          'Yes. We have dedicated pages for AI, e-commerce, automotive, edtech, fintech, healthcare, logistics, enterprise, and ERP software development. This page covers custom software in general.',
       },
       {
-        question: 'Do you guarantee more sales or conversion?',
+        question: 'How much does it cost and how long does it take?',
         answer:
-          'No. The result depends on your traffic, catalog, pricing, and processes. We build a fast, flexible, integrated store without making sales or conversion guarantees.',
+          'It depends on the scope and how many systems the software needs to connect to. We do not quote fixed dates or budgets before discovery. After discovery, you receive an estimate, and the work runs in sprints with regular demos so you can see progress.',
       },
       {
-        question: 'Do we own the store and the code?',
+        question: 'Do we own the code?',
         answer:
-          'Ownership of the store and code we build is defined in your contract, subject to platform and third-party service licenses.',
+          'Ownership of the product, the source code we write, and your data is defined in your contract, while third-party licenses remain with their vendors.',
       },
       {
-        question: 'Do you work with Nashville ecommerce businesses?',
+        question: 'Do you work with local companies?',
         answer:
-          'Yes. We work with Nashville and Middle Tennessee teams across DTC and retail, B2B commerce, hospitality and tourism commerce, and marketplaces. On-site time can be arranged when a project calls for it.',
+          'Yes. We work with startups and service businesses across Middle Tennessee, including healthcare, music and entertainment technology, finance, and logistics. On-site sessions can be arranged.',
       },
       {
-        question: 'Can you replatform or take over our store?',
+        question: 'Can you start with an MVP or take over an existing build?',
         answer:
-          'Yes. We audit the current store and integrations, migrate the catalog and orders, replatform or move to headless, and continue development. We can take over a project from another vendor.',
+          'Yes. We can start with discovery and an MVP, or audit an existing product and continue from there, addressing fragile areas before adding features.',
       },
       {
         question: 'How do we start?',
         answer:
-          'We start with discovery focused on your catalog, flow, and integrations, then move into design and a sprint-based build with demos.',
+          'We start with a discovery call about your process and the systems involved. Design and sprint-based development follow.',
       },
     ],
   },
   cta: {
-    title: 'Build an Ecommerce Store That Fits in Nashville',
+    title: 'Build Software That Fits in Nashville',
     description:
-      'Tell us where you are in the process: outgrowing a template, missing integrations, or planning a custom build. We will scope it around your catalog and flow.',
-    ctaLabel: 'Talk to Us About Your Ecommerce Build',
-    microcopy: 'Ecommerce engineers',
+      'Tell us where you are, whether you are starting from an idea or working with a product that needs rebuilding. We will scope the work around how your team works.',
+    ctaLabel: 'Talk to Us About Your Project',
+    microcopy: 'Custom build · Integration-ready',
   },
 }
 
