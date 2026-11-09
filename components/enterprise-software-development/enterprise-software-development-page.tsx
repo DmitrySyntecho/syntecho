@@ -31,7 +31,7 @@ export type EnterpriseServiceIconKey =
   | 'database'
 
 interface EnterpriseServiceCard extends Omit<CityHubServiceCard, 'icon'> {
-  icon: EnterpriseServiceIconKey
+  icon: EnterpriseServiceIconKey | CityHubServiceCard['icon']
 }
 
 const enterpriseServiceIcons = {
@@ -98,7 +98,7 @@ export function EnterpriseSoftwareDevelopmentPage({
 }) {
   const services = config.services.items.map((service) => ({
     ...service,
-    icon: enterpriseServiceIcons[service.icon],
+    icon: typeof service.icon === 'string' ? enterpriseServiceIcons[service.icon] : service.icon,
   }))
 
   return (
