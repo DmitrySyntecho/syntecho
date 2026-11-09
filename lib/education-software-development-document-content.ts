@@ -692,6 +692,153 @@ function buildCityPage(config: {
   } satisfies EducationSoftwareDevelopmentPageConfig
 }
 
+function buildNextEdtechPage(config: {
+  citySlug: string
+  cityName: string
+  heroDescription: string
+  trustSummary: string
+  trustLine: string
+  finalTitle: string
+  workWithAnswer: string
+}) {
+  return {
+    hero: {
+      breadcrumbLabel: `EdTech Software Development · ${config.cityName}`,
+      badge: `EdTech Software · ${config.cityName}`,
+      heading: `Education Software Development in ${config.cityName}`,
+      description: config.heroDescription,
+      bullets: [
+        'Custom LMS and learning platforms built around your program',
+        'SIS, LTI/SCORM, and payment integrations that fit your flow',
+        'From build to launch and support',
+      ],
+      ctaLabel: 'Talk to Us About Your EdTech Project',
+      ctaMicrocopy: 'EdTech engineers',
+      trustStats: [
+        { value: '50+ EdTech Builds Delivered', valueClassName: 'text-xl md:text-2xl' },
+        { value: 'Program-First · Platform Shaped Around How You Teach', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Stack · LMS · Courses · SIS · Integrations', valueClassName: 'text-base md:text-lg' },
+        { value: 'Standards-Aware · LTI · SCORM · xAPI · FERPA-Aware', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: 'Where Generic LMS Platforms Fall Short',
+      description:
+        'A generic LMS is fast to start and hard to grow. It breaks when your program does not fit the tool, the SIS will not connect, and the one change you need is not possible. Here is where generic platforms fall short.',
+      items: [
+        { title: 'The LMS is the ceiling:', description: 'Your program does not fit the template, so staff work around the tool instead of in it.' },
+        { title: 'No SIS/LTI integration:', description: 'The student system and content tools are not connected, so data is re-keyed by hand.' },
+        { title: "Can't customize:", description: 'The workflow or assessment you need is not supported, so you bend the program to the tool.' },
+        { title: 'Student data at risk:', description: 'FERPA and privacy are not handled properly, and no one owns fixing it safely.' },
+      ],
+      footer:
+        'Custom education software development closes the gap: a platform built around your program, integrated with your SIS and content.',
+    },
+    services: {
+      title: `Education Technology Services in ${config.cityName}`,
+      description:
+        'Beyond EdTech software development — the web, mobile, AI, data, enterprise, and cloud services that support connected learning experiences and education operations.',
+      items: [
+        { title: 'Web Development', description: 'Build learning platforms, student portals, course-management systems, and accessible educational web applications.', href: `/web-development/${config.citySlug}`, icon: Globe },
+        { title: 'Mobile App Development', description: 'Create mobile learning applications for students, teachers, administrators, and education providers.', href: `/mobile-app-development/${config.citySlug}`, icon: Smartphone },
+        { title: 'AI Software Development', description: 'Add personalized learning, intelligent assistance, content recommendations, and workflow automation to education platforms.', href: `/ai-software-development/${config.citySlug}`, icon: Bot },
+        { title: 'Data Analytics', description: 'Analyze learner progress, engagement, outcomes, and operational performance across education systems.', href: `/data-analytics/${config.citySlug}`, icon: Database },
+        { title: 'Enterprise Software Development', description: 'Connect learning platforms with administration, enrollment, finance, and organization-wide education workflows.', href: `/enterprise-software-development/${config.citySlug}`, icon: Layers3 },
+        { title: 'Cloud Migration', description: 'Move education platforms, applications, and data to secure, scalable cloud infrastructure.', href: `/cloud-migration/${config.citySlug}`, icon: Users },
+      ],
+    },
+    differentiators: {
+      title: 'Why Teams Build Their Platform With Syntecho',
+      items: [
+        { title: `Among Education Software Development Companies in ${config.cityName}:`, description: 'LMS, courses, SIS, and integrations under one team, so work starts from context, not zero.' },
+        { title: 'Program-First:', description: 'We build around your curriculum, roles, and assessment, not a fixed template.' },
+        { title: 'Standards & Privacy:', description: 'LTI, SCORM, and xAPI support and FERPA-aware handling of student data, built in.' },
+        { title: 'Ownership Terms:', description: 'Ownership of the platform and code we build is defined in your contract.' },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'Your program, roles, systems (SIS/LMS), and goals. Deliverable: scope and requirements.' },
+        { number: '02', title: 'Design & Architecture', description: 'Learner and instructor UX, platform architecture, and standards (LTI/SCORM). Deliverable: designs and architecture.' },
+        { number: '03', title: 'Build in Sprints', description: 'The software built in sprints with regular demos. Deliverable: working increments each sprint.' },
+        { number: '04', title: 'Integrate', description: 'Connect SIS, LTI/SCORM, and payments, then migrate courses and records. Deliverable: integrated platform and data.' },
+        { number: '05', title: 'Launch & Support', description: 'Deploy, monitor, and iterate. Deliverable: live platform, support, and roadmap.' },
+      ],
+    },
+    techStack: {
+      title: 'Technologies and Platforms We Use',
+      tabs: [
+        { label: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'accessible UI (WCAG)'] },
+        { label: 'Backend', items: ['Node.js', 'Python', '.NET', 'REST/GraphQL', 'PostgreSQL'] },
+        { label: 'Mobile / Learning', items: ['React Native', 'Flutter', 'offline learning', 'video'] },
+        { label: 'EdTech Standards', items: ['LTI', 'SCORM', 'xAPI/Tin Can', 'QTI', 'SIS APIs'] },
+        { label: 'Integrations', items: ['SIS', 'LMS', 'payment', 'video', 'SSO (SAML/OAuth)', 'webhooks'] },
+        { label: 'Cloud / Security', items: ['AWS/Azure/GCP', 'FERPA-aware', 'student-data privacy', 'access controls', 'audit logging'] },
+      ],
+    },
+    caseStudy: {
+      title: `Review Education Platform and Learning Delivery Work for ${config.cityName}`,
+      description:
+        'See how Syntecho supports schools, universities, and edtech teams with custom learning platforms, integrations, and student-centered product delivery.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: `Questions About Education Software Development in ${config.cityName}`,
+      items: [
+        {
+          question: 'What is education software development, and how is it different from a generic LMS?',
+          answer:
+            'We build custom education software around your program: LMS and courses, student systems, assessment, and LTI/SCORM integrations. A generic LMS is a ready-made product with limits. Custom is worth it when the ready-made option does not fit your program, SIS, or assessment. EdTech is our vertical under general software development, which has its own page you can link up to.',
+        },
+        {
+          question: 'What can you build for an education or EdTech business?',
+          answer:
+            'Custom LMS and learning platforms, e-learning and course software with authoring, student information systems and enrollment, assessment and virtual classroom, LTI, SCORM, xAPI, and SIS integrations, and mobile learning.',
+        },
+        {
+          question: 'Do you support LTI/SCORM and integrate with our SIS?',
+          answer:
+            'Yes. We are standards-aware (LTI, SCORM, xAPI, QTI) and integrate with SIS, LMS, and SSO. The specific integrations depend on your systems. Named platforms like Moodle or Canvas are targets.',
+        },
+        {
+          question: 'Do you guarantee better learning outcomes or completion?',
+          answer:
+            'No. Outcomes depend on your program, teaching, and audience. We build a fast, flexible, integrated platform without “every student passes” claims.',
+        },
+        {
+          question: 'Do we own the platform, the code, and the student data?',
+          answer:
+            'Ownership of the platform and code we build, and the terms governing student data, are defined in the contract, subject to third-party service licenses. FERPA and privacy requirements are also set in the contract.',
+        },
+        {
+          question: `Do you work with ${config.cityName} education and EdTech organizations?`,
+          answer: config.workWithAnswer,
+        },
+        {
+          question: 'Can you start with an MVP or take over an existing platform?',
+          answer:
+            'Yes. We often start with an MVP or discovery, then move into sprints toward release. We can also migrate or take over an existing LMS or platform, audit it, and take it forward.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with discovery on your program and systems, then move into design and sprint-based build with demos.',
+        },
+      ],
+    },
+    finalCta: {
+      title: config.finalTitle,
+      description:
+        'Tell us where you are: outgrowing a generic LMS, missing SIS/LTI integrations, or planning a custom platform. We will scope it around your program.',
+      ctaLabel: 'Talk to Us About Your EdTech Project',
+    },
+  } satisfies EducationSoftwareDevelopmentPageConfig
+}
+
 export const educationCityPages: Record<string, EducationSoftwareDevelopmentPageConfig> = {
   chicago: buildCityPage({
     citySlug: 'chicago',
@@ -722,5 +869,70 @@ export const educationCityPages: Record<string, EducationSoftwareDevelopmentPage
     cityName: 'New York',
     techStack: newYorkTechStack,
     ...cityContent['new-york'],
+  }),
+  orlando: buildNextEdtechPage({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    heroDescription:
+      'A generic LMS takes you only so far before it fights your program. Syntecho is an Orlando education software development company that builds custom learning platforms: LMS, courses, student systems, and the integrations behind them, scoped around how you teach.',
+    trustSummary:
+      'Education software development services in Orlando: custom LMS, course and e-learning software, student systems, and LTI, SCORM, and SIS integrations. An Orlando education software development company that builds around your program and the systems you run on.',
+    trustLine:
+      'A generic LMS becomes the ceiling. As an Orlando education software development company, we build custom so the platform fits your program, not the reverse.',
+    finalTitle: 'Build Education Software That Fits, in Orlando',
+    workWithAnswer:
+      'Yes. As one of the educational software development services in Orlando, we work with edtech startups, universities and colleges, training providers, and corporate L&D, with onsite time by arrangement.',
+  }),
+  tampa: buildNextEdtechPage({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    heroDescription:
+      'A generic LMS takes you only so far before it fights your program. Syntecho is a Tampa education software development company that builds custom learning platforms: LMS, courses, student systems, and the integrations behind them, scoped around how you teach.',
+    trustSummary:
+      'Education software development services in Tampa: custom LMS, course and e-learning software, student systems, and LTI, SCORM, and SIS integrations. A Tampa education software development company that builds around your program and the systems you run on.',
+    trustLine:
+      'A generic LMS becomes the ceiling. As a Tampa education software development company, we build custom so the platform fits your program, not the reverse.',
+    finalTitle: 'Build Education Software That Fits, in Tampa',
+    workWithAnswer:
+      'Yes. As one of the educational software development services in Tampa, we work with edtech startups, universities and colleges, training providers, and corporate L&D, with onsite time by arrangement.',
+  }),
+  raleigh: buildNextEdtechPage({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    heroDescription:
+      'A generic LMS takes you only so far before it fights your program. Syntecho is a Raleigh education software development company that builds custom learning platforms: LMS, courses, student systems, and the integrations behind them, scoped around how you teach.',
+    trustSummary:
+      'Education software development services in Raleigh: custom LMS, course and e-learning software, student systems, and LTI, SCORM, and SIS integrations. A Raleigh education software development company that builds around your program and the systems you run on.',
+    trustLine:
+      'A generic LMS becomes the ceiling. As a Raleigh education software development company, we build custom so the platform fits your program, not the reverse.',
+    finalTitle: 'Build Education Software That Fits, in Raleigh',
+    workWithAnswer:
+      'Yes. As one of the educational software development services in Raleigh, we work with edtech startups, universities and colleges, training providers, and corporate L&D, with onsite time by arrangement.',
+  }),
+  nashville: buildNextEdtechPage({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    heroDescription:
+      'A generic LMS takes you only so far before it fights your program. Syntecho is a Nashville education software development company that builds custom learning platforms: LMS, courses, student systems, and the integrations behind them, scoped around how you teach.',
+    trustSummary:
+      'Education software development services in Nashville: custom LMS, course and e-learning software, student systems, and LTI, SCORM, and SIS integrations. A Nashville education software development company that builds around your program and the systems you run on.',
+    trustLine:
+      'A generic LMS becomes the ceiling. As a Nashville education software development company, we build custom so the platform fits your program, not the reverse.',
+    finalTitle: 'Build Education Software That Fits, in Nashville',
+    workWithAnswer:
+      'Yes. As one of the educational software development services in Nashville, we work with edtech startups, universities and colleges, training providers, and corporate L&D, with onsite time by arrangement.',
+  }),
+  'west-palm-beach': buildNextEdtechPage({
+    citySlug: 'west-palm-beach',
+    cityName: 'West Palm Beach',
+    heroDescription:
+      'A generic LMS takes you only so far before it fights your program. Syntecho is a West Palm Beach education software development company that builds custom learning platforms: LMS, courses, student systems, and the integrations behind them, scoped around how you teach.',
+    trustSummary:
+      'Education software development services in West Palm Beach: custom LMS, course and e-learning software, student systems, and LTI, SCORM, and SIS integrations. A West Palm Beach education software development company that builds around your program and the systems you run on.',
+    trustLine:
+      'A generic LMS becomes the ceiling. As a West Palm Beach education software development company, we build custom so the platform fits your program, not the reverse.',
+    finalTitle: 'Build Education Software That Fits, in West Palm Beach',
+    workWithAnswer:
+      'Yes. As one of the educational software development services in West Palm Beach, we work with edtech startups, universities and colleges, training providers, and corporate L&D, with onsite time by arrangement.',
   }),
 }

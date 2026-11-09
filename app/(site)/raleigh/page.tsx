@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { raleighCityHubContent } from '@/app/(site)/city-hub-pages-content'
 import { CityHubPage } from '@/components/city/city-hub-page'
 
 export const metadata: Metadata = {
@@ -19,14 +20,7 @@ export const metadata: Metadata = {
 export default function RaleighPage() {
   return (
     <main>
-      <CityHubPage
-        city="Raleigh"
-        state="North Carolina"
-        region="the Research Triangle"
-        slug="raleigh"
-        h1="Software Development Company in Raleigh, NC"
-        description="Raleigh is at the heart of the Research Triangle — one of the nation's most innovative technology and life sciences corridors, with leading companies in biotech, finance, and enterprise software. Syntecho delivers custom software, AI solutions, and IT consulting to businesses throughout Raleigh, Durham, and the Research Triangle."
-      />
+      <CityHubPage content={raleighCityHubContent} />
     </main>
   )
 }

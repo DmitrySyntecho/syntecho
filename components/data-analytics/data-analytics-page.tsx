@@ -22,6 +22,7 @@ export interface DataAnalyticsPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   painPoints: {

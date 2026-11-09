@@ -3,6 +3,7 @@ import {
   Cloud,
   Database,
   Layers3,
+  Link2,
   Smartphone,
   Store,
 } from 'lucide-react'
@@ -93,6 +94,247 @@ function buildCityPage(config: {
       title: config.finalTitle,
       description: config.finalDescription,
       ctaLabel: 'Talk to Us About Your Store',
+    },
+  } satisfies EcommerceSoftwareDevelopmentPageConfig
+}
+
+function buildNextCityPage(config: {
+  citySlug: string
+  cityName: string
+  regionLabel: string
+  trustSummary: string
+  trustLine: string
+  workWithAnswer: string
+  finalTitle: string
+  finalDescription: string
+}) {
+  return {
+    hero: {
+      breadcrumbLabel: `Ecommerce Development · ${config.cityName}`,
+      badge: `Ecommerce Software · ${config.cityName}`,
+      heading: `Ecommerce Software Development in ${config.cityName}`,
+      description:
+        `A rigid template store fights how you actually sell. Syntecho is ${/^[AEIOU]/i.test(config.cityName) ? 'an' : 'a'} ${config.cityName} ecommerce software development company that builds custom stores and headless commerce: your catalog, your checkout, and the integrations behind them.`,
+      bullets: [
+        'Custom online stores and headless commerce, not a rigid template',
+        'Cart, checkout, and payment integrations that fit your flow',
+        'From build to launch and optimization',
+      ],
+      ctaLabel: 'Talk to Us About Your Ecommerce Build',
+      ctaMicrocopy: 'Ecommerce engineers',
+      trustStats: [
+        { value: '50+ Ecommerce Builds Delivered', valueClassName: 'text-lg md:text-xl' },
+        { value: 'Built to Sell · Store Shaped Around Your Flow', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Cycle · Discovery · Build · Integrate · Launch', valueClassName: 'text-base md:text-lg' },
+        { value: 'Platform-Agnostic · Custom or Headless', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: 'Why Template Stores Hit a Ceiling',
+      description:
+        'A template store is fast to start and hard to grow. It breaks when your flow does not fit the theme, integrations are not supported, and checkout cannot be changed. Here is where template stores hit a ceiling.',
+      items: [
+        {
+          title: 'The theme is the ceiling:',
+          description:
+            'Your flow does not fit the template, so you work around the store instead of in it.',
+        },
+        {
+          title: 'Integrations not supported:',
+          description:
+            'The payment, OMS, or ERP connection you need is not there, so data stays manual.',
+        },
+        {
+          title: 'Checkout you cannot change:',
+          description:
+            'The one flow that drives revenue is locked, so you cannot fix what loses customers.',
+        },
+        {
+          title: 'Growth hits a wall:',
+          description:
+            'Catalog, traffic, or B2B rules outgrow the platform, and there is no room to extend.',
+        },
+      ],
+      footer:
+        'Custom ecommerce software development closes the gap: a store built around your catalog, a checkout you control, and integrations that connect.',
+    },
+    services: {
+      title: `Ecommerce Technology Services in ${config.cityName}`,
+      description:
+        `Beyond ecommerce development — the web, mobile, integration, analytics, and AI services that help ${config.cityName} businesses connect digital storefronts with everyday operations.`,
+      items: [
+        {
+          title: 'Web Development',
+          description:
+            'Build responsive storefronts, customer portals, and web applications for seamless online shopping experiences.',
+          href: `/web-development/${config.citySlug}`,
+          icon: Store,
+        },
+        {
+          title: 'Mobile App Development',
+          description:
+            'Create mobile shopping applications with personalized experiences and connected customer workflows.',
+          href: `/mobile-app-development/${config.citySlug}`,
+          icon: Smartphone,
+        },
+        {
+          title: 'Odoo Shopify Integration',
+          description:
+            'Synchronize Shopify products, orders, inventory, and customers with Odoo business workflows.',
+          href: `/odoo-integration/shopify/${config.citySlug}`,
+          icon: Link2,
+        },
+        {
+          title: 'Odoo WooCommerce Integration',
+          description:
+            'Connect WooCommerce storefronts with Odoo inventory, sales, accounting, and fulfillment processes.',
+          href: `/odoo-integration/woocommerce/${config.citySlug}`,
+          icon: Link2,
+        },
+        {
+          title: 'Data Analytics',
+          description:
+            'Analyze sales, customer behavior, conversions, inventory, and fulfillment performance to guide ecommerce decisions.',
+          href: `/data-analytics/${config.citySlug}`,
+          icon: Database,
+        },
+        {
+          title: 'AI Software Development',
+          description:
+            'Add intelligent product recommendations, customer personalization, forecasting, and ecommerce automation.',
+          href: `/ai-software-development/${config.citySlug}`,
+          icon: Bot,
+        },
+      ],
+    },
+    differentiators: {
+      title: 'Why Teams Build Their Store With Syntecho',
+      items: [
+        {
+          title: 'Custom Ecommerce Builders:',
+          description:
+            `We do custom ecommerce software development in ${config.cityName}, not just theme tweaks.`,
+        },
+        {
+          title: 'Flow-First:',
+          description:
+            'We build around your catalog, checkout, and fulfillment, not a fixed template.',
+        },
+        {
+          title: 'Integration-Ready:',
+          description:
+            'Payment, PIM, OMS, and ERP connected, so the store is not an island.',
+        },
+        {
+          title: 'Platform-Agnostic:',
+          description:
+            'Custom, headless, or on the right platform for you, not a one-vendor pitch.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'Your catalog, flow, integrations, and goals. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'Storefront UX and commerce architecture (custom or headless). Deliverable: designs and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build in Sprints',
+          description:
+            'Store, cart, and checkout built in sprints. Deliverable: working increments each sprint.',
+        },
+        {
+          number: '04',
+          title: 'Integrate',
+          description:
+            'Connect payment, PIM, OMS, ERP, and shipping, then migrate catalog and orders. Deliverable: integrated store and data.',
+        },
+        {
+          number: '05',
+          title: 'Launch & Optimize',
+          description:
+            'Deploy, monitor, and improve. Deliverable: live store, monitoring, and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Tech Stack',
+      tabs: [
+        { label: 'Frontend / Storefront', items: ['React', 'Next.js', 'TypeScript', 'responsive UI'] },
+        { label: 'Commerce Platforms', items: ['Shopify', 'Magento', 'BigCommerce', 'commercetools (platform-agnostic)'] },
+        { label: 'Backend / API', items: ['Node.js', 'Python', '.NET', 'REST/GraphQL', 'PostgreSQL'] },
+        { label: 'Payments / Checkout', items: ['Stripe', 'PayPal', 'Adyen-class', 'cart and checkout flows'] },
+        { label: 'Integrations', items: ['PIM', 'OMS', 'ERP', 'shipping', 'tax', 'webhooks/queues'] },
+        { label: 'Cloud / Security', items: ['AWS/Azure/GCP', 'PCI-aware', 'PII handling', 'access controls', 'audit logging'] },
+      ],
+    },
+    caseStudy: {
+      title: `Review Ecommerce Platform and Commerce Delivery Work for ${config.cityName}`,
+      description:
+        'See how Syntecho supports ecommerce teams with custom storefronts, integrations, and headless architectures built for scale.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: `Questions About Ecommerce Development in ${config.cityName}`,
+      items: [
+        {
+          question: 'What is ecommerce software development, and how is it different from using a template store?',
+          answer:
+            'It means we build custom ecommerce software around your process: stores and headless commerce, cart and checkout, and the integrations behind them. A template store is a ready-made theme with limits. Custom is worth it when the ready-made option does not fit your flow, checkout, or integrations.',
+        },
+        {
+          question: 'What can you build for an ecommerce business?',
+          answer:
+            'Custom stores and storefronts, headless and API commerce, cart, checkout, and payments, marketplaces, and PIM, OMS, ERP, and shipping integrations, plus custom features and modules.',
+        },
+        {
+          question: 'Custom, headless, or a platform like Shopify or Magento?',
+          answer:
+            'We are platform-agnostic. We build custom or headless, or on the right platform for your catalog, budget, and team.',
+        },
+        {
+          question: 'Do you guarantee more sales or conversion?',
+          answer:
+            'No. The result depends on your traffic, catalog, pricing, and processes. We build a fast, flexible, integrated store without “triple your sales” claims.',
+        },
+        {
+          question: 'Do we own the store and the code?',
+          answer:
+            'Ownership of the store and code we build is defined in the contract, subject to platform and third-party service licenses.',
+        },
+        {
+          question: `Do you work with ${config.cityName} ecommerce businesses?`,
+          answer: config.workWithAnswer,
+        },
+        {
+          question: 'Can you replatform or take over our store?',
+          answer:
+            'Yes. We audit the current store and integrations, migrate catalog and orders, replatform or move to headless, and keep developing. We can pick up a project from another vendor.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with discovery on your catalog, flow, and integrations, then move into design and sprint-based build with demos.',
+        },
+      ],
+    },
+    finalCta: {
+      title: config.finalTitle,
+      description: config.finalDescription,
+      ctaLabel: 'Talk to Us About Your Ecommerce Build',
     },
   } satisfies EcommerceSoftwareDevelopmentPageConfig
 }
@@ -373,4 +615,293 @@ export const ecommerceCityPages = {
     finalDescription:
       "Tell us where off-the-shelf software falls short. We'll scope your catalog, checkout, and integrations, then build a custom or headless store designed for performance, scalability, and ownership.",
   }),
+  orlando: buildNextCityPage({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    regionLabel: 'Orlando and Central Florida',
+    trustSummary:
+      'Ecommerce software development services in Orlando: custom stores, headless commerce, cart and checkout, and payment, PIM, OMS, and ERP integrations. An Orlando ecommerce software development company that builds around your catalog and how you sell.',
+    trustLine:
+      'A template store you cannot change becomes the ceiling. As an Orlando ecommerce software development company, we build custom so the store fits your business, not the reverse.',
+    workWithAnswer:
+      'Yes. We work with Orlando and Central Florida teams across DTC and retail, B2B commerce, hospitality and tourism commerce, and marketplaces, with onsite time by arrangement.',
+    finalTitle: 'Build an Ecommerce Store That Fits, in Orlando',
+    finalDescription:
+      'Tell us where you are: outgrowing a template, missing integrations, or planning a custom build. We will scope it around your catalog and flow.',
+  }),
+  tampa: buildNextCityPage({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    regionLabel: 'Tampa and Tampa Bay',
+    trustSummary:
+      'Ecommerce software development services in Tampa: custom stores, headless commerce, cart and checkout, and payment, PIM, OMS, and ERP integrations. A Tampa ecommerce software development company that builds around your catalog and how you sell.',
+    trustLine:
+      'A template store you cannot change becomes the ceiling. As a Tampa ecommerce software development company, we build custom so the store fits your business, not the reverse.',
+    workWithAnswer:
+      'Yes. We work with Tampa and Tampa Bay teams across DTC and retail, B2B commerce, hospitality and tourism commerce, and marketplaces, with onsite time by arrangement.',
+    finalTitle: 'Build an Ecommerce Store That Fits, in Tampa',
+    finalDescription:
+      'Tell us where you are: outgrowing a template, missing integrations, or planning a custom build. We will scope it around your catalog and flow.',
+  }),
+  raleigh: buildNextCityPage({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    regionLabel: 'Raleigh and the Research Triangle',
+    trustSummary:
+      'Ecommerce software development services in Raleigh: custom stores, headless commerce, cart and checkout, and payment, PIM, OMS, and ERP integrations. A Raleigh ecommerce software development company that builds around your catalog and how you sell.',
+    trustLine:
+      'A template store you cannot change becomes the ceiling. As a Raleigh ecommerce software development company, we build custom so the store fits your business, not the reverse.',
+    workWithAnswer:
+      'Yes. We work with Raleigh and the Research Triangle teams across DTC and retail, B2B commerce, hospitality and tourism commerce, and marketplaces, with onsite time by arrangement.',
+    finalTitle: 'Build an Ecommerce Store That Fits, in Raleigh',
+    finalDescription:
+      'Tell us where you are: outgrowing a template, missing integrations, or planning a custom build. We will scope it around your catalog and flow.',
+  }),
+  nashville: buildNextCityPage({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    regionLabel: 'Nashville and Middle Tennessee',
+    trustSummary:
+      'Ecommerce software development services in Nashville: custom stores, headless commerce, cart and checkout, and payment, PIM, and OMS integrations. A Nashville ecommerce software development company that builds around your catalog and how you sell.',
+    trustLine:
+      'A template store you cannot change becomes the ceiling. As a Nashville ecommerce software development company, we build custom so the store fits your business, not the reverse.',
+    workWithAnswer:
+      'Yes. We work with Nashville and Middle Tennessee teams across DTC and retail, B2B commerce, hospitality and tourism commerce, and marketplaces, with onsite time by arrangement.',
+    finalTitle: 'Build an Ecommerce Store That Fits, in Nashville',
+    finalDescription:
+      'Tell us where you are: outgrowing a template, missing integrations, or planning a custom build. We will scope it around your catalog and flow.',
+  }),
+  'west-palm-beach': {
+    hero: {
+      breadcrumbLabel: 'Ecommerce Development · West Palm Beach',
+      badge: 'Ecommerce Software · West Palm Beach',
+      heading: 'Ecommerce Software Development in West Palm Beach',
+      description:
+        'Template stores are built around a standard cart and card payment. High-ticket sales often need quotes and deposits instead. Syntecho is a West Palm Beach ecommerce software development company that builds stores and checkout flows around how your customers actually buy.',
+      bullets: [
+        'Custom storefronts and headless commerce built around your sales flow',
+        'Checkout that handles quotes and deposits when a standard cart does not fit',
+        'Inventory and orders synchronized between your showroom and the site',
+      ],
+      ctaLabel: 'Talk to Us About Your Ecommerce Build',
+      ctaMicrocopy: 'Ecommerce engineers',
+      trustStats: [
+        { value: '50+ Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+        { value: 'Built to Sell · Store Shaped Around Your Flow', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Cycle · Discovery · Build · Integrate · Launch', valueClassName: 'text-base md:text-lg' },
+        { value: 'Platform-Agnostic · Custom or Headless', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our ecommerce software development services in West Palm Beach cover the storefront and the order systems behind it so data stays consistent across both.',
+    },
+    trustLine:
+      'As a West Palm Beach ecommerce software development company, we build the store and its integrations. Sales depend on your products and traffic, so we do not promise conversion numbers.',
+    painPoints: {
+      title: 'Why Template Stores Hit a Ceiling',
+      description:
+        'Picture a home furnishings brand with a showroom in town and customers across the country. Stock items sell online without trouble. Most of the revenue, though, comes from custom pieces: a client chooses fabric and size, receives a quote, pays a deposit, and books white-glove delivery. The template store cannot handle that flow, so it happens over email. Showroom and warehouse stock are tracked separately, and twice last season the site sold a piece that was already gone.',
+      items: [
+        {
+          title: 'The theme becomes the limit.',
+          description:
+            'It controls how products are shown and sold, so configured items get pushed to email.',
+        },
+        {
+          title: 'Unsupported integrations.',
+          description:
+            'The OMS or ERP connection you need is not available, so orders are re-entered manually.',
+        },
+        {
+          title: 'Inflexible checkout.',
+          description:
+            'Deposits and scheduled delivery do not fit a standard cart.',
+        },
+        {
+          title: 'Growth creates more workarounds.',
+          description:
+            'Each new sales channel or product type adds another exception.',
+        },
+      ],
+      footer:
+        'Custom ecommerce software development in West Palm Beach starts with the way you actually sell, including orders that do not fit a standard cart.',
+    },
+    services: {
+      title: 'Ecommerce Technology Services in West Palm Beach',
+      description:
+        'Beyond ecommerce development — the web, mobile, integration, analytics, and AI services that help West Palm Beach businesses connect digital storefronts with everyday operations.',
+      items: [
+        {
+          title: 'Web Development',
+          description:
+            'Build responsive storefronts, customer portals, and web applications for seamless online shopping experiences.',
+          href: '/web-development/west-palm-beach',
+          icon: Store,
+        },
+        {
+          title: 'Mobile App Development',
+          description:
+            'Create mobile shopping applications with personalized experiences and connected customer workflows.',
+          href: '/mobile-app-development/west-palm-beach',
+          icon: Smartphone,
+        },
+        {
+          title: 'Odoo Shopify Integration',
+          description:
+            'Synchronize Shopify products, orders, inventory, and customers with Odoo business workflows.',
+          href: '/odoo-integration/shopify/west-palm-beach',
+          icon: Link2,
+        },
+        {
+          title: 'Odoo WooCommerce Integration',
+          description:
+            'Connect WooCommerce storefronts with Odoo inventory, sales, accounting, and fulfillment processes.',
+          href: '/odoo-integration/woocommerce/west-palm-beach',
+          icon: Link2,
+        },
+        {
+          title: 'Data Analytics',
+          description:
+            'Analyze sales, customer behavior, conversions, inventory, and fulfillment performance to guide ecommerce decisions.',
+          href: '/data-analytics/west-palm-beach',
+          icon: Database,
+        },
+        {
+          title: 'AI Software Development',
+          description:
+            'Add intelligent product recommendations, customer personalization, forecasting, and ecommerce automation.',
+          href: '/ai-software-development/west-palm-beach',
+          icon: Bot,
+        },
+      ],
+    },
+    differentiators: {
+      title: 'Why Build With Syntecho',
+      items: [
+        {
+          title: 'Custom Builds, Not Theme Tweaks',
+          description:
+            'We provide custom ecommerce software development in West Palm Beach, building the parts your platform cannot handle, from configurable products to deposit checkout, instead of stacking plugins.',
+        },
+        {
+          title: 'Flow-First',
+          description:
+            'We map how a sale moves from the first visit through delivery before designing a page.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'Payment and ERP connections keep the store aligned with the rest of the business.',
+        },
+        {
+          title: 'Platform-Agnostic',
+          description:
+            'Custom, headless, or an established platform: we recommend what fits your catalog and team rather than a single vendor.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review your catalog, sales flow, and the systems the store must connect to. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We create storefront designs and define a custom or headless commerce architecture. Deliverable: designs and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build in Sprints',
+          description:
+            'We deliver working features in each sprint and show them in a demo. Deliverable: working increments.',
+        },
+        {
+          number: '04',
+          title: 'Integrate',
+          description:
+            'We connect payment and order systems and migrate the catalog and order history. Deliverable: integrated store and data.',
+        },
+        {
+          number: '05',
+          title: 'Launch & Optimize',
+          description:
+            'We launch with monitoring, then continue improvements on a shared roadmap. Deliverable: live store and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Technologies We Use',
+      tabs: [
+        { label: 'Frontend / Storefront', items: ['React', 'Next.js', 'TypeScript', 'responsive UI'] },
+        { label: 'Commerce Platforms', items: ['Shopify', 'Magento', 'BigCommerce', 'commercetools'] },
+        { label: 'Backend / API', items: ['Node.js', 'Python', '.NET', 'REST/GraphQL', 'PostgreSQL'] },
+        { label: 'Payments / Checkout', items: ['Stripe', 'PayPal', 'Adyen', 'deposit and split payments'] },
+        { label: 'Integrations', items: ['PIM', 'OMS', 'ERP', 'shipping and tax services', 'webhooks'] },
+        { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'PII handling'] },
+      ],
+    },
+    caseStudy: {
+      title: 'Review Ecommerce Platform and Commerce Delivery Work for West Palm Beach',
+      description:
+        'See how Syntecho supports ecommerce teams with custom storefronts, integrations, and headless architectures built for scale.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is custom ecommerce development, and when is a template store not enough?',
+          answer:
+            'It means building the store and its integrations around your sales process instead of adapting the process to a theme. A template store works well until your products or back-office systems need something it cannot do. Software beyond the store falls under general software development.',
+        },
+        {
+          question: 'What can you build for an ecommerce business?',
+          answer:
+            'Custom storefronts, headless commerce, cart and checkout flows including quotes and deposits, marketplaces, PIM, OMS, and ERP integrations, and custom features or modules.',
+        },
+        {
+          question: 'Custom, headless, or a platform like Shopify or Magento?',
+          answer:
+            'It depends on your catalog and budget. We build custom and headless stores and also work with established platforms, and we do not claim partner status we do not hold.',
+        },
+        {
+          question: 'Do you guarantee more sales or conversion?',
+          answer:
+            'No. Sales depend on traffic, products, pricing, and operations. We build a store that is fast and fits your process, and we are clear about what software can and cannot change.',
+        },
+        {
+          question: 'Do we own the store and the code?',
+          answer:
+            'Ownership of the code we write is defined in your contract, while platform and third-party licenses remain with their providers.',
+        },
+        {
+          question: 'Do you work with local ecommerce businesses?',
+          answer:
+            'Yes. Our office is in downtown West Palm Beach, and we work with DTC brands and showroom retailers across South Florida.',
+        },
+        {
+          question: 'Can you replatform or take over our store?',
+          answer:
+            'Yes. We start with an audit of the store and its integrations, then migrate the catalog and order history whether you are moving platforms, going headless, or switching from another developer.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your catalog and how a sale actually happens. Design and sprint-based development with regular demos follow.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Build an Ecommerce Store That Fits in West Palm Beach',
+      description:
+        'Tell us how you sell, whether you have outgrown a template or your best orders still happen over email. We will scope the store around that process.',
+      ctaLabel: 'Talk to Us About Your Ecommerce Build',
+    },
+  },
 } satisfies Record<string, EcommerceSoftwareDevelopmentPageConfig>

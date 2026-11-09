@@ -1,5 +1,6 @@
 import {
   Briefcase,
+  Cog,
   Building2,
   Database,
   Layers3,
@@ -330,6 +331,248 @@ function buildCityPage(config: {
   } satisfies CloudMigrationPageConfig
 }
 
+function buildNextCityPage(config: {
+  citySlug: string
+  cityName: string
+  heading: string
+  regionLabel: string
+  servicesTitle: string
+  trustSummary: string
+  trustLine: string
+  workWithAnswer: string
+  finalDescription: string
+}) {
+  return {
+    hero: {
+      breadcrumbLabel: `Cloud Migration in ${config.cityName}`,
+      badge: `Cloud Migration · ${config.cityName}`,
+      heading: config.heading,
+      description:
+        `A rushed lift-and-shift can cost more than it saves. Syntecho is ${/^[AEIOU]/i.test(config.cityName) ? 'an' : 'a'} ${config.cityName} cloud migration company that plans and runs your move to AWS, Azure, or GCP: we assess your workloads, choose the right approach per app, and migrate with rollback planning for ${config.regionLabel} teams.`,
+      bullets: [
+        'Assessment and a migration plan before anything moves',
+        'Rehost, replatform, or refactor, chosen per application',
+        `${config.regionLabel} context, from assessment to cutover and optimization`,
+      ],
+      ctaLabel: 'Talk to Us About Your Cloud Migration',
+      ctaMicrocopy: 'AWS/Azure/GCP · Plan-first migration · Build and support',
+      trustStats: [
+        { value: '50+ Cloud Migrations Delivered', valueClassName: 'text-lg md:text-xl' },
+        { value: 'Plan-First · Assessment Before Anything Moves', valueClassName: 'text-base md:text-lg' },
+        { value: 'Full-Cycle · Assess · Plan · Migrate · Optimize', valueClassName: 'text-base md:text-lg' },
+        { value: 'Multi-Cloud · AWS · Azure · GCP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: 'Why Cloud Migrations Go Over Budget',
+      description:
+        'Plenty of migrations start as a rushed lift-and-shift. They go wrong when workloads are not assessed, everything moves the same way, and no one plans for downtime or rollback. Here is where migrations go over budget.',
+      items: [
+        {
+          title: 'Lift-and-hope.',
+          description:
+            'Everything is moved as-is with no assessment, so the same problems follow you to the cloud.',
+        },
+        {
+          title: 'Surprise bills.',
+          description:
+            'Without right-sizing or a FinOps plan, cloud costs come in higher than the old servers.',
+        },
+        {
+          title: 'Unplanned downtime.',
+          description:
+            'No maintenance window or rollback, so the cutover takes systems down longer than expected.',
+        },
+        {
+          title: 'One-size migration.',
+          description:
+            'Every app is rehosted the same way, when some needed replatforming or refactoring instead.',
+        },
+      ],
+      footer:
+        'A planned cloud migration closes the gap: assessment, the right approach per app, and rollback planning turn a risky move into a controlled project.',
+    },
+    services: {
+      title: config.servicesTitle,
+      description:
+        `Beyond cloud migration — the consulting, infrastructure, software, data, and delivery services that help ${config.cityName} businesses modernize connected technology environments.`,
+      items: [
+        {
+          title: 'IT Consulting',
+          description:
+            'Plan cloud architecture, migration priorities, security requirements, and a practical modernization roadmap.',
+          href: `/it-consulting/${config.citySlug}`,
+          icon: Briefcase,
+        },
+        {
+          title: 'IT Services',
+          description:
+            'Support cloud infrastructure, business systems, integrations, monitoring, and ongoing technology operations.',
+          href: `/it-services/${config.citySlug}`,
+          icon: Cog,
+        },
+        {
+          title: 'Enterprise Software Development',
+          description:
+            'Modernize large-scale applications and integrate enterprise systems with cloud infrastructure.',
+          href: `/enterprise-software-development/${config.citySlug}`,
+          icon: Building2,
+        },
+        {
+          title: 'Data Analytics',
+          description:
+            'Build cloud-based data pipelines, reporting systems, and analytics platforms for business intelligence.',
+          href: `/data-analytics/${config.citySlug}`,
+          icon: Database,
+        },
+        {
+          title: 'Software Consulting',
+          description:
+            'Evaluate legacy applications and define the architecture and delivery plan for cloud modernization.',
+          href: `/software-consulting/${config.citySlug}`,
+          icon: Briefcase,
+        },
+        {
+          title: 'IT Outsourcing',
+          description:
+            'Extend internal teams with specialists who can migrate, maintain, and improve cloud-based systems.',
+          href: `/it-outsourcing/${config.citySlug}`,
+          icon: Users,
+        },
+      ],
+    },
+    differentiators: {
+      title: 'Why Teams Run Their Migration With Syntecho',
+      items: [
+        {
+          title: 'Migration Delivery, Not Slides.',
+          description:
+            'We assess and migrate hands-on, not just advise from a slide deck.',
+        },
+        {
+          title: 'Assessment-First.',
+          description:
+            'We start by auditing workloads and cost, not by moving everything and hoping.',
+        },
+        {
+          title: 'Rollback-Ready.',
+          description:
+            'Waves, maintenance windows, and a tested rollback, so cutover is controlled.',
+        },
+        {
+          title: 'Platform Fit, Not a One-Vendor Pitch.',
+          description:
+            'We match AWS, Azure, or GCP to your workloads, team, and budget.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      steps: [
+        {
+          number: '01',
+          title: 'Assess',
+          description:
+            'workloads, dependencies, data, and cost baseline. Deliverable: assessment and migration readiness.',
+        },
+        {
+          number: '02',
+          title: 'Plan',
+          description:
+            'target cloud, rehost/replatform/refactor per app, waves, and rollback. Deliverable: migration plan.',
+        },
+        {
+          number: '03',
+          title: 'Set Up',
+          description:
+            'landing zone, accounts, networking, IaC, and security baseline. Deliverable: cloud foundation.',
+        },
+        {
+          number: '04',
+          title: 'Migrate',
+          description:
+            'move apps and data in waves, validate, and cut over with rollback ready. Deliverable: migrated workloads.',
+        },
+        {
+          number: '05',
+          title: 'Optimize',
+          description:
+            'right-size, tune cost through FinOps, improve performance, and add monitoring. Deliverable: optimized cloud and monitoring.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Tech Stack',
+      tabs: [
+        { label: 'Clouds', items: ['AWS', 'Azure', 'GCP'] },
+        { label: 'IaC / Automation', items: ['Terraform', 'CloudFormation', 'Ansible', 'CI/CD'] },
+        { label: 'Containers', items: ['Docker', 'Kubernetes', 'ECS/AKS/GKE', 'serverless'] },
+        { label: 'Data / Databases', items: ['database migration', 'DMS', 'storage', 'backup', 'integrity checks'] },
+        { label: 'Migration Tools', items: ['AWS/Azure Migrate', 'replication', 'assessment tooling'] },
+        { label: 'Security / FinOps', items: ['IAM', 'encryption', 'landing-zone baseline', 'cost review', 'access controls', 'audit logging'] },
+      ],
+    },
+    caseStudy: {
+      title: `Review Cloud Migration Work for ${config.cityName} Teams`,
+      description:
+        'See how Syntecho supports cloud migrations with assessment-first planning, managed cutover, and post-launch optimization.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: `Questions About Cloud Migration in ${config.cityName}`,
+      items: [
+        {
+          question: 'What does cloud migration include, and how is it different from managed IT?',
+          answer:
+            'Cloud migration is the project of moving to the cloud: assessment, planning, rehosting, replatforming, refactoring when needed, data migration, landing-zone setup, and optimization. Managed IT and IT support are ongoing helpdesk and support services; this page is about the migration project itself.',
+        },
+        {
+          question: 'What can you migrate?',
+          answer:
+            'Applications, databases, storage, and infrastructure, whether on-prem to cloud or cloud-to-cloud. We choose rehost, replatform, or refactor per application, set up a landing zone, and optimize after cutover.',
+        },
+        {
+          question: 'AWS, Azure, or GCP?',
+          answer:
+            'We match the target cloud to your workloads, team, and budget, and can migrate between clouds too. We only state partner or certification status when it has been confirmed.',
+        },
+        {
+          question: 'Can you migrate with zero downtime, and cut our costs?',
+          answer:
+            'We do not promise zero downtime or a fixed savings percentage, and you should be careful with anyone who does. The outcome depends on your architecture, workloads, and requirements. We reduce downtime risk with maintenance windows and rollback, and work on cost through FinOps, without invented numbers.',
+        },
+        {
+          question: 'Who owns the cloud accounts and IaC?',
+          answer:
+            'Cloud account ownership, IaC access, configuration, and documentation are set in the contract. Third-party cloud services and platform terms can affect some components, so the agreement is the source of truth rather than a generic no-lock-in promise.',
+        },
+        {
+          question: `Do you work with ${config.cityName} companies?`,
+          answer: config.workWithAnswer,
+        },
+        {
+          question: 'Can you start with just an assessment?',
+          answer:
+            'Yes. We often start with an assessment of workloads, dependencies, cost baseline, and readiness, then plan and migrate in waves. You can stop at the plan.',
+        },
+        {
+          question: 'Can you take over a stalled migration?',
+          answer:
+            'Yes. We audit the current state, review the plan and approach, and finish in waves with rollback planning and post-migration optimization.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Migrate to the Cloud With a Clear Plan',
+      description: config.finalDescription,
+      ctaLabel: 'Talk to Us About Your Cloud Migration',
+    },
+  } satisfies CloudMigrationPageConfig
+}
+
 export const cloudMigrationCityPages: Record<string, CloudMigrationPageConfig> = {
   chicago: buildCityPage({
     citySlug: 'chicago',
@@ -415,6 +658,81 @@ export const cloudMigrationCityPages: Record<string, CloudMigrationPageConfig> =
     finalTitle: 'Migrate to the Cloud in New York with a Planned Cutover.',
     finalDescription:
       'Tell us about your workloads and target cloud. We will assess first, plan the path per workload, manage cutover disruption, and improve cloud cost predictability.',
+  }),
+  orlando: buildNextCityPage({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    heading: 'Cloud Migration Company in Orlando',
+    regionLabel: 'Orlando and Central Florida',
+    servicesTitle: 'Cloud Modernization & IT Services in Orlando',
+    trustSummary:
+      'Cloud migration services in Orlando for teams moving applications, databases, storage, and infrastructure to AWS, Azure, or GCP, with assessment, migration waves, rollback planning, and post-cutover optimization.',
+    trustLine:
+      'A lift-and-shift with no plan often costs more, not less. As an Orlando cloud migration company, we assess first and migrate in planned waves with rollback steps defined before cutover.',
+    workWithAnswer:
+      'Yes. We work with Orlando and Central Florida teams across SaaS and product, healthcare, hospitality, and other industries, with onsite time by arrangement when needed and feasible.',
+    finalDescription:
+      'Tell us where you are: still on-prem, mid-migration, or living with surprise cloud bills. We will start with assessment and scope the migration around your workloads, risks, and Orlando or Central Florida context.',
+  }),
+  tampa: buildNextCityPage({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    heading: 'Cloud Migration Company in Tampa',
+    regionLabel: 'Tampa and Tampa Bay',
+    servicesTitle: 'Cloud Modernization & IT Services in Tampa',
+    trustSummary:
+      'Cloud migration services in Tampa for teams moving applications, databases, storage, and infrastructure to AWS, Azure, or GCP, with assessment, migration waves, rollback planning, and post-cutover optimization.',
+    trustLine:
+      'A lift-and-shift with no plan often costs more, not less. As a Tampa cloud migration company, we assess first and migrate in planned waves with rollback steps defined before cutover.',
+    workWithAnswer:
+      'Yes. We work with Tampa and Tampa Bay teams across SaaS and product, healthcare, hospitality, and other industries, with onsite time by arrangement when needed and feasible.',
+    finalDescription:
+      'Tell us where you are: still on-prem, mid-migration, or living with surprise cloud bills. We will start with assessment and scope the migration around your workloads, risks, and Tampa or Tampa Bay context.',
+  }),
+  raleigh: buildNextCityPage({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    heading: 'Cloud Migration Company in Raleigh',
+    regionLabel: 'Raleigh and Research Triangle',
+    servicesTitle: 'Cloud Modernization & IT Services in Raleigh',
+    trustSummary:
+      'Cloud migration services in Raleigh for teams moving applications, databases, storage, and infrastructure to AWS, Azure, or GCP, with assessment, migration waves, rollback planning, and post-cutover optimization.',
+    trustLine:
+      'A lift-and-shift with no plan often costs more, not less. As a Raleigh cloud migration company, we assess first and migrate in planned waves with rollback steps defined before cutover.',
+    workWithAnswer:
+      'Yes. We work with Raleigh and Research Triangle teams across SaaS and product, healthcare, hospitality, and other industries, with onsite time by arrangement when needed and feasible.',
+    finalDescription:
+      'Tell us where you are: still on-prem, mid-migration, or living with surprise cloud bills. We will start with assessment and scope the migration around your workloads, risks, and Raleigh or Research Triangle context.',
+  }),
+  nashville: buildNextCityPage({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    heading: 'Cloud Migration Company in Nashville',
+    regionLabel: 'Nashville and Middle Tennessee',
+    servicesTitle: 'Cloud Modernization & IT Services in Nashville',
+    trustSummary:
+      'Cloud migration services in Nashville for teams moving applications, databases, storage, and infrastructure to AWS, Azure, or GCP, with assessment, migration waves, rollback planning, and post-cutover optimization.',
+    trustLine:
+      'A lift-and-shift with no plan often costs more, not less. As a Nashville cloud migration company, we assess first and migrate in planned waves with rollback steps defined before cutover.',
+    workWithAnswer:
+      'Yes. We work with Nashville and Middle Tennessee teams across SaaS and product, healthcare, hospitality, and other industries, with onsite time by arrangement when needed and feasible.',
+    finalDescription:
+      'Tell us where you are: still on-prem, mid-migration, or living with surprise cloud bills. We will start with assessment and scope the migration around your workloads, risks, and Nashville or Middle Tennessee context.',
+  }),
+  'west-palm-beach': buildNextCityPage({
+    citySlug: 'west-palm-beach',
+    cityName: 'West Palm Beach',
+    heading: 'Cloud Migration Company in West Palm Beach',
+    regionLabel: 'West Palm Beach and South Florida',
+    servicesTitle: 'Cloud Modernization & IT Services in West Palm Beach',
+    trustSummary:
+      'Cloud migration services in West Palm Beach for teams moving applications, databases, storage, and infrastructure to AWS, Azure, or GCP, with assessment, migration waves, rollback planning, and post-cutover optimization.',
+    trustLine:
+      'A lift-and-shift with no plan often costs more, not less. As a West Palm Beach cloud migration company, we assess first and migrate in planned waves with rollback steps defined before cutover.',
+    workWithAnswer:
+      'Yes. We work with West Palm Beach and South Florida teams across SaaS and product, healthcare, hospitality, and other industries, with onsite time by arrangement when needed and feasible.',
+    finalDescription:
+      'Tell us where you are: still on-prem, mid-migration, or living with surprise cloud bills. We will start with assessment and scope the migration around your workloads, risks, and West Palm Beach or South Florida context.',
   }),
 }
 

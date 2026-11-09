@@ -16,6 +16,7 @@ export interface ITCompanyHeroProps {
   ctaLabel: string
   ctaMicrocopy: string
   trustStats: CityHubTrustStat[]
+  trustSummary?: string
 }
 
 export function ITCompanyHero({
@@ -27,6 +28,7 @@ export function ITCompanyHero({
   ctaLabel,
   ctaMicrocopy,
   trustStats,
+  trustSummary,
 }: ITCompanyHeroProps) {
   const [modalOpen, setModalOpen] = useState(false)
 
@@ -90,7 +92,14 @@ export function ITCompanyHero({
               </FadeIn>
             </div>
 
-            <CityHubTrustStats stats={trustStats} />
+            <div className="space-y-4">
+              <CityHubTrustStats stats={trustStats} />
+              {trustSummary ? (
+                <FadeIn delay={260} className="rounded-xl border border-border/50 bg-card/50 p-5 text-sm leading-relaxed text-muted-foreground backdrop-blur-sm">
+                  {trustSummary}
+                </FadeIn>
+              ) : null}
+            </div>
           </div>
         </div>
       </section>

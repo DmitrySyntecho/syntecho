@@ -1,3 +1,5 @@
+import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
+
 export interface AIDocumentServiceCard {
   title: string
   description: string
@@ -35,6 +37,7 @@ export interface AIDocumentContent {
     ctaLabel: string
     guarantee: string
   }
+  heroTrustStats?: CityHubTrustStat[]
   trustBar: {
     stats: string[]
     subtext: string
@@ -71,6 +74,254 @@ export interface AIDocumentContent {
   ctaBanner: {
     headline: string
     subtext: string
+  }
+}
+
+function buildTemplateAICaseStudies(city: string) {
+  return {
+    title: `Build a ${city} Delivery Roadmap Around the Technology and Services Your AI Product Needs`,
+    description:
+      'Tell us whether you need web development, mobile app development, data analytics, enterprise software development, cloud migration, or software consulting. A senior engineer will help define the scope before a proposal is prepared.',
+    href: '/work',
+    ctaLabel: 'View Case Studies',
+  }
+}
+
+function buildTemplateAIServices(slug: string) {
+  return [
+    {
+      title: 'Web Development',
+      description:
+        'Modern websites and web applications connected to business systems, data, and customer journeys.',
+      href: `/web-development/${slug}`,
+    },
+    {
+      title: 'Mobile App Development',
+      description:
+        'Native and cross-platform mobile products connected to your data, systems, and customer workflows.',
+      href: `/mobile-app-development/${slug}`,
+    },
+    {
+      title: 'Data Analytics',
+      description:
+        'Analytics platforms, reporting, and data pipelines that turn operational data into decisions.',
+      href: `/data-analytics/${slug}`,
+    },
+    {
+      title: 'Enterprise Software Development',
+      description:
+        'Large-scale platforms and integrations that connect teams, workflows, data, and business systems.',
+      href: `/enterprise-software-development/${slug}`,
+    },
+    {
+      title: 'Cloud Migration',
+      description:
+        'Secure cloud migration, modernization, and infrastructure services for scalable digital operations.',
+      href: `/cloud-migration/${slug}`,
+    },
+    {
+      title: 'Software Consulting',
+      description:
+        'Product strategy, architecture, modernization planning, and engineering guidance for software initiatives.',
+      href: `/software-consulting/${slug}`,
+    },
+  ]
+}
+
+function buildTemplateAIDocumentContent({
+  slug,
+  city,
+  regionLabel,
+  metadataDescription,
+  trustRegionLabel,
+  trustSubtext,
+  heroTrustStats,
+  workWithAnswer,
+  ctaSubtext,
+}: {
+  slug: string
+  city: string
+  regionLabel: string
+  metadataDescription: string
+  trustRegionLabel: string
+  trustSubtext: string
+  heroTrustStats: CityHubTrustStat[]
+  workWithAnswer: string
+  ctaSubtext: string
+}): AIDocumentContent {
+  return {
+    metadataTitle: `AI Software Development Company in ${city} | Syntecho`,
+    metadataDescription,
+    metadataH1: `AI Software Development Services in ${city}`,
+    hero: {
+      badge: `AI Software Development · ${city}`,
+      subtext:
+        `Plenty of teams want AI and end up with a demo that never ships. Syntecho is a ${city} AI software development company that builds custom AI and ML software: we scope a real use case, pick the right model, and integrate it into your product for ${regionLabel} teams.`,
+      bullets: [
+        'Custom AI and ML software scoped to a real use case, not a demo',
+        'Model and LLM integration built into your product and workflows',
+        `${regionLabel} context, from discovery and data to launch and support`,
+      ],
+      ctaLabel: 'Talk to Us About Your AI Build',
+      guarantee: 'AI engineers · Use-case-first · Build and support',
+    },
+    heroTrustStats,
+    trustBar: {
+      stats: [
+        '50+ AI & ML Projects Delivered',
+        'Use-Case-First · AI Scoped to a Real Problem',
+        'LLM · ML · RAG · NLP',
+        `${trustRegionLabel} · Regional Context`,
+      ],
+      subtext: trustSubtext,
+      rating: '4.9',
+      trustLine:
+        `Plenty of AI projects stall at the demo. As a ${city} AI software development company, we scope AI to a real use case and create a path from prototype to production.`,
+    },
+    painPoints: {
+      headline: 'Why AI Projects Stall Before Production',
+      narrative:
+        'Most AI projects start on hype and a demo, then stall when the use case is fuzzy, the data is not ready, and no one owns getting it into production. Here is where they usually break.',
+      cards: [
+        {
+          title: 'A demo that never ships.',
+          description:
+            'The prototype impresses in a meeting, then never becomes something real users can rely on.',
+        },
+        {
+          title: 'Fuzzy use case.',
+          description:
+            'AI gets chosen before the problem is clear, so the model solves something no one actually needed.',
+        },
+        {
+          title: 'Data not ready.',
+          description:
+            'A model is only as good as the data behind it, and the data is messy, missing, or ungoverned.',
+        },
+        {
+          title: 'No path to production.',
+          description:
+            'There is no plan for evaluation, monitoring, human review, or the workflow the AI has to live in.',
+        },
+      ],
+      transition:
+        'Custom AI software development closes the gap. A clear use case, ready data, and a real path to production turn an AI idea into something people can rely on.',
+    },
+    services: {
+      headline: `Technology Services That Support AI Delivery in ${city}`,
+      subtext:
+        'Beyond AI development — the web, mobile, data, cloud, enterprise, and advisory services that turn intelligent concepts into reliable products.',
+      cards: buildTemplateAIServices(slug),
+    },
+    solutionFeatures: {
+      headline: 'Why Teams Build Their AI With Syntecho',
+      features: [
+        {
+          title: 'AI Engineers, Not Just Advisors.',
+          description:
+            `As an AI software development service in ${city}, we build and support product delivery, not only recommend.`,
+        },
+        {
+          title: 'Use-Case-First.',
+          description:
+            'We start from a real problem and whether AI is even the right tool, not from hype.',
+        },
+        {
+          title: 'Built Beyond the Demo.',
+          description:
+            'Evaluation, monitoring, and a human-review path are designed in from the start, so there is a path toward production.',
+        },
+        {
+          title: 'Model-Flexible.',
+          description:
+            'The right model or LLM for the job, open or commercial, not a one-vendor pitch.',
+        },
+      ],
+    },
+    howWeWork: {
+      headline: 'How We Work',
+      steps: [
+        {
+          title: 'Discovery & Use Case',
+          description:
+            'We pin down the problem, whether AI fits, and the data you have. Deliverable: use-case scope and feasibility.',
+        },
+        {
+          title: 'Data & Model Design',
+          description:
+            'Data prep, model or LLM selection, and architecture. Deliverable: approach and prototype plan.',
+        },
+        {
+          title: 'Build in Sprints',
+          description:
+            'Model and AI software built and evaluated in sprints. Deliverable: working AI increments and evaluation results.',
+        },
+        {
+          title: 'Integrate & Evaluate',
+          description:
+            'We integrate into your product, evaluate against real data, and add a human-review path. Deliverable: integrated AI and evaluation.',
+        },
+        {
+          title: 'Launch & Support',
+          description:
+            'Deploy, monitor, and iterate on the model. Deliverable: live AI, monitoring, and roadmap.',
+        },
+      ],
+    },
+    techStack: [
+      { label: 'AI / ML', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face'] },
+      { label: 'LLM / GenAI', items: ['OpenAI', 'Anthropic', 'open models', 'RAG', 'vector DBs'] },
+      { label: 'Backend / Product', items: ['Python', 'Node.js', 'APIs', 'React', 'PostgreSQL'] },
+      { label: 'Data / MLOps', items: ['Data pipelines', 'Feature stores', 'MLflow', 'Evaluation'] },
+      { label: 'Deployment', items: ['Docker', 'Kubernetes', 'Model serving', 'Monitoring'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'PII handling', 'Access controls', 'Audit logging'] },
+    ],
+    caseStudies: buildTemplateAICaseStudies(city),
+    faq: [
+      {
+        question: 'What is AI software development, and how is it different from AI consulting or automation?',
+        answer:
+          'It means we build the AI software: custom AI and ML solutions, model integration, and AI features in your product. AI consulting is advice and strategy; AI automation is automating processes. Those are separate, related services we can point you to, but this page is about building AI software.',
+      },
+      {
+        question: 'What AI can you build?',
+        answer:
+          'Custom AI and ML applications, LLM and model integration (RAG, NLP, vision, recommendations), AI features inside your product, plus the data and MLOps around them, through deployment and monitoring.',
+      },
+      {
+        question: 'Open models or commercial LLMs?',
+        answer:
+          'We are model-flexible. We pick the fit for the task, whether OpenAI, Anthropic, or open models, weighing model performance, cost, privacy, and your existing stack.',
+      },
+      {
+        question: "Do you guarantee the AI's accuracy?",
+        answer:
+          'No, and be wary of anyone who does. Models are probabilistic and the outcome depends on your data and the task. We evaluate the model against real data and build a human-review path, rather than promising a fixed accuracy number.',
+      },
+      {
+        question: 'Do we own the AI and the code?',
+        answer:
+          'Ownership and source-code access are set in the contract. Third-party model and LLM licenses can affect rights around hosted models, weights, and outputs, so the agreement is the source of truth rather than a generic website promise.',
+      },
+      {
+        question: `Do you work with ${city} companies?`,
+        answer: workWithAnswer,
+      },
+      {
+        question: 'Can you start with a PoC?',
+        answer:
+          'Often, yes. We can start with use-case scoping and a proof of concept to test feasibility and data quality, then move into sprints toward production, depending on scope.',
+      },
+      {
+        question: 'Can you take over a stalled AI project?',
+        answer:
+          'Yes. We audit the use case and data, review the model and approach, and create a path from demo to production with evaluation and a human-review workflow.',
+      },
+    ],
+    ctaBanner: {
+      headline: 'Build AI Around a Real Use Case',
+      subtext: ctaSubtext,
+    },
   }
 }
 
@@ -616,4 +867,104 @@ export const aiSoftwareDocumentContentBySlug: Record<string, AIDocumentContent> 
       subtext: 'Tell us about your use case, users, data, current prototype or product, target environment, and success criteria. Senior AI engineers will help define the right development, integration, evaluation, deployment, and MLOps scope before we prepare a proposal.',
     },
   },
+  orlando: buildTemplateAIDocumentContent({
+    slug: 'orlando',
+    city: 'Orlando',
+    regionLabel: 'Orlando and Central Florida',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Orlando, helping Central Florida businesses build practical AI systems and automations.',
+    trustRegionLabel: 'Orlando / Central Florida',
+    trustSubtext:
+      'AI development services in Orlando: custom AI and ML software, model and LLM integration, and AI features built into your product, evaluated against real data before launch decisions are made.',
+    heroTrustStats: [
+      { value: '50+ AI & ML Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+      { value: 'Use-Case-First · AI Scoped to a Real Problem', valueClassName: 'text-base md:text-lg' },
+      { value: 'Full-Cycle · Discovery · Data · Build · Launch', valueClassName: 'text-base md:text-lg' },
+      { value: 'Orlando / Central Florida · Regional Context', valueClassName: 'text-base md:text-lg' },
+    ],
+    workWithAnswer:
+      'Yes. We work with Orlando and Central Florida teams across SaaS and product, tourism and hospitality-tech, healthcare, and sim/defense-tech, with onsite time by arrangement when needed and feasible.',
+    ctaSubtext:
+      'Tell us where you are with AI: an idea, a stalled demo, or a model you need in production. We will scope it around a real use case for Orlando and Central Florida teams.',
+  }),
+  tampa: buildTemplateAIDocumentContent({
+    slug: 'tampa',
+    city: 'Tampa',
+    regionLabel: 'Tampa and Tampa Bay',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Tampa, offering innovative solutions tailored to your business and growth goals.',
+    trustRegionLabel: 'Tampa / Tampa Bay',
+    trustSubtext:
+      'AI development services in Tampa: custom AI and ML software, model and LLM integration, and AI features built into your product, evaluated against real data before launch decisions are made.',
+    heroTrustStats: [
+      { value: '50+ AI & ML Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+      { value: 'Use-Case-First · AI Scoped to a Real Problem', valueClassName: 'text-base md:text-lg' },
+      { value: 'Full-Cycle · Discovery · Data · Build · Launch', valueClassName: 'text-base md:text-lg' },
+      { value: 'Tampa / Tampa Bay · Regional Context', valueClassName: 'text-base md:text-lg' },
+    ],
+    workWithAnswer:
+      'Yes. We work with Tampa and Tampa Bay teams across SaaS and product, finance and fintech, healthcare, cybersecurity, and logistics and maritime, with onsite time by arrangement when needed and feasible.',
+    ctaSubtext:
+      'Tell us where you are with AI: an idea, a stalled demo, or a model you need in production. We will scope it around a real use case for Tampa and Tampa Bay teams.',
+  }),
+  nashville: buildTemplateAIDocumentContent({
+    slug: 'nashville',
+    city: 'Nashville',
+    regionLabel: 'Nashville and Middle Tennessee',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Nashville, helping healthcare, logistics, and product teams ship real AI systems.',
+    trustRegionLabel: 'Nashville / Middle Tennessee',
+    trustSubtext:
+      'AI development services in Nashville: custom AI and ML software, model and LLM integration, and AI features built into your product, evaluated against real data before launch decisions are made.',
+    heroTrustStats: [
+      { value: '50+ AI & ML Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+      { value: 'Use-Case-First · AI Scoped to a Real Problem', valueClassName: 'text-base md:text-lg' },
+      { value: 'Full-Cycle · Discovery · Data · Build · Launch', valueClassName: 'text-base md:text-lg' },
+      { value: 'Nashville / Middle Tennessee · Regional Context', valueClassName: 'text-base md:text-lg' },
+    ],
+    workWithAnswer:
+      'Yes. We work with Nashville and Middle Tennessee teams across SaaS and product, healthcare and health-services, music and entertainment-tech, fintech, and logistics, with onsite time by arrangement when needed and feasible.',
+    ctaSubtext:
+      'Tell us where you are with AI: an idea, a stalled demo, or a model you need in production. We will scope it around a real use case for Nashville and Middle Tennessee teams.',
+  }),
+  raleigh: buildTemplateAIDocumentContent({
+    slug: 'raleigh',
+    city: 'Raleigh',
+    regionLabel: 'Raleigh and Research Triangle',
+    metadataDescription:
+      'Syntecho specializes in AI software development in Raleigh, helping Research Triangle teams build applied AI systems beyond proofs of concept.',
+    trustRegionLabel: 'Raleigh / Research Triangle',
+    trustSubtext:
+      'AI development services in Raleigh: custom AI and ML software, model and LLM integration, and AI features built into your product, evaluated against real data before launch decisions are made.',
+    heroTrustStats: [
+      { value: '50+ AI & ML Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+      { value: 'Use-Case-First · AI Scoped to a Real Problem', valueClassName: 'text-base md:text-lg' },
+      { value: 'Full-Cycle · Discovery · Data · Build · Launch', valueClassName: 'text-base md:text-lg' },
+      { value: 'Raleigh / Research Triangle · Regional Context', valueClassName: 'text-base md:text-lg' },
+    ],
+    workWithAnswer:
+      'Yes. We work with Raleigh and Research Triangle teams across SaaS and product, biotech and life sciences, healthcare, and enterprise software, with onsite time by arrangement when needed and feasible.',
+    ctaSubtext:
+      'Tell us where you are with AI: an idea, a stalled demo, or a model you need in production. We will scope it around a real use case for Raleigh and Research Triangle teams.',
+  }),
+  'west-palm-beach': buildTemplateAIDocumentContent({
+    slug: 'west-palm-beach',
+    city: 'West Palm Beach',
+    regionLabel: 'West Palm Beach and South Florida',
+    metadataDescription:
+      'Syntecho specializes in AI software development in West Palm Beach, helping South Florida businesses deploy practical AI systems and automations.',
+    trustRegionLabel: 'West Palm Beach / South Florida',
+    trustSubtext:
+      'AI development services in West Palm Beach: custom AI and ML software, model and LLM integration, and AI features built into your product, evaluated against real data before launch decisions are made.',
+    heroTrustStats: [
+      { value: '50+ AI & ML Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+      { value: 'Use-Case-First · AI Scoped to a Real Problem', valueClassName: 'text-base md:text-lg' },
+      { value: 'Full-Cycle · Discovery · Data · Build · Launch', valueClassName: 'text-base md:text-lg' },
+      { value: 'West Palm Beach / South Florida · Regional Context', valueClassName: 'text-base md:text-lg' },
+    ],
+    workWithAnswer:
+      'Yes. We work with West Palm Beach and South Florida teams across SaaS and product, finance and wealth-management, healthcare, real estate and proptech, and hospitality, with onsite time by arrangement when needed and feasible.',
+    ctaSubtext:
+      'Tell us where you are with AI: an idea, a stalled demo, or a model you need in production. We will scope it around a real use case for West Palm Beach and South Florida teams.',
+  }),
 }
