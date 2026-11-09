@@ -31,7 +31,7 @@ export type FintechServiceIconKey =
   | 'building-2'
 
 interface FintechServiceCard extends Omit<CityHubServiceCard, 'icon'> {
-  icon: FintechServiceIconKey
+  icon: FintechServiceIconKey | CityHubServiceCard['icon']
 }
 
 const fintechServiceIcons = {
@@ -98,7 +98,7 @@ export function FintechSoftwareDevelopmentPage({
 }) {
   const services = config.services.items.map((service) => ({
     ...service,
-    icon: fintechServiceIcons[service.icon],
+    icon: typeof service.icon === 'string' ? fintechServiceIcons[service.icon] : service.icon,
   }))
 
   return (
