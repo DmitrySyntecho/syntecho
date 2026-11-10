@@ -40,12 +40,14 @@ export interface ITSecurityServicesPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   painPoints: {
     title: string
     description: string
     items: CityHubPainPoint[]
+    footer?: string
   }
   services: {
     title: string
@@ -58,10 +60,12 @@ export interface ITSecurityServicesPageConfig {
   }
   process: {
     title: string
+    description?: string
     steps: CityHubProcessStep[]
   }
   techStack: {
     title: string
+    description?: string
     tabs: CityHubTechTab[]
   }
   caseStudy?: CityHubCaseStudiesProps
@@ -85,7 +89,7 @@ export function ITSecurityServicesPage({ config }: { config: ITSecurityServicesP
         title={config.painPoints.title}
         description={config.painPoints.description}
         items={config.painPoints.items}
-        footer=""
+        footer={config.painPoints.footer ?? ''}
       />
       <CityHubServices
         title={config.services.title}
@@ -96,8 +100,16 @@ export function ITSecurityServicesPage({ config }: { config: ITSecurityServicesP
         title={config.differentiators.title}
         items={config.differentiators.items}
       />
-      <CityHubProcess title={config.process.title} steps={config.process.steps} />
-      <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
+      <CityHubProcess
+        title={config.process.title}
+        description={config.process.description}
+        steps={config.process.steps}
+      />
+      <CityHubTechStack
+        title={config.techStack.title}
+        description={config.techStack.description}
+        tabs={config.techStack.tabs}
+      />
       {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       <section className="border-t border-border/30 py-20">

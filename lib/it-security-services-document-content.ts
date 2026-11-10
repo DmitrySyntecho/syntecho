@@ -107,11 +107,917 @@ const caseStudiesBlock = {
   ctaLabel: 'View Case Studies',
 } satisfies NonNullable<ITSecurityServicesPageConfig['caseStudy']>;
 
+const cityTrustStats = [
+  { value: '50+  Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
+  { value: 'Monitoring & Incident Response', valueClassName: 'text-base md:text-lg' },
+  { value: 'End-to-End  Monitoring · Endpoint · Pentest · IR', valueClassName: 'text-base md:text-lg' },
+  { value: 'Compliance-Aware  SOC 2 · HIPAA · PCI DSS', valueClassName: 'text-base md:text-lg' },
+];
+
+function securityServices(citySlug: string, cityName: string) {
+  return [
+    {
+      title: 'IT Consulting',
+      description: 'Assess technology risks and define security priorities, infrastructure improvements, and a practical modernization roadmap.',
+      href: `/it-consulting/${citySlug}`,
+      icon: Briefcase,
+    },
+    {
+      title: 'IT Services',
+      description: 'Maintain secure infrastructure, business applications, integrations, monitoring, and everyday technology operations.',
+      href: `/it-services/${citySlug}`,
+      icon: LifeBuoy,
+    },
+    {
+      title: 'Cloud Migration',
+      description: 'Move applications and data to secure, scalable cloud environments with appropriate access and protection controls.',
+      href: `/cloud-migration/${citySlug}`,
+      icon: Cloud,
+    },
+    {
+      title: 'Enterprise Software Development',
+      description: 'Build organization-wide systems with security, reliability, and data protection integrated into their architecture.',
+      href: `/enterprise-software-development/${citySlug}`,
+      icon: Building2,
+    },
+    {
+      title: 'Software Consulting',
+      description: 'Plan secure application architecture, modernization initiatives, technical requirements, and implementation strategies.',
+      href: `/software-consulting/${citySlug}`,
+      icon: Briefcase,
+    },
+    {
+      title: 'IT Outsourcing',
+      description: `Extend internal teams with specialists who can maintain, monitor, and improve secure business technology systems for ${cityName.toLowerCase()} organizations.`,
+      href: `/it-outsourcing/${citySlug}`,
+      icon: Briefcase,
+    },
+  ];
+}
+
+function securityTechStack(config: {
+  description: string;
+  monitoring: string[];
+  endpoint: string[];
+  identity: string[];
+  vuln: string[];
+  incident: string[];
+  compliance: string[];
+}) {
+  return {
+    title: 'Tools and Practices',
+    description: config.description,
+    tabs: [
+      { label: 'Monitoring', items: config.monitoring },
+      { label: 'Endpoint / Network', items: config.endpoint },
+      { label: 'Identity / Access', items: config.identity },
+      { label: 'Vuln Mgmt / Pentest', items: config.vuln },
+      { label: 'Incident Response', items: config.incident },
+      { label: 'Compliance', items: config.compliance },
+    ],
+  };
+}
+
 function buildPage(config: ITSecurityServicesPageConfig): ITSecurityServicesPageConfig {
   return config;
 }
 
 export const itSecurityServicesCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'IT Security Services in Orlando',
+      badge: 'IT Security Services · Orlando',
+      heading: 'IT Security Services in Orlando',
+      description:
+        'Most small IT teams can keep systems running. Monitoring them and answering a customer\'s security questionnaire is a different job. Syntecho is an Orlando IT security company that runs monitoring and responds to incidents, so your security program does not depend on a stretched team.',
+      bullets: [
+        'Managed security and monitoring, with coverage and escalation defined in the SLA',
+        'Endpoint and network protection, plus vulnerability management that tracks known gaps through remediation',
+        'Incident response and compliance support',
+      ],
+      ctaLabel,
+      ctaMicrocopy: 'IT security',
+      trustStats: cityTrustStats,
+      trustSummary:
+        'Security is risk reduction, not a promise. We aim to find problems early, contain them quickly, and provide evidence you can review.',
+    },
+    trustLine:
+      'Access to your systems and data is defined in the contract, with a DPA or BAA where required.',
+    painPoints: {
+      title: 'Where Security Gaps Open Up',
+      description:
+        'Picture a 90-person software firm whose customer asks for evidence of security controls and ongoing monitoring before renewal. The firm\'s two-person IT team runs antivirus and backups well, but no one consistently reviews alerts outside normal hours. A phishing incident last year took two days to understand. The work is good. The firm cannot yet prove its security posture.',
+      items: [
+        {
+          title: 'Limited monitoring coverage.',
+          description: 'Attacks do not keep business hours, so gaps in coverage can leave suspicious activity unreviewed.',
+        },
+        {
+          title: 'Vulnerabilities go unpatched.',
+          description: 'Scans find issues, but without a managed process the same findings show up again next quarter.',
+        },
+        {
+          title: 'No incident response plan.',
+          description: 'When something happens, people improvise, so containment is slow and the facts get lost.',
+        },
+        {
+          title: 'Compliance is unproven.',
+          description: 'A customer or auditor asks for evidence, and the answers live in a few people\'s memory rather than in documented controls.',
+        },
+      ],
+      footer:
+        'IT security in Orlando works best as a routine: defined monitoring coverage and a response plan people have practiced.',
+    },
+    services: {
+      title: 'Cybersecurity & Technology Services in Orlando',
+      description:
+        'Beyond IT security services — the consulting, managed support, cloud, enterprise, software, and outsourcing capabilities that help Orlando businesses protect and modernize their technology environments.',
+      items: securityServices('orlando', 'Orlando'),
+    },
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Orlando IT Security Company',
+          description:
+            'Monitoring and remediation sit with one team, so findings can be tracked through remediation by the same delivery process.',
+        },
+        {
+          title: 'Monitoring Coverage',
+          description: 'Monitoring coverage and escalation rules are agreed in advance.',
+        },
+        {
+          title: 'Compliance-Aware',
+          description:
+            'Controls and evidence are organized for SOC 2, HIPAA, or PCI DSS reviews. Your auditor makes the final call.',
+        },
+        {
+          title: 'Incident Support',
+          description: 'On-site help during an incident can be arranged when it is included in the contract.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'Our IT security process in Orlando has five stages, each ending with a deliverable you can review.',
+      steps: [
+        {
+          number: '01',
+          title: 'Security Assessment',
+          description: 'We review current controls and the risks that matter most to your business. Deliverable: assessment and prioritized findings.',
+        },
+        {
+          number: '02',
+          title: 'Plan & Prioritize',
+          description: 'We rank fixes and monitoring needs by risk and define owners and dates. Deliverable: security plan and roadmap.',
+        },
+        {
+          number: '03',
+          title: 'Deploy & Harden',
+          description: 'We deploy monitoring and address prioritized gaps. Deliverable: deployed controls.',
+        },
+        {
+          number: '04',
+          title: 'Monitor & Respond',
+          description: 'Monitoring and incident response run under the agreed SLA. Deliverable: monitoring with regular reports.',
+        },
+        {
+          number: '05',
+          title: 'Review & Improve',
+          description: 'We periodically re-test and update controls as threats and systems change. Deliverable: review and updated posture.',
+        },
+      ],
+    },
+    techStack: securityTechStack({
+      description: 'These are the security tools and practices we work with, selected to fit your environment.',
+      monitoring: ['SIEM', 'EDR/XDR', 'alert triage'],
+      endpoint: ['EDR such as CrowdStrike or SentinelOne', 'firewalls', 'NDR'],
+      identity: ['SSO', 'MFA', 'IAM with Okta or Microsoft Entra', 'zero-trust access'],
+      vuln: ['Scanning', 'penetration testing', 'patch management', 'remediation tracking'],
+      incident: ['Containment', 'forensics', 'recovery', 'written playbooks'],
+      compliance: ['SOC 2', 'HIPAA', 'PCI DSS assessments', 'evidence and audit support'],
+    }),
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does security work include, and how is it different from IT support or outsourcing?',
+          answer:
+            'Security work focuses only on protection: managed security, monitoring, endpoint and network security, vulnerability management, incident response, and compliance assessments. IT support covers general IT and help desk, IT outsourcing is a way to hand over IT functions, and IT consulting is advice and planning.',
+        },
+        {
+          question: 'What security services do you offer?',
+          answer:
+            'Managed security, monitoring, endpoint and network protection, vulnerability management and penetration testing, incident response, and security and compliance assessments. You can take the full set or start with one.',
+        },
+        {
+          question: 'Do you guarantee we will not be breached?',
+          answer:
+            'No. No provider can guarantee that. Security reduces risk and improves how quickly issues can be identified and addressed. We monitor systems and respond according to the agreed coverage and response process.',
+        },
+        {
+          question: 'Can you make us SOC 2, HIPAA, or PCI compliant?',
+          answer:
+            'We cannot promise compliance because it depends on your own processes and your auditor\'s judgment. We help implement controls, organize evidence, and work with your legal and audit contacts as you prepare for review.',
+        },
+        {
+          question: 'Do you offer managed monitoring and incident response?',
+          answer:
+            'Yes. Monitoring coverage and incident response follow the agreed SLA and written playbooks for containment and recovery. Coverage and response times are defined in the SLA.',
+        },
+        {
+          question: 'Do you work with local companies?',
+          answer:
+            'Yes. We work with SMBs and mid-market companies across Central Florida in healthcare, financial services, professional services, and other industries. On-site help during an incident can be arranged.',
+        },
+        {
+          question: 'Can you take over security from our current provider or IT team?',
+          answer:
+            'Yes. We start with an assessment, then take over monitoring and controls in stages with your current team so responsibilities remain clear throughout the handover.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a security assessment of your current environment. We then rank the findings, agree on a remediation plan, and deploy monitoring according to the agreed scope.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Secure Your Business in Orlando',
+      description:
+        'Tell us where you stand, whether you have no monitoring yet or a customer is asking for evidence. We will start with an assessment.',
+      ctaLabel,
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'IT Security Services in Tampa',
+      badge: 'IT Security Services · Tampa',
+      heading: 'IT Security Services in Tampa',
+      description:
+        'Many companies only learn how their security works when something goes wrong or when an insurer\'s renewal questionnaire asks for evidence. Syntecho provides monitoring and incident response for businesses that need answers before either happens, not after.',
+      bullets: [
+        'Managed security and monitoring, with coverage and escalation defined in the SLA',
+        'Endpoint protection and email security designed around common attack paths',
+        'Incident response and evidence for insurer or auditor reviews',
+      ],
+      ctaLabel,
+      ctaMicrocopy: 'IT security',
+      trustStats: cityTrustStats,
+      trustSummary:
+        'Our IT security services in Tampa cover monitoring and incident response first, because those are what most companies are missing.',
+    },
+    trustLine:
+      'As a Tampa IT security company, we focus on reducing risk and improving response time, not on promises that breaches will not happen.',
+    painPoints: {
+      title: 'Where Security Gaps Open Up',
+      description:
+        'Picture a 70-person insurance agency. An attacker gets into one producer\'s mailbox and sends a client altered payment instructions. A phone call catches the issue before money moves. Then the harder questions arrive: how long was the attacker inside, and what else did they read? Mailbox logs only go back a week. Two months later, the carrier\'s cyber insurance renewal asks whether MFA and monitoring are in place, and the honest answer is only partly.',
+      items: [
+        {
+          title: 'Limited monitoring coverage.',
+          description: 'Suspicious sign-ins can go unreviewed when monitoring coverage is not clearly defined.',
+        },
+        {
+          title: 'Vulnerabilities go unpatched.',
+          description: 'Known issues stay open because patching competes with every other IT task.',
+        },
+        {
+          title: 'No incident response plan.',
+          description: 'When an incident occurs, the team improvises, and evidence needed later can be lost early.',
+        },
+        {
+          title: 'Compliance is unproven.',
+          description: 'Questionnaires from insurers or auditors get answered from memory instead of records.',
+        },
+      ],
+      footer:
+        'Most of these gaps are addressed through consistent routine work: defined monitoring coverage and a response plan that has been tested.',
+    },
+    services: {
+      title: 'Cybersecurity & Technology Services in Tampa',
+      description:
+        'Beyond IT security services — the consulting, managed support, cloud, enterprise, software, and outsourcing capabilities that help Tampa businesses protect and modernize their technology environments.',
+      items: securityServices('tampa', 'Tampa'),
+    },
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'A Tampa IT Security Company',
+          description:
+            'Monitoring and incident response sit with one team, so alerts and follow-up actions can be handled through the same delivery process.',
+        },
+        { title: 'Monitoring Coverage', description: 'Monitoring coverage and escalation rules are agreed in advance.' },
+        {
+          title: 'Compliance-Aware',
+          description:
+            'Controls and records are organized for SOC 2, HIPAA, or PCI DSS reviews. The auditor makes the final call.',
+        },
+        {
+          title: 'Incident Support',
+          description: 'On-site help during an incident can be arranged when it is included in the contract.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, each ending with a deliverable you can review and share with leadership.',
+      steps: [
+        {
+          number: '01',
+          title: 'Security Assessment',
+          description: 'We review current controls and the gaps that matter most to your business. Deliverable: assessment and prioritized findings.',
+        },
+        {
+          number: '02',
+          title: 'Plan & Prioritize',
+          description: 'We rank fixes by risk and define owners and target dates. Deliverable: security plan and roadmap.',
+        },
+        {
+          number: '03',
+          title: 'Deploy & Harden',
+          description: 'We deploy monitoring and address the most urgent gaps first. Deliverable: deployed controls.',
+        },
+        {
+          number: '04',
+          title: 'Monitor & Respond',
+          description: 'Monitoring and incident response run under the agreed SLA. Deliverable: monitoring with regular reports.',
+        },
+        {
+          number: '05',
+          title: 'Review & Improve',
+          description: 'We re-test on a schedule and update controls as your systems change. Deliverable: review and updated posture.',
+        },
+      ],
+    },
+    techStack: securityTechStack({
+      description: 'We select tools to fit your environment and keep what already works.',
+      monitoring: ['SIEM', 'EDR/XDR', 'alert triage'],
+      endpoint: ['EDR such as CrowdStrike or SentinelOne', 'firewalls', 'NDR'],
+      identity: ['SSO', 'MFA', 'conditional access with Okta or Microsoft Entra'],
+      vuln: ['Scanning', 'penetration testing', 'patch management', 'remediation tracking'],
+      incident: ['Containment', 'forensics', 'log retention', 'written playbooks'],
+      compliance: ['SOC 2', 'HIPAA', 'PCI DSS assessments', 'evidence and audit support'],
+    }),
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does a security provider do, and how is it different from IT support or outsourcing?',
+          answer:
+            'A security provider focuses on protection: managed security, monitoring, endpoint and network security, vulnerability management, incident response, and compliance assessments. IT support handles general IT and help desk, IT outsourcing is a way to hand over IT functions, and IT consulting is advice and planning.',
+        },
+        {
+          question: 'What security services do you offer?',
+          answer:
+            'Managed security, monitoring, endpoint and network protection, vulnerability management and penetration testing, incident response, and security and compliance assessments. Many clients start with monitoring and add other services over time.',
+        },
+        {
+          question: 'Do you guarantee we will not be breached?',
+          answer:
+            'No. No provider can guarantee that. Security reduces risk and improves how quickly issues can be identified and addressed. We monitor systems and respond according to the agreed coverage and response process.',
+        },
+        {
+          question: 'Can you make us SOC 2, HIPAA, or PCI compliant?',
+          answer:
+            'Compliance depends on your own processes and your auditor\'s judgment, so we cannot promise it. We help implement controls, organize evidence, and work with your legal and audit contacts as you prepare for review.',
+        },
+        {
+          question: 'Do you offer managed monitoring and incident response?',
+          answer:
+            'Yes. Monitoring coverage and incident response follow the agreed SLA and written playbooks for containment and recovery. Coverage and response times are defined in the SLA.',
+        },
+        {
+          question: 'Do you work with local companies?',
+          answer:
+            'Yes. We work with SMB and mid-market companies across Tampa Bay in insurance and financial services, healthcare, real estate and title, and professional services. On-site help during an incident can be arranged.',
+        },
+        {
+          question: 'Can you take over security from our current provider or IT team?',
+          answer:
+            'Yes. We start with an assessment and take over monitoring and controls in stages alongside your current team so responsibilities remain clear throughout the transition.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a security assessment of your current environment. We then rank the findings, agree on a remediation plan, and deploy monitoring according to the agreed scope.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Secure Your Business in Tampa',
+      description:
+        'Tell us where you stand, whether you are recovering from an incident or facing a renewal questionnaire. We will start with an assessment and define the next steps from there.',
+      ctaLabel,
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'IT Security Services in Raleigh',
+      badge: 'IT Security Services · Raleigh',
+      heading: 'IT Security Services in Raleigh',
+      description:
+        'For a growing software company, the first serious security question often comes from a customer asking for a SOC 2 report. Syntecho is a Raleigh IT security company that sets up monitoring and incident response so you can answer security reviews with records instead of promises.',
+      bullets: [
+        'Managed security and monitoring across your cloud accounts and devices, with coverage defined in the SLA',
+        'Penetration testing and vulnerability management with findings tracked through remediation',
+        'Incident response and SOC 2 readiness support',
+      ],
+      ctaLabel,
+      ctaMicrocopy: 'IT security',
+      trustStats: cityTrustStats,
+      trustSummary:
+        'IT security in Raleigh for teams that ship software quickly and cannot stop to build a security department.',
+    },
+    trustLine:
+      'We focus on reducing risk and improving response time. No provider can guarantee that a breach will never happen.',
+    painPoints: {
+      title: 'Where Security Gaps Open Up',
+      description:
+        'Picture a 45-person SaaS company selling to hospitals and pharmaceutical companies. An enterprise prospect sends a 300-question security review and asks for a SOC 2 Type II report. The engineers run AWS well, but no one clearly owns security. There has never been a penetration test, and cloud alerts land in a channel people have muted. The deal stalls for a quarter while the team pieces together answers.',
+      items: [
+        {
+          title: 'Limited monitoring coverage.',
+          description: 'Cloud and identity alerts can pile up unread, making real warnings harder to distinguish from routine alerts.',
+        },
+        {
+          title: 'Vulnerabilities go unpatched.',
+          description: 'Dependency and infrastructure findings sit in a backlog behind feature work.',
+        },
+        {
+          title: 'No incident response plan.',
+          description: 'If an access key leaks, no one has documented who rotates what or in which order.',
+        },
+        {
+          title: 'Compliance is unproven.',
+          description: 'Security reviews from customers get answered by whoever has time, and the answers change each time.',
+        },
+      ],
+      footer:
+        'Enterprise buyers want evidence that security is being handled systematically. That comes from routine security work with records to support it.',
+    },
+    services: {
+      title: 'Cybersecurity & Technology Services in Raleigh',
+      description:
+        'Beyond IT security services — the consulting, managed support, cloud, enterprise, software, and outsourcing capabilities that help Raleigh businesses protect and modernize their technology environments.',
+      items: securityServices('raleigh', 'Raleigh'),
+    },
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'A Raleigh IT Security Company',
+          description:
+            'Testing and monitoring sit with one team, so findings from a penetration test can inform monitoring and remediation.',
+        },
+        {
+          title: 'Monitoring Coverage',
+          description: 'Monitoring coverage and escalation paths are agreed with your engineering lead.',
+        },
+        {
+          title: 'Compliance-Aware',
+          description:
+            'Controls and evidence are organized for SOC 2 audits and HIPAA or PCI DSS reviews. The auditor makes the final determination.',
+        },
+        {
+          title: 'Built for Engineering Teams',
+          description:
+            'We work in your cloud consoles and ticketing tools, and findings are documented as issues your developers can act on.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, each ending with a deliverable your leadership and customer reviewers can read.',
+      steps: [
+        {
+          number: '01',
+          title: 'Security Assessment',
+          description: 'We review cloud accounts and identity setup, starting with the gaps a customer review would identify first. Deliverable: assessment and prioritized findings.',
+        },
+        {
+          number: '02',
+          title: 'Plan & Prioritize',
+          description: 'We rank fixes by risk and by upcoming audit requirements. Deliverable: security plan and roadmap.',
+        },
+        {
+          number: '03',
+          title: 'Deploy & Harden',
+          description: 'We connect monitoring and address the most urgent findings. Deliverable: deployed controls.',
+        },
+        {
+          number: '04',
+          title: 'Monitor & Respond',
+          description: 'Monitoring and incident response run under the agreed SLA. Deliverable: monitoring with regular reports.',
+        },
+        {
+          number: '05',
+          title: 'Review & Improve',
+          description: 'We periodically retest and update controls as your product and infrastructure change. Deliverable: review and updated posture.',
+        },
+      ],
+    },
+    techStack: securityTechStack({
+      description: 'Our IT security services in Raleigh work with the cloud platforms and tools your team already uses.',
+      monitoring: ['SIEM', 'cloud security posture monitoring', 'alert triage'],
+      endpoint: ['EDR such as CrowdStrike or SentinelOne', 'firewalls', 'network monitoring'],
+      identity: ['SSO', 'MFA', 'least-privilege access with Okta or Microsoft Entra'],
+      vuln: ['Application and cloud pentesting', 'dependency scanning', 'remediation tracking'],
+      incident: ['Containment', 'forensics', 'key rotation', 'written playbooks'],
+      compliance: ['SOC 2', 'HIPAA', 'PCI DSS readiness', 'evidence collection', 'audit support'],
+    }),
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does a managed security provider cover, and how is that different from IT support or outsourcing?',
+          answer:
+            'It covers protection only: managed security, monitoring, endpoint and network security, vulnerability management, incident response, and compliance assessments. IT support handles general IT and help desk, IT outsourcing hands over IT functions as a whole, and IT consulting covers advice and planning.',
+        },
+        {
+          question: 'What security services do you offer?',
+          answer:
+            'Managed security, monitoring, endpoint and network protection, vulnerability management and penetration testing, incident response, and security and compliance assessments. Software companies often start with a pen test and SOC 2 readiness.',
+        },
+        {
+          question: 'Do you guarantee we will not be breached?',
+          answer:
+            'No. No provider can guarantee that. Security reduces risk and improves how quickly issues can be identified and contained. We monitor systems and respond according to the agreed coverage and response process.',
+        },
+        {
+          question: 'Can you make us SOC 2, HIPAA, or PCI compliant?',
+          answer:
+            'We cannot promise compliance because it depends on your processes and the auditor\'s findings. We help implement controls, organize evidence, and work with your audit firm and legal counsel as you prepare for review.',
+        },
+        {
+          question: 'Do you offer managed monitoring and incident response?',
+          answer:
+            'Yes. Monitoring coverage and incident response follow the agreed SLA and written playbooks for containment and recovery. Coverage and response times are defined in the SLA.',
+        },
+        {
+          question: 'Do you work with local companies?',
+          answer:
+            'Yes. We work with startups and mid-market companies across the Research Triangle in SaaS and tech, life sciences, healthcare, and financial services. On-site help during an incident can be arranged.',
+        },
+        {
+          question: 'Can you take over security from our current provider or IT team?',
+          answer:
+            'Yes. We start with an assessment, then take over monitoring and controls in stages with your current team so responsibilities remain clear throughout the transition.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a security assessment of your current environment, followed by a prioritized remediation plan.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Secure Your Business in Raleigh',
+      description:
+        'Tell us where you stand, whether a customer review is waiting or you have never had a penetration test. We will start with an assessment.',
+      ctaLabel,
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'IT Security Services in Nashville',
+      badge: 'IT Security Services · Nashville',
+      heading: 'IT Security Services in Nashville',
+      description:
+        'Most growing companies do not have anyone watching their systems overnight, and few have tested whether their backups actually restore. Syntecho is a Nashville IT security company that provides monitoring and incident response, so your security program does not depend on a stretched IT team.',
+      bullets: [
+        'Managed security and monitoring, with coverage and escalation defined in the SLA',
+        'Endpoint and network protection, plus vulnerability management that tracks known gaps through remediation',
+        'Incident response and HIPAA compliance support',
+      ],
+      ctaLabel,
+      ctaMicrocopy: 'IT security',
+      trustStats: cityTrustStats,
+      trustSummary:
+        'Monitoring and recovery are addressed early in the engagement because clients and auditors often ask about them first.',
+    },
+    trustLine:
+      'Monitoring coverage and response expectations are defined in the SLA, with escalation handled according to the agreed process.',
+    painPoints: {
+      title: 'Where Security Gaps Open Up',
+      description:
+        'Picture a medical billing company that processes claims for 40 physician practices. A ransomware attack on a similar firm in the region makes the news, and within a week three clients send vendor risk questionnaires. The company\'s HIPAA risk analysis is three years old. Backups run every night, but no one has tried a full restore. Those are among the first questions on every form.',
+      items: [
+        {
+          title: 'No one watching after hours.',
+          description: 'Server and firewall alerts land in an inbox that only gets read during business hours.',
+        },
+        {
+          title: 'Vulnerabilities go unpatched.',
+          description: 'Older billing servers wait for a maintenance window that keeps getting pushed back.',
+        },
+        {
+          title: 'No incident response plan.',
+          description: 'A backup exists, but no one has documented who restores what or how long it would take.',
+        },
+        {
+          title: 'Compliance is unproven.',
+          description: 'Policies and risk analyses describe a setup that changed two upgrades ago.',
+        },
+      ],
+      footer:
+        'IT security in Nashville comes down to routine work done on schedule, from defined monitoring coverage to restores tested before anyone needs them.',
+    },
+    services: {
+      title: 'Cybersecurity & Technology Services in Nashville',
+      description:
+        'Beyond IT security services — the consulting, managed support, cloud, enterprise, software, and outsourcing capabilities that help Nashville businesses protect and modernize their technology environments.',
+      items: securityServices('nashville', 'Nashville'),
+    },
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An IT Security Company in Nashville',
+          description:
+            'Monitoring and incident response sit with one team, so alerts, containment, and recovery can be handled through the same delivery process.',
+        },
+        { title: 'Monitoring Coverage', description: 'Monitoring coverage and escalation rules are agreed in advance.' },
+        {
+          title: 'Compliance-Aware',
+          description:
+            'Controls and records are organized for HIPAA reviews and SOC 2 audits. The auditor makes the final determination.',
+        },
+        {
+          title: 'Incident Support',
+          description: 'On-site help during an incident can be arranged when it is included in the contract.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'Our IT security process in Nashville has five stages, each ending with a deliverable you can share.',
+      steps: [
+        {
+          number: '01',
+          title: 'Security Assessment',
+          description: 'We review current controls and the gaps that matter most to your business. Deliverable: assessment and prioritized findings.',
+        },
+        {
+          number: '02',
+          title: 'Plan & Prioritize',
+          description: 'We rank remediation and monitoring needs by risk and define owners and dates. Deliverable: security plan and roadmap.',
+        },
+        {
+          number: '03',
+          title: 'Deploy & Harden',
+          description: 'We connect monitoring and address the most urgent gaps first. Deliverable: deployed controls.',
+        },
+        {
+          number: '04',
+          title: 'Monitor & Respond',
+          description: 'Monitoring and incident response run under the agreed SLA. Deliverable: monitoring with regular reports.',
+        },
+        {
+          number: '05',
+          title: 'Review & Improve',
+          description: 'We periodically retest and update the risk analysis as your systems change. Deliverable: review and updated posture.',
+        },
+      ],
+    },
+    techStack: securityTechStack({
+      description: 'These are the security tools and practices we work with, selected to fit your environment.',
+      monitoring: ['SIEM', 'EDR/XDR', 'alert triage'],
+      endpoint: ['EDR such as CrowdStrike or SentinelOne', 'firewalls', 'NDR'],
+      identity: ['SSO', 'MFA', 'IAM with Okta or Microsoft Entra', 'zero-trust access'],
+      vuln: ['Scanning', 'penetration testing', 'patch management', 'remediation tracking'],
+      incident: ['Containment', 'forensics', 'immutable backups', 'restore testing', 'playbooks'],
+      compliance: ['HIPAA risk analysis', 'SOC 2', 'PCI DSS assessments', 'evidence and audit support'],
+    }),
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does managed security include, and how is it different from IT support or outsourcing?',
+          answer:
+            'Managed security covers protection only: monitoring, endpoint and network security, vulnerability management, incident response, and compliance assessments. IT support handles general IT and help desk, IT outsourcing hands over IT functions as a whole, and IT consulting covers advice and planning. Security reduces risk; it cannot eliminate it.',
+        },
+        {
+          question: 'What security services do you offer?',
+          answer:
+            'Managed security, monitoring, endpoint and network protection, vulnerability management and penetration testing, incident response, and security and compliance assessments. You can take the full set or start with one.',
+        },
+        {
+          question: 'Do you guarantee we will not be breached?',
+          answer:
+            'No. No provider can guarantee that. Security reduces risk and improves how quickly issues can be identified and contained. We monitor systems and respond according to the agreed coverage and response process.',
+        },
+        {
+          question: 'Can you make us SOC 2, HIPAA, or PCI compliant?',
+          answer:
+            'We cannot guarantee compliance because it depends on your processes and your auditor\'s judgment. We help implement controls, organize evidence, and work with your legal and audit contacts as you prepare for review.',
+        },
+        {
+          question: 'Do you offer managed monitoring and incident response?',
+          answer:
+            'Yes. Monitoring coverage and incident response follow the agreed SLA and written playbooks for containment and recovery. Coverage and response times are defined in the SLA.',
+        },
+        {
+          question: 'Do you work with Nashville companies?',
+          answer:
+            'Yes. We work with SMB and mid-market companies across Middle Tennessee in healthcare and health tech, financial services, logistics, and professional services. On-site help during an incident can be arranged.',
+        },
+        {
+          question: 'Can you take over security from our current provider or IT team?',
+          answer:
+            'Yes. We start with an assessment, then take over monitoring and controls in stages with your current team so responsibilities remain clear throughout the transition.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a security assessment of your current environment. We then rank the findings, agree on a remediation plan, and deploy monitoring according to the agreed scope.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Secure Your Business in Nashville',
+      description:
+        'Tell us where you stand, whether you have no monitoring yet or a client\'s questionnaire is waiting. We will start with an assessment.',
+      ctaLabel,
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'IT Security Services in West Palm Beach',
+      badge: 'IT Security Services · West Palm Beach',
+      heading: 'IT Security Services in West Palm Beach',
+      description:
+        'In a small firm that manages large sums, the weak point is rarely the server. It is the laptop on a hotel network or the account a former employee still holds. Syntecho monitors those risks and responds according to the agreed coverage and response process.',
+      bullets: [
+        'Managed security and monitoring of accounts and sign-ins, with coverage defined in the SLA',
+        'Endpoint protection for laptops and phones wherever your people work',
+        'Incident response and compliance support from our downtown West Palm Beach office',
+      ],
+      ctaLabel,
+      ctaMicrocopy: 'IT security',
+      trustStats: cityTrustStats,
+      trustSummary:
+        'We focus on identity and devices first because that is where attacks on small, high-value firms often begin.',
+    },
+    trustLine:
+      'As a West Palm Beach IT security company, we focus on reducing risk and improving response time. We do not promise that nothing will ever get through.',
+    painPoints: {
+      title: 'Where Security Gaps Open Up',
+      description:
+        'Picture a family office with a dozen staff who split the year between Palm Beach and New York. Accounts at three custodians are accessed from laptops and phones, sometimes over hotel Wi-Fi. The outside accountant sends statements from a personal email address. During a routine review, the office finds that an assistant who left six months ago can still sign in to the shared drive. Nothing has gone wrong yet, but no one can say for sure.',
+      items: [
+        {
+          title: 'No one watching after hours.',
+          description: 'Sign-ins from new countries or devices go unnoticed until someone happens to check.',
+        },
+        {
+          title: 'Vulnerabilities go unpatched.',
+          description: 'Laptops and phones miss updates for weeks when people are traveling.',
+        },
+        {
+          title: 'No incident response plan.',
+          description: 'If a principal\'s email is compromised, there is no agreed first call or first step.',
+        },
+        {
+          title: 'Compliance is unproven.',
+          description: 'Access reviews and offboarding records exist mostly as intentions.',
+        },
+      ],
+      footer:
+        'The fix is consistent security discipline: accounts reviewed on schedule and a response plan the whole office knows.',
+    },
+    services: {
+      title: 'Cybersecurity & Technology Services in West Palm Beach',
+      description:
+        'Beyond IT security services — the consulting, managed support, cloud, enterprise, software, and outsourcing capabilities that help West Palm Beach businesses protect and modernize their technology environments.',
+      items: securityServices('west-palm-beach', 'West Palm Beach'),
+    },
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'A West Palm Beach IT Security Company',
+          description:
+            'Monitoring and incident response sit with one team, so unusual sign-ins and follow-up actions can be handled through the same delivery process.',
+        },
+        {
+          title: 'Monitoring Coverage',
+          description: 'Monitoring coverage and escalation rules are agreed in advance, including coverage outside normal business hours when included in the SLA.',
+        },
+        {
+          title: 'Compliance-Aware',
+          description:
+            'Access reviews and records are organized in a form auditors and clients can review. The final determination remains with them.',
+        },
+        {
+          title: 'A Local Partner',
+          description: 'Our office is downtown, and in-person help during an incident can be written into the contract.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'Our IT security process in West Palm Beach has five stages, each ending with a deliverable you can review.',
+      steps: [
+        {
+          number: '01',
+          title: 'Security Assessment',
+          description: 'We review who has access to what and from which devices. Deliverable: assessment and prioritized findings.',
+        },
+        {
+          number: '02',
+          title: 'Plan & Prioritize',
+          description: 'We rank fixes by risk and define owners and target dates. Deliverable: security plan and roadmap.',
+        },
+        {
+          number: '03',
+          title: 'Deploy & Harden',
+          description: 'We connect monitoring and address stale accounts. Deliverable: deployed controls.',
+        },
+        {
+          number: '04',
+          title: 'Monitor & Respond',
+          description: 'Monitoring and incident response run under the agreed SLA. Deliverable: monitoring with regular reports.',
+        },
+        {
+          number: '05',
+          title: 'Review & Improve',
+          description: 'We perform scheduled access reviews and periodic retests as staff and vendors change. Deliverable: review and updated posture.',
+        },
+      ],
+    },
+    techStack: securityTechStack({
+      description: 'We select tools to fit how your office works, including travel and personal devices.',
+      monitoring: ['SIEM', 'EDR/XDR', 'alert triage'],
+      endpoint: ['EDR such as CrowdStrike or SentinelOne', 'mobile device management', 'firewalls'],
+      identity: ['SSO', 'phishing-resistant MFA', 'conditional access with Okta or Microsoft Entra'],
+      vuln: ['Scanning', 'penetration testing', 'patch management', 'access reviews'],
+      incident: ['Account lockdown', 'forensics', 'recovery', 'written playbooks'],
+      compliance: ['SOC 2', 'HIPAA', 'PCI DSS assessments', 'evidence and audit support'],
+    }),
+    caseStudy: caseStudiesBlock,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does a security provider cover, and how is it different from IT support or outsourcing?',
+          answer:
+            'A security provider covers protection only: managed security, monitoring, endpoint and network security, vulnerability management, incident response, and compliance assessments. IT support handles general IT and help desk, IT outsourcing hands over IT functions as a whole, and IT consulting is advice and planning.',
+        },
+        {
+          question: 'What security services do you offer?',
+          answer:
+            'Managed security, monitoring, endpoint and network protection, vulnerability management and penetration testing, incident response, and security and compliance assessments. Small firms often start with monitoring and an access review.',
+        },
+        {
+          question: 'Do you guarantee we will not be breached?',
+          answer:
+            'No. No provider can guarantee that. Security reduces risk and improves how quickly issues can be identified and addressed. We monitor accounts and devices and respond according to the agreed coverage and response process.',
+        },
+        {
+          question: 'Can you make us SOC 2, HIPAA, or PCI compliant?',
+          answer:
+            'We cannot promise compliance because it depends on your processes and your auditor\'s judgment. We help implement controls, organize records, and work with your compliance and legal contacts as you prepare for review.',
+        },
+        {
+          question: 'Do you offer managed monitoring and incident response?',
+          answer:
+            'Yes. Monitoring coverage and incident response follow the agreed SLA and written playbooks for containment and recovery. Coverage and response times are defined in the SLA.',
+        },
+        {
+          question: 'Do you work with local companies?',
+          answer:
+            'Yes. Our office is in downtown West Palm Beach, and we work with firms across South Florida in wealth management and family offices, financial services, healthcare, and professional services. In-person help can be arranged.',
+        },
+        {
+          question: 'Can you take over security from our current provider or IT team?',
+          answer:
+            'Yes. We start with an assessment and take over monitoring and controls in stages alongside your current team so responsibilities remain clear throughout the transition.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with an assessment of who has access to what. We then rank the findings, agree on a remediation plan, and deploy monitoring according to the agreed scope.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Secure Your Business in West Palm Beach',
+      description:
+        'Tell us where you stand, whether you have never reviewed who has access or a client is asking for evidence. Our IT security services in West Palm Beach start with an assessment.',
+      ctaLabel,
+    },
+  }),
   'new-york': buildPage({
     hero: {
       breadcrumbLabel: 'IT Security Services in New York',
