@@ -31,7 +31,7 @@ export type AutomotiveServiceIconKey =
   | 'cloud'
 
 interface AutomotiveServiceCard extends Omit<CityHubServiceCard, 'icon'> {
-  icon: AutomotiveServiceIconKey
+  icon: AutomotiveServiceIconKey | CityHubServiceCard['icon']
 }
 
 const automotiveServiceIcons = {
@@ -97,7 +97,7 @@ export function AutomotiveSoftwareDevelopmentPage({
 }) {
   const services = config.services.items.map((service) => ({
     ...service,
-    icon: automotiveServiceIcons[service.icon],
+    icon: typeof service.icon === 'string' ? automotiveServiceIcons[service.icon] : service.icon,
   }))
 
   return (

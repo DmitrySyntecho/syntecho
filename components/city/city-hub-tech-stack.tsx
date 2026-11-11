@@ -9,7 +9,15 @@ export interface CityHubTechTab {
   items: string[]
 }
 
-export function CityHubTechStack({ title, tabs }: { title: string; tabs: CityHubTechTab[] }) {
+export function CityHubTechStack({
+  title,
+  description,
+  tabs,
+}: {
+  title: string
+  description?: string
+  tabs: CityHubTechTab[]
+}) {
   const [activeTechTab, setActiveTechTab] = useState(0)
 
   return (
@@ -18,6 +26,7 @@ export function CityHubTechStack({ title, tabs }: { title: string; tabs: CityHub
         <FadeIn>
           <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Tech Stack</span>
           <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">{title}</h2>
+          {description ? <p className="mt-3 text-lg text-muted-foreground">{description}</p> : null}
         </FadeIn>
 
         <FadeIn delay={100}>

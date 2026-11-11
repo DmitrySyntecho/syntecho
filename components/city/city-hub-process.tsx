@@ -6,13 +6,22 @@ export interface CityHubProcessStep {
   description: string
 }
 
-export function CityHubProcess({ title, steps }: { title: string; steps: CityHubProcessStep[] }) {
+export function CityHubProcess({
+  title,
+  description,
+  steps,
+}: {
+  title: string
+  description?: string
+  steps: CityHubProcessStep[]
+}) {
   return (
     <section className="border-t border-border/30 py-20">
       <div className="mx-auto max-w-7xl px-6">
         <FadeIn>
           <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">How We Work</span>
           <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">{title}</h2>
+          {description ? <p className="mt-3 text-lg text-muted-foreground">{description}</p> : null}
         </FadeIn>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-5">

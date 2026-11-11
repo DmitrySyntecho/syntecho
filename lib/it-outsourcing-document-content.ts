@@ -1,4 +1,4 @@
-import { Briefcase, Building2, Cloud, Database, Globe, HeartPulse, Layers3, Smartphone } from 'lucide-react';
+import { Briefcase, Building2, Cloud, Database, Globe, HeartPulse, Layers3, Shield, Smartphone } from 'lucide-react';
 import type { ITOutsourcingPageConfig } from '@/components/it-outsourcing/it-outsourcing-page';
 
 const commonTechStack = {
@@ -120,6 +120,21 @@ const mainTrustStats = [
   { value: '4.9 Client Rating', valueClassName: 'text-base md:text-lg' },
 ];
 
+const cityTrustStats = [
+  { value: '50+ Projects Delivered', valueClassName: 'text-lg md:text-xl' },
+  { value: 'Capacity-First  IT Teams Without In-House Hiring', valueClassName: 'text-base md:text-lg' },
+  { value: 'Full-Range  Managed · Dedicated Teams · Staff Aug · Support', valueClassName: 'text-base md:text-lg' },
+];
+
+const cityTechStackTabs = [
+  { label: 'Managed IT / Ops', items: ['Monitoring', 'infrastructure management', 'ITSM', 'help desk'] },
+  { label: 'Software / Backend', items: ['Node.js', 'Python', 'Java', '.NET', 'Go'] },
+  { label: 'Frontend / Mobile', items: ['React', 'Angular', 'Vue', 'React Native', 'TypeScript'] },
+  { label: 'Cloud / DevOps', items: ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Docker', 'CI/CD'] },
+  { label: 'Support / Help Desk', items: ['Datadog', 'Grafana', 'ITSM platforms', 'SSO with Okta or Auth0'] },
+  { label: 'Security', items: ['Role-based access', 'encryption', 'audit logging'] },
+] satisfies ITOutsourcingPageConfig['techStack']['tabs']
+
 const healthcareTrustStats = [
   { value: '50+ Projects Delivered', valueClassName: 'text-xl md:text-2xl' },
   { value: 'HIPAA-Conscious: PHI under BAA', valueClassName: 'text-base md:text-lg' },
@@ -212,6 +227,47 @@ function cityServices(citySlug: string, cityName: string) {
       description: `Architecture, delivery planning, and technical guidance for software projects serving ${cityName.toLowerCase()} teams.`,
       href: `/it-consulting/${citySlug}`,
       icon: Briefcase,
+    },
+  ];
+}
+
+function documentCityServices(citySlug: string, cityName: string) {
+  return [
+    {
+      title: 'Offshore Software Development',
+      description: 'Build dedicated remote development teams for scalable, cost-effective product delivery and long-term technical support.',
+      href: `/offshore-software-development/${citySlug}`,
+      icon: Globe,
+    },
+    {
+      title: 'IT Services',
+      description: 'Support infrastructure, applications, integrations, monitoring, maintenance, and everyday technology operations.',
+      href: `/it-services/${citySlug}`,
+      icon: Briefcase,
+    },
+    {
+      title: 'IT Consulting',
+      description: 'Define technology priorities, architecture, resource requirements, and a practical implementation roadmap.',
+      href: `/it-consulting/${citySlug}`,
+      icon: Briefcase,
+    },
+    {
+      title: 'Enterprise Software Development',
+      description: 'Design and build organization-wide systems that connect workflows, applications, departments, and operational data.',
+      href: `/enterprise-software-development/${citySlug}`,
+      icon: Building2,
+    },
+    {
+      title: 'Cloud Migration',
+      description: 'Move applications, infrastructure, and business data to secure and scalable cloud environments.',
+      href: `/cloud-migration/${citySlug}`,
+      icon: Cloud,
+    },
+    {
+      title: 'IT Security Services',
+      description: 'Protect outsourced operations, business systems, infrastructure, and sensitive organizational data.',
+      href: `/it-security-services/${citySlug}`,
+      icon: Shield,
     },
   ];
 }
@@ -591,7 +647,724 @@ function cityConfig(citySlug: string, cityName: string): ITOutsourcingPageConfig
   };
 }
 
+function documentCityConfig(config: {
+  citySlug: string
+  cityName: string
+  heroHeading: string
+  heroDescription: string
+  heroBullets: string[]
+  trustStat4?: string
+  trustSummary: string
+  trustLine: string
+  painDescription: string
+  painItems: ITOutsourcingPageConfig['painPoints']['items']
+  painFooter: string
+  differentiatorsTitle: string
+  differentiators: ITOutsourcingPageConfig['differentiators']['items']
+  processDescription: string
+  processSteps: ITOutsourcingPageConfig['process']['steps']
+  techDescription: string
+  faqItems: ITOutsourcingPageConfig['faq']['items']
+  finalTitle: string
+  finalDescription: string
+}) : ITOutsourcingPageConfig {
+  return {
+    hero: {
+      breadcrumbLabel: `IT Outsourcing in ${config.cityName}`,
+      badge: `IT Outsourcing · ${config.cityName}`,
+      heading: config.heroHeading,
+      description: config.heroDescription,
+      bullets: config.heroBullets,
+      ctaLabel: 'Talk to Us About Outsourcing Your IT',
+      ctaMicrocopy: 'Outsourced IT',
+      trustStats: [
+        ...cityTrustStats,
+        {
+          value: config.trustStat4 ?? 'Team Integration  Works in Your Tools and Processes',
+          valueClassName: 'text-base md:text-lg',
+        },
+      ],
+      trustSummary: config.trustSummary,
+    },
+    trustLine: config.trustLine,
+    painPoints: {
+      title: 'Why In-House IT Holds You Back',
+      description: config.painDescription,
+      items: config.painItems,
+      footer: config.painFooter,
+    },
+    services: {
+      title: `Outsourced Technology & Software Services in ${config.cityName}`,
+      description:
+        `Beyond IT outsourcing — the offshore development, managed services, consulting, enterprise, cloud, and security capabilities that help ${config.cityName} businesses extend their technology teams.`,
+      items: documentCityServices(config.citySlug, config.cityName),
+    },
+    differentiators: {
+      title: config.differentiatorsTitle,
+      items: config.differentiators,
+    },
+    process: {
+      title: 'How We Work',
+      description: config.processDescription,
+      steps: config.processSteps,
+    },
+    techStack: {
+      title: 'Tools and Platforms We Work With',
+      description: config.techDescription,
+      tabs: cityTechStackTabs,
+    },
+    caseStudy: {
+      title: 'Review Outsourced Delivery Across Operations, Engineering, and Support',
+      description:
+        'See how Syntecho helps companies extend internal teams with managed operations, dedicated engineers, and delivery models built around ownership, visibility, and continuity.',
+      href: '/work',
+      ctaLabel: 'View Case Studies',
+    },
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: config.faqItems,
+    },
+    finalCta: {
+      title: config.finalTitle,
+      description: config.finalDescription,
+      ctaLabel: 'Talk to Us About Outsourcing Your IT',
+    },
+  };
+}
+
 export const itOutsourcingCityPages: Record<string, ITOutsourcingPageConfig> = {
+  orlando: documentCityConfig({
+    citySlug: 'orlando',
+    cityName: 'Orlando',
+    heroHeading: 'Outsourced IT Services in Orlando',
+    heroDescription:
+      'Hiring IT people one at a time is slow, and a single resignation can leave whole systems without an owner. Syntecho is an Orlando IT outsourcing company that takes on the IT work you do not want to staff in-house, from running daily operations to adding engineers to a product team.',
+    heroBullets: [
+      'Managed operations and support for the systems your business uses',
+      'Dedicated development teams or individual engineers who join your team',
+      'One contract covering both areas, scoped to the work you hand over',
+    ],
+    trustSummary:
+      'You decide which IT functions to keep and which to hand over. We staff the rest and report on it in plain terms.',
+    trustLine:
+      'Service levels and ownership terms are defined in the contract before any work moves to us.',
+    painDescription:
+      'Picture a 120-person company with a two-person IT team. The admin who built the network gives notice, and the passwords and backup routines live mostly in his head. In the same month, the product team needs two front-end engineers for a launch, and the first job posting draws few qualified applicants. Neither problem justifies a full IT department. Both need people now.',
+    painItems: [
+      {
+        title: 'Hiring is slow and costly.',
+        description: 'Each opening can take months to fill, and the work waits until the role is filled.',
+      },
+      {
+        title: 'Your team is stretched thin.',
+        description: 'A small team handles help desk tickets and project work at the same time, so planned work keeps slipping.',
+      },
+      {
+        title: 'Hard to scale up or down.',
+        description: 'Headcount stays fixed while the workload rises and falls with launches and seasons.',
+      },
+      {
+        title: 'No backup when someone is out.',
+        description: 'When one person leaves or gets sick, knowledge leaves with them and no one can step in.',
+      },
+    ],
+    painFooter:
+      'Outsourcing lets you match IT capacity to the work you actually have while keeping decisions inside your company.',
+    differentiatorsTitle: 'Why Outsource With Syntecho',
+    differentiators: [
+      {
+        title: 'An IT Outsourcing Company in Orlando',
+        description:
+          'Daily operations and engineering capacity are covered under one agreement, so you do not need to coordinate separate vendors to keep one business running.',
+      },
+      {
+        title: 'Capacity on Demand',
+        description: 'Add engineers for a launch and scale back after it, with notice periods agreed up front.',
+      },
+      {
+        title: 'Works as Your Team',
+        description: 'Our team joins your communication channels and standups. You know who is working on what.',
+      },
+      {
+        title: 'Close to Your Business',
+        description:
+          'Our team works within the agreed collaboration schedule, with on-site visits arranged when a handover or rollout needs them.',
+      },
+    ],
+    processDescription:
+      'Each stage ends with a deliverable you can review before the next one begins.',
+    processSteps: [
+      {
+        number: '01',
+        title: 'Discovery & Scope',
+        description: 'We review your systems, team gaps, and which work should move first. Deliverable: scope and engagement model.',
+      },
+      {
+        number: '02',
+        title: 'Plan & Team',
+        description: 'We define roles, responsibilities, and service levels in writing. Deliverable: service plan, team, and SLA.',
+      },
+      {
+        number: '03',
+        title: 'Onboard & Transition',
+        description: 'We transfer knowledge from your staff or previous vendor and document it as we go. Deliverable: onboarded team and runbook.',
+      },
+      {
+        number: '04',
+        title: 'Run & Deliver',
+        description: 'We run daily operations and delivery under the agreed terms, with regular reporting. Deliverable: ongoing delivery and reports.',
+      },
+      {
+        number: '05',
+        title: 'Review & Scale',
+        description: 'We periodically review results and workload and adjust capacity up or down. Deliverable: review and right-sized team.',
+      },
+    ],
+    techDescription:
+      'Outsourced IT often needs to work with the existing stack. Our teams work inside it rather than replacing it.',
+    faqItems: [
+      {
+        question: 'What is IT outsourcing, and how is it different from IT consulting, IT support, or software development?',
+        answer: 'IT outsourcing means handing IT functions or team capacity to an outside provider: managed operations, dedicated teams, staff augmentation, or support. IT consulting is advice on what to do, IT support focuses on help desk and daily fixes, and software development delivers one product built to spec.',
+      },
+      {
+        question: 'What can you outsource for us?',
+        answer: 'An entire IT function or a defined part of it: managed operations, help desk, cloud and infrastructure management, a dedicated development team, or individual engineers added to your staff.',
+      },
+      {
+        question: 'What engagement models do you offer?',
+        answer: 'Managed services means we run a function against agreed service levels. A dedicated team works only on your product. With staff augmentation, engineers join your team and follow your process. These models can also be combined.',
+      },
+      {
+        question: 'Do you guarantee cost savings or SLAs?',
+        answer: 'We do not promise a savings percentage because it depends on what you spend today and what you hand over. Service levels are set in the contract once the scope is clear, and we report against them.',
+      },
+      {
+        question: 'Who owns the code, systems, and data?',
+        answer: 'Ownership of the code, systems, and data involved in the engagement is defined in your contract. Data handling and security for outsourced operations are set out in the agreement, including a DPA or BAA where required.',
+      },
+      {
+        question: 'Do you work with local companies?',
+        answer: 'Yes. We work with SMBs and mid-market companies across Central Florida in healthcare, SaaS and tech, and professional services. On-site visits can be arranged when the work calls for them.',
+      },
+      {
+        question: 'Can you take over from our current IT team or vendor?',
+        answer: 'Yes. We plan the transition with your staff or previous provider and document systems and access as we take over in stages, so responsibilities remain clear throughout the transition.',
+      },
+      {
+        question: 'How do we start?',
+        answer: 'We start with a short discovery call about the work you want to outsource. From there, we propose an engagement model with service levels and an onboarding plan.',
+      },
+    ],
+    finalTitle: 'Outsource Your IT in Orlando',
+    finalDescription:
+      'Tell us where you are in the process, whether your team is stretched or a key person has just given notice. We will suggest an engagement model that fits the work.',
+  }),
+  tampa: documentCityConfig({
+    citySlug: 'tampa',
+    cityName: 'Tampa',
+    heroHeading: 'Outsourced IT Services in Tampa',
+    heroDescription:
+      'Outsourcing only helps when the people doing the work are reachable when you need them. Syntecho is a Tampa IT outsourcing company that runs IT operations and provides engineering capacity under clearly defined engagement terms.',
+    heroBullets: [
+      'Managed operations and help desk handled by an accountable team',
+      'Dedicated development teams or engineers who join your existing team',
+      'Takeovers from an existing vendor, with continuity planned into the handover',
+    ],
+    trustSummary:
+      'Our outsourced IT services in Tampa cover the work you would otherwise hire for, from daily operations to product engineering.',
+    trustLine:
+      'Response times and data handling are agreed in writing, and you get regular reports on both.',
+    painDescription:
+      'Picture an insurance services firm with a customer portal maintained by a vendor whose working day ends as theirs begins. Questions sent at 10 a.m. get answers the next morning, and a two-day fix takes a week. Inside the firm, one person handles help desk and the cloud account between other duties. Hiring a full engineering team would take most of a year. Leadership wants the portal work and the operations in reach without building that team from scratch.',
+    painItems: [
+      {
+        title: 'Hiring is slow and costly.',
+        description: 'Senior engineers are hard to find locally, and each search pulls managers away from their own work.',
+      },
+      {
+        title: 'Your team is stretched thin.',
+        description: 'One or two people cover help desk and infrastructure, so projects wait behind tickets.',
+      },
+      {
+        title: 'Hard to scale up or down.',
+        description: 'A fixed team cannot absorb a product push and then shrink when it is over.',
+      },
+      {
+        title: 'Slow response from your current vendor.',
+        description: 'A vendor that answers a day later turns small issues into week-long ones.',
+      },
+    ],
+    painFooter:
+      'The goal is to match IT capacity to when and how your business needs it, with the handover planned rather than rushed.',
+    differentiatorsTitle: 'Why Outsource With Syntecho',
+    differentiators: [
+      {
+        title: 'An IT Outsourcing Company in Tampa',
+        description:
+          'Operations and engineering are covered under one agreement, so a deployment issue and a help desk ticket reach the same accountable team.',
+      },
+      {
+        title: 'Capacity on Demand',
+        description: 'Scale a team up for a release and down afterward, with notice periods defined in the contract.',
+      },
+      {
+        title: 'Works as Your Team',
+        description: 'Our engineers use your repositories and your ticketing system, and they report to the person you choose.',
+      },
+      {
+        title: 'Reachable When It Matters',
+        description: 'Working hours and response expectations are defined in the engagement, and on-site visits can be arranged for handovers or rollouts.',
+      },
+    ],
+    processDescription:
+      'Our IT outsourcing process in Tampa follows five stages, and you approve each one before the next begins.',
+    processSteps: [
+      {
+        number: '01',
+        title: 'Discovery & Scope',
+        description: 'We review current systems and team gaps, including vendor contracts that end soon. Deliverable: scope and engagement model.',
+      },
+      {
+        number: '02',
+        title: 'Plan & Team',
+        description: 'We define who owns each task and the expected response times. Deliverable: service plan, team, and SLA.',
+      },
+      {
+        number: '03',
+        title: 'Onboard & Transition',
+        description: 'We transfer knowledge from your staff or outgoing vendor and verify access and documentation. Deliverable: onboarded team and runbook.',
+      },
+      {
+        number: '04',
+        title: 'Run & Deliver',
+        description: 'We run operations and delivery under the agreed terms, with regular reporting. Deliverable: ongoing delivery and reports.',
+      },
+      {
+        number: '05',
+        title: 'Review & Scale',
+        description: 'We review workload and results, then adjust capacity to match. Deliverable: review and right-sized team.',
+      },
+    ],
+    techDescription:
+      'Our teams adapt to the stack you already use. Replacing tools is a separate decision based on the needs of the engagement.',
+    faqItems: [
+      {
+        question: 'What is IT outsourcing, and how is it different from IT consulting, IT support, or software development?',
+        answer: 'IT outsourcing is a delivery model: an outside team takes on IT functions or adds capacity to yours. IT consulting tells you what to do, IT support covers help desk and daily fixes, and software development builds one product to a defined scope.',
+      },
+      {
+        question: 'What can you outsource for us?',
+        answer: 'Managed operations, help desk, cloud and infrastructure management, a dedicated development team, or individual engineers. You can hand over one function or several.',
+      },
+      {
+        question: 'What engagement models do you offer?',
+        answer: 'With managed services, we run a function against agreed service levels. A dedicated team works only on your product under our management. With staff augmentation, our engineers join your team and follow your lead.',
+      },
+      {
+        question: 'Do you guarantee cost savings or SLAs?',
+        answer: 'We do not advertise savings percentages because results depend on your current setup and the scope you hand over. Service levels are agreed in the contract after discovery, and we report against them.',
+      },
+      {
+        question: 'Who owns the code, systems, and data?',
+        answer: 'Ownership of the code, systems, and data involved in the engagement is defined in your contract. Security and data handling for outsourced work are defined in the agreement, with a DPA or BAA where required.',
+      },
+      {
+        question: 'Do you work with local companies?',
+        answer: 'Yes. We work with SMB and mid-market companies across Tampa Bay in financial services and insurance, healthcare, SaaS and tech, and professional services. On-site visits can be arranged when needed.',
+      },
+      {
+        question: 'Can you take over from our current IT team or vendor?',
+        answer: 'Yes. We map access and documentation with the outgoing team first, then take over in stages so responsibilities remain clear throughout the handover.',
+      },
+      {
+        question: 'How do we start?',
+        answer: 'We start with a short discovery call about the work you want to hand over. From there, we propose an engagement model with service levels and an onboarding plan.',
+      },
+    ],
+    finalTitle: 'Outsource Your IT in Tampa',
+    finalDescription:
+      'Tell us what is slowing you down, whether it is a stretched team or a vendor you have outgrown. We will scope IT outsourcing for your company in Tampa around the work that needs coverage.',
+  }),
+  raleigh: documentCityConfig({
+    citySlug: 'raleigh',
+    cityName: 'Raleigh',
+    heroHeading: 'Outsourced IT Services in Raleigh',
+    heroDescription:
+      'After a funding round, the plan may call for more engineers than the current hiring process can add in time. Syntecho is a Raleigh IT outsourcing company that adds engineering capacity and takes over IT operations, so your core team can stay focused on the product.',
+    heroBullets: [
+      'Engineers who join your sprints without adding a long hiring cycle',
+      'Cloud and IT operations handled so founders can stay focused on the product',
+      'Capacity that can scale with your roadmap and adjust after a product push',
+    ],
+    trustSummary:
+      'With outsourced IT in Raleigh, you can add capacity for the work in front of you while keeping permanent hires focused on the roles that define your company.',
+    trustLine:
+      'Notice periods and ownership terms are defined in the contract before the engagement begins.',
+    painDescription:
+      "Picture a 25-person startup building a platform for lab data. It closed a Series A and promised investors a release in two quarters. Four engineers write the product, and the co-founder who serves as CTO still handles the cloud account and every access request. The hiring plan says six more engineers. After two months of interviews against much larger employers, one offer has been accepted.",
+    painItems: [
+      {
+        title: 'Hiring is slow and costly.',
+        description: 'Strong engineers have many options, and each search can take time the roadmap does not have.',
+      },
+      {
+        title: 'Your team is stretched thin.',
+        description: 'Product engineers lose hours to infrastructure and access requests instead of shipping features.',
+      },
+      {
+        title: 'Hard to scale up or down.',
+        description: 'A permanent team sized for launch is too large for the quieter months that follow.',
+      },
+      {
+        title: 'No backup when someone is out.',
+        description: "Much of the system lives in one founder's head, and no one else can step in if they are away.",
+      },
+    ],
+    painFooter:
+      'Outsourcing IT in Raleigh lets you split the work: permanent hires for the core and outside capacity for work that would otherwise slow them down.',
+    differentiatorsTitle: 'Why Outsource With Syntecho',
+    differentiators: [
+      {
+        title: 'An IT Outsourcing Company in Raleigh',
+        description:
+          'Engineering capacity and IT operations come from one partner, so the people writing your code and the people running your cloud can work together.',
+      },
+      {
+        title: 'Capacity on Demand',
+        description: 'Add engineers ahead of a release and adjust capacity afterward, on terms agreed before anyone starts.',
+      },
+      {
+        title: 'Works as Your Team',
+        description: 'Our engineers follow your code review rules and sprint rhythm, and they answer to your engineering lead.',
+      },
+      {
+        title: 'Close to Your Team',
+        description: 'Working hours and collaboration expectations are defined in the engagement, and in-person sessions can be arranged for planning or onboarding.',
+      },
+    ],
+    processDescription:
+      'Our IT outsourcing process in Raleigh follows five stages, each ending with a deliverable you approve.',
+    processSteps: [
+      {
+        number: '01',
+        title: 'Discovery & Scope',
+        description: 'We review your roadmap and the team gaps that matter most this quarter. Deliverable: scope and engagement model.',
+      },
+      {
+        number: '02',
+        title: 'Plan & Team',
+        description: 'We define service levels and the people assigned to your work. Deliverable: service plan, team, and SLA.',
+      },
+      {
+        number: '03',
+        title: 'Onboard & Transition',
+        description: 'We handle access handover and shadowing so the new team can learn your systems. Deliverable: onboarded team and runbook.',
+      },
+      {
+        number: '04',
+        title: 'Run & Deliver',
+        description: 'We handle delivery and operations under the agreed terms, with regular reporting. Deliverable: ongoing delivery and reports.',
+      },
+      {
+        number: '05',
+        title: 'Review & Scale',
+        description: 'We review what shipped and what comes next, then adjust the team to fit. Deliverable: review and right-sized team.',
+      },
+    ],
+    techDescription:
+      'Our outsourced IT services in Raleigh fit into the tools your team already uses, from repositories to ticketing.',
+    faqItems: [
+      {
+        question: 'What is IT outsourcing, and how is it different from IT consulting, IT support, or software development?',
+        answer: 'IT outsourcing is a delivery model in which an outside team runs IT functions or adds capacity to your team. IT consulting focuses on advice and planning, IT support covers help desk and fixes, and software development builds a specific product to scope.',
+      },
+      {
+        question: 'What can you outsource for us?',
+        answer: 'Engineering capacity through a dedicated team or individual engineers, plus managed operations such as help desk and cloud management. Some clients start with one and add others later.',
+      },
+      {
+        question: 'What engagement models do you offer?',
+        answer: 'With managed services, we run a function against agreed service levels. A dedicated team works on your product under the agreed engagement model. With staff augmentation, engineers join your team under your direction. We recommend a model after discovery.',
+      },
+      {
+        question: 'Do you guarantee cost savings or SLAs?',
+        answer: 'We do not promise savings percentages because the outcome depends on your setup and scope. Service levels are written into the contract once responsibilities are agreed, and we report against them.',
+      },
+      {
+        question: 'Who owns the code, systems, and data?',
+        answer: 'Ownership of the code, systems, and data involved in the engagement is defined in your contract. Data handling and security for the work we take on are set out in the agreement, including a DPA or BAA where required.',
+      },
+      {
+        question: 'Do you work with local companies?',
+        answer: 'Yes. We work with startups and mid-market companies across the Research Triangle in life sciences, SaaS and tech, healthcare, and professional services. In-person meetings can be arranged.',
+      },
+      {
+        question: 'Can you take over from our current IT team or vendor?',
+        answer: 'Yes. We start by documenting systems and access with whoever runs them today, then take over in stages so responsibilities remain clear throughout the transition.',
+      },
+      {
+        question: 'How do we start?',
+        answer: 'We start with your roadmap and the gaps you are trying to fill. After a short discovery call, we propose an engagement model with service levels and an onboarding plan.',
+      },
+    ],
+    finalTitle: 'Outsource Your IT in Raleigh',
+    finalDescription:
+      'Tell us what the next two quarters require and where the team needs additional capacity. We will suggest an engagement model that fits the gap.',
+  }),
+  nashville: documentCityConfig({
+    citySlug: 'nashville',
+    cityName: 'Nashville',
+    heroHeading: 'Outsourced IT Services in Nashville',
+    heroDescription:
+      'Every new location you open needs working devices and a clear support path from day one. Syntecho handles that work for growing multi-site companies, so each opening can follow the same playbook instead of pulling your small IT team away from everything else.',
+    heroBullets: [
+      'New locations set up from a repeatable checklist rather than rebuilt from memory each time',
+      'Help desk and managed operations for multiple sites under one agreement',
+      'Engineers for internal systems when the business outgrows its software',
+    ],
+    trustSummary:
+      'As a Nashville IT outsourcing company, we take on the IT work that grows with each new site, while your leadership keeps control of priorities and budget.',
+    trustLine:
+      'Where patient or client data is involved, data handling is defined in the contract, including a BAA where required.',
+    painDescription:
+      'Picture a healthcare services company with nine clinics and three more opening this year. Its IT team is two people. Each opening takes them away from other work to order laptops and set up accounts. Meanwhile, tickets from the existing clinics pile up, and the scheduling system the company built years ago needs changes no one has time to make. Hiring a third admin would help for a while, but it would not keep pace with the expansion plan.',
+    painItems: [
+      {
+        title: 'Hiring is slow and costly.',
+        description: 'Each new IT role can take months to fill, and growth plans do not wait for the hire.',
+      },
+      {
+        title: 'Your team is stretched thin.',
+        description: 'The people setting up new sites are the same people answering tickets from existing ones.',
+      },
+      {
+        title: 'Hard to scale up or down.',
+        description: 'Openings cluster in some quarters and stop in others, but payroll stays the same all year.',
+      },
+      {
+        title: 'No repeatable process.',
+        description: 'Setup steps live in a few people\'s heads, so sites can end up configured differently.',
+      },
+    ],
+    painFooter:
+      'IT outsourcing for your company in Nashville turns each opening into a structured project with defined responsibility and frees your own staff for the work only they can do.',
+    differentiatorsTitle: 'Why Outsource With Syntecho',
+    differentiators: [
+      {
+        title: 'An IT Outsourcing Company in Nashville',
+        description:
+          'Site rollouts and daily support come from one partner, so account setup and scheduling access can be coordinated during a new clinic rollout.',
+      },
+      {
+        title: 'Capacity on Demand',
+        description: 'Capacity can increase during an opening wave and adjust afterward, with terms agreed before the work begins.',
+      },
+      {
+        title: 'Works as Your Team',
+        description: 'Our staff use your ticketing system and report to the manager you name, so the work stays visible to your team.',
+      },
+      {
+        title: 'Nearby When Needed',
+        description: 'Working hours and collaboration expectations are defined in the engagement, and on-site visits can be arranged for openings or larger changes.',
+      },
+    ],
+    processDescription:
+      'Our IT outsourcing process in Nashville follows five stages, each ending with a deliverable you review before the next step.',
+    processSteps: [
+      {
+        number: '01',
+        title: 'Discovery & Scope',
+        description: 'We review your current sites and the openings on your calendar. Deliverable: scope and engagement model.',
+      },
+      {
+        number: '02',
+        title: 'Plan & Team',
+        description: 'We define responsibilities and response times in writing and create a site setup checklist. Deliverable: service plan, team, and SLA.',
+      },
+      {
+        number: '03',
+        title: 'Onboard & Transition',
+        description: 'We transfer knowledge from your staff and document each location. Deliverable: onboarded team and runbook.',
+      },
+      {
+        number: '04',
+        title: 'Run & Deliver',
+        description: 'We handle support and rollouts under the agreed terms, with regular reporting. Deliverable: ongoing delivery and reports.',
+      },
+      {
+        number: '05',
+        title: 'Review & Scale',
+        description: 'We review ticket volume and upcoming openings, then adjust capacity. Deliverable: review and right-sized team.',
+      },
+    ],
+    techDescription:
+      'We work inside the systems you already use and suggest changes only when they would make support easier across sites.',
+    faqItems: [
+      {
+        question: 'What is IT outsourcing, and how is it different from IT consulting, IT support, or software development?',
+        answer: 'IT outsourcing is a delivery model in which an outside team runs IT functions or adds capacity to your team. IT consulting focuses on planning and advice, IT support covers help desk and day-to-day fixes, and software development delivers a specific product to a defined scope.',
+      },
+      {
+        question: 'What can you outsource for us?',
+        answer: 'Managed operations and help desk for all your sites, cloud and infrastructure management, new-location setup, and engineering capacity through a dedicated team or individual engineers.',
+      },
+      {
+        question: 'What engagement models do you offer?',
+        answer: 'With managed services, we run a function against agreed service levels. A dedicated team works on your systems under the agreed engagement model. With staff augmentation, our engineers work under your managers. These models can also be combined.',
+      },
+      {
+        question: 'Do you guarantee cost savings or SLAs?',
+        answer: 'We do not quote savings percentages because they depend on your current costs and what you hand over. Service levels are agreed in the contract after discovery, and our reports track performance against them.',
+      },
+      {
+        question: 'Who owns the code, systems, and data?',
+        answer: 'Ownership of the code, systems, and data involved in the engagement is defined in your contract. Data handling for outsourced operations is defined in the agreement, including a BAA or DPA where required.',
+      },
+      {
+        question: 'Do you work with local companies?',
+        answer: 'Yes. We work with SMB and mid-market companies across Middle Tennessee in healthcare, music and media, logistics, and professional services. On-site visits can be arranged for openings or major changes.',
+      },
+      {
+        question: 'Can you take over from our current IT team or vendor?',
+        answer: 'Yes. We document each site and system with the current team first, then take over in stages so responsibilities remain clear throughout the handover.',
+      },
+      {
+        question: 'How do we start?',
+        answer: 'We start with your site list and the openings you have planned. After a short discovery call, we propose an engagement model with service levels and an onboarding plan.',
+      },
+    ],
+    finalTitle: 'Outsource Your IT in Nashville',
+    finalDescription:
+      'Tell us how many sites you run and what is planned next. We will scope outsourced IT services in Nashville around your rollout schedule and support needs.',
+  }),
+  'west-palm-beach': documentCityConfig({
+    citySlug: 'west-palm-beach',
+    cityName: 'West Palm Beach',
+    heroHeading: 'Outsourced IT Services in West Palm Beach',
+    heroDescription:
+      'Hiring and retaining IT staff is slow, and in a small firm IT often falls to whoever has a spare hour. Syntecho is a West Palm Beach IT outsourcing company that takes on that work, from daily operations to development, so you can add capacity without building an in-house department.',
+    heroBullets: [
+      'Outsourced IT in West Palm Beach: managed operations and help desk',
+      'Dedicated development teams and staff augmentation when a project needs them',
+      'A local partner with a downtown office, so you can expand IT capacity without hiring in-house',
+    ],
+    trustStat4: 'Local Presence  Downtown Office',
+    trustSummary:
+      'Managed operations and development capacity under one agreement that spells out who does what.',
+    trustLine:
+      'Service levels and data handling are written into the contract before any work changes hands.',
+    painDescription:
+      'Picture a 35-person wealth advisory firm with no IT staff. The office manager resets passwords between other tasks, and a part-time contractor comes in when something breaks. The client portal was built by a freelancer who stopped answering emails last spring. The firm is hiring, and clients now expect the portal to work on their phones. One full-time IT hire would cover the laptops, but it would not cover the software.',
+    painItems: [
+      {
+        title: 'Hiring is slow and costly.',
+        description: 'One generalist rarely covers both infrastructure and code, so filling the gap in-house takes two searches.',
+      },
+      {
+        title: 'Your team is stretched thin.',
+        description: 'IT work lands on people hired for something else, and both jobs slip.',
+      },
+      {
+        title: 'Hard to scale up or down.',
+        description: 'A small firm needs a lot of IT help for a few weeks a year and little the rest of the time.',
+      },
+      {
+        title: 'No coverage when someone leaves.',
+        description: 'When the contractor or freelancer moves on, no one else knows how the systems fit together.',
+      },
+    ],
+    painFooter:
+      'Outsourcing IT in West Palm Beach lets you hand defined work to an accountable team, with the terms in writing.',
+    differentiatorsTitle: 'Why Outsource With Syntecho',
+    differentiators: [
+      {
+        title: 'An IT Outsourcing Company in West Palm Beach',
+        description:
+          'Operations and development sit with one partner, so the teams handling support and the portal can work from the same context.',
+      },
+      {
+        title: 'Capacity on Demand',
+        description: 'Start with operations and help desk, then add developers when a project calls for them without adding an in-house hiring cycle.',
+      },
+      {
+        title: 'Works as Your Team',
+        description: 'You work with named people who know your firm and its systems rather than a different technician on every call.',
+      },
+      {
+        title: 'A Local Partner',
+        description: 'Our office is downtown, and in-person visits can be arranged for onboarding or larger changes.',
+      },
+    ],
+    processDescription:
+      'Five stages take you from the first conversation to an active engagement, and each one ends with a deliverable you approve.',
+    processSteps: [
+      {
+        number: '01',
+        title: 'Discovery & Scope',
+        description: 'We review what you run today and who handles it now. Deliverable: scope and engagement model.',
+      },
+      {
+        number: '02',
+        title: 'Plan & Team',
+        description: 'We define responsibilities and response times in writing. Deliverable: service plan, team, and SLA.',
+      },
+      {
+        number: '03',
+        title: 'Onboard & Transition',
+        description: 'We collect access details and code from the people who hold them and document the information in one place. Deliverable: onboarded team and runbook.',
+      },
+      {
+        number: '04',
+        title: 'Run & Deliver',
+        description: 'We handle operations and development under the agreed terms, with regular reports. Deliverable: ongoing delivery and reporting.',
+      },
+      {
+        number: '05',
+        title: 'Review & Scale',
+        description: 'We periodically review requests and projects and adjust capacity to match. Deliverable: review and right-sized team.',
+      },
+    ],
+    techDescription:
+      'We start with the tools you already pay for and change them only when there is a clear reason.',
+    faqItems: [
+      {
+        question: 'What is IT outsourcing, and how is it different from IT consulting, IT support, or software development?',
+        answer: 'IT outsourcing is a delivery model in which you hand IT functions or team capacity to an outside provider. IT consulting focuses on advice and planning, IT support covers help desk and day-to-day fixes, and software development builds a product to a defined scope.',
+      },
+      {
+        question: 'What can you outsource for us?',
+        answer: 'Managed IT and operations, help desk, cloud and infrastructure management, a dedicated development team, or individual engineers. You can hand over a whole function or one piece of it.',
+      },
+      {
+        question: 'What engagement models do you offer?',
+        answer: 'With managed services, we run a function against agreed service levels. A dedicated team works on your systems under the agreed engagement model. With staff augmentation, our engineers join your team under your direction. We suggest a model after discovery.',
+      },
+      {
+        question: 'Do you guarantee cost savings or SLAs?',
+        answer: 'We do not promise a savings percentage because it depends on what you spend now and what you hand over. Service levels are set in the contract once scope is agreed, and we report against them.',
+      },
+      {
+        question: 'Who owns the code, systems, and data?',
+        answer: 'Ownership of the code, systems, and data involved in the engagement is defined in your contract. Data handling and security for outsourced work are defined in the agreement, with a DPA or BAA where required.',
+      },
+      {
+        question: 'Do you work with West Palm Beach companies?',
+        answer: 'Yes. Our office is downtown, and we work with SMBs and mid-market companies across South Florida in financial services, healthcare, real estate, and professional services. In-person visits can be arranged.',
+      },
+      {
+        question: 'Can you take over our existing IT, team, or vendor?',
+        answer: 'Yes, including from a freelancer or part-time contractor. We collect access and documentation first, then take over in stages so responsibilities remain clear throughout the transition.',
+      },
+      {
+        question: 'How do we start?',
+        answer: 'We start with a short discovery call about what IT outsourcing for your company in West Palm Beach needs to cover. From there, we propose an engagement model with service levels and an onboarding plan.',
+      },
+    ],
+    finalTitle: 'Outsource Your IT in West Palm Beach',
+    finalDescription:
+      'Tell us how things work today, whether your team is stretched or IT has no clear owner. We will scope an engagement model that fits your firm.',
+  }),
   chicago: cityConfig('chicago', 'Chicago'),
   cleveland: cityConfig('cleveland', 'Cleveland'),
   dallas: {

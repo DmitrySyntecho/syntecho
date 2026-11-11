@@ -1,7 +1,15 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import {
+  ArrowRight,
+  BarChart3,
+  Bot,
+  Cloud,
+  Database,
+  Shield,
+  Workflow,
+} from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import { CityHubCaseStudies, type CityHubCaseStudiesProps } from '@/components/city/city-hub-case-studies'
 import { CityHubDifferentiators, type CityHubDifferentiator } from '@/components/city/city-hub-differentiators'
@@ -14,6 +22,27 @@ import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
 import { FadeIn } from '@/components/fade-in'
 
+export type EnterpriseServiceIconKey =
+  | 'workflow'
+  | 'cloud'
+  | 'bar-chart-3'
+  | 'bot'
+  | 'shield'
+  | 'database'
+
+interface EnterpriseServiceCard extends Omit<CityHubServiceCard, 'icon'> {
+  icon: EnterpriseServiceIconKey | CityHubServiceCard['icon']
+}
+
+const enterpriseServiceIcons = {
+  workflow: Workflow,
+  cloud: Cloud,
+  'bar-chart-3': BarChart3,
+  bot: Bot,
+  shield: Shield,
+  database: Database,
+} satisfies Record<EnterpriseServiceIconKey, CityHubServiceCard['icon']>
+
 export interface EnterpriseSoftwareDevelopmentPageConfig {
   hero: {
     breadcrumbLabel: string
@@ -24,6 +53,7 @@ export interface EnterpriseSoftwareDevelopmentPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   painPoints: {
@@ -35,7 +65,7 @@ export interface EnterpriseSoftwareDevelopmentPageConfig {
   services: {
     title: string
     description: string
-    items: CityHubServiceCard[]
+    items: EnterpriseServiceCard[]
   }
   differentiators: {
     title: string
@@ -66,6 +96,11 @@ export function EnterpriseSoftwareDevelopmentPage({
 }: {
   config: EnterpriseSoftwareDevelopmentPageConfig
 }) {
+  const services = config.services.items.map((service) => ({
+    ...service,
+    icon: typeof service.icon === 'string' ? enterpriseServiceIcons[service.icon] : service.icon,
+  }))
+
   return (
     <>
       <ITCompanyHero {...config.hero} />
@@ -74,7 +109,7 @@ export function EnterpriseSoftwareDevelopmentPage({
       <CityHubServices
         title={config.services.title}
         description={config.services.description}
-        services={config.services.items}
+        services={services}
       />
       <CityHubDifferentiators
         title={config.differentiators.title}
