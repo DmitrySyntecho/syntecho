@@ -1,7 +1,26 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import {
+  Activity,
+  ArrowRight,
+  BarChart3,
+  Bot,
+  Briefcase,
+  Building2,
+  Cloud,
+  CreditCard,
+  Globe,
+  GraduationCap,
+  Landmark,
+  MonitorCog,
+  Settings,
+  Shield,
+  ShoppingCart,
+  Sparkles,
+  Stethoscope,
+  Users,
+} from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import { CityHubCaseStudies, type CityHubCaseStudiesProps } from '@/components/city/city-hub-case-studies'
 import { CityHubDifferentiators, type CityHubDifferentiator } from '@/components/city/city-hub-differentiators'
@@ -14,6 +33,49 @@ import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
 import { FadeIn } from '@/components/fade-in'
 
+export type MobileAppServiceIconKey =
+  | 'activity'
+  | 'bar-chart-3'
+  | 'bot'
+  | 'briefcase'
+  | 'building-2'
+  | 'cloud'
+  | 'credit-card'
+  | 'globe'
+  | 'graduation-cap'
+  | 'landmark'
+  | 'monitor-cog'
+  | 'settings'
+  | 'shield'
+  | 'shopping-cart'
+  | 'sparkles'
+  | 'stethoscope'
+  | 'users'
+
+interface MobileAppServiceCard extends Omit<CityHubServiceCard, 'icon'> {
+  icon: MobileAppServiceIconKey | CityHubServiceCard['icon']
+}
+
+const mobileAppServiceIcons = {
+  activity: Activity,
+  'bar-chart-3': BarChart3,
+  bot: Bot,
+  briefcase: Briefcase,
+  'building-2': Building2,
+  cloud: Cloud,
+  'credit-card': CreditCard,
+  globe: Globe,
+  'graduation-cap': GraduationCap,
+  landmark: Landmark,
+  'monitor-cog': MonitorCog,
+  settings: Settings,
+  shield: Shield,
+  'shopping-cart': ShoppingCart,
+  sparkles: Sparkles,
+  stethoscope: Stethoscope,
+  users: Users,
+} satisfies Record<MobileAppServiceIconKey, CityHubServiceCard['icon']>
+
 export interface MobileAppDevelopmentPageConfig {
   hero: {
     breadcrumbLabel: string
@@ -24,6 +86,7 @@ export interface MobileAppDevelopmentPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   painPoints: {
@@ -35,7 +98,7 @@ export interface MobileAppDevelopmentPageConfig {
   services: {
     title: string
     description: string
-    items: CityHubServiceCard[]
+    items: MobileAppServiceCard[]
   }
   differentiators: {
     title: string
@@ -43,10 +106,12 @@ export interface MobileAppDevelopmentPageConfig {
   }
   process: {
     title: string
+    description?: string
     steps: CityHubProcessStep[]
   }
   techStack: {
     title: string
+    description?: string
     tabs: CityHubTechTab[]
   }
   caseStudy: CityHubCaseStudiesProps
@@ -66,6 +131,11 @@ export function MobileAppDevelopmentPage({
 }: {
   config: MobileAppDevelopmentPageConfig
 }) {
+  const services = config.services.items.map((service) => ({
+    ...service,
+    icon: typeof service.icon === 'string' ? mobileAppServiceIcons[service.icon] : service.icon,
+  }))
+
   return (
     <>
       <ITCompanyHero {...config.hero} />
@@ -74,14 +144,22 @@ export function MobileAppDevelopmentPage({
       <CityHubServices
         title={config.services.title}
         description={config.services.description}
-        services={config.services.items}
+        services={services}
       />
       <CityHubDifferentiators
         title={config.differentiators.title}
         items={config.differentiators.items}
       />
-      <CityHubProcess title={config.process.title} steps={config.process.steps} />
-      <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
+      <CityHubProcess
+        title={config.process.title}
+        description={config.process.description}
+        steps={config.process.steps}
+      />
+      <CityHubTechStack
+        title={config.techStack.title}
+        description={config.techStack.description}
+        tabs={config.techStack.tabs}
+      />
       <CityHubCaseStudies {...config.caseStudy} />
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       {config.finalCta ? (

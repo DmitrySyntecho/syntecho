@@ -1,7 +1,16 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import {
+  ArrowRight,
+  BarChart3,
+  Bot,
+  Building2,
+  Cloud,
+  Database,
+  Globe,
+  Smartphone,
+} from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import { CityHubCaseStudies, type CityHubCaseStudiesProps } from '@/components/city/city-hub-case-studies'
 import { CityHubDifferentiators, type CityHubDifferentiator } from '@/components/city/city-hub-differentiators'
@@ -14,6 +23,29 @@ import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
 import { FadeIn } from '@/components/fade-in'
 
+export type LogisticsServiceIconKey =
+  | 'globe'
+  | 'smartphone'
+  | 'bot'
+  | 'bar-chart-3'
+  | 'building-2'
+  | 'cloud'
+  | 'database'
+
+interface LogisticsServiceCard extends Omit<CityHubServiceCard, 'icon'> {
+  icon: LogisticsServiceIconKey | CityHubServiceCard['icon']
+}
+
+const logisticsServiceIcons = {
+  globe: Globe,
+  smartphone: Smartphone,
+  bot: Bot,
+  'bar-chart-3': BarChart3,
+  'building-2': Building2,
+  cloud: Cloud,
+  database: Database,
+} satisfies Record<LogisticsServiceIconKey, CityHubServiceCard['icon']>
+
 export interface LogisticsSoftwareDevelopmentPageConfig {
   hero: {
     breadcrumbLabel: string
@@ -24,6 +56,7 @@ export interface LogisticsSoftwareDevelopmentPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   painPoints: {
@@ -35,7 +68,7 @@ export interface LogisticsSoftwareDevelopmentPageConfig {
   services: {
     title: string
     description: string
-    items: CityHubServiceCard[]
+    items: LogisticsServiceCard[]
   }
   differentiators: {
     title: string
@@ -43,10 +76,12 @@ export interface LogisticsSoftwareDevelopmentPageConfig {
   }
   process: {
     title: string
+    description?: string
     steps: CityHubProcessStep[]
   }
   techStack: {
     title: string
+    description?: string
     tabs: CityHubTechTab[]
   }
   caseStudy?: CityHubCaseStudiesProps
@@ -66,6 +101,11 @@ export function LogisticsSoftwareDevelopmentPage({
 }: {
   config: LogisticsSoftwareDevelopmentPageConfig
 }) {
+  const services = config.services.items.map((service) => ({
+    ...service,
+    icon: typeof service.icon === 'string' ? logisticsServiceIcons[service.icon] : service.icon,
+  }))
+
   return (
     <>
       <ITCompanyHero {...config.hero} />
@@ -74,14 +114,22 @@ export function LogisticsSoftwareDevelopmentPage({
       <CityHubServices
         title={config.services.title}
         description={config.services.description}
-        services={config.services.items}
+        services={services}
       />
       <CityHubDifferentiators
         title={config.differentiators.title}
         items={config.differentiators.items}
       />
-      <CityHubProcess title={config.process.title} steps={config.process.steps} />
-      <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
+      <CityHubProcess
+        title={config.process.title}
+        description={config.process.description}
+        steps={config.process.steps}
+      />
+      <CityHubTechStack
+        title={config.techStack.title}
+        description={config.techStack.description}
+        tabs={config.techStack.tabs}
+      />
       {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       {config.finalCta ? (
