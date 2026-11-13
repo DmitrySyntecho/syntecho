@@ -1,4 +1,4 @@
-import { BarChart3, Brain, Briefcase, Building2, Calculator, Cloud, Shield } from 'lucide-react';
+import { BarChart3, Brain, Briefcase, Building2, Calculator, Cloud, Database, Shield } from 'lucide-react';
 import type { OdooIntegrationPageConfig } from '@/components/odoo-integration/odoo-integration-page';
 
 const guaranteeLine = 'Odoo developers · Integration-ready · Free scoping';
@@ -192,6 +192,66 @@ function cityOdooServices(title: string): OdooIntegrationPageConfig['odooService
     ],
   };
 }
+
+function cityIntegrationServices(citySlug: string, cityName: string): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Popular Odoo Integration Services in ${cityName}`,
+    description:
+      `Connect Odoo with the ecommerce, accounting, CRM, productivity, and enterprise platforms that ${cityName} businesses use to manage sales, customers, finance, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo QuickBooks Integration',
+        description:
+          'Synchronize customers, invoices, payments, accounts, and financial data between Odoo and QuickBooks.',
+        href: `/odoo-integration/quickbooks/${citySlug}`,
+        icon: Calculator,
+      },
+      {
+        title: 'Odoo Shopify Integration',
+        description:
+          'Connect Shopify products, customers, orders, inventory, and fulfillment processes with Odoo.',
+        href: `/odoo-integration/shopify/${citySlug}`,
+        icon: BarChart3,
+      },
+      {
+        title: 'Odoo WooCommerce Integration',
+        description:
+          'Synchronize WooCommerce storefront data with Odoo sales, inventory, accounting, and delivery workflows.',
+        href: `/odoo-integration/woocommerce/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo HubSpot Integration',
+        description:
+          'Connect HubSpot contacts, leads, deals, and marketing activity with Odoo CRM and business operations.',
+        href: `/odoo-integration/hubspot/${citySlug}`,
+        icon: Briefcase,
+      },
+      {
+        title: 'Odoo Microsoft 365 Integration',
+        description:
+          'Integrate Odoo with Microsoft 365 email, calendars, documents, collaboration tools, and business workflows.',
+        href: `/odoo-integration/microsoft-365/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo SAP Integration',
+        description:
+          'Exchange financial, inventory, procurement, customer, and operational data between Odoo and SAP systems.',
+        href: `/odoo-integration/sap/${citySlug}`,
+        icon: Database,
+      },
+    ],
+  };
+}
+
+const odooCityCaseStudy = {
+  title: 'See How Odoo Integrations Work in Practice',
+  description:
+    'Explore Syntecho case studies to see how Odoo integrations, migration, synchronization, and operational handoffs come together in real delivery work.',
+  href: '/work',
+  ctaLabel: 'View Case Studies',
+} satisfies NonNullable<OdooIntegrationPageConfig['caseStudy']>;
 
 function buildPage(config: OdooIntegrationPageConfig): OdooIntegrationPageConfig {
   return config;
@@ -1088,6 +1148,891 @@ export const odooIntegrationCityPages = {
       description:
         'Tell us what you need on Odoo: a custom module, a customization, an integration, a migration, or a multi-company setup. We will scope it with developers who know the platform.',
       ctaLabel: 'Talk to Us About Your Odoo',
+    },
+  }),
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo Development & Integration · Orlando',
+      badge: 'Odoo Development & Integration · Orlando',
+      heading: 'Odoo Development Company in Orlando',
+      description:
+        'Standard Odoo covers common workflows, but your business may depend on custom logic and integrations with surrounding systems. Syntecho provides Odoo integration services in Orlando, along with custom Python modules and Odoo Studio changes where available in your edition, built around how you quote and operate.',
+      bullets: [
+        'Custom Odoo modules in Python, plus Odoo Studio customization where available',
+        'Integrations with online stores and shipping carriers through XML-RPC, JSON-RPC, or other supported interfaces',
+        'Version migration and ongoing support',
+      ],
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+      ctaMicrocopy: 'Custom modules · Integration-ready',
+      trustStats: [
+        { value: 'Custom Modules', label: 'Python & Odoo Studio', valueClassName: 'text-base md:text-lg' },
+        { value: 'Integration-Ready', label: 'XML-RPC · JSON-RPC · REST', valueClassName: 'text-base md:text-lg' },
+        { value: 'Community & Enterprise', label: 'Both Editions', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our Odoo development services in Orlando cover both Community and Enterprise editions, starting with how your business actually operates.',
+    },
+    trustLine:
+      'We build modules, workflows, and integrations around your Odoo instance and business processes.',
+    painPoints: {
+      title: 'Where Standard Odoo Falls Short',
+      description:
+        'Picture an Orlando exhibit and signage fabricator with 60 employees building trade show booths and retail displays. Each job is different, while the standard Odoo MRP flow is built around repeatable bills of materials. Estimators price jobs in spreadsheets and re-enter them as sales orders. Stock display parts sell through a WooCommerce store that is not connected to Odoo. A legacy custom module keeps the company on an older Odoo version because its upgrade behavior is unclear.',
+      items: [
+        {
+          title: 'Does not fit the process.',
+          description:
+            'Standard apps may assume repeatable products, while your jobs are built to order.',
+        },
+        {
+          title: 'Odoo stands alone.',
+          description:
+            'Store orders and shipping data live outside Odoo, so staff re-enter information manually.',
+        },
+        {
+          title: 'Needs a custom module.',
+          description:
+            'Project-specific costing can require Python logic beyond what fields and views alone can provide.',
+        },
+        {
+          title: 'Customizations can block upgrades.',
+          description:
+            'A module written for an older version may need changes before moving to a newer Odoo release.',
+        },
+      ],
+      footer:
+        'Odoo integration in Orlando starts with the gaps in the current process, such as job-costing logic for one-off work and integrations with store and carrier systems.',
+    },
+    businessServices: cityIntegrationServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Odoo ERP Development Company in Orlando',
+          description:
+            'Custom modules and integrations are handled by one team that starts with your existing Odoo instance.',
+        },
+        {
+          title: 'Process-First',
+          description:
+            'We map how manufacturers and distributors in Central Florida quote and operate, then configure or customize Odoo around that process.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'XML-RPC, JSON-RPC, REST, or middleware can connect Odoo to store and carrier systems where the required APIs and access are available, reducing manual re-entry.',
+        },
+        {
+          title: 'Migration-Aware',
+          description:
+            'We document custom modules and test them on staging before version changes. Ownership of the custom code we write is defined in your contract, subject to the licenses of OCA and third-party modules, while an Enterprise license remains your subscription with Odoo SA.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, with development and testing performed on a staging instance before production deployment.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Odoo Review',
+          description:
+            'We review your Odoo instance, edition, existing customizations, and required integrations. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We define the module design, data model, and integration plan. Deliverable: design and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build on a Staging Instance',
+          description:
+            'We build modules and integrations against a staging copy of your database. Deliverable: working customizations.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative workflows on staging before production deployment. Deliverable: deployed, documented modules.',
+        },
+        {
+          number: '05',
+          title: 'Support & Migrate',
+          description:
+            'We provide monitoring, documentation, and version-readiness checks as Odoo changes. Deliverable: support and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Platform and Tools',
+      description:
+        'We use the Odoo framework and the APIs or integration methods available from surrounding systems.',
+      tabs: [
+        { label: 'Core', items: ['Python', 'PostgreSQL', 'Odoo framework'] },
+        { label: 'Customization', items: ['Odoo Studio', 'custom modules', 'QWeb views and reports'] },
+        { label: 'Integrations', items: ['XML-RPC', 'JSON-RPC', 'REST connectors', 'webhooks'] },
+        { label: 'Apps', items: ['Sales', 'CRM', 'Inventory', 'Accounting', 'MRP', 'Website/eCommerce, depending on the edition and modules in use'] },
+        { label: 'Editions / Modules', items: ['Community and Enterprise', 'OCA modules subject to their licenses and compatibility'] },
+        { label: 'DevOps / Surrounding', items: ['Staging instances and version control', 'e-commerce, shipping, payment, and bank connectors subject to provider access'] },
+      ],
+    },
+    caseStudy: odooCityCaseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is Odoo development and integration?',
+          answer:
+            'Odoo development and integration can include custom Python modules, Odoo Studio changes where available in your edition, and connections between Odoo and systems such as online stores or shipping carriers. ERP work on other platforms falls under ERP software development, NetSuite work falls under NetSuite development, and other software falls under general software development.',
+        },
+        {
+          question: 'What can you build or customize in Odoo?',
+          answer:
+            'We can build custom modules, configure Studio fields and views where available, adapt apps such as Sales, Inventory, Accounting, and MRP, work with OCA modules subject to their licenses and compatibility, and handle integrations and migrations.',
+        },
+        {
+          question: 'Can you integrate Odoo with our other systems?',
+          answer:
+            "Yes, through XML-RPC, JSON-RPC, REST connectors, or middleware. This can cover e-commerce, shipping carriers, payment and bank systems, and CRM. What is possible depends on each system's API, access, and terms.",
+        },
+        {
+          question: 'Community or Enterprise: which do you work with?',
+          answer:
+            'We work with both Community and Enterprise editions. Community is open source under the LGPL, while Enterprise is licensed by subscription from Odoo SA. We work within the edition you use; features such as Odoo Studio are available only in Enterprise, and Enterprise subscription fees are paid directly to Odoo.',
+        },
+        {
+          question: 'Will customizations survive Odoo version upgrades?',
+          answer:
+            'We reduce migration risk with documented modules and staging tests before a version change. Odoo changes between releases, so we do not promise that a module will never need rework.',
+        },
+        {
+          question: 'Do we own the custom modules and code?',
+          answer:
+            'Ownership of the modules and code we write is defined in your contract, subject to the licenses of OCA and third-party modules they rely on. An Enterprise license remains your subscription with Odoo SA.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your Odoo instance, edition, existing customizations, and required integrations. Design and staging development follow before production deployment.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Make Odoo Fit Your Business in Orlando',
+      description:
+        'Tell us whether you need a custom module, integration, version migration, implementation work, or support. We will scope the work around your existing Odoo instance.',
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo Development & Integration · Tampa',
+      badge: 'Odoo Development & Integration · Tampa',
+      heading: 'Odoo Development Company in Tampa',
+      description:
+        'Odoo covers common workflows, but your business may depend on custom costing, pricing rules, and integrations with surrounding systems. Syntecho offers Odoo integration services in Tampa, together with custom Python modules and Odoo Studio work where available in your edition, built around how you buy and sell.',
+      bullets: [
+        'Python modules and Odoo Studio changes where standard apps do not cover the required logic',
+        'Connections to accounting software and freight carriers through XML-RPC, JSON-RPC, REST, or other supported interfaces',
+        'Version upgrades and ongoing support',
+      ],
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+      ctaMicrocopy: 'Custom modules · Integration-ready',
+      trustStats: [
+        { value: 'Custom Modules', label: 'Python & Odoo Studio', valueClassName: 'text-base md:text-lg' },
+        { value: 'Integration-Ready', label: 'XML-RPC · JSON-RPC · REST', valueClassName: 'text-base md:text-lg' },
+        { value: 'Community & Enterprise', label: 'Both Editions', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our Odoo development services in Tampa cover both Community and Enterprise editions, starting with how your business actually operates.',
+    },
+    trustLine:
+      'We build modules, workflows, and integrations around your Odoo instance and business processes.',
+    painPoints: {
+      title: 'Where Standard Odoo Falls Short',
+      description:
+        'Picture a flooring importer that brings containers in through Port Tampa Bay and sells to contractors and showrooms. Freight and duty are added to product cost in a spreadsheet later, so margins in Odoo remain incomplete until the costs are updated. The company runs Odoo Community for inventory but keeps its books in QuickBooks, which means invoices are entered in both systems. Contractor price tiers live in an email thread.',
+      items: [
+        {
+          title: 'Does not fit the process.',
+          description:
+            'Standard costing in the current setup does not allocate container-related charges across the products inside it.',
+        },
+        {
+          title: 'Odoo stands alone.',
+          description:
+            'Invoices and payments are entered manually into a separate accounting tool.',
+        },
+        {
+          title: 'Needs custom logic.',
+          description:
+            'Volume-based pricing for contractor accounts can require more than standard configuration provides.',
+        },
+        {
+          title: 'Version changes can affect customizations.',
+          description:
+            'Moving to Enterprise or a newer release requires retesting custom modules for compatibility.',
+        },
+      ],
+      footer:
+        'Odoo integration in Tampa can start with costing and accounting workflows, including custom landed-cost logic where the current edition or version does not cover the required process, plus an integration that reduces duplicate entry.',
+    },
+    businessServices: cityIntegrationServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Odoo ERP Development Company in Tampa',
+          description:
+            'Modules and integrations are handled together so changes in connected systems can be reviewed against the Odoo logic.',
+        },
+        {
+          title: 'Process-First',
+          description:
+            'We map how goods are costed and sold in your business, then configure or customize Odoo around that process.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'XML-RPC, JSON-RPC, REST, or middleware can connect Odoo to accounting and carrier systems where the required APIs and access are available, reducing manual re-entry.',
+        },
+        {
+          title: 'Migration-Aware',
+          description:
+            'We document custom modules and test them on staging before version changes. Ownership of the custom code we write is defined in your contract, subject to the licenses of OCA and third-party modules, while an Enterprise subscription remains your subscription with Odoo SA.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, with development and testing performed on a staging copy before production deployment.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Odoo Review',
+          description:
+            'We review your Odoo edition, existing customizations, and the systems Odoo needs to connect to. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We define the module design, data model, and integration map. Deliverable: design and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build on a Staging Instance',
+          description:
+            'We build modules and integrations against a staging copy of your database. Deliverable: working customizations.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative shipment and invoice workflows on staging before production deployment. Deliverable: deployed, documented modules.',
+        },
+        {
+          number: '05',
+          title: 'Support & Migrate',
+          description:
+            'We provide ongoing fixes, documentation, and compatibility checks before version changes. Deliverable: support and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Platform and Tools',
+      description:
+        'We use the Odoo framework and the integration interfaces available from surrounding systems.',
+      tabs: [
+        { label: 'Core', items: ['Python on the Odoo framework', 'PostgreSQL'] },
+        { label: 'Customization', items: ['Custom modules', 'QWeb templates', 'Odoo Studio in Enterprise'] },
+        { label: 'Integrations', items: ['XML-RPC', 'JSON-RPC', 'REST connectors', 'webhooks'] },
+        { label: 'Apps', items: ['Inventory', 'Purchase', 'Sales', 'Accounting', 'CRM, and MRP, depending on the edition and modules in use'] },
+        { label: 'Editions / Modules', items: ['Community and Enterprise', 'OCA add-ons subject to their licenses and compatibility'] },
+        { label: 'DevOps / Surrounding', items: ['Staging copies and Git', 'accounting, carrier, storefront, and bank connectors subject to provider access'] },
+      ],
+    },
+    caseStudy: odooCityCaseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is Odoo development and integration?',
+          answer:
+            'Odoo development and integration can include custom Python modules, Odoo Studio work in Enterprise, and connections between Odoo and systems such as accounting software or shipping carriers. ERP work on other platforms falls under ERP software development, NetSuite work falls under NetSuite development, and other software falls under general software development.',
+        },
+        {
+          question: 'What can you build or customize in Odoo?',
+          answer:
+            'We can build Python modules, configure Studio fields and views in Enterprise, adapt apps such as Inventory, Purchase, Sales, and Accounting, work with OCA add-ons subject to their licenses and compatibility, and handle integrations and version changes.',
+        },
+        {
+          question: 'Can you integrate Odoo with our other systems?',
+          answer:
+            "Yes. We use XML-RPC, JSON-RPC, REST connectors, or middleware to connect Odoo with storefronts, carriers, payment providers, banks, and CRM tools. The scope depends on each system's API, access, and terms.",
+        },
+        {
+          question: 'Community or Enterprise: which do you work with?',
+          answer:
+            'We work with both Community and Enterprise editions. Community is open source under the LGPL, while Enterprise is licensed by subscription from Odoo SA and includes features such as Odoo Studio. We work within the edition you use, and Enterprise subscription fees are paid directly to Odoo.',
+        },
+        {
+          question: 'Will customizations survive Odoo version upgrades?',
+          answer:
+            'We reduce migration risk with documented modules and staging tests before a version change. Odoo changes between releases, so we do not promise that a module will never need rework.',
+        },
+        {
+          question: 'Do we own the custom modules and code?',
+          answer:
+            'Ownership of the modules and code we write is defined in your contract, subject to the licenses of OCA and third-party modules involved. An Enterprise subscription remains your subscription with Odoo SA.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your Odoo edition, existing customizations, and required integrations. Design and staging development follow before production deployment.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Make Odoo Fit Your Business in Tampa',
+      description:
+        'Tell us whether you need custom costing logic, an accounting integration, a version migration, implementation work, or support. We will scope the work around your existing Odoo instance.',
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo Development & Integration · Raleigh',
+      badge: 'Odoo Development & Integration · Raleigh',
+      heading: 'Odoo Development Company in Raleigh',
+      description:
+        'Odoo covers common workflows, but your business may depend on service processes for serialized equipment and integrations with systems such as your CRM. Syntecho provides Odoo integration services in Raleigh, along with custom Python modules and Odoo Studio changes where available in your edition.',
+      bullets: [
+        'Custom Python modules and Odoo Studio work where standard apps do not cover the required process',
+        'CRM and payment integrations through JSON-RPC, REST, or other supported interfaces',
+        'Version migrations and ongoing support',
+      ],
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+      ctaMicrocopy: 'Custom modules · Integration-ready',
+      trustStats: [
+        { value: 'Custom Modules', label: 'Python & Odoo Studio', valueClassName: 'text-base md:text-lg' },
+        { value: 'Integration-Ready', label: 'XML-RPC · JSON-RPC · REST', valueClassName: 'text-base md:text-lg' },
+        { value: 'Community & Enterprise', label: 'Both Editions', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our Odoo development services in Raleigh cover both Community and Enterprise editions, starting with how your business actually operates.',
+    },
+    trustLine:
+      'We build modules, workflows, and integrations around your Odoo instance and business processes.',
+    painPoints: {
+      title: 'Where Standard Odoo Falls Short',
+      description:
+        'Picture a Raleigh company that refurbishes lab equipment and sells it with service contracts to biotech labs across the Research Triangle. Odoo tracks each unit by serial number, but technician hours on a refurbishment are not included in the unit cost. Deals close in HubSpot and are re-entered as quotations. Annual service contracts are tracked by calendar reminders, and invoices are created manually.',
+      items: [
+        {
+          title: 'Does not fit the process.',
+          description:
+            'Repair labor on serialized equipment may require costing logic beyond the current standard setup.',
+        },
+        {
+          title: 'Odoo stands alone.',
+          description:
+            'Won CRM deals become Odoo quotations only after someone re-enters them.',
+        },
+        {
+          title: 'Needs custom logic.',
+          description:
+            'Contract renewals with site visits and parts allowances may require rules beyond standard configuration.',
+        },
+        {
+          title: 'Version changes can affect customizations.',
+          description:
+            'Moving from Community to Enterprise for features such as Field Service requires retesting custom modules for compatibility.',
+        },
+      ],
+      footer:
+        'Odoo integration in Raleigh can address gaps such as allocating refurbishment labor by serialized unit and connecting won CRM deals to Odoo where the required API access is available.',
+    },
+    businessServices: cityIntegrationServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Odoo ERP Development Company in Raleigh',
+          description:
+            'Modules and integrations are handled together so changes in connected systems can be reviewed against the Odoo logic.',
+        },
+        {
+          title: 'Process-First',
+          description:
+            'We map how equipment moves from intake through service and invoicing, then configure or customize Odoo around that process.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'JSON-RPC, REST, or middleware can connect Odoo with CRM and payment systems where the required APIs and access are available, reducing manual re-entry.',
+        },
+        {
+          title: 'Migration-Aware',
+          description:
+            'We document custom modules and test them on staging before version changes. Ownership of the custom code we write is defined in your contract, subject to the licenses of OCA and third-party modules, while an Enterprise subscription remains your subscription with Odoo SA.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, with development and testing performed on staging before production deployment.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Odoo Review',
+          description:
+            'We review your Odoo edition, existing customizations, and the systems Odoo needs to connect to. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We define the module design, data model, and integration map. Deliverable: design and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build on a Staging Instance',
+          description:
+            'We build modules and integrations against a staging copy of your database. Deliverable: working customizations.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative refurbishment and contract-renewal workflows on staging before production deployment. Deliverable: deployed, documented modules.',
+        },
+        {
+          number: '05',
+          title: 'Support & Migrate',
+          description:
+            'We provide ongoing support, documentation, and compatibility checks before version changes. Deliverable: support and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Platform and Tools',
+      description:
+        'We use the Odoo framework and the integration interfaces available from surrounding systems.',
+      tabs: [
+        { label: 'Core', items: ['Python and PostgreSQL on the Odoo framework'] },
+        { label: 'Customization', items: ['Custom modules', 'QWeb reports', 'Odoo Studio in Enterprise'] },
+        { label: 'Integrations', items: ['XML-RPC', 'JSON-RPC', 'REST connectors', 'webhooks'] },
+        { label: 'Apps', items: ['Inventory', 'Repairs', 'Sales', 'Accounting, and CRM, plus Field Service in Enterprise, depending on the edition and modules in use'] },
+        { label: 'Editions / Modules', items: ['Community and Enterprise', 'OCA modules subject to their licenses and compatibility'] },
+        { label: 'DevOps / Surrounding', items: ['Staging and Git', 'CRM, payment, carrier, and bank connectors subject to provider access'] },
+      ],
+    },
+    caseStudy: odooCityCaseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is Odoo development and integration?',
+          answer:
+            'Odoo development and integration can include custom Python modules, Odoo Studio changes in Enterprise, and connections between Odoo and surrounding systems. ERP work on other platforms falls under ERP software development, NetSuite work falls under NetSuite development, and other software falls under general software development.',
+        },
+        {
+          question: 'What can you build or customize in Odoo?',
+          answer:
+            'We can build Python modules, configure Odoo Studio fields and views in Enterprise, adapt apps such as Inventory, Repairs, Sales, and Accounting, work with OCA modules subject to their licenses and compatibility, and handle integrations and version changes.',
+        },
+        {
+          question: 'Can you integrate Odoo with our other systems?',
+          answer:
+            "Yes, through XML-RPC, JSON-RPC, REST connectors, or middleware for CRM, e-commerce, shipping carriers, payment, and bank systems. What is possible depends on each system's API, access, and terms.",
+        },
+        {
+          question: 'Community or Enterprise: which do you work with?',
+          answer:
+            'We work with both Community and Enterprise editions. Community is open source under the LGPL, while Enterprise is licensed by subscription from Odoo SA and includes features such as Odoo Studio and Field Service. We work within the edition you use, and Enterprise subscription fees are paid directly to Odoo.',
+        },
+        {
+          question: 'Will customizations survive Odoo version upgrades?',
+          answer:
+            'We reduce migration risk with documented modules and staging tests before a version change. Odoo changes between releases, so we do not promise that a module will never need rework.',
+        },
+        {
+          question: 'Do we own the custom modules and code?',
+          answer:
+            'Ownership of the modules and code we write is defined in your contract, subject to the licenses of OCA and third-party code they use. An Enterprise subscription remains your subscription with Odoo SA.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your Odoo edition, existing customizations, and required integrations. Design and staging development follow before production deployment.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Make Odoo Fit Your Business in Raleigh',
+      description:
+        'Tell us whether you need a custom module, integration, version migration, implementation work, or support. We will scope the work around your existing Odoo instance.',
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo Development & Integration · Nashville',
+      badge: 'Odoo Development & Integration · Nashville',
+      heading: 'Odoo Development Company in Nashville',
+      description:
+        'Odoo covers common sales and fulfillment workflows, but rental operations may require additional logic and integrations with booking and payment systems. Syntecho provides Odoo integration services in Nashville, along with custom Python modules and Odoo Studio work where available in your edition.',
+      bullets: [
+        'Custom Python modules and Odoo Studio adjustments where standard apps do not cover the required process',
+        'Booking-form and payment integrations through REST, JSON-RPC, or other supported interfaces',
+        'Version upgrades and ongoing support',
+      ],
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+      ctaMicrocopy: 'Custom modules · Integration-ready',
+      trustStats: [
+        { value: 'Custom Modules', label: 'Python & Odoo Studio', valueClassName: 'text-base md:text-lg' },
+        { value: 'Integration-Ready', label: 'XML-RPC · JSON-RPC · REST', valueClassName: 'text-base md:text-lg' },
+        { value: 'Community & Enterprise', label: 'Both Editions', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our Odoo development services in Nashville cover both Community and Enterprise editions, starting with how your business actually operates.',
+    },
+    trustLine:
+      'We build modules, workflows, and integrations around your Odoo instance and business processes.',
+    painPoints: {
+      title: 'Where Standard Odoo Falls Short',
+      description:
+        'Picture a Nashville event rental company supplying staging and lighting for conventions and weddings. In its current setup, individual rental items are tracked in Odoo, but a stage package may contain dozens of parts that leave and return together, so the warehouse checks kits against a printed list. Quote requests arrive through the website form and are re-entered into Odoo. Deposits are paid through Stripe, and finance matches each one to an order manually.',
+      items: [
+        {
+          title: 'Does not fit the process.',
+          description:
+            'A rental kit made up of many parts may require logic beyond the standard product structure.',
+        },
+        {
+          title: 'Odoo stands alone.',
+          description:
+            'Website quote requests and online deposits require manual entry when the surrounding systems are not integrated.',
+        },
+        {
+          title: 'Needs custom logic.',
+          description:
+            'Checking whether a complete kit is available across overlapping dates can require Python logic beyond additional fields.',
+        },
+        {
+          title: 'Version changes can affect customizations.',
+          description:
+            'Studio changes and legacy modules need compatibility checks before moving to a newer Odoo release.',
+        },
+      ],
+      footer:
+        'Odoo integration in Nashville can address gaps such as rental-kit availability and booking or payment integrations, depending on the systems and APIs involved.',
+    },
+    businessServices: cityIntegrationServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Odoo ERP Development Company in Nashville',
+          description:
+            'Modules and integrations are handled together so booking-system changes can be reviewed against the Odoo logic.',
+        },
+        {
+          title: 'Process-First',
+          description:
+            'We map how rental and service workflows operate in Middle Tennessee businesses, then configure or customize Odoo around that process.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'REST, JSON-RPC, or middleware can connect Odoo with booking and payment systems where the required APIs and access are available, reducing manual matching.',
+        },
+        {
+          title: 'Migration-Aware',
+          description:
+            'We document custom modules and test them on staging before version changes. Ownership of the custom code we write is defined in your contract, subject to the licenses of OCA and third-party modules, while an Enterprise subscription remains your subscription with Odoo SA.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, with development and testing performed on a staging copy before production deployment.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Odoo Review',
+          description:
+            'We review your Odoo edition, existing customizations, and the systems Odoo needs to connect to. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We define the module design, data model, and integration map. Deliverable: design and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build on a Staging Instance',
+          description:
+            'We build modules and integrations against a staging copy of your data. Deliverable: working customizations.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative booking workflows on staging before production deployment. Deliverable: deployed, documented modules.',
+        },
+        {
+          number: '05',
+          title: 'Support & Migrate',
+          description:
+            'We provide ongoing support, documentation, and compatibility checks before version changes. Deliverable: support and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Platform and Tools',
+      description:
+        'We use the Odoo framework and the integration interfaces available from surrounding systems.',
+      tabs: [
+        { label: 'Core', items: ['Python and PostgreSQL on the Odoo framework'] },
+        { label: 'Customization', items: ['Custom modules', 'QWeb templates', 'Odoo Studio in Enterprise'] },
+        { label: 'Integrations', items: ['XML-RPC', 'JSON-RPC', 'REST connectors', 'webhooks'] },
+        { label: 'Apps', items: ['Inventory', 'Sales', 'Accounting', 'CRM, and Website, plus Rental in Enterprise, depending on the edition and modules in use'] },
+        { label: 'Editions / Modules', items: ['Community and Enterprise', 'OCA modules subject to their licenses and compatibility'] },
+        { label: 'DevOps / Surrounding', items: ['Staging and version control', 'web-form, payment, carrier, and bank connectors subject to provider access'] },
+      ],
+    },
+    caseStudy: odooCityCaseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is Odoo development and integration?',
+          answer:
+            'Odoo development and integration can include custom Python modules, Odoo Studio work in Enterprise, and connections between Odoo and surrounding systems. ERP work on other platforms falls under ERP software development, NetSuite work falls under NetSuite development, and other software falls under general software development.',
+        },
+        {
+          question: 'What can you build or customize in Odoo?',
+          answer:
+            'We can build Python modules, configure Odoo Studio fields and views in Enterprise, adapt apps such as Inventory, Sales, and Accounting, use Rental in Enterprise where it fits the workflow, work with OCA modules subject to their licenses and compatibility, and handle integrations and version changes.',
+        },
+        {
+          question: 'Can you integrate Odoo with our other systems?',
+          answer:
+            "Yes. XML-RPC, JSON-RPC, REST connectors, or middleware can connect Odoo to e-commerce, carrier, payment, bank, and CRM systems. What is possible depends on each system's API, access, and terms.",
+        },
+        {
+          question: 'Community or Enterprise: which do you work with?',
+          answer:
+            'We work with both Community and Enterprise editions. Community is open source under the LGPL, while Enterprise is licensed by subscription from Odoo SA and includes features such as Odoo Studio and Rental. We work within the edition you use, and Enterprise subscription fees are paid directly to Odoo.',
+        },
+        {
+          question: 'Will customizations survive Odoo version upgrades?',
+          answer:
+            'We reduce migration risk with documented modules and staging tests before a version change. Odoo changes between releases, so we do not promise that a module will never need adjustment.',
+        },
+        {
+          question: 'Do we own the custom modules and code?',
+          answer:
+            'Ownership of the modules and code we write is defined in your contract, subject to the licenses of OCA and third-party code involved. An Enterprise subscription remains your subscription with Odoo SA.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your Odoo edition, existing customizations, and required integrations. Design and staging development follow before production deployment.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Make Odoo Fit Your Business in Nashville',
+      description:
+        'Tell us whether you need a custom module, integration, version migration, implementation work, or support. We will scope the work around your existing Odoo instance.',
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo Development & Integration · West Palm Beach',
+      badge: 'Odoo Development & Integration · West Palm Beach',
+      heading: 'Odoo Development Company in West Palm Beach',
+      description:
+        'Odoo covers common purchasing and sales workflows, but multi-location restaurant operations may require additional logic and integrations with systems such as a separate POS. Syntecho provides Odoo integration services in West Palm Beach, along with custom Python modules and Odoo Studio work where available in your edition.',
+      bullets: [
+        'Custom Python modules and Odoo Studio changes built around your operation where available in your edition',
+        'POS and supplier integrations through REST, XML-RPC, or other supported interfaces',
+        'Version upgrades and ongoing support',
+      ],
+      ctaLabel: 'Talk to Us About Your Odoo Project',
+      ctaMicrocopy: 'Custom modules · Integration-ready',
+      trustStats: [
+        { value: 'Custom Modules', label: 'Python & Odoo Studio', valueClassName: 'text-base md:text-lg' },
+        { value: 'Integration-Ready', label: 'XML-RPC · JSON-RPC · REST', valueClassName: 'text-base md:text-lg' },
+        { value: 'Community & Enterprise', label: 'Both Editions', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Our Odoo development services in West Palm Beach cover both Community and Enterprise editions, starting with how your locations actually operate.',
+    },
+    trustLine:
+      'We build modules, workflows, and integrations around your Odoo instance and business processes.',
+    painPoints: {
+      title: 'Where Standard Odoo Falls Short',
+      description:
+        'Picture a West Palm Beach restaurant group with five locations and a commissary kitchen that prepares sauces and dough for all of them. Sales are recorded in Toast, while Odoo is not connected to that sales data. Commissary transfers are logged on paper, and food cost per dish is tracked in a spreadsheet that is updated when prices change. Supplier invoices arrive as PDFs and are entered manually.',
+      items: [
+        {
+          title: 'Does not fit the process.',
+          description:
+            'Menu items made from prepared batches may require inventory logic beyond the current standard setup.',
+        },
+        {
+          title: 'Odoo stands alone.',
+          description:
+            'POS sales and supplier invoices remain outside Odoo until they are entered manually or integrated.',
+        },
+        {
+          title: 'Needs custom logic.',
+          description:
+            'Recipe-based ingredient depletion can require additional logic depending on the current Odoo setup.',
+        },
+        {
+          title: 'Version changes can affect customizations.',
+          description:
+            'Existing customizations need compatibility checks before moving to a newer Odoo release.',
+        },
+      ],
+      footer:
+        'Odoo integration in West Palm Beach can address gaps such as POS data exchange and recipe-based inventory logic, depending on the systems, edition, and APIs involved.',
+    },
+    businessServices: cityIntegrationServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'An Odoo ERP Development Company in West Palm Beach',
+          description:
+            'Our office is in downtown West Palm Beach, and modules and integrations are handled together so connected-system changes can be reviewed against the Odoo logic.',
+        },
+        {
+          title: 'Process-First',
+          description:
+            'We map how restaurant and hospitality operations across South Florida prepare, transfer, and sell products, then configure or customize Odoo around that process.',
+        },
+        {
+          title: 'Integration-Ready',
+          description:
+            'REST, XML-RPC, JSON-RPC, or middleware can connect Odoo with POS and supplier systems where the required APIs and access are available, reducing manual data entry.',
+        },
+        {
+          title: 'Migration-Aware',
+          description:
+            'We document custom modules and test them on staging before version changes. Ownership of the custom code we write is defined in your contract, subject to the licenses of OCA and third-party modules, while an Enterprise subscription remains your subscription with Odoo SA.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five stages, with development and testing performed on a staging instance before production deployment.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery & Odoo Review',
+          description:
+            'We review your Odoo edition, existing customizations, and the systems Odoo needs to connect to. Deliverable: scope and requirements.',
+        },
+        {
+          number: '02',
+          title: 'Design & Architecture',
+          description:
+            'We define the module design, data model, and integration plan. Deliverable: design and architecture.',
+        },
+        {
+          number: '03',
+          title: 'Build on a Staging Instance',
+          description:
+            'We build modules and integrations against a staging copy of your database. Deliverable: working customizations.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative POS and inventory workflows on staging before production deployment. Deliverable: deployed, documented modules.',
+        },
+        {
+          number: '05',
+          title: 'Support & Migrate',
+          description:
+            'We provide ongoing support, documentation, and compatibility checks before version changes. Deliverable: support and roadmap.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'Platform and Tools',
+      description:
+        'We use the Odoo framework and the integration interfaces available from surrounding systems.',
+      tabs: [
+        { label: 'Core', items: ['Python and PostgreSQL on the Odoo framework'] },
+        { label: 'Customization', items: ['Custom modules', 'QWeb reports', 'Odoo Studio in Enterprise'] },
+        { label: 'Integrations', items: ['XML-RPC', 'JSON-RPC', 'REST connectors', 'webhooks'] },
+        { label: 'Apps', items: ['Inventory', 'Purchase', 'MRP', 'Accounting', 'Point of Sale, and Sales, depending on the edition and modules in use'] },
+        { label: 'Editions / Modules', items: ['Community and Enterprise', 'OCA modules subject to their licenses and compatibility'] },
+        { label: 'DevOps / Surrounding', items: ['Staging and version control', 'POS, supplier, payment, and bank connectors subject to provider access'] },
+      ],
+    },
+    caseStudy: odooCityCaseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What is Odoo development and integration?',
+          answer:
+            'Odoo development and integration can include custom Python modules, Odoo Studio changes in Enterprise, and connections between Odoo and surrounding systems. ERP work on other platforms falls under ERP software development, NetSuite work falls under NetSuite development, and other software falls under general software development.',
+        },
+        {
+          question: 'What can you build or customize in Odoo?',
+          answer:
+            'We can build Python modules, configure Odoo Studio fields and views in Enterprise, adapt apps such as Inventory, Purchase, MRP, and Point of Sale depending on the edition and modules in use, work with OCA modules subject to their licenses and compatibility, and handle integrations and version changes.',
+        },
+        {
+          question: 'Can you integrate Odoo with our other systems?',
+          answer:
+            "Yes. XML-RPC, JSON-RPC, REST connectors, or middleware can connect Odoo with POS, e-commerce, carrier, payment, and bank systems. What is possible depends on each system's API, access, and terms.",
+        },
+        {
+          question: 'Community or Enterprise: which do you work with?',
+          answer:
+            'We work with both Community and Enterprise editions. Community is open source under the LGPL, while Enterprise is licensed by subscription from Odoo SA and includes features such as Odoo Studio. We work within the edition you use, and Enterprise subscription fees are paid directly to Odoo.',
+        },
+        {
+          question: 'Will customizations survive Odoo version upgrades?',
+          answer:
+            'We reduce migration risk with documented modules and staging tests before a version change. Odoo changes between releases, so we do not promise that a module will never need rework.',
+        },
+        {
+          question: 'Do we own the custom modules and code?',
+          answer:
+            'Ownership of the modules and code we write is defined in your contract, subject to the licenses of OCA and third-party code they include. An Enterprise subscription remains your subscription with Odoo SA.',
+        },
+        {
+          question: 'How do we start?',
+          answer:
+            'We start with a discovery call about your Odoo edition, existing customizations, and required integrations. Design and staging development follow before production deployment.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Make Odoo Fit Your Business in West Palm Beach',
+      description:
+        'Tell us whether you need a custom module, integration, version migration, implementation work, or support. We will scope the work around your existing Odoo instance.',
+      ctaLabel: 'Talk to Us About Your Odoo Project',
     },
   }),
 };

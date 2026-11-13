@@ -537,3 +537,1333 @@ export const odooIntegration3cxPageConfig = buildPage({
 })
 
 export const odooIntegration3cxFaqs = odooIntegration3cxPageConfig.faq.items
+
+function odoo3cxCityServices(citySlug: string, cityName: string): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Communication & Business Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo 3CX integration — the CRM, customer support, productivity, collaboration, and Odoo development services that help ${cityName} businesses connect communication with everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          citySlug === 'tampa'
+            ? 'Connect Odoo with the business platforms, applications, and data sources used across company operations.'
+            : 'Connect Odoo with communication, CRM, support, accounting, ecommerce, and productivity platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          citySlug === 'tampa'
+            ? 'Customize Odoo modules, workflows, dashboards, and business processes around specific operational requirements.'
+            : 'Customize Odoo modules, workflows, dashboards, and business processes around connected communication systems.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo HubSpot Integration',
+        description:
+          citySlug === 'tampa'
+            ? 'Connect contacts, leads, deals, and customer activity between HubSpot and Odoo workflows.'
+            : 'Synchronize contacts, leads, deals, and customer activity between HubSpot and Odoo workflows.',
+        href: `/odoo-integration/hubspot/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Odoo Freshdesk Integration',
+        description:
+          'Connect customer requests, support tickets, contacts, and service workflows between Freshdesk and Odoo.',
+        href: `/odoo-integration/freshdesk/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Microsoft 365 Integration',
+        description:
+          'Integrate Odoo with Microsoft email, calendars, documents, collaboration tools, and business processes.',
+        href: `/odoo-integration/microsoft-365/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Slack Integration',
+        description:
+          'Connect Odoo events and business workflows with Slack notifications, conversations, and team collaboration.',
+        href: `/odoo-integration/slack/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegration3cxCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: '3CX × Odoo Integration · Orlando',
+      badge: '3CX × Odoo Integration · Orlando',
+      heading: '3CX Odoo Integration in Orlando',
+      description:
+        'Your phone system and CRM should share the same caller context. Syntecho configures 3CX Odoo integration in Orlando so matched inbound calls can show the corresponding Odoo contact and supported call events can be journaled to the appropriate record.',
+      bullets: [
+        'Caller lookup against Odoo contacts and companies for matched inbound calls',
+        'Call journaling on the matching Odoo record for supported call events',
+        'Click-to-call from Odoo through the 3CX Click2Call browser extension where supported',
+      ],
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+      ctaMicrocopy: 'CTI setup · Odoo CRM',
+      trustStats: [
+        { value: 'CTI', label: 'Caller Lookup & Click-to-Call', valueClassName: 'text-base md:text-lg' },
+        { value: 'Call Logging', label: 'Matched Calls Journaled to Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Caller Context', label: 'Phone + CRM Connected', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your sales and support teams handle calls, with support after rollout.',
+    },
+    trustLine:
+      'We connect 3CX and Odoo so caller context and call activity can be available in the CRM workflow.',
+    painPoints: {
+      title: 'When 3CX and Odoo Do not Talk',
+      description:
+        'Picture an Orlando company managing several hundred vacation homes for out-of-state owners. Guests and owners call throughout the day, but agents see only a phone number until they identify the caller. Odoo holds the contacts in a mix of local and international number formats, which can prevent exact matching. Calls are not journaled in Odoo, and agents copy numbers into their phones manually.',
+      items: [
+        {
+          title: 'No caller context.',
+          description:
+            'The phone rings, but agents may not see the matching Odoo contact.',
+        },
+        {
+          title: 'Manual dialing.',
+          description:
+            'Numbers are copied from Odoo into the phone instead of using click-to-call.',
+        },
+        {
+          title: 'Calls are not journaled.',
+          description:
+            'Without call logging, the contact history in Odoo has gaps.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Agents switch between the 3CX client and Odoo to identify callers and review CRM context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can add inbound caller lookup, call journaling for supported matched calls, and click-to-call from Odoo.',
+    },
+    businessServices: odoo3cxCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'CTI Built for How Your Team Takes Calls',
+          description:
+            'Caller lookup and journaling are configured around how your sales and support teams handle calls.',
+        },
+        {
+          title: 'Built on 3CX and Odoo APIs',
+          description:
+            'We start with the Odoo CRM integration available in supported 3CX versions and Odoo API access. Custom Odoo-side mapping can be added where the process requires it, such as for leads or Helpdesk tickets.',
+        },
+        {
+          title: 'Matched to Your Versions',
+          description:
+            'The built-in Odoo integration requires 3CX V20 Update 10 or later. We confirm the 3CX version, Odoo edition, and required features before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. 3CX and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your 3CX version, Odoo edition, and how calls move through sales and support. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which supported call events to connect and which Odoo records they map to. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the 3CX CRM integration and Odoo side in a test environment, including number normalization for matching. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We run end-to-end test calls before rollout to the team. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the setup after relevant 3CX or Odoo updates. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      description: undefined,
+      tabs: [
+        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call browser extension where supported'] },
+        { label: 'Odoo Side', items: ['Contacts', 'CRM', 'API access', 'Helpdesk in Enterprise where required'] },
+        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting 3CX and Odoo do?', answer: 'It connects 3CX with Odoo so matched inbound calls can look up the corresponding contact or company and supported call events can be journaled in Odoo. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration actually include?', answer: 'The integration can include click-to-call from Odoo, caller lookup for matched inbound numbers, call journaling for supported events, call history on the matching contact, number normalization, and optional contact creation for unknown callers.' },
+        { question: 'How does it connect?', answer: 'The built-in Odoo CRM integration requires 3CX V20 Update 10 or later and uses Odoo API access. Additional Odoo-side mapping can be added where needed, such as for leads or Helpdesk tickets; Helpdesk is available in Enterprise.' },
+        { question: 'Does it work with our 3CX and Odoo versions?', answer: 'It depends. The built-in 3CX integration requires V20 Update 10 or later, and some Odoo apps, including Helpdesk, are Enterprise-only. We confirm the 3CX version, Odoo edition, and required features during discovery and do not promise compatibility before that check.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while 3CX and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando teams?', answer: 'Yes. We work with sales and support teams across Central Florida that use Odoo and 3CX. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your 3CX version, Odoo edition, and current call flow. We then plan and configure the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect 3CX and Odoo in Orlando',
+      description:
+        'Send us your 3CX version and Odoo edition, and we will scope the integration around how your team handles calls.',
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: '3CX × Odoo Integration · Tampa',
+      badge: '3CX × Odoo Integration · Tampa',
+      heading: '3CX Odoo Integration in Tampa',
+      description:
+        'Support teams need caller context without switching between the phone system and CRM. Syntecho configures 3CX Odoo integration in Tampa so matched inbound calls can show the corresponding Odoo contact and supported call events can be journaled to the appropriate record.',
+      bullets: [
+        'Caller lookup against Odoo contacts and companies for matched inbound calls',
+        'Call journaling to Odoo for supported events, with custom mapping to Helpdesk in Enterprise where required',
+        'Click-to-call from Odoo through the 3CX Click2Call extension where supported',
+      ],
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+      ctaMicrocopy: 'CTI setup · Odoo CRM',
+      trustStats: [
+        { value: 'CTI', label: 'Caller Lookup & Click-to-Call', valueClassName: 'text-base md:text-lg' },
+        { value: 'Call Logging', label: 'Matched Calls Journaled to Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Caller Context', label: 'Phone + CRM Connected', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your dispatchers and support agents handle calls, with support after rollout.',
+    },
+    trustLine:
+      'We connect 3CX and Odoo so caller context and call activity can be available in the CRM workflow.',
+    painPoints: {
+      title: 'When 3CX and Odoo Do not Talk',
+      description:
+        'Picture a Tampa freight brokerage where carriers and shippers call throughout the day about loads. Several drivers may call for the same carrier, but agents see only a phone number until they identify the caller and search Odoo. Shipment issues live as Helpdesk tickets, while related calls are not linked to those records in the current setup. When a customer disputes what was said, the Odoo record does not contain that call history.',
+      items: [
+        {
+          title: 'No caller context.',
+          description:
+            'Dispatchers may need to identify the caller before finding the matching Odoo record.',
+        },
+        {
+          title: 'Manual dialing.',
+          description:
+            'Callbacks start with a phone number copied manually from Odoo.',
+        },
+        {
+          title: 'Calls are not journaled.',
+          description:
+            'Shipment-related calls are not linked to the corresponding Odoo record in the current setup.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Agents switch between the 3CX client and Odoo to identify callers and review CRM context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can add caller lookup for matched inbound numbers, call journaling for supported events, and Odoo-side mapping where additional record types are required.',
+    },
+    businessServices: odoo3cxCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for Your Call Flow',
+          description:
+            'We review which teams answer which lines and where supported call events should be journaled, then configure the integration around that call flow.',
+        },
+        {
+          title: 'Start Native, Extend Where Needed',
+          description:
+            'We begin with the built-in Odoo CRM integration available in supported 3CX versions. Additional Odoo-side logic can be added where required, such as mapping calls to Helpdesk tickets.',
+        },
+        {
+          title: 'Version Checked Up Front',
+          description:
+            'The built-in Odoo integration requires 3CX V20 Update 10 or later. We confirm the 3CX version, Odoo edition, and required features before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. 3CX and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your 3CX version, Odoo edition, and how calls move through dispatch and support. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which supported call events to connect and which Odoo records they map to. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure 3CX and Odoo in a test environment, including phone-number normalization for matching. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We run inbound and outbound test calls before rollout to the team. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the setup after relevant 3CX or Odoo updates. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: 'Odoo Side', items: ['Contacts', 'CRM', 'API access', 'Helpdesk in Enterprise where required'] },
+        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom ticket linking where required'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by connecting 3CX to Odoo?', answer: 'Connecting 3CX and Odoo allows matched inbound numbers to look up the corresponding Odoo contact or company, while supported call events can be journaled in Odoo. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which features are included?', answer: 'The integration can include click-to-call from Odoo, caller lookup for matched inbound numbers, call journaling for supported events, call history on the matching contact, number normalization, and optional contact creation for unknown callers.' },
+        { question: 'How does the connection work?', answer: 'The built-in Odoo CRM integration requires 3CX V20 Update 10 or later and uses Odoo API access. Additional Odoo-side mapping can be added where needed, such as for Helpdesk tickets; Helpdesk is available in Enterprise.' },
+        { question: 'Is it compatible with our versions?', answer: 'It depends on the versions and features in use. The built-in Odoo integration requires 3CX V20 Update 10 or later, and Helpdesk is available in Odoo Enterprise, not Community. We confirm the 3CX version, Odoo edition, and required features during discovery and do not promise compatibility before that check.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while 3CX and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa teams?', answer: 'Yes. We work with dispatch and support teams across Tampa Bay that use Odoo and 3CX. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your 3CX version, Odoo edition, and current call flow. We then plan and configure the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect 3CX and Odoo in Tampa',
+      description:
+        'Share your 3CX version and Odoo edition with us. We will scope the integration around how your team handles calls.',
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: '3CX × Odoo Integration · Raleigh',
+      badge: '3CX × Odoo Integration · Raleigh',
+      heading: '3CX Odoo Integration in Raleigh',
+      description:
+        'Sales teams need caller context and call history in the CRM workflow. Syntecho configures 3CX Odoo integration in Raleigh so matched inbound calls can show the corresponding Odoo contact and supported call events can be journaled to the appropriate record.',
+      bullets: [
+        'Caller lookup against Odoo contacts and companies for matched inbound calls, with optional contact creation',
+        'Call journaling to Odoo for supported events, with custom opportunity mapping where required',
+        'Click-to-call from Odoo through the 3CX Click2Call extension where supported',
+      ],
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+      ctaMicrocopy: 'CTI setup · Odoo CRM',
+      trustStats: [
+        { value: 'CTI', label: 'Caller Lookup & Click-to-Call', valueClassName: 'text-base md:text-lg' },
+        { value: 'Call Logging', label: 'Matched Calls Journaled to Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Caller Context', label: 'Phone + CRM Connected', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your sales and support teams handle calls, with support after rollout.',
+    },
+    trustLine:
+      'We connect 3CX and Odoo so caller context and call activity can be available in the CRM workflow.',
+    painPoints: {
+      title: 'When 3CX and Odoo Do not Talk',
+      description:
+        'Picture a Raleigh building-supply distributor whose inside sales reps take calls from contractors throughout the day. Some callers use job-site cell phones that are not saved in Odoo, so agents see only a phone number. Reps call back by copying numbers from the CRM. Sales managers want call activity alongside opportunities, but the current phone setup does not send that activity into the Odoo pipeline.',
+      items: [
+        {
+          title: 'No caller context.',
+          description:
+            'Unsaved or unmatched numbers appear without an Odoo contact or company.',
+        },
+        {
+          title: 'Manual dialing.',
+          description:
+            'Reps copy numbers from Odoo into the phone instead of using click-to-call.',
+        },
+        {
+          title: 'Calls are not journaled.',
+          description:
+            'Without call logging, the contact history has gaps, and opportunity linking requires additional mapping.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Reps switch between the 3CX client and Odoo to identify callers and review CRM context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can add caller lookup for matched inbound numbers, optional contact creation, call journaling for supported events, and additional Odoo-side mapping where required.',
+    },
+    businessServices: odoo3cxCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Configured Around Your Sales Floor',
+          description:
+            'We review which teams answer which lines and where supported call events should be journaled, then configure the integration around that call flow.',
+        },
+        {
+          title: 'Native Connector First',
+          description:
+            'We start with the built-in Odoo CRM integration available in supported 3CX versions. Additional Odoo-side logic can be added where required, such as opportunity linking or custom reporting.',
+        },
+        {
+          title: 'Checked Against Your Versions',
+          description:
+            'The built-in Odoo integration requires 3CX V20 Update 10 or later. We confirm the 3CX version, Odoo edition, and required features before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. 3CX and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your 3CX version, Odoo edition, and how calls move through sales and support. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which supported call events to connect and which Odoo records they map to. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure 3CX and Odoo in a test environment, including phone-number normalization for matching. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We run inbound and outbound test calls before rollout to the team. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the setup after relevant 3CX or Odoo updates. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: 'Odoo Side', items: ['Contacts', 'CRM pipeline', 'API access', 'Helpdesk in Enterprise where required'] },
+        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom opportunity linking where required'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when 3CX is connected to Odoo?', answer: 'Connecting 3CX and Odoo allows matched inbound numbers to look up the corresponding Odoo contact or company, while supported call events can be journaled in Odoo. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include click-to-call from Odoo, caller lookup for matched inbound numbers, call journaling for supported events, call history on the matching contact, number normalization, and optional contact creation for unknown callers.' },
+        { question: 'How is it connected?', answer: 'The built-in Odoo CRM integration requires 3CX V20 Update 10 or later and uses Odoo API access. Additional Odoo-side mapping can be added where needed, such as for opportunities or Helpdesk tickets; Helpdesk is available in Enterprise.' },
+        { question: 'Will it work with the versions we run?', answer: 'It depends on the versions and features in use. The built-in Odoo integration requires 3CX V20 Update 10 or later, and Helpdesk is available in Odoo Enterprise, not Community. We confirm the 3CX version, Odoo edition, and required features during discovery and do not promise compatibility before that check.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while 3CX and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh teams?', answer: 'Yes. We work with sales and support teams across the Research Triangle that use Odoo and 3CX. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your 3CX version, Odoo edition, and current call flow. We then plan and configure the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect 3CX and Odoo in Raleigh',
+      description:
+        'Tell us which 3CX version and Odoo edition you run. We will scope the integration around how your team handles calls.',
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: '3CX × Odoo Integration · Nashville',
+      badge: '3CX × Odoo Integration · Nashville',
+      heading: '3CX Odoo Integration in Nashville',
+      description:
+        'When call volume spikes, teams need caller context without searching the CRM manually. Syntecho configures 3CX Odoo integration in Nashville so matched inbound calls can show the corresponding Odoo contact, unknown callers can optionally be added as contacts, and supported call events can be journaled in Odoo.',
+      bullets: [
+        'Caller lookup against Odoo contacts and companies for matched inbound calls',
+        'Optional contact creation for unknown callers, with call journaling for supported events',
+        'Click-to-call from Odoo through the 3CX Click2Call extension where supported',
+      ],
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+      ctaMicrocopy: 'CTI setup · Odoo CRM',
+      trustStats: [
+        { value: 'CTI', label: 'Caller Lookup & Click-to-Call', valueClassName: 'text-base md:text-lg' },
+        { value: 'Call Logging', label: 'Matched Calls Journaled to Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Caller Context', label: 'Phone + CRM Connected', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your office handles calls during busy periods, with support after rollout.',
+    },
+    trustLine:
+      'We connect 3CX and Odoo so caller context and call activity can be available in the CRM workflow.',
+    painPoints: {
+      title: 'When 3CX and Odoo Do not Talk',
+      description:
+        'Picture a Nashville roofing contractor the morning after a hailstorm. Many homeowners call in, and most are not already in Odoo, so office staff write down names and addresses and enter leads later. Estimators returning calls copy numbers from Odoo into their phones. By the end of the week, it is difficult to see which homeowners were called back and which were missed.',
+      items: [
+        {
+          title: 'No caller context.',
+          description:
+            'New or unmatched callers appear as phone numbers without an Odoo contact or company.',
+        },
+        {
+          title: 'Manual dialing.',
+          description:
+            'Estimators copy numbers from Odoo into the phone instead of using click-to-call.',
+        },
+        {
+          title: 'Calls are not journaled.',
+          description:
+            'Without call logging, Odoo contact history has gaps and follow-up tracking is harder.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Staff switch between 3CX and Odoo to identify callers and update CRM records.',
+        },
+      ],
+      footer:
+        'Connecting the systems can add caller lookup for matched inbound numbers, optional contact creation for unknown callers, and call journaling for supported events.',
+    },
+    businessServices: odoo3cxCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Fitted to Your Busiest Days',
+          description:
+            'We configure caller lookup and optional contact creation around how your office handles calls during busy periods.',
+        },
+        {
+          title: 'Native First, Custom Only If Needed',
+          description:
+            'We start with the built-in Odoo CRM integration available in supported 3CX versions. Additional Odoo-side logic can be added where required, such as creating leads instead of plain contacts.',
+        },
+        {
+          title: 'Versions Confirmed Before Scope',
+          description:
+            'The built-in Odoo integration requires 3CX V20 Update 10 or later. We confirm the 3CX version, Odoo edition, and required features before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. 3CX and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your 3CX version, Odoo edition, and how calls move through the team during busy periods. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which supported call events to connect and how unknown callers should be handled in Odoo. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure 3CX and Odoo in a test environment, including phone-number normalization for matching. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We run test calls from known and unknown numbers before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the setup after relevant 3CX or Odoo updates. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: 'Odoo Side', items: ['Contacts', 'CRM leads', 'API access', 'Helpdesk in Enterprise where required'] },
+        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom lead-creation rules where required'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once 3CX and Odoo are connected?', answer: 'Connecting 3CX and Odoo allows matched inbound numbers to look up the corresponding Odoo contact or company, while supported call events can be journaled in Odoo. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly is included?', answer: 'The integration can include click-to-call from Odoo, caller lookup for matched inbound numbers, call journaling for supported events, call history on the matching contact, number normalization, and optional contact creation for unknown callers.' },
+        { question: 'How do the two systems connect?', answer: 'The built-in Odoo CRM integration requires 3CX V20 Update 10 or later and uses Odoo API access. Additional Odoo-side logic can be added where needed, such as creating leads instead of plain contacts.' },
+        { question: 'Will it work with our versions?', answer: 'It depends on the versions and features in use. The built-in Odoo integration requires 3CX V20 Update 10 or later, and Helpdesk is available in Odoo Enterprise, not Community. We confirm the 3CX version, Odoo edition, and required features during discovery and do not promise compatibility before that check.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while 3CX and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville teams?', answer: 'Yes. We work with sales and support teams across Middle Tennessee that use Odoo and 3CX. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your 3CX version, Odoo edition, and current call flow. We then plan and configure the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect 3CX and Odoo in Nashville',
+      description:
+        'Let us know your 3CX version and Odoo edition. We will scope the integration around how your team handles calls.',
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: '3CX × Odoo Integration · West Palm Beach',
+      badge: '3CX × Odoo Integration · West Palm Beach',
+      heading: '3CX Odoo Integration in West Palm Beach',
+      description:
+        'Service teams need caller context even when customers use different phone numbers. Syntecho configures 3CX Odoo integration in West Palm Beach so matched inbound calls can show the corresponding Odoo contact, while additional number matching and record linking can be handled with custom Odoo-side logic where required.',
+      bullets: [
+        'Caller lookup for matched inbound numbers, with additional multi-number handling where required',
+        'Call journaling for supported events, with custom repair-order linking where required',
+        'Click-to-call from Odoo through the 3CX Click2Call extension where supported',
+      ],
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+      ctaMicrocopy: 'CTI setup · Odoo CRM',
+      trustStats: [
+        { value: 'CTI', label: 'Caller Lookup & Click-to-Call', valueClassName: 'text-base md:text-lg' },
+        { value: 'Call Logging', label: 'Matched Calls Journaled to Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Caller Context', label: 'Phone + CRM Connected', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your service and sales teams handle calls, with support after rollout.',
+    },
+    trustLine:
+      'We connect 3CX and Odoo so caller context and call activity can be available in the CRM workflow.',
+    painPoints: {
+      title: 'When 3CX and Odoo Do not Talk',
+      description:
+        "Picture a West Palm Beach boatyard that services yachts for owners who spend part of the year elsewhere. Owners may call from a seasonal cell phone or a captain's phone, while only one number may be stored on the Odoo contact. Service writers ask for the hull name before finding the repair order. Calls about work in progress are not journaled in Odoo, so the next person may lack the previous call context.",
+      items: [
+        {
+          title: 'No caller context.',
+          description:
+            'A familiar owner calling from an unmatched number may not resolve to the Odoo contact.',
+        },
+        {
+          title: 'Manual dialing.',
+          description:
+            'Service writers copy numbers from Odoo into the phone instead of using click-to-call.',
+        },
+        {
+          title: 'Calls are not journaled.',
+          description:
+            'Repair-related conversations are not linked to the Odoo record in the current setup.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Staff switch between 3CX and Odoo to identify callers and review service records.',
+        },
+      ],
+      footer:
+        'Connecting the systems can add caller lookup for matched inbound numbers and call journaling for supported events, while multi-number matching and repair-order linking can be added through custom Odoo-side logic where required.',
+    },
+    businessServices: odoo3cxCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around Your Service Desk',
+          description:
+            'Our office is in downtown West Palm Beach, and we configure caller lookup and journaling around how your service and sales teams handle calls.',
+        },
+        {
+          title: 'Native Connector, Then Custom Where It Counts',
+          description:
+            'We start with the built-in Odoo CRM integration available in supported 3CX versions. Additional Odoo-side logic can be added where required, such as multi-number matching or repair-order linking.',
+        },
+        {
+          title: 'Versions Checked First',
+          description:
+            'The built-in Odoo integration requires 3CX V20 Update 10 or later. We confirm the 3CX version, Odoo edition, and required features before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. 3CX and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your 3CX version, Odoo edition, and how calls reach the service desk. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which supported call events to connect and which Odoo records they map to. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure 3CX and Odoo in a test environment, including phone-number normalization and any required multi-number logic. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We run test calls using the number-matching scenarios in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the setup after relevant 3CX or Odoo updates. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: 'Odoo Side', items: ['Contacts', 'CRM', 'Repairs where used', 'API access'] },
+        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'additional multi-number logic', 'custom repair-order linking where required'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking 3CX with Odoo give us?', answer: 'Connecting 3CX and Odoo allows matched inbound numbers to look up the corresponding Odoo contact or company, while supported call events can be journaled in Odoo. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is included in the integration?', answer: 'The integration can include click-to-call from Odoo, caller lookup for matched inbound numbers, call journaling for supported events, call history on the matching contact, number normalization, and optional contact creation for unknown callers.' },
+        { question: 'How are the systems connected?', answer: 'The built-in Odoo CRM integration requires 3CX V20 Update 10 or later and uses Odoo API access. Additional Odoo-side logic can be added where needed, such as multi-number matching or repair-order linking.' },
+        { question: 'Does it support the versions we use?', answer: 'It depends on the versions and features in use. The built-in Odoo integration requires 3CX V20 Update 10 or later, and Odoo feature availability differs between Community and Enterprise. We confirm the 3CX version, Odoo edition, and required features during discovery and do not promise compatibility before that check.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while 3CX and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach teams?', answer: 'Yes. We work with service and sales teams across South Florida that use Odoo and 3CX. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your 3CX version, Odoo edition, and current call flow. We then plan and configure the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect 3CX and Odoo in West Palm Beach',
+      description:
+        'Send over your 3CX version and Odoo edition. We will scope the integration around how your team handles calls.',
+      ctaLabel: 'Talk to Us About Your 3CX + Odoo Setup',
+    },
+  }),
+}
+
+function odooFreshdeskCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Customer Support & Business Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Freshdesk integration — the communication, CRM, productivity, collaboration, and Odoo development services that help ${cityName} businesses connect customer support with everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with customer support, communication, CRM, accounting, ecommerce, and productivity platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around customer service requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo 3CX Integration',
+        description:
+          'Connect business calls, contacts, and communication activity with Odoo customer and operational workflows.',
+        href: `/odoo-integration/3cx/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Odoo HubSpot Integration',
+        description:
+          'Synchronize contacts, leads, deals, and customer activity between HubSpot and Odoo.',
+        href: `/odoo-integration/hubspot/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Microsoft 365 Integration',
+        description:
+          'Integrate Odoo with Microsoft email, calendars, documents, and team productivity workflows.',
+        href: `/odoo-integration/microsoft-365/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Slack Integration',
+        description:
+          'Connect Odoo events and customer service workflows with Slack notifications and team collaboration.',
+        href: `/odoo-integration/slack/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationFreshdeskCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Freshdesk Integration · Orlando',
+      badge: 'Odoo × Freshdesk Integration · Orlando',
+      heading: 'Odoo Freshdesk Integration in Orlando',
+      description:
+        'Support agents should not have to leave Freshdesk to find relevant customer and order data in Odoo. Syntecho configures Odoo Freshdesk integration in Orlando so Odoo context can be surfaced in the Freshdesk workflow and mapped customer or ticket data can be exchanged where the selected plan, APIs, and connector setup support it.',
+      bullets: [
+        'Ticket and contact sync configured between Freshdesk and Odoo in the directions required by the workflow',
+        'Odoo order and invoice context surfaced in Freshdesk through the configured integration',
+        'Freshdesk tickets linked to the relevant Odoo contact or sales order',
+      ],
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+      ctaMicrocopy: 'Ticket sync · Odoo context',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Tickets & Contacts', valueClassName: 'text-base md:text-lg' },
+        { value: 'Freshdesk Context', label: 'Odoo Orders & Invoices', valueClassName: 'text-base md:text-lg' },
+        { value: 'Shared Customer Context', label: 'Support + CRM', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your support team resolves tickets, with support after rollout.',
+    },
+    trustLine:
+      'We connect Freshdesk and Odoo so relevant customer, order, and ticket context can be available across the support workflow.',
+    painPoints: {
+      title: 'When Freshdesk and Odoo Do not Talk',
+      description:
+        'Picture an Orlando brand that sells charging accessories to retailers and online shoppers. Warranty claims and return requests arrive in Freshdesk, while serial numbers and order details live in Odoo. Agents copy an order number from the ticket, look it up in a second tab, and then paste the information back into Freshdesk. When a replacement is approved, someone creates the return in Odoo manually, while the Freshdesk ticket does not reflect that update.',
+      items: [
+        {
+          title: 'No customer context.',
+          description:
+            'Agents cannot see relevant Odoo orders or invoices from the Freshdesk ticket.',
+        },
+        {
+          title: 'Tickets are not linked.',
+          description:
+            'A Freshdesk ticket has no direct connection to the relevant Odoo contact or sales order.',
+        },
+        {
+          title: 'Double data entry.',
+          description:
+            'Contacts and updates are entered in both systems, creating opportunities for the records to diverge.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Support and operations work in different tools without shared customer and order context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can surface relevant Odoo context in Freshdesk and synchronize selected customer or ticket data where the available APIs and connector setup support it.',
+    },
+    businessServices: odooFreshdeskCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around How Tickets Get Solved',
+          description:
+            'We review the questions your agents handle most often and configure the integration around the Odoo data they need in the support workflow.',
+        },
+        {
+          title: 'Built on Freshdesk and Odoo APIs',
+          description:
+            'We work with the Freshdesk REST API and Odoo APIs, or extend an existing connector app where it covers part of the required workflow.',
+        },
+        {
+          title: 'Matched to Your Plan and Version',
+          description:
+            'Freshdesk API access and rate limits depend on your plan, while Odoo feature availability depends on version and edition. We confirm both before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Freshdesk and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Freshdesk plan, Odoo edition, and the ticket types your team handles most often. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which objects exchange data, in which direction, and how fields map between systems. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Freshdesk and Odoo integration in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative ticket, contact, and data-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Freshdesk or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Invoicing where used', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', 'Freshdesk under your plan'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Freshdesk and Odoo do?', answer: 'Connecting Freshdesk and Odoo allows selected customer and ticket data to be exchanged between the systems, while relevant Odoo order or invoice context can be surfaced in Freshdesk through the configured integration. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include ticket and contact sync in the required directions, Odoo customer and order context in Freshdesk, links from tickets to Odoo records, and selected status or activity mappings.' },
+        { question: 'How does it connect?', answer: 'The integration uses the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector app where appropriate.' },
+        { question: 'Does it work with our Freshdesk plan and Odoo version?', answer: 'It depends on the Freshdesk plan, API access, rate limits, Odoo version, and Odoo edition. We confirm those constraints during discovery and do not promise compatibility before the required access and features are verified.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Freshdesk and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando teams?', answer: 'Yes. We work with support and customer success teams across Central Florida that use Odoo and Freshdesk. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your Freshdesk plan, required API access, Odoo edition, and current support workflow. We then configure and test the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Freshdesk and Odoo in Orlando',
+      description:
+        'Send us your Freshdesk plan and Odoo edition, and we will scope the integration around how your support team works.',
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Freshdesk Integration · Tampa',
+      badge: 'Odoo × Freshdesk Integration · Tampa',
+      heading: 'Odoo Freshdesk Integration in Tampa',
+      description:
+        'B2B support teams often need order and delivery context while working in Freshdesk. Syntecho configures Odoo Freshdesk integration in Tampa so relevant Odoo order and delivery data can be surfaced in the Freshdesk workflow, with customer and company matching rules configured for the account structure in use.',
+      bullets: [
+        'Ticket and contact data mapped between Freshdesk and Odoo, with company-level matching where appropriate',
+        'Open sales order and delivery context from Odoo surfaced in Freshdesk through the configured integration',
+        'Freshdesk tickets linked to relevant Odoo records, with selected updates mapped in the required direction',
+      ],
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+      ctaMicrocopy: 'Ticket sync · Odoo context',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Tickets & Contacts', valueClassName: 'text-base md:text-lg' },
+        { value: 'Freshdesk Context', label: 'Odoo Orders & Delivery', valueClassName: 'text-base md:text-lg' },
+        { value: 'Shared Customer Context', label: 'Support + CRM', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your account and support teams handle B2B questions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Freshdesk and Odoo so relevant customer, order, and delivery context can be available in the support workflow.',
+    painPoints: {
+      title: 'When Freshdesk and Odoo Do not Talk',
+      description:
+        'Picture a Tampa distributor of pool and spa equipment that supplies service companies across the region. Its support desk works in Freshdesk, while orders and deliveries are managed in Odoo. Each account may have several buyers using different email addresses, so a new ticket may not immediately match an existing contact. Agents look up the company in Odoo, find the relevant order, check the delivery status, and then enter the answer back into Freshdesk.',
+      items: [
+        {
+          title: 'No customer context.',
+          description:
+            'Agents cannot see relevant open orders or delivery status from the Freshdesk ticket.',
+        },
+        {
+          title: 'Tickets are not linked.',
+          description:
+            'A Freshdesk ticket has no direct connection to the relevant Odoo order or account.',
+        },
+        {
+          title: 'Double data entry.',
+          description:
+            'New buyer contacts may need to be entered manually in both systems.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Support sees tickets while sales and operations see orders, without shared customer and order context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can surface relevant Odoo order context in Freshdesk and apply configured contact or company matching rules where the available APIs and data support them.',
+    },
+    businessServices: odooFreshdeskCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for B2B Accounts',
+          description:
+            'We can use company-domain and other matching rules where appropriate, with the matching logic configured around the account and contact data available.',
+        },
+        {
+          title: 'Freshdesk and Odoo APIs Underneath',
+          description:
+            'We use the Freshdesk REST API and Odoo APIs, or extend an existing connector app where it covers part of the required workflow.',
+        },
+        {
+          title: 'Plan and Edition Confirmed',
+          description:
+            'Freshdesk API access and rate limits depend on the plan, while Odoo feature availability depends on version and edition. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Freshdesk and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Freshdesk plan, Odoo edition, account structure, and the support questions your team handles most often. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which records exchange data, in which direction, and how contacts map to companies or Odoo records. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Freshdesk and Odoo integration in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative ticket, order-context, and matching scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Freshdesk or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Inventory where used', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Company-level matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', 'Freshdesk under your plan'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by connecting Freshdesk to Odoo?', answer: 'Connecting Freshdesk and Odoo allows selected customer and ticket data to be exchanged between the systems, while relevant Odoo order and delivery context can be surfaced in Freshdesk through the configured integration. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which features are included?', answer: 'The integration can include ticket and contact sync in the required directions, Odoo order and delivery context in Freshdesk, links from tickets to Odoo records, and selected status or activity mappings.' },
+        { question: 'How does the connection work?', answer: 'The integration uses the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector app where appropriate.' },
+        { question: 'Is it compatible with our plan and version?', answer: 'It depends on the Freshdesk plan, API access, rate limits, Odoo version, and Odoo edition. We confirm those constraints during discovery and do not promise compatibility before the required access and features are verified.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Freshdesk and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa teams?', answer: 'Yes. We work with support and account teams across Tampa Bay that use Odoo and Freshdesk. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your Freshdesk plan, required API access, Odoo edition, account structure, and current support workflow. We then configure and test the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Freshdesk and Odoo in Tampa',
+      description:
+        'Share your Freshdesk plan and Odoo edition. We will scope the integration around how your support team works.',
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Freshdesk Integration · Raleigh',
+      badge: 'Odoo × Freshdesk Integration · Raleigh',
+      heading: 'Odoo Freshdesk Integration in Raleigh',
+      description:
+        'Subscription support teams often need current account and billing context while working in Freshdesk. Syntecho configures Odoo Freshdesk integration in Raleigh so relevant Odoo subscription and invoice data can be surfaced in the Freshdesk workflow, with selected customer and ticket data exchanged where the plan, APIs, and connector setup support it.',
+      bullets: [
+        'Ticket and contact data mapped between Freshdesk and Odoo in the directions required by the workflow',
+        'Subscription status and recent invoice context from Odoo surfaced in Freshdesk through the configured integration',
+        'Freshdesk tickets linked to the relevant Odoo contact or subscription, with selected updates mapped in the required direction',
+      ],
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+      ctaMicrocopy: 'Ticket sync · Odoo context',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Tickets & Contacts', valueClassName: 'text-base md:text-lg' },
+        { value: 'Freshdesk Context', label: 'Subscription & Invoices', valueClassName: 'text-base md:text-lg' },
+        { value: 'Shared Customer Context', label: 'Support + CRM', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around the tickets your support team handles most often, with support after rollout.',
+    },
+    trustLine:
+      'We connect Freshdesk and Odoo so relevant customer, subscription, billing, and ticket context can be available in the support workflow.',
+    painPoints: {
+      title: 'When Freshdesk and Odoo Do not Talk',
+      description:
+        'Picture a Raleigh specialty coffee roaster with a few thousand monthly subscribers. Customers write in to skip a shipment or ask about a charge. The relevant subscription and billing details are managed in Odoo, so agents switch tabs and search by email. If the records do not match cleanly or updates are not shared between systems, the next agent may not have the previous account context.',
+      items: [
+        {
+          title: 'No customer context.',
+          description:
+            'Agents cannot see relevant subscription or invoice details from the Freshdesk ticket.',
+        },
+        {
+          title: 'Tickets are not linked.',
+          description:
+            'A Freshdesk ticket has no direct connection to the relevant Odoo contact or subscription.',
+        },
+        {
+          title: 'Double data entry.',
+          description:
+            'Address and email changes may be entered in both systems, creating opportunities for the records to diverge.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Support works in Freshdesk while subscription and billing data are managed in Odoo, without shared account context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can surface relevant Odoo account context in Freshdesk and synchronize selected customer or ticket data where the available APIs and connector setup support it.',
+    },
+    businessServices: odooFreshdeskCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around Your Most Common Tickets',
+          description:
+            'We start with the questions customers ask most often and configure the integration around the Odoo data needed to support those workflows.',
+        },
+        {
+          title: 'On Freshdesk and Odoo APIs',
+          description:
+            'We use the Freshdesk REST API and Odoo APIs, or extend an existing connector app where it covers part of the required workflow.',
+        },
+        {
+          title: 'Fitted to Your Plan and Edition',
+          description:
+            'Freshdesk API access and rate limits depend on the plan, while Odoo Subscriptions availability depends on the Odoo edition and version in use. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Freshdesk and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Freshdesk plan, Odoo edition, subscription workflow, and the ticket types your team handles most often. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which records exchange data, in which direction, and how fields map between systems. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Freshdesk and Odoo integration in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative ticket, account-context, and data-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Freshdesk or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Subscriptions where available in the edition and version in use', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Email-based matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when Freshdesk is connected to Odoo?', answer: 'Connecting Freshdesk and Odoo allows selected customer and ticket data to be exchanged between the systems, while relevant Odoo subscription and invoice context can be surfaced in Freshdesk through the configured integration. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is included?', answer: 'The integration can include ticket and contact sync in the required directions, Odoo subscription and invoice context in Freshdesk, links from tickets to Odoo records, and selected status or activity mappings.' },
+        { question: 'How is it connected?', answer: 'The integration uses the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector app where appropriate.' },
+        { question: 'Will it work with our Freshdesk plan and Odoo version?', answer: 'It depends on the Freshdesk plan, API access, rate limits, Odoo version, and Odoo edition. We confirm those constraints during discovery and do not promise compatibility before the required access and features are verified.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Freshdesk and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh teams?', answer: 'Yes. We work with support and customer success teams across the Research Triangle that use Odoo and Freshdesk. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your Freshdesk plan, required API access, Odoo edition, subscription workflow, and current support process. We then configure and test the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Freshdesk and Odoo in Raleigh',
+      description:
+        'Tell us your Freshdesk plan and Odoo edition. We will scope the integration around how your support team works.',
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Freshdesk Integration · Nashville',
+      badge: 'Odoo × Freshdesk Integration · Nashville',
+      heading: 'Odoo Freshdesk Integration in Nashville',
+      description:
+        'Customer care teams often need delivery and billing context while working in Freshdesk. Syntecho configures Odoo Freshdesk integration in Nashville so relevant Odoo order, delivery, and invoice data can be surfaced in the Freshdesk workflow, with tickets linked to the appropriate Odoo record where the configured integration supports it.',
+      bullets: [
+        'Ticket and contact data mapped between Freshdesk and Odoo in the directions required by the workflow',
+        'Delivery and invoice context from Odoo surfaced in Freshdesk through the configured integration',
+        'Freshdesk tickets linked to relevant Odoo sales orders, with selected status changes mapped in the required direction',
+      ],
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+      ctaMicrocopy: 'Ticket sync · Odoo context',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Tickets & Contacts', valueClassName: 'text-base md:text-lg' },
+        { value: 'Freshdesk Context', label: 'Orders & Invoices', valueClassName: 'text-base md:text-lg' },
+        { value: 'Shared Customer Context', label: 'Support + CRM', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your customer care team handles delivery and billing questions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Freshdesk and Odoo so relevant customer, order, billing, and ticket context can be available in the support workflow.',
+    painPoints: {
+      title: 'When Freshdesk and Odoo Do not Talk',
+      description:
+        'Picture a Nashville furniture retailer that sells through showrooms and its website, then delivers with its own crews. Many tickets ask about delivery timing or a remaining balance. The relevant order and billing details are managed in Odoo, so agents open the order in another tab while the customer waits. When an item arrives damaged, the agent records the claim in Freshdesk, and someone creates the replacement order in Odoo manually.',
+      items: [
+        {
+          title: 'No customer context.',
+          description:
+            'Agents cannot see relevant delivery or invoice details from the Freshdesk ticket.',
+        },
+        {
+          title: 'Tickets are not linked.',
+          description:
+            'A Freshdesk ticket has no direct connection to the relevant Odoo sales order.',
+        },
+        {
+          title: 'Double data entry.',
+          description:
+            'Damage claims and address changes may need to be entered in both systems.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'Customer care works in Freshdesk while order and delivery workflows are managed in Odoo, without shared context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can surface relevant Odoo delivery and billing context in Freshdesk and map selected claim or order updates where the available APIs and connector setup support it.',
+    },
+    businessServices: odooFreshdeskCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for the Questions You Get Most',
+          description:
+            'We start with the questions customers ask most often and configure the integration around the Odoo data needed to support those workflows.',
+        },
+        {
+          title: 'Running on Freshdesk and Odoo APIs',
+          description:
+            'We use the Freshdesk REST API and Odoo APIs, or extend an existing connector app where it covers part of the required workflow.',
+        },
+        {
+          title: 'Plan and Edition Checked First',
+          description:
+            'Freshdesk API access and rate limits depend on the plan, while Odoo feature availability depends on version and edition. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Freshdesk and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Freshdesk plan, Odoo edition, delivery and billing workflow, and the ticket types your team handles most often. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which records exchange data, in which direction, and which Odoo data agents need in Freshdesk. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Freshdesk and Odoo integration in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative delivery, billing, and record-linking scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Freshdesk or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Order matching', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once Freshdesk and Odoo are connected?', answer: 'Connecting Freshdesk and Odoo allows selected customer and ticket data to be exchanged between the systems, while relevant Odoo order, delivery, and invoice context can be surfaced in Freshdesk through the configured integration. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly is included?', answer: 'The integration can include ticket and contact sync in the required directions, Odoo order and invoice context in Freshdesk, links from tickets to Odoo sales orders, and selected status or activity mappings.' },
+        { question: 'How do the two systems connect?', answer: 'The integration uses the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector app where appropriate.' },
+        { question: 'Will it work with our plan and version?', answer: 'It depends on the Freshdesk plan, API access, rate limits, Odoo version, and Odoo edition. We confirm those constraints during discovery and do not promise compatibility before the required access and features are verified.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Freshdesk and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville teams?', answer: 'Yes. We work with customer care and success teams across Middle Tennessee that use Odoo and Freshdesk. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your Freshdesk plan, required API access, Odoo edition, delivery and billing workflow, and current support process. We then configure and test the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Freshdesk and Odoo in Nashville',
+      description:
+        'Let us know your Freshdesk plan and Odoo edition. We will scope the integration around how your support team works.',
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Freshdesk Integration · West Palm Beach',
+      badge: 'Odoo × Freshdesk Integration · West Palm Beach',
+      heading: 'Odoo Freshdesk Integration in West Palm Beach',
+      description:
+        'Homeowners waiting on an installation need clear project and billing context. Syntecho configures Odoo Freshdesk integration in West Palm Beach so relevant Odoo project and invoice data can be surfaced in the Freshdesk workflow, with selected customer and ticket data exchanged where the plan, APIs, and connector setup support it.',
+      bullets: [
+        'Ticket and contact data mapped between Freshdesk and Odoo in the directions required by the workflow',
+        'Project and invoice context from Odoo surfaced in Freshdesk through the configured integration',
+        'Freshdesk tickets linked to the relevant Odoo project or customer record',
+      ],
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+      ctaMicrocopy: 'Ticket sync · Odoo context',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Tickets & Contacts', valueClassName: 'text-base md:text-lg' },
+        { value: 'Freshdesk Context', label: 'Projects & Invoices', valueClassName: 'text-base md:text-lg' },
+        { value: 'Shared Customer Context', label: 'Support + CRM', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your coordinators handle project questions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Freshdesk and Odoo so relevant customer, project, billing, and ticket context can be available in the support workflow.',
+    painPoints: {
+      title: 'When Freshdesk and Odoo Do not Talk',
+      description:
+        'Picture a West Palm Beach solar installer running dozens of residential jobs at once. Each installation moves through permitting and inspection in Odoo Project, while homeowners send questions through Freshdesk. Coordinators switch to Odoo to review the project status and then summarize it manually. Billing questions may also involve accounting, while the Freshdesk ticket does not necessarily contain the resulting project or billing context.',
+      items: [
+        {
+          title: 'No customer context.',
+          description:
+            'Coordinators cannot see relevant project or invoice details from the Freshdesk ticket.',
+        },
+        {
+          title: 'Tickets are not linked.',
+          description:
+            'A Freshdesk ticket has no direct connection to the relevant Odoo project or customer record.',
+        },
+        {
+          title: 'Double data entry.',
+          description:
+            'New homeowner details may need to be entered separately in Freshdesk and Odoo.',
+        },
+        {
+          title: 'Separate systems.',
+          description:
+            'The help desk works in Freshdesk while project managers update Odoo, without shared project and customer context.',
+        },
+      ],
+      footer:
+        'Connecting the systems can surface relevant Odoo project context in Freshdesk and synchronize selected customer or ticket data where the available APIs and connector setup support it.',
+    },
+    businessServices: odooFreshdeskCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Tuned to Project-Based Support',
+          description:
+            'We configure ticket-to-project mapping around how project-based service workflows are structured in Odoo.',
+        },
+        {
+          title: 'Standard APIs on Both Sides',
+          description:
+            'We use the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, or extend an existing connector app where it covers part of the required workflow.',
+        },
+        {
+          title: 'Plan and Edition Verified Up Front',
+          description:
+            'Freshdesk API access and rate limits depend on the plan, while Odoo feature availability depends on version and edition. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Freshdesk and Odoo licenses remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Freshdesk plan, Odoo edition, project workflow, and the questions homeowners send most often. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which records exchange data, in which direction, and how Freshdesk fields map to Odoo Project and customer records. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Freshdesk and Odoo integration in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative project, billing, and record-linking scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Freshdesk or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'automation-rule webhooks where supported by the plan'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Project', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Project matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
+        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking Freshdesk with Odoo give us?', answer: 'Connecting Freshdesk and Odoo allows selected customer and ticket data to be exchanged between the systems, while relevant Odoo project and invoice context can be surfaced in Freshdesk through the configured integration. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is in the integration?', answer: 'The integration can include ticket and contact sync in the required directions, Odoo project and invoice context in Freshdesk, links from tickets to Odoo projects or customer records, and selected status or activity mappings.' },
+        { question: 'How are the two systems connected?', answer: 'The integration uses the Freshdesk REST API and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector app where appropriate.' },
+        { question: 'Will it run on our plan and version?', answer: 'It depends on the Freshdesk plan, API access, rate limits, Odoo version, and Odoo edition. We confirm those constraints during discovery and do not promise compatibility before the required access and features are verified.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Freshdesk and Odoo licenses, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach teams?', answer: 'Yes. Our office is in downtown West Palm Beach, and we work with support and project teams that use Odoo and Freshdesk. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your Freshdesk plan, required API access, Odoo edition, project workflow, and current support process. We then configure and test the integration in a test environment before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Freshdesk and Odoo in West Palm Beach',
+      description:
+        'Send over your Freshdesk plan and Odoo edition, and we will scope the integration around how your support team works.',
+      ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+}
