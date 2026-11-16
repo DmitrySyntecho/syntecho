@@ -2531,6 +2531,669 @@ export const odooIntegrationGoogleCityPages = {
   }),
 }
 
+function odooMagentoCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Ecommerce & Retail Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Magento integration — the ecommerce, marketing, storefront, and Odoo development services that help ${cityName} businesses connect online sales with inventory, customers, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with ecommerce, CRM, marketing, accounting, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around ecommerce requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Shopify Integration',
+        description:
+          'Synchronize Shopify products, customers, orders, inventory, and fulfillment processes with Odoo.',
+        href: `/odoo-integration/shopify/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo WooCommerce Integration',
+        description:
+          'Connect WooCommerce storefront data with Odoo sales, inventory, accounting, and delivery workflows.',
+        href: `/odoo-integration/woocommerce/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Klaviyo Integration',
+        description:
+          'Synchronize customer profiles, purchases, segments, and marketing activity between Klaviyo and Odoo.',
+        href: `/odoo-integration/klaviyo/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Ecommerce Software Development',
+        description:
+          'Build connected ecommerce platforms, customer experiences, and operational systems for digital commerce.',
+        href: `/ecommerce-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationMagentoCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Orlando',
+      badge: 'Odoo × Magento Integration · Orlando',
+      heading: 'Odoo Magento Integration in Orlando',
+      description:
+        'Your Magento store may handle online orders while inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Orlando so catalog, inventory, customer, price, and order data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Products and variants published from Odoo to Magento where Odoo is the catalog source',
+        'Inventory quantities exchanged according to configured location and source-of-truth rules',
+        'Magento orders created or mapped in Odoo for fulfillment and invoicing where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Orlando, configured around how your store, inventory locations, and fulfillment workflow operate, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, inventory, customer, price, and order data can follow the source-of-truth and direction rules defined for your store and operations workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Picture an Orlando outdoor and fishing gear retailer that sells from a showroom and a Magento store. Inventory is updated in Magento on a schedule, so showroom sales can leave the online quantity out of date. Web orders may then need to be entered into Odoo manually for fulfillment, while product variants are maintained separately in both systems.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different quantities when no current synchronization or location rules are configured.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, variants, or prices can diverge when they are edited separately in both systems.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Returning buyers can be created as new records when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Orlando can use Odoo as the catalog source, exchange inventory according to configured rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around Your Stockroom',
+          description:
+            'We review how inventory is split across locations such as a showroom and warehouse, then configure the locations and stock rules used by the integration.',
+        },
+        {
+          title: 'On Magento and Odoo APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Matched to Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available features, including some event and B2B capabilities. We confirm the Magento 2 edition and your Odoo version and edition before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your subscriptions or licenses with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, catalog source, and how inventory moves between locations. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define product and variant mapping, field ownership, update direction, inventory locations, and customer-matching rules. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure Magento API access and the Odoo connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, inventory, customer, pricing, and order flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Inventory', 'Sales', 'Contacts', 'Accounting where used', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Product and variant mapping', 'Direction-specific synchronization logic', 'Inventory-location rules', 'Customer matching', 'Order mapping'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Magento and Odoo do?', answer: 'Connecting Magento and Odoo can use Odoo as the catalog source, exchange inventory according to configured location and source-of-truth rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include catalog publishing from Odoo, inventory synchronization according to configured direction and location rules, Magento order flow into Odoo, customer matching, and price mapping.' },
+        { question: 'How does it connect?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Does it work with our Magento and Odoo versions?', answer: 'It depends on your Magento 2 edition, available event or webhook options, connector setup, and your Odoo version and edition. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Open Source or Adobe Commerce: does it matter?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks, which can change how some integration flows are implemented. We confirm the edition before defining scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando stores?', answer: 'Yes. We work with retailers and wholesalers across Central Florida that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, catalog source, and inventory flow, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Orlando',
+      description:
+        'Tell us your Magento edition and Odoo version, and we will scope the integration around how your store and warehouse work.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Tampa',
+      badge: 'Odoo × Magento Integration · Tampa',
+      heading: 'Odoo Magento Integration in Tampa',
+      description:
+        'Dealers and retail buyers may order through Magento while pricing, customer terms, inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Tampa so catalog, pricing, customer, inventory, and order data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Dealer and retail pricing mapped from Odoo to Magento according to configured pricing rules',
+        'Available quantities sent to Magento according to configured inventory and location rules',
+        'Dealer and retail Magento orders created or mapped in Odoo against the relevant customer account where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Tampa, configured around stores that serve dealer and retail customers through the same commerce setup, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, pricing, customer, inventory, and order data can follow the source-of-truth and direction rules defined for your dealer and retail workflows.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Take a Tampa distributor of marine and boat parts. Marinas and repair shops may buy at dealer rates through Adobe Commerce, while retail buyers purchase the same products at standard prices. Dealer pricing and customer terms are managed in Odoo, but without an integration those values may need to be maintained separately in Magento. Web orders may also need to be entered into Odoo manually before fulfillment.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different available quantities when inventory updates and location rules are not synchronized.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Pricing is maintained twice.',
+          description:
+            'Dealer prices can diverge when they are updated separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customer records are duplicated or unlinked.',
+          description:
+            'Buyers from the same dealer can be created as separate contacts when no account-matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Tampa can use Odoo as the source for selected pricing and customer data, map that data into Magento, and pass dealer or retail orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Pricing Rules Mapped First',
+          description:
+            'Before implementation, we review your dealer tiers and define how Odoo price lists should map to Magento pricing structures for the customers in scope.',
+        },
+        {
+          title: 'Built on Documented APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Scoped to Your Edition',
+          description:
+            'Adobe Commerce provides B2B capabilities such as shared catalogs and company accounts. Magento Open Source can use customer groups and tier prices for pricing scenarios. We confirm the Magento 2 edition and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, pricing model, customer structure, and inventory flow. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, price-list mapping, customer-account rules, inventory locations, and order flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative dealer and retail pricing, customer, inventory, order, and invoicing flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Customer groups and tier prices where used', 'B2B capabilities dependent on Adobe Commerce'] },
+        { label: 'Odoo Side', items: ['Sales', 'Inventory', 'Contacts', 'Accounting and price lists where used', 'External API access'] },
+        { label: 'Connector', items: ['Price-list mapping', 'Direction-specific synchronization logic', 'Customer-account matching', 'Inventory rules', 'Order mapping'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking Magento with Odoo change?', answer: 'Connecting Magento and Odoo can use Odoo as the source for selected catalog and pricing data, while Magento orders can be created or mapped in Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is included?', answer: 'The integration can include catalog publishing from Odoo, inventory updates according to configured direction and location rules, Magento order flow into Odoo, customer matching, and price-list mapping to Magento customer groups or tier prices.' },
+        { question: 'How is the connection built?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it fit the versions we run?', answer: 'It depends on the Magento 2 edition, available B2B or event capabilities, connector setup, and your Odoo version and edition. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Can dealers see their own prices?', answer: 'Yes. On Magento Open Source, Odoo price lists can be mapped to customer groups or tier prices where the pricing model supports it. Adobe Commerce adds B2B capabilities such as shared catalogs and company accounts. We confirm the edition and pricing requirements before defining the mapping.' },
+        { question: 'Who owns the code and configuration?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa businesses?', answer: 'Yes. We work with distributors and retailers across Tampa Bay that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento edition, Odoo version and edition, pricing model, customer structure, and inventory flow, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Tampa',
+      description:
+        'Tell us how you price for dealers and which Magento edition you run, and we will scope the integration from there.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Raleigh',
+      badge: 'Odoo × Magento Integration · Raleigh',
+      heading: 'Odoo Magento Integration in Raleigh',
+      description:
+        'Customers may order in Magento while production, inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Raleigh so catalog, sellable-stock, customer, pricing, order, and shipment data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Product data and sellable-stock quantities published from Odoo to Magento according to configured rules',
+        'Magento orders created or mapped in Odoo, with shipment tracking returned to Magento where supported and required',
+        'Configured around your production and fulfillment workflow',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Sellable Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Raleigh for brands that manufacture what they sell, configured around production, inventory, and fulfillment workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, sellable inventory, customer, pricing, order, and shipment data can follow the source-of-truth and direction rules defined for your production and fulfillment workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Consider a Raleigh skincare brand that makes creams and serums in small batches. Production is managed in Odoo Manufacturing, with lot and expiration data tracked for batches, while customers shop on Magento Open Source. Without an integration, sellable-stock updates may be entered in Magento manually, orders may need to be copied into Odoo, and shipment tracking may need to be entered back into Magento by hand.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different sellable quantities when stock rules and updates are not synchronized.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product information and prices can diverge when they are edited separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Repeat buyers or subscribers can be created as new Odoo contacts when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Raleigh can use Odoo as the source for catalog and sellable-stock data, pass Magento orders into Odoo, and return shipment updates where the selected connector and APIs support those flows.',
+    },
+    businessServices: odooMagentoCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Fitted to How You Produce',
+          description:
+            'We define which Odoo inventory qualifies as sellable for Magento, such as finished lots that have passed the required production or quality steps, and configure the integration around that rule.',
+        },
+        {
+          title: 'Standard APIs, Not Workarounds',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Checked Against Your Stack',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom connector code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, production flow, sellable-stock rules, and fulfillment process. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, sellable-stock rules, customer matching, order flow, and shipment-update requirements. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, sellable-stock, customer, order, fulfillment, and shipment-tracking flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Manufacturing and Inventory with lot or expiration tracking where configured', 'Sales', 'Contacts', 'Accounting where used', 'External API access'] },
+        { label: 'Connector', items: ['Catalog mapping', 'Sellable-stock rules', 'Direction-specific synchronization logic', 'Customer matching', 'Order mapping', 'Shipment tracking where supported'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Magento to Odoo achieve?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and sellable-stock data, pass Magento orders into Odoo for fulfillment, and return shipment updates where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly gets synced?', answer: 'The integration can include catalog and sellable-stock data from Odoo to Magento, Magento order flow into Odoo, shipment tracking returned where supported, customer matching, and price mapping.' },
+        { question: 'What does it connect through?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it work with our versions?', answer: 'It depends on the Magento 2 edition, event or webhook options in scope, connector setup, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Does Open Source vs Adobe Commerce make a difference?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks, which can change how some integration flows are implemented. We confirm the edition before defining scope.' },
+        { question: 'Do we own what you build?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh companies?', answer: 'Yes. We work with brands and retailers across the Research Triangle that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, production flow, sellable-stock rules, and order and shipment requirements, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Raleigh',
+      description:
+        'Let us know which Magento edition and Odoo version you run, and we will scope the integration around how you make and ship your products.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Nashville',
+      badge: 'Odoo × Magento Integration · Nashville',
+      heading: 'Odoo Magento Integration in Nashville',
+      description:
+        'When orders ship from multiple locations, Magento needs inventory data that reflects the locations used for fulfillment. Syntecho configures Odoo Magento integration in Nashville so catalog, inventory, customer, pricing, and order data can move between the systems according to the source-of-truth, location, and routing rules defined for your setup.',
+      bullets: [
+        'Product data published from Odoo to Magento where Odoo is the catalog source',
+        'Inventory by warehouse or fulfillment source mapped to Magento according to configured rules',
+        'Magento orders created or mapped in Odoo and routed according to configured fulfillment rules',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Nashville for stores that fulfill from multiple locations, configured around warehouse and fulfillment-source mapping, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, inventory, customer, pricing, and order data can follow the source-of-truth, location, and routing rules defined for your fulfillment workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Picture a Nashville home-goods retailer that ships small items from its own warehouse, stores bulky furniture with a third-party logistics provider, and uses dropship vendors for selected products. Magento may show a combined quantity that is updated on a schedule. Without an integration, staff may need to check fulfillment locations manually, enter orders in Odoo, and coordinate 3PL or vendor fulfillment separately.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento can show quantities that do not reflect the availability of the location expected to fulfill the order.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before warehouse, 3PL, or vendor fulfillment can proceed.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product details and prices can diverge when changes in Odoo are copied to Magento manually.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Returning shoppers can be created as new Odoo contacts when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Nashville can use Odoo inventory by warehouse or fulfillment route, map that availability to Magento sources or stocks, and apply configured order-routing or dropship rules where the Odoo setup supports them.',
+    },
+    businessServices: odooMagentoCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Mapped to Your Locations',
+          description:
+            'We review the warehouses, 3PL locations, and dropship routes involved in fulfillment, then define which inventory sources and routes the Magento workflow should use.',
+        },
+        {
+          title: 'Through Official APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Built for Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom connector code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, inventory locations, fulfillment routes, and which party ships each product type. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, warehouse-to-source mapping, customer matching, order routing, and dropship rules where required. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, inventory-source, customer, order, warehouse-routing, and dropship scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Inventory sources and stocks where supported by the installed Magento 2 version', 'Event or webhook options dependent on edition and configuration'] },
+        { label: 'Odoo Side', items: ['Inventory with multiple warehouses where configured', 'Purchase and dropship routes where used', 'Sales', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Warehouse-to-source mapping', 'Direction-specific synchronization logic', 'Customer matching', 'Order routing', 'Dropship rules where required'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by connecting Magento and Odoo?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and location-based inventory data, map that inventory to Magento sources or stocks, and pass Magento orders into Odoo according to configured fulfillment rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which data moves between the two?', answer: 'The integration can include catalog data from Odoo, inventory by warehouse or fulfillment source, Magento order flow into Odoo, customer matching, and regular or sale-price mapping.' },
+        { question: 'How are the systems connected?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Is it compatible with our versions?', answer: 'It depends on your Magento 2 version and edition, the inventory-source and event capabilities in scope, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Does our Magento edition matter?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks. Multi-source inventory depends on the installed Magento 2 version, so we confirm the edition and version before defining source mapping.' },
+        { question: 'Is the integration ours?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville businesses?', answer: 'Yes. We work with retailers and distributors across Middle Tennessee that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 version and edition, Odoo version and edition, inventory locations, fulfillment routes, and order-routing requirements, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Nashville',
+      description:
+        'Tell us your Magento edition and Odoo version, and where your orders ship from. We will scope the integration around your locations.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · West Palm Beach',
+      badge: 'Odoo × Magento Integration · West Palm Beach',
+      heading: 'Odoo Magento Integration in West Palm Beach',
+      description:
+        'In-store sales may run through Odoo Point of Sale while online sales run through Magento. Syntecho configures Odoo Magento integration in West Palm Beach so catalog, sellable-stock, customer, pricing, order, and pickup data can move between the systems according to the source-of-truth and timing rules defined for your setup.',
+      bullets: [
+        'Product details and serial-number context kept in Odoo where configured, with listings published to Magento',
+        'Sellable-stock updates exchanged according to configured POS, storefront, and synchronization rules',
+        'Magento orders created or mapped in Odoo, including pickup workflows where supported and required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'POS & Storefront Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in West Palm Beach for retailers that sell in person and online, configured around point-of-sale, storefront, inventory, and pickup workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, sellable inventory, customer, pricing, order, and pickup data can follow the source-of-truth and timing rules defined for your boutique and online-store workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Imagine a West Palm Beach jewelry and watch retailer with a boutique and a Magento store. Counter sales are handled in Odoo Point of Sale, while many items may also use serial-number tracking in Odoo. If the site is updated on a schedule, a piece sold in the boutique can remain listed online until the next update. Online orders and pickup requests may also need to be entered into Odoo manually, while product details are maintained in both systems.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'A piece sold at the counter can remain available online until the next configured inventory update.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento delivery or pickup orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product descriptions and prices can diverge when they are entered separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'In-store and online buyers can be created as separate records when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in West Palm Beach can use Odoo as the source for catalog and sellable-stock data, exchange inventory according to configured timing rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around the Counter',
+          description:
+            'We review how boutique and online sales interact, then configure the inventory-update timing and sellable-stock rules used by the integration.',
+        },
+        {
+          title: 'Connected Through APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Confirmed Against Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, point-of-sale workflow, inventory timing, pickup requirements, and how the boutique and site share stock. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, inventory timing, serial-number context where required, customer matching, and pickup or order flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative point-of-sale, catalog, sellable-stock, customer, delivery-order, and pickup scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Point of Sale', 'Inventory with serial-number tracking where configured', 'Sales', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Catalog mapping', 'Sellable-stock timing rules', 'Direction-specific synchronization logic', 'Customer matching', 'Order mapping', 'Pickup handling where supported'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once Magento and Odoo are connected?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and sellable-stock data, exchange inventory according to configured timing rules, and pass Magento delivery or pickup orders into Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What data does the integration handle?', answer: 'The integration can include product listings from Odoo, sellable-stock updates according to configured timing rules, delivery and pickup order flow into Odoo, customer matching, and price or markdown mapping.' },
+        { question: 'What does it run on?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it work with what we run?', answer: 'It depends on the Magento 2 edition, event or webhook options, pickup capabilities in scope, connector setup, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Open Source or Adobe Commerce: is there a difference?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks. The available event and pickup options can also depend on the Magento version and configuration, so we confirm the setup before defining scope.' },
+        { question: 'Who owns the result?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach retailers?', answer: 'Yes. We work with boutiques and online sellers across South Florida that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, point-of-sale workflow, inventory timing, pickup requirements, and how the boutique and site share stock, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in West Palm Beach',
+      description:
+        'Share your Magento edition and Odoo version, and tell us how your shop and site sell today. We will scope the integration from there.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+}
+
 function odooHubspotCityServices(
   citySlug: string,
   cityName: string,
