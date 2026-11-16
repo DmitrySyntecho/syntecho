@@ -108,12 +108,12 @@ export const odooIntegrationSapPageConfig = buildPage({
   techStack: {
     title: 'Tech Stack',
     tabs: [
-      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'webhooks', 'PostgreSQL'] },
+      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'Webhooks', 'PostgreSQL'] },
       { label: 'SAP Interfaces', items: ['OData', 'BAPI', 'RFC', 'IDoc', 'SAP Integration Suite and PI-PO', 'Cloud Connector for on-premises'] },
-      { label: 'Sync & Connectors', items: ['Master data, order, delivery, and posting sync', 'middleware and queues', 'retries', 'event-driven distribution'] },
-      { label: 'Data & Migration', items: ['ETL and data migration', 'field mapping', 'reconciliation', 'deduplication'] },
-      { label: 'Reporting', items: ['Odoo dashboards', 'cross-system operational and financial analytics'] },
-      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'encryption', 'audit logging', 'SOC 2-aware practices'] },
+      { label: 'Sync & Connectors', items: ['Master data, order, delivery, and posting sync', 'Middleware and queues', 'Retries', 'Event-driven distribution'] },
+      { label: 'Data & Migration', items: ['ETL and data migration', 'Field mapping', 'Reconciliation', 'Deduplication'] },
+      { label: 'Reporting', items: ['Odoo dashboards', 'Cross-system operational and financial analytics'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'Encryption', 'Audit logging', 'SOC 2-aware practices'] },
     ],
   },
   caseStudy,
@@ -209,11 +209,11 @@ export const odooIntegrationGooglePageConfig = buildPage({
     title: 'Tech Stack',
     tabs: [
       { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'PostgreSQL'] },
-      { label: 'Google Workspace', items: ['Workspace APIs for Calendar, Gmail, Drive, Sheets, People, and Maps', 'OAuth 2.0', 'push notifications'] },
-      { label: 'Sync & Connectors', items: ['Calendar, contact, mail, and file sync', 'push notifications and queues', 'retries'] },
-      { label: 'Data & Migration', items: ['ETL and data migration', 'field mapping', 'reconciliation', 'deduplication'] },
-      { label: 'Reporting', items: ['Odoo dashboards', 'scheduled spreadsheet exports', 'analytics'] },
-      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'encryption', 'audit logging', 'SOC 2-aware practices'] },
+      { label: 'Google Workspace', items: ['Workspace APIs for Calendar, Gmail, Drive, Sheets, People, and Maps', 'OAuth 2.0', 'Push notifications'] },
+      { label: 'Sync & Connectors', items: ['Calendar, contact, mail, and file sync', 'Push notifications and queues', 'Retries'] },
+      { label: 'Data & Migration', items: ['ETL and data migration', 'Field mapping', 'Reconciliation', 'Deduplication'] },
+      { label: 'Reporting', items: ['Odoo dashboards', 'Scheduled spreadsheet exports', 'Analytics'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'Encryption', 'Audit logging', 'SOC 2-aware practices'] },
     ],
   },
   caseStudy,
@@ -308,12 +308,12 @@ export const odooIntegrationSlackPageConfig = buildPage({
   techStack: {
     title: 'Tech Stack',
     tabs: [
-      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'controllers', 'PostgreSQL'] },
-      { label: 'Slack Platform', items: ['Web API', 'Events API', 'Bolt', 'incoming webhooks', 'slash commands', 'Block Kit', 'OAuth 2.0', 'signing secrets'] },
-      { label: 'Events & Actions', items: ['Event delivery', 'channel routing', 'command handling', 'queues and retries', 'rate limiting'] },
-      { label: 'Users & Permissions', items: ['User linking between systems', 'per-user authorization', 'access-rights enforcement', 'audit logging'] },
-      { label: 'Reporting', items: ['Odoo dashboards', 'notification delivery logs', 'analytics'] },
-      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'encryption', 'audit logging', 'SOC 2-aware practices'] },
+      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'Controllers', 'PostgreSQL'] },
+      { label: 'Slack Platform', items: ['Web API', 'Events API', 'Bolt', 'Incoming webhooks', 'Slash commands', 'Block Kit', 'OAuth 2.0', 'Signing secrets'] },
+      { label: 'Events & Actions', items: ['Event delivery', 'Channel routing', 'Command handling', 'Queues and retries', 'Rate limiting'] },
+      { label: 'Users & Permissions', items: ['User linking between systems', 'Per-user authorization', 'Access-rights enforcement', 'Audit logging'] },
+      { label: 'Reporting', items: ['Odoo dashboards', 'Notification delivery logs', 'Analytics'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'Encryption', 'Audit logging', 'SOC 2-aware practices'] },
     ],
   },
   caseStudy,
@@ -408,12 +408,12 @@ export const odooIntegrationFreshdeskPageConfig = buildPage({
   techStack: {
     title: 'Tech Stack',
     tabs: [
-      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'controllers', 'PostgreSQL'] },
-      { label: 'Freshdesk Platform', items: ['Freshdesk API', 'webhooks', 'custom apps', 'authentication'] },
-      { label: 'Sync & Connectors', items: ['Ticket, contact, customer, and status sync', 'webhooks and queues', 'retries', 'integration logging'] },
-      { label: 'Data & Migration', items: ['ETL and data migration', 'field mapping', 'reconciliation', 'deduplication'] },
-      { label: 'Reporting', items: ['Odoo dashboards', 'support and operations analytics', 'sync health reporting'] },
-      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'encryption', 'audit logging', 'SOC 2-aware practices'] },
+      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'Controllers', 'PostgreSQL'] },
+      { label: 'Freshdesk Platform', items: ['Freshdesk API', 'Webhooks', 'Custom apps', 'Authentication'] },
+      { label: 'Sync & Connectors', items: ['Ticket, contact, customer, and status sync', 'Webhooks and queues', 'Retries', 'Integration logging'] },
+      { label: 'Data & Migration', items: ['ETL and data migration', 'Field mapping', 'Reconciliation', 'Deduplication'] },
+      { label: 'Reporting', items: ['Odoo dashboards', 'Support and operations analytics', 'Sync health reporting'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'Encryption', 'Audit logging', 'SOC 2-aware practices'] },
     ],
   },
   caseStudy,
@@ -508,12 +508,12 @@ export const odooIntegration3cxPageConfig = buildPage({
   techStack: {
     title: 'Tech Stack',
     tabs: [
-      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'controllers', 'PostgreSQL'] },
-      { label: '3CX Platform', items: ['Call Control API', 'CRM template mechanism', 'Call Flow Designer', 'webhooks', 'SIP and CTI'] },
-      { label: 'Telephony & Connectors', items: ['Click-to-call', 'screen-pop', 'call journaling', 'number matching', 'extension mapping', 'webhooks'] },
-      { label: 'Data & Matching', items: ['Number normalization', 'deduplication', 'field mapping', 'reconciliation'] },
-      { label: 'Reporting', items: ['Odoo dashboards', 'call activity analytics'] },
-      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'encryption', 'audit logging', 'SOC 2-aware practices'] },
+      { label: 'Odoo Back Office', items: ['Odoo modules', 'Python', 'XML-RPC and JSON-RPC', 'Controllers', 'PostgreSQL'] },
+      { label: '3CX Platform', items: ['Call Control API', 'CRM template mechanism', 'Call Flow Designer', 'Webhooks', 'SIP and CTI'] },
+      { label: 'Telephony & Connectors', items: ['Click-to-call', 'Screen-pop', 'Call journaling', 'Number matching', 'Extension mapping', 'Webhooks'] },
+      { label: 'Data & Matching', items: ['Number normalization', 'Deduplication', 'Field mapping', 'Reconciliation'] },
+      { label: 'Reporting', items: ['Odoo dashboards', 'Call activity analytics'] },
+      { label: 'Cloud / Security', items: ['AWS', 'Azure', 'GCP', 'Odoo.sh', 'Encryption', 'Audit logging', 'SOC 2-aware practices'] },
     ],
   },
   caseStudy,
@@ -692,11 +692,11 @@ export const odooIntegration3cxCityPages = {
       title: 'How It Connects',
       description: undefined,
       tabs: [
-        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call browser extension where supported'] },
+        { label: '3CX Side', items: ['Odoo CRM integration', 'Phone-number matching settings', 'Click2Call browser extension where supported'] },
         { label: 'Odoo Side', items: ['Contacts', 'CRM', 'API access', 'Helpdesk in Enterprise where required'] },
-        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping'] },
+        { label: 'Connector', items: ['Number normalization', 'Exact-match handling', 'Call-event mapping'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -813,11 +813,11 @@ export const odooIntegration3cxCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: '3CX Side', items: ['Odoo CRM integration', 'Phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
         { label: 'Odoo Side', items: ['Contacts', 'CRM', 'API access', 'Helpdesk in Enterprise where required'] },
-        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom ticket linking where required'] },
+        { label: 'Connector', items: ['Number normalization', 'Exact-match handling', 'Call-event mapping', 'Custom ticket linking where required'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -934,11 +934,11 @@ export const odooIntegration3cxCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: '3CX Side', items: ['Odoo CRM integration', 'Phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
         { label: 'Odoo Side', items: ['Contacts', 'CRM pipeline', 'API access', 'Helpdesk in Enterprise where required'] },
-        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom opportunity linking where required'] },
+        { label: 'Connector', items: ['Number normalization', 'Exact-match handling', 'Call-event mapping', 'Custom opportunity linking where required'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1055,11 +1055,11 @@ export const odooIntegration3cxCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: '3CX Side', items: ['Odoo CRM integration', 'Phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
         { label: 'Odoo Side', items: ['Contacts', 'CRM leads', 'API access', 'Helpdesk in Enterprise where required'] },
-        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'call-event mapping', 'custom lead-creation rules where required'] },
+        { label: 'Connector', items: ['Number normalization', 'Exact-match handling', 'Call-event mapping', 'Custom lead-creation rules where required'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1176,11 +1176,11 @@ export const odooIntegration3cxCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: '3CX Side', items: ['Odoo CRM integration', 'phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
+        { label: '3CX Side', items: ['Odoo CRM integration', 'Phone-number matching settings', 'Click2Call extension for Chrome or Edge where supported'] },
         { label: 'Odoo Side', items: ['Contacts', 'CRM', 'Repairs where used', 'API access'] },
-        { label: 'Connector', items: ['Number normalization', 'exact-match handling', 'additional multi-number logic', 'custom repair-order linking where required'] },
+        { label: 'Connector', items: ['Number normalization', 'Exact-match handling', 'Additional multi-number logic', 'Custom repair-order linking where required'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', '3CX as licensed by you'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1355,11 +1355,11 @@ export const odooIntegrationFreshdeskCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'Tickets', 'Contacts', 'Webhooks from automation rules where supported by the plan'] },
         { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Invoicing where used', 'XML-RPC or JSON-RPC API access'] },
-        { label: 'Connector', items: ['Field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Connector', items: ['Field mapping', 'Direction-specific sync logic', 'Record linking'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', 'Freshdesk under your plan'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1476,11 +1476,11 @@ export const odooIntegrationFreshdeskCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'Tickets', 'Contacts', 'Webhooks from automation rules where supported by the plan'] },
         { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Inventory where used', 'XML-RPC or JSON-RPC API access'] },
-        { label: 'Connector', items: ['Company-level matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Connector', items: ['Company-level matching rules', 'Field mapping', 'Direction-specific sync logic', 'Record linking'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition', 'Freshdesk under your plan'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1597,11 +1597,11 @@ export const odooIntegrationFreshdeskCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'Tickets', 'Contacts', 'Webhooks from automation rules where supported by the plan'] },
         { label: 'Odoo Side', items: ['Contacts', 'Subscriptions where available in the edition and version in use', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
-        { label: 'Connector', items: ['Email-based matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Connector', items: ['Email-based matching rules', 'Field mapping', 'Direction-specific sync logic', 'Record linking'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1718,11 +1718,11 @@ export const odooIntegrationFreshdeskCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'webhooks from automation rules where supported by the plan'] },
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'Tickets', 'Contacts', 'Webhooks from automation rules where supported by the plan'] },
         { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
-        { label: 'Connector', items: ['Order matching', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Connector', items: ['Order matching', 'Field mapping', 'Direction-specific sync logic', 'Record linking'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1839,11 +1839,11 @@ export const odooIntegrationFreshdeskCityPages = {
     techStack: {
       title: 'How It Connects',
       tabs: [
-        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'tickets', 'contacts', 'automation-rule webhooks where supported by the plan'] },
+        { label: 'Freshdesk Side', items: ['Freshdesk REST API', 'Tickets', 'Contacts', 'Automation-rule webhooks where supported by the plan'] },
         { label: 'Odoo Side', items: ['Contacts', 'Project', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
-        { label: 'Connector', items: ['Project matching rules', 'field mapping', 'direction-specific sync logic', 'record linking'] },
+        { label: 'Connector', items: ['Project matching rules', 'Field mapping', 'Direction-specific sync logic', 'Record linking'] },
         { label: 'Editions', items: ['Odoo Community or Enterprise, with feature availability dependent on edition and version', 'Freshdesk under your plan'] },
-        { label: 'Support', items: ['Configuration documentation', 'post-rollout maintenance'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
       ],
     },
     caseStudy,
@@ -1864,6 +1864,1995 @@ export const odooIntegrationFreshdeskCityPages = {
       description:
         'Send over your Freshdesk plan and Odoo edition, and we will scope the integration around how your support team works.',
       ctaLabel: 'Talk to Us About Your Freshdesk + Odoo Setup',
+    },
+  }),
+}
+
+function odooGoogleCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Productivity & Collaboration Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Google integration — the communication, CRM, productivity, collaboration, and Odoo development services that help ${cityName} businesses connect teams, customer data, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with productivity, communication, CRM, accounting, ecommerce, and business platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around connected workplace tools.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Microsoft 365 Integration',
+        description:
+          'Connect Odoo with Microsoft email, calendars, documents, productivity applications, and business workflows.',
+        href: `/odoo-integration/microsoft-365/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Slack Integration',
+        description:
+          'Synchronize Odoo events, notifications, tasks, and operational updates with Slack collaboration channels.',
+        href: `/odoo-integration/slack/${citySlug}`,
+        icon: Briefcase,
+      },
+      {
+        title: 'Odoo HubSpot Integration',
+        description:
+          'Connect HubSpot contacts, leads, deals, and customer activity with Odoo CRM and operational workflows.',
+        href: `/odoo-integration/hubspot/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo 3CX Integration',
+        description:
+          'Connect business calls, contacts, and communication activity with Odoo customer and operational data.',
+        href: `/odoo-integration/3cx/${citySlug}`,
+        icon: Users,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationGoogleCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Google Integration · Orlando',
+      badge: 'Odoo × Google Integration · Orlando',
+      heading: 'Odoo Google Integration in Orlando',
+      description:
+        'Your team may schedule meetings in Google Calendar and handle client email in Gmail while the sales pipeline lives in Odoo. Syntecho configures Odoo Google integration in Orlando so Google Calendar and Odoo can synchronize in both directions, while email, contact, and file workflows can be connected where the selected Odoo and Google setup supports them.',
+      bullets: [
+        'Two-way Google Calendar and Odoo calendar synchronization',
+        'Gmail messages logged to relevant Odoo CRM records through the configured Gmail workflow',
+        'Contact data synchronized where required, with Google Drive files linked to relevant Odoo records',
+      ],
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+      ctaMicrocopy: 'Calendar · Gmail · Drive',
+      trustStats: [
+        { value: 'Calendar Sync', label: 'Google ↔ Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Gmail & Drive', label: 'Email Logging · File Links', valueClassName: 'text-base md:text-lg' },
+        { value: 'Contacts', label: 'Configured Sync', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your sales and office teams use Google Workspace and Odoo, with support after rollout.',
+    },
+    trustLine:
+      'We connect Google Workspace and Odoo so calendar, email, contact, and file context can be available in the workflows your team uses.',
+    painPoints: {
+      title: 'When Google and Odoo Drift Apart',
+      description:
+        'Picture an Orlando event venue whose sales team books property tours in Google Calendar while leads are managed in Odoo CRM. Without calendar synchronization, a tour created in Google may not appear in Odoo. Client conversations may remain in Gmail rather than being logged to the CRM, while signed contracts stored in Google Drive may not be linked to the relevant Odoo record.',
+      items: [
+        {
+          title: 'Calendars disagree.',
+          description:
+            'Without synchronization, events created in Google Calendar and Odoo remain separate.',
+        },
+        {
+          title: 'Email is not logged.',
+          description:
+            'Relevant Gmail conversations may remain outside the Odoo CRM record.',
+        },
+        {
+          title: 'Files live apart.',
+          description:
+            'Google Drive documents may have no direct link to the relevant Odoo lead or customer.',
+        },
+        {
+          title: 'Contacts duplicate.',
+          description:
+            'Customer details can exist separately in Google Contacts and Odoo when no synchronization rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can synchronize Google Calendar and Odoo while adding configured email, contact, and file workflows where required.',
+    },
+    businessServices: odooGoogleCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around How Your Team Books',
+          description:
+            'We review how your team schedules meetings and configure Google Calendar and Odoo synchronization around that workflow.',
+        },
+        {
+          title: "Odoo's Own Google Features First",
+          description:
+            "We start with Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Custom Google Workspace API work can cover additional requirements such as linking Drive files to Odoo records.",
+        },
+        {
+          title: 'Scoped to What You Use',
+          description:
+            'We confirm which Google services are required and review your Google Workspace setup and Odoo version before defining scope. Google Calendar synchronization requires a Google Cloud project and OAuth client configured in your Google account.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Google Workspace and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested on a test database before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the Google services you use, your Workspace setup, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which data exchanges are required, their direction, and the OAuth permissions needed. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Google Cloud project, OAuth client, and Odoo integration settings on a test setup. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test the calendar, email, contact, or file workflows included in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Google or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Google Side', items: ['Calendar API where required', 'Gmail API where required', 'Drive API where required', 'People API where required', 'OAuth 2.0'] },
+        { label: 'Odoo Side', items: ['CRM', 'Calendar', 'Contacts', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field mapping', 'OAuth token handling', 'Record linking', 'Custom synchronization logic where required'] },
+        { label: 'Editions / Plans', items: ['Odoo Community or Enterprise, with feature availability dependent on version and edition', 'Google Workspace under your plan'] },
+        { label: 'Support', items: ['Configuration and OAuth documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Google Workspace and Odoo do?', answer: 'Connecting Google Workspace and Odoo can synchronize Google Calendar and Odoo in both directions, while email, contact, and file workflows can be connected where the selected APIs, OAuth permissions, and Odoo setup support them. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which Google services can you connect?', answer: 'The scope can include Google Calendar, Gmail, Google Contacts, and Drive, with Google Sheets export or Google sign-in added where required and supported. We confirm the final service list during discovery.' },
+        { question: 'How does it connect?', answer: "The integration uses Odoo's Google features where they fit, plus Google Workspace APIs with OAuth 2.0 and Odoo API access for custom requirements. Google Calendar synchronization requires a Google Cloud project and OAuth client configured in your Google account." },
+        { question: 'Will it work with our Workspace plan and Odoo version?', answer: 'It depends on your Google OAuth configuration, the services in scope, and your Odoo version and edition. We confirm the required Google Cloud and OAuth setup, permissions, and Odoo capabilities during discovery before defining the final integration scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Google Workspace and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando teams?', answer: 'Yes. We work with teams across Central Florida that use Odoo and Google Workspace. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about the Google services you use, your Workspace setup, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Google and Odoo in Orlando',
+      description:
+        'Tell us which Google services you use and your Odoo edition. We will scope the integration around how your team works.',
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Google Integration · Tampa',
+      badge: 'Odoo × Google Integration · Tampa',
+      heading: 'Odoo Google Integration in Tampa',
+      description:
+        'Technicians may use Google Calendar on their phones while dispatch plans visits in Odoo. Syntecho configures Odoo Google integration in Tampa so Google Calendar and Odoo can synchronize scheduled visits in both directions, while email and file workflows can be connected where the selected setup supports them.',
+      bullets: [
+        'Two-way synchronization between Odoo appointments and Google Calendar, with user mapping configured as required',
+        'Relevant Gmail messages logged to Odoo records through the configured Gmail workflow',
+        'Google Drive files linked to relevant Odoo records through custom integration where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+      ctaMicrocopy: 'Calendar · Gmail · Drive',
+      trustStats: [
+        { value: 'Calendar Sync', label: 'Google ↔ Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Gmail & Drive', label: 'Email Logging · File Links', valueClassName: 'text-base md:text-lg' },
+        { value: 'Contacts', label: 'Configured Sync', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your dispatchers and field staff use Google Calendar and Odoo, with support after rollout.',
+    },
+    trustLine:
+      'We connect Google Workspace and Odoo so calendar, email, contact, and file context can be available in the workflows your team uses.',
+    painPoints: {
+      title: 'When Google and Odoo Drift Apart',
+      description:
+        "Picture a Tampa pest control company with a dozen technicians on the road. Dispatch builds the day's visits in Odoo, then copies them into technicians' Google Calendars manually. When a customer requests a reschedule by email, the change remains in Gmail unless someone updates Odoo and the technician's calendar. Inspection photos are uploaded to Drive without a direct link to the relevant Odoo record.",
+      items: [
+        {
+          title: 'Calendars disagree.',
+          description:
+            'Without synchronization, visits planned in Odoo need to be entered separately in Google Calendar.',
+        },
+        {
+          title: 'Email is not logged.',
+          description:
+            'Reschedule requests can remain in Gmail without being reflected in the Odoo record.',
+        },
+        {
+          title: 'Files live apart.',
+          description:
+            'Photos and reports in Google Drive may have no direct link to the relevant Odoo customer or visit record.',
+        },
+        {
+          title: 'Contacts duplicate.',
+          description:
+            'Customer details can differ between personal or Google contacts and Odoo when no synchronization rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can synchronize Google Calendar and Odoo in both directions, with user mapping and additional email, contact, or file workflows configured where required.',
+    },
+    businessServices: odooGoogleCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built for Teams in the Field',
+          description:
+            'We review how dispatch assigns work and configure calendar synchronization and user mapping around that workflow.',
+        },
+        {
+          title: 'Native Odoo Features, Then Custom',
+          description:
+            "We start with Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Custom Google Workspace API work can cover additional requirements such as linking Drive files to Odoo records.",
+        },
+        {
+          title: 'Checked Against Your Setup',
+          description:
+            'We confirm your Google Workspace configuration and Odoo version before defining scope. Google Calendar synchronization requires a Google Cloud project and OAuth client configured in your Google account, with access governed by the applicable OAuth consent-screen settings.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Google Workspace and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested on a test database before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the Google services you use, your Workspace setup, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which data exchanges are required, their direction, user mapping where needed, and the OAuth permissions involved. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Google Cloud project, OAuth client, and Odoo integration settings on a test setup. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test the calendar, email, contact, or file workflows included in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Google or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Google Side', items: ['Calendar API where required', 'Gmail API where required', 'Drive API where required', 'People API where required', 'OAuth 2.0'] },
+        { label: 'Odoo Side', items: ['Calendar', 'Contacts', 'Sales', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['User calendar mapping', 'OAuth token handling', 'Record linking', 'Custom synchronization logic where required'] },
+        { label: 'Editions / Plans', items: ['Odoo Community or Enterprise, with feature availability dependent on version and edition', 'Google Workspace under your plan'] },
+        { label: 'Support', items: ['OAuth and configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when Google Workspace is connected to Odoo?', answer: 'Connecting Google Workspace and Odoo can synchronize Google Calendar and Odoo in both directions, while email, contact, and file workflows can be connected where the selected APIs, OAuth permissions, and Odoo setup support them. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which Google services do you connect?', answer: 'The scope can include Google Calendar, Gmail, and Drive, with Google Contacts, Google Sheets export, or Google sign-in added where required and supported. We confirm the final service list during discovery.' },
+        { question: 'How is it connected?', answer: "We use Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Additional requirements can use Google Workspace APIs with OAuth 2.0 and Odoo API access." },
+        { question: 'Will it work with our setup?', answer: 'It depends on your Google OAuth configuration, the services in scope, and your Odoo version and edition. We confirm the required Google Cloud and OAuth setup, permissions, and Odoo capabilities during discovery before defining the final integration scope.' },
+        { question: 'Who owns the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Google Workspace and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa teams?', answer: 'Yes. We work with field and office teams across Tampa Bay that use Odoo and Google Workspace. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about the Google services you use, your Workspace setup, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Google and Odoo in Tampa',
+      description:
+        'Let us know which Google services you use and your Odoo edition. We will scope the integration around how your team works.',
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Google Integration · Raleigh',
+      badge: 'Odoo × Google Integration · Raleigh',
+      heading: 'Odoo Google Integration in Raleigh',
+      description:
+        'Recruiters may schedule interviews in Google Calendar and communicate with candidates in Gmail while the hiring pipeline is managed in Odoo. Syntecho configures Odoo Google integration in Raleigh so Google Calendar and Odoo can synchronize in both directions, while candidate email and file workflows can be connected where the selected Odoo and Google setup supports them.',
+      bullets: [
+        'Two-way synchronization between Google Calendar and Odoo calendar events',
+        'Relevant Gmail messages logged to Odoo records through the configured Gmail workflow',
+        'Google Drive files linked to relevant Odoo applicant or contact records through custom integration where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+      ctaMicrocopy: 'Calendar · Gmail · Drive',
+      trustStats: [
+        { value: 'Calendar Sync', label: 'Google ↔ Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Gmail & Drive', label: 'Email Logging · File Links', valueClassName: 'text-base md:text-lg' },
+        { value: 'Contacts', label: 'Configured Sync', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your recruiters and account managers use Google Workspace and Odoo, with support after rollout.',
+    },
+    trustLine:
+      'We connect Google Workspace and Odoo so calendar, email, contact, and file context can be available in recruiting and client workflows.',
+    painPoints: {
+      title: 'When Google and Odoo Drift Apart',
+      description:
+        'Picture a Raleigh staffing firm placing engineers and lab technicians with local employers. Recruiters book interviews in Google Calendar while the applicant pipeline is managed in Odoo. Without synchronization, interview events and applicant records can diverge. Candidate conversations may remain in Gmail, while resumes and signed offers stored in Google Drive may not be linked to the relevant applicant record.',
+      items: [
+        {
+          title: 'Calendars disagree.',
+          description:
+            'Without synchronization, interview events created in Google Calendar and Odoo remain separate.',
+        },
+        {
+          title: 'Email is not logged.',
+          description:
+            'Relevant candidate conversations may remain in Gmail instead of the Odoo record.',
+        },
+        {
+          title: 'Files live apart.',
+          description:
+            'Resumes and offer documents in Google Drive may have no direct link to the relevant Odoo applicant record.',
+        },
+        {
+          title: 'Contacts duplicate.',
+          description:
+            'Client or candidate details can exist separately in Google and Odoo when no synchronization rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can synchronize Google Calendar and Odoo while adding configured email, contact, and file workflows around applicant or client records where required.',
+    },
+    businessServices: odooGoogleCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for How Your Team Schedules',
+          description:
+            'We review how interviews and meetings are scheduled and configure Google Calendar and Odoo synchronization around that workflow.',
+        },
+        {
+          title: "Odoo's Built-In Google Tools First",
+          description:
+            "We start with Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Custom Google Workspace API work can cover additional requirements such as linking Drive files to Odoo applicant or contact records.",
+        },
+        {
+          title: 'Confirmed Against Your Setup',
+          description:
+            'Google Calendar synchronization requires a Google Cloud project and OAuth client configured in your Google account. Access is governed by the applicable OAuth consent-screen and test-user settings. We confirm those requirements together with your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Google Workspace and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested on a test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the Google services you use, your Workspace setup, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which data exchanges are required, their direction, applicant or contact mapping where needed, and the OAuth permissions involved. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Google Cloud project, OAuth client, and Odoo integration settings on a test setup. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test the calendar, email, contact, or file workflows included in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Google or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Google Side', items: ['Calendar API where required', 'Gmail API where required', 'Drive API where required', 'People API where required', 'OAuth 2.0'] },
+        { label: 'Odoo Side', items: ['Recruitment where available in the Odoo edition and version in use', 'Calendar', 'Contacts', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Applicant and contact mapping', 'OAuth token handling', 'Record linking', 'Custom synchronization logic where required'] },
+        { label: 'Editions / Plans', items: ['Odoo Community or Enterprise, with feature availability dependent on version and edition', 'Google Workspace under your plan'] },
+        { label: 'Support', items: ['OAuth and configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by linking Google Workspace with Odoo?', answer: 'Connecting Google Workspace and Odoo can synchronize Google Calendar and Odoo in both directions, while email, contact, and file workflows can be connected where the selected APIs, OAuth permissions, and Odoo setup support them. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which Google services can you connect?', answer: 'The scope can include Google Calendar, Gmail, and Drive, with Google Contacts, Google Sheets export, or Google sign-in added where required and supported. We confirm the final service list during discovery.' },
+        { question: 'How does the connection work?', answer: "We use Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Additional requirements can use Google Workspace APIs with OAuth 2.0 and Odoo API access." },
+        { question: 'Will it work with our Workspace plan and Odoo version?', answer: 'It depends on your Google OAuth configuration, the services in scope, and your Odoo version and edition. We confirm the required Google Cloud and OAuth setup, permissions, and Odoo capabilities during discovery before defining the final integration scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Google Workspace and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh teams?', answer: 'Yes. We work with recruiting and office teams across the Research Triangle that use Odoo and Google Workspace. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about the Google services you use, your Workspace setup, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Google and Odoo in Raleigh',
+      description:
+        'Share which Google services you use and your Odoo edition. We will scope the integration around how your team works.',
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Google Integration · Nashville',
+      badge: 'Odoo × Google Integration · Nashville',
+      heading: 'Odoo Google Integration in Nashville',
+      description:
+        'Field sales reps may use Google Calendar and Gmail on their phones while accounts and visit planning are managed in Odoo. Syntecho configures Odoo Google integration in Nashville so Google Calendar and Odoo can synchronize visits in both directions, while email, contact, and file workflows can be connected where the selected setup supports them.',
+      bullets: [
+        'Two-way synchronization between Odoo visits and Google Calendar, with rep mapping configured as required',
+        'Relevant Gmail messages logged to Odoo records through the configured Gmail workflow',
+        'Selected contact data synchronized between Google and Odoo where the workflow requires it',
+      ],
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+      ctaMicrocopy: 'Calendar · Gmail · Drive',
+      trustStats: [
+        { value: 'Calendar Sync', label: 'Google ↔ Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Gmail & Drive', label: 'Email Logging · File Links', valueClassName: 'text-base md:text-lg' },
+        { value: 'Contacts', label: 'Configured Sync', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how field sales reps use Google Workspace and Odoo, with support after rollout.',
+    },
+    trustLine:
+      'We connect Google Workspace and Odoo so calendar, email, contact, and file context can be available in the workflows your team uses.',
+    painPoints: {
+      title: 'When Google and Odoo Drift Apart',
+      description:
+        'Picture a Nashville specialty food distributor whose reps call on restaurants and independent grocers every week. The sales manager plans visits in Odoo while reps use Google Calendar on their phones. Without synchronization, the schedules can diverge. Buyer messages may remain in Gmail instead of the Odoo account, while Google Contacts on individual phones can differ from customer data in Odoo.',
+      items: [
+        {
+          title: 'Calendars disagree.',
+          description:
+            'Without synchronization, visits planned in Odoo and changes made in Google Calendar remain separate.',
+        },
+        {
+          title: 'Email is not logged.',
+          description:
+            'Relevant buyer messages may remain in Gmail instead of the Odoo account record.',
+        },
+        {
+          title: 'Files live apart.',
+          description:
+            'Price sheets and signed agreements in Google Drive may have no direct link to the relevant Odoo account.',
+        },
+        {
+          title: 'Contacts duplicate.',
+          description:
+            'Customer details can differ between Google Contacts and Odoo when no synchronization rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can synchronize Google Calendar and Odoo in both directions, with rep mapping and additional email, contact, or file workflows configured where required.',
+    },
+    businessServices: odooGoogleCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for Reps on the Road',
+          description:
+            'We review how managers plan visits and how reps use Google Calendar, then configure synchronization and user mapping around that workflow.',
+        },
+        {
+          title: 'Start With What Odoo Includes',
+          description:
+            "We start with Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Custom Google Workspace API work can cover additional requirements such as contact synchronization or Drive links.",
+        },
+        {
+          title: 'Fitted to Your Workspace',
+          description:
+            'We confirm your Google Workspace setup and Odoo version before defining scope, including the Google Cloud project and OAuth client required for calendar synchronization.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Google Workspace and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested on a test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review how reps plan their week, the Google services in use, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which data exchanges are required, their direction, user mapping where needed, and the OAuth permissions involved. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Google Cloud project, OAuth client, and Odoo integration settings on a test setup. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test the calendar, email, contact, or file workflows included in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Google or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Google Side', items: ['Calendar API where required', 'Gmail API where required', 'People API where required', 'Drive API where required', 'OAuth 2.0'] },
+        { label: 'Odoo Side', items: ['CRM', 'Calendar', 'Contacts', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Rep calendar and contact mapping', 'OAuth token handling', 'Record linking', 'Custom synchronization logic where required'] },
+        { label: 'Editions / Plans', items: ['Odoo Community or Enterprise, with feature availability dependent on version and edition', 'Google Workspace under your plan'] },
+        { label: 'Support', items: ['OAuth and configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once Odoo is connected to Google Workspace?', answer: 'Connecting Google Workspace and Odoo can synchronize Google Calendar and Odoo in both directions, while email, contact, and file workflows can be connected where the selected APIs, OAuth permissions, and Odoo setup support them. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which Google services are included?', answer: 'The scope can include Google Calendar, Gmail, Google Contacts, and Drive, with Google Sheets export or Google sign-in added where required and supported. We confirm the final service list during discovery.' },
+        { question: 'How do the two connect?', answer: "We use Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Additional requirements can use Google Workspace APIs with OAuth 2.0 and Odoo API access." },
+        { question: 'Will this work with what we run?', answer: 'It depends on your Google OAuth configuration, the services in scope, and your Odoo version and edition. We confirm the required Google Cloud and OAuth setup, permissions, and Odoo capabilities during discovery before defining the final integration scope.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Google Workspace and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville teams?', answer: 'Yes. We work with sales and office teams across Middle Tennessee that use Odoo and Google Workspace. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about how your reps work, the Google services in use, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Google and Odoo in Nashville',
+      description:
+        'Tell us which Google services your team uses and your Odoo edition, and we will scope the integration around how you work.',
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Google Integration · West Palm Beach',
+      badge: 'Odoo × Google Integration · West Palm Beach',
+      heading: 'Odoo Google Integration in West Palm Beach',
+      description:
+        'Design projects may rely on Google Calendar, Gmail, and Drive while purchasing and billing are managed in Odoo. Syntecho configures Odoo Google integration in West Palm Beach so Google Calendar and Odoo can synchronize in both directions, while email, file, contact, and project workflows can be connected where the selected setup supports them.',
+      bullets: [
+        'Two-way synchronization between Google Calendar and Odoo calendar events',
+        'Relevant Gmail messages logged to Odoo records through the configured Gmail workflow, with project mapping where required',
+        'Google Drive folders linked to relevant Odoo project records through custom integration where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+      ctaMicrocopy: 'Calendar · Gmail · Drive',
+      trustStats: [
+        { value: 'Calendar Sync', label: 'Google ↔ Odoo', valueClassName: 'text-base md:text-lg' },
+        { value: 'Gmail & Drive', label: 'Email Logging · File Links', valueClassName: 'text-base md:text-lg' },
+        { value: 'Contacts', label: 'Configured Sync', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Configured around how your studio uses Google Workspace and Odoo for project work, with support after rollout.',
+    },
+    trustLine:
+      'We connect Google Workspace and Odoo so calendar, email, file, contact, and project context can be available in the workflows your team uses.',
+    painPoints: {
+      title: 'When Google and Odoo Drift Apart',
+      description:
+        'Picture a West Palm Beach interior design studio running a dozen residential projects. Designers schedule client walkthroughs in Google Calendar and discuss finishes by email, while purchase orders and invoices are managed in Odoo. Without a connected workflow, approvals in Gmail may not be reflected in the Odoo project, Drive files may remain separate from the record, and project budget data may be re-entered into spreadsheets.',
+      items: [
+        {
+          title: 'Calendars disagree.',
+          description:
+            'Without synchronization, walkthroughs created in Google Calendar and Odoo remain separate.',
+        },
+        {
+          title: 'Email is not logged.',
+          description:
+            'Relevant client approvals may remain in Gmail instead of the Odoo project or related record.',
+        },
+        {
+          title: 'Files live apart.',
+          description:
+            'Drawings and selections in Google Drive may have no direct link to the relevant Odoo project.',
+        },
+        {
+          title: 'Contacts duplicate.',
+          description:
+            'Vendor and client details can exist separately in Google and Odoo when no synchronization rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can synchronize Google Calendar and Odoo while adding configured email, contact, file, and project workflows where required.',
+    },
+    businessServices: odooGoogleCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Organized Around Projects',
+          description:
+            'Our office is in downtown West Palm Beach, and we configure calendar, email, file, and project mapping around how your studio manages client work.',
+        },
+        {
+          title: "Odoo's Native Google Tools, Then Custom",
+          description:
+            "We start with Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Drive-folder links, project-level email mapping, and Google Sheets exports can require custom Google Workspace API work.",
+        },
+        {
+          title: 'Matched to Your Workspace',
+          description:
+            'We confirm your Google Workspace setup and Odoo version before defining scope, including the Google Cloud project and OAuth client required for calendar synchronization.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Google Workspace and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested on a test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review how a project moves from the first meeting to the final invoice, the Google services in use, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which data exchanges are required, their direction, project mapping where needed, and the OAuth permissions involved. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Google Cloud project, OAuth client, and Odoo integration settings on a test setup. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test the calendar, email, file, contact, or reporting workflows included in scope before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Google or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Google Side', items: ['Calendar API where required', 'Gmail API where required', 'Drive API where required', 'Sheets API where required', 'OAuth 2.0'] },
+        { label: 'Odoo Side', items: ['Project', 'Purchase', 'Contacts', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Project-level mapping', 'OAuth token handling', 'Record linking', 'Custom synchronization logic where required'] },
+        { label: 'Editions / Plans', items: ['Odoo Community or Enterprise, with feature availability dependent on version and edition', 'Google Workspace under your plan'] },
+        { label: 'Support', items: ['OAuth and configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Google Workspace to Odoo do for us?', answer: 'Connecting Google Workspace and Odoo can synchronize Google Calendar and Odoo in both directions, while email, contact, file, and project workflows can be connected where the selected APIs, OAuth permissions, and Odoo setup support them. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which Google services do you connect?', answer: 'The scope can include Google Calendar, Gmail, and Drive, with Google Contacts, Google Sheets export, or Google sign-in added where required and supported. We confirm the final service list during discovery.' },
+        { question: 'How are the two systems connected?', answer: "We use Odoo's Google Calendar synchronization and Gmail plugin where they fit the workflow. Additional requirements can use Google Workspace APIs with OAuth 2.0 and Odoo API access." },
+        { question: 'Will it work with our setup?', answer: 'It depends on your Google OAuth configuration, the services in scope, and your Odoo version and edition. We confirm the required Google Cloud and OAuth setup, permissions, and Odoo capabilities during discovery before defining the final integration scope.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Google Workspace and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach teams?', answer: 'Yes. Our office is in downtown West Palm Beach, and we work with studios and service businesses that use Odoo and Google Workspace. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about one representative project, the Google services you use, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Google and Odoo in West Palm Beach',
+      description:
+        'Send us the Google services you use and your Odoo edition, and we will scope the integration around how your team works.',
+      ctaLabel: 'Talk to Us About Your Google + Odoo Setup',
+    },
+  }),
+}
+
+function odooMagentoCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Ecommerce & Retail Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Magento integration — the ecommerce, marketing, storefront, and Odoo development services that help ${cityName} businesses connect online sales with inventory, customers, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with ecommerce, CRM, marketing, accounting, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around ecommerce requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Shopify Integration',
+        description:
+          'Synchronize Shopify products, customers, orders, inventory, and fulfillment processes with Odoo.',
+        href: `/odoo-integration/shopify/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo WooCommerce Integration',
+        description:
+          'Connect WooCommerce storefront data with Odoo sales, inventory, accounting, and delivery workflows.',
+        href: `/odoo-integration/woocommerce/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Klaviyo Integration',
+        description:
+          'Synchronize customer profiles, purchases, segments, and marketing activity between Klaviyo and Odoo.',
+        href: `/odoo-integration/klaviyo/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Ecommerce Software Development',
+        description:
+          'Build connected ecommerce platforms, customer experiences, and operational systems for digital commerce.',
+        href: `/ecommerce-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationMagentoCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Orlando',
+      badge: 'Odoo × Magento Integration · Orlando',
+      heading: 'Odoo Magento Integration in Orlando',
+      description:
+        'Your Magento store may handle online orders while inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Orlando so catalog, inventory, customer, price, and order data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Products and variants published from Odoo to Magento where Odoo is the catalog source',
+        'Inventory quantities exchanged according to configured location and source-of-truth rules',
+        'Magento orders created or mapped in Odoo for fulfillment and invoicing where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Orlando, configured around how your store, inventory locations, and fulfillment workflow operate, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, inventory, customer, price, and order data can follow the source-of-truth and direction rules defined for your store and operations workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Picture an Orlando outdoor and fishing gear retailer that sells from a showroom and a Magento store. Inventory is updated in Magento on a schedule, so showroom sales can leave the online quantity out of date. Web orders may then need to be entered into Odoo manually for fulfillment, while product variants are maintained separately in both systems.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different quantities when no current synchronization or location rules are configured.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, variants, or prices can diverge when they are edited separately in both systems.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Returning buyers can be created as new records when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Orlando can use Odoo as the catalog source, exchange inventory according to configured rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around Your Stockroom',
+          description:
+            'We review how inventory is split across locations such as a showroom and warehouse, then configure the locations and stock rules used by the integration.',
+        },
+        {
+          title: 'On Magento and Odoo APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Matched to Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available features, including some event and B2B capabilities. We confirm the Magento 2 edition and your Odoo version and edition before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your subscriptions or licenses with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, catalog source, and how inventory moves between locations. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define product and variant mapping, field ownership, update direction, inventory locations, and customer-matching rules. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure Magento API access and the Odoo connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, inventory, customer, pricing, and order flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Inventory', 'Sales', 'Contacts', 'Accounting where used', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Product and variant mapping', 'Direction-specific synchronization logic', 'Inventory-location rules', 'Customer matching', 'Order mapping'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Magento and Odoo do?', answer: 'Connecting Magento and Odoo can use Odoo as the catalog source, exchange inventory according to configured location and source-of-truth rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include catalog publishing from Odoo, inventory synchronization according to configured direction and location rules, Magento order flow into Odoo, customer matching, and price mapping.' },
+        { question: 'How does it connect?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Does it work with our Magento and Odoo versions?', answer: 'It depends on your Magento 2 edition, available event or webhook options, connector setup, and your Odoo version and edition. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Open Source or Adobe Commerce: does it matter?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks, which can change how some integration flows are implemented. We confirm the edition before defining scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando stores?', answer: 'Yes. We work with retailers and wholesalers across Central Florida that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, catalog source, and inventory flow, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Orlando',
+      description:
+        'Tell us your Magento edition and Odoo version, and we will scope the integration around how your store and warehouse work.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Tampa',
+      badge: 'Odoo × Magento Integration · Tampa',
+      heading: 'Odoo Magento Integration in Tampa',
+      description:
+        'Dealers and retail buyers may order through Magento while pricing, customer terms, inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Tampa so catalog, pricing, customer, inventory, and order data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Dealer and retail pricing mapped from Odoo to Magento according to configured pricing rules',
+        'Available quantities sent to Magento according to configured inventory and location rules',
+        'Dealer and retail Magento orders created or mapped in Odoo against the relevant customer account where required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Tampa, configured around stores that serve dealer and retail customers through the same commerce setup, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, pricing, customer, inventory, and order data can follow the source-of-truth and direction rules defined for your dealer and retail workflows.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Take a Tampa distributor of marine and boat parts. Marinas and repair shops may buy at dealer rates through Adobe Commerce, while retail buyers purchase the same products at standard prices. Dealer pricing and customer terms are managed in Odoo, but without an integration those values may need to be maintained separately in Magento. Web orders may also need to be entered into Odoo manually before fulfillment.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different available quantities when inventory updates and location rules are not synchronized.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Pricing is maintained twice.',
+          description:
+            'Dealer prices can diverge when they are updated separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customer records are duplicated or unlinked.',
+          description:
+            'Buyers from the same dealer can be created as separate contacts when no account-matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Tampa can use Odoo as the source for selected pricing and customer data, map that data into Magento, and pass dealer or retail orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Pricing Rules Mapped First',
+          description:
+            'Before implementation, we review your dealer tiers and define how Odoo price lists should map to Magento pricing structures for the customers in scope.',
+        },
+        {
+          title: 'Built on Documented APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Scoped to Your Edition',
+          description:
+            'Adobe Commerce provides B2B capabilities such as shared catalogs and company accounts. Magento Open Source can use customer groups and tier prices for pricing scenarios. We confirm the Magento 2 edition and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, pricing model, customer structure, and inventory flow. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, price-list mapping, customer-account rules, inventory locations, and order flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative dealer and retail pricing, customer, inventory, order, and invoicing flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Customer groups and tier prices where used', 'B2B capabilities dependent on Adobe Commerce'] },
+        { label: 'Odoo Side', items: ['Sales', 'Inventory', 'Contacts', 'Accounting and price lists where used', 'External API access'] },
+        { label: 'Connector', items: ['Price-list mapping', 'Direction-specific synchronization logic', 'Customer-account matching', 'Inventory rules', 'Order mapping'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking Magento with Odoo change?', answer: 'Connecting Magento and Odoo can use Odoo as the source for selected catalog and pricing data, while Magento orders can be created or mapped in Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is included?', answer: 'The integration can include catalog publishing from Odoo, inventory updates according to configured direction and location rules, Magento order flow into Odoo, customer matching, and price-list mapping to Magento customer groups or tier prices.' },
+        { question: 'How is the connection built?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it fit the versions we run?', answer: 'It depends on the Magento 2 edition, available B2B or event capabilities, connector setup, and your Odoo version and edition. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Can dealers see their own prices?', answer: 'Yes. On Magento Open Source, Odoo price lists can be mapped to customer groups or tier prices where the pricing model supports it. Adobe Commerce adds B2B capabilities such as shared catalogs and company accounts. We confirm the edition and pricing requirements before defining the mapping.' },
+        { question: 'Who owns the code and configuration?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa businesses?', answer: 'Yes. We work with distributors and retailers across Tampa Bay that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento edition, Odoo version and edition, pricing model, customer structure, and inventory flow, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Tampa',
+      description:
+        'Tell us how you price for dealers and which Magento edition you run, and we will scope the integration from there.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Raleigh',
+      badge: 'Odoo × Magento Integration · Raleigh',
+      heading: 'Odoo Magento Integration in Raleigh',
+      description:
+        'Customers may order in Magento while production, inventory, fulfillment, and accounting are managed in Odoo. Syntecho configures Odoo Magento integration in Raleigh so catalog, sellable-stock, customer, pricing, order, and shipment data can move between the systems according to the source-of-truth and direction rules defined for your setup.',
+      bullets: [
+        'Product data and sellable-stock quantities published from Odoo to Magento according to configured rules',
+        'Magento orders created or mapped in Odoo, with shipment tracking returned to Magento where supported and required',
+        'Configured around your production and fulfillment workflow',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Sellable Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Raleigh for brands that manufacture what they sell, configured around production, inventory, and fulfillment workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, sellable inventory, customer, pricing, order, and shipment data can follow the source-of-truth and direction rules defined for your production and fulfillment workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Consider a Raleigh skincare brand that makes creams and serums in small batches. Production is managed in Odoo Manufacturing, with lot and expiration data tracked for batches, while customers shop on Magento Open Source. Without an integration, sellable-stock updates may be entered in Magento manually, orders may need to be copied into Odoo, and shipment tracking may need to be entered back into Magento by hand.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento and Odoo can show different sellable quantities when stock rules and updates are not synchronized.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product information and prices can diverge when they are edited separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Repeat buyers or subscribers can be created as new Odoo contacts when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Raleigh can use Odoo as the source for catalog and sellable-stock data, pass Magento orders into Odoo, and return shipment updates where the selected connector and APIs support those flows.',
+    },
+    businessServices: odooMagentoCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Fitted to How You Produce',
+          description:
+            'We define which Odoo inventory qualifies as sellable for Magento, such as finished lots that have passed the required production or quality steps, and configure the integration around that rule.',
+        },
+        {
+          title: 'Standard APIs, Not Workarounds',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Checked Against Your Stack',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom connector code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, production flow, sellable-stock rules, and fulfillment process. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, sellable-stock rules, customer matching, order flow, and shipment-update requirements. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, sellable-stock, customer, order, fulfillment, and shipment-tracking flows end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Manufacturing and Inventory with lot or expiration tracking where configured', 'Sales', 'Contacts', 'Accounting where used', 'External API access'] },
+        { label: 'Connector', items: ['Catalog mapping', 'Sellable-stock rules', 'Direction-specific synchronization logic', 'Customer matching', 'Order mapping', 'Shipment tracking where supported'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Magento to Odoo achieve?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and sellable-stock data, pass Magento orders into Odoo for fulfillment, and return shipment updates where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly gets synced?', answer: 'The integration can include catalog and sellable-stock data from Odoo to Magento, Magento order flow into Odoo, shipment tracking returned where supported, customer matching, and price mapping.' },
+        { question: 'What does it connect through?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it work with our versions?', answer: 'It depends on the Magento 2 edition, event or webhook options in scope, connector setup, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Does Open Source vs Adobe Commerce make a difference?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks, which can change how some integration flows are implemented. We confirm the edition before defining scope.' },
+        { question: 'Do we own what you build?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh companies?', answer: 'Yes. We work with brands and retailers across the Research Triangle that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, production flow, sellable-stock rules, and order and shipment requirements, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Raleigh',
+      description:
+        'Let us know which Magento edition and Odoo version you run, and we will scope the integration around how you make and ship your products.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · Nashville',
+      badge: 'Odoo × Magento Integration · Nashville',
+      heading: 'Odoo Magento Integration in Nashville',
+      description:
+        'When orders ship from multiple locations, Magento needs inventory data that reflects the locations used for fulfillment. Syntecho configures Odoo Magento integration in Nashville so catalog, inventory, customer, pricing, and order data can move between the systems according to the source-of-truth, location, and routing rules defined for your setup.',
+      bullets: [
+        'Product data published from Odoo to Magento where Odoo is the catalog source',
+        'Inventory by warehouse or fulfillment source mapped to Magento according to configured rules',
+        'Magento orders created or mapped in Odoo and routed according to configured fulfillment rules',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in Nashville for stores that fulfill from multiple locations, configured around warehouse and fulfillment-source mapping, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, inventory, customer, pricing, and order data can follow the source-of-truth, location, and routing rules defined for your fulfillment workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Picture a Nashville home-goods retailer that ships small items from its own warehouse, stores bulky furniture with a third-party logistics provider, and uses dropship vendors for selected products. Magento may show a combined quantity that is updated on a schedule. Without an integration, staff may need to check fulfillment locations manually, enter orders in Odoo, and coordinate 3PL or vendor fulfillment separately.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Magento can show quantities that do not reflect the availability of the location expected to fulfill the order.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento orders may need to be entered manually in Odoo before warehouse, 3PL, or vendor fulfillment can proceed.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product details and prices can diverge when changes in Odoo are copied to Magento manually.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'Returning shoppers can be created as new Odoo contacts when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in Nashville can use Odoo inventory by warehouse or fulfillment route, map that availability to Magento sources or stocks, and apply configured order-routing or dropship rules where the Odoo setup supports them.',
+    },
+    businessServices: odooMagentoCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Mapped to Your Locations',
+          description:
+            'We review the warehouses, 3PL locations, and dropship routes involved in fulfillment, then define which inventory sources and routes the Magento workflow should use.',
+        },
+        {
+          title: 'Through Official APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Built for Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom connector code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, inventory locations, fulfillment routes, and which party ships each product type. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, warehouse-to-source mapping, customer matching, order routing, and dropship rules where required. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative catalog, inventory-source, customer, order, warehouse-routing, and dropship scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Inventory sources and stocks where supported by the installed Magento 2 version', 'Event or webhook options dependent on edition and configuration'] },
+        { label: 'Odoo Side', items: ['Inventory with multiple warehouses where configured', 'Purchase and dropship routes where used', 'Sales', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Warehouse-to-source mapping', 'Direction-specific synchronization logic', 'Customer matching', 'Order routing', 'Dropship rules where required'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by connecting Magento and Odoo?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and location-based inventory data, map that inventory to Magento sources or stocks, and pass Magento orders into Odoo according to configured fulfillment rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which data moves between the two?', answer: 'The integration can include catalog data from Odoo, inventory by warehouse or fulfillment source, Magento order flow into Odoo, customer matching, and regular or sale-price mapping.' },
+        { question: 'How are the systems connected?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Is it compatible with our versions?', answer: 'It depends on your Magento 2 version and edition, the inventory-source and event capabilities in scope, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Does our Magento edition matter?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks. Multi-source inventory depends on the installed Magento 2 version, so we confirm the edition and version before defining source mapping.' },
+        { question: 'Is the integration ours?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville businesses?', answer: 'Yes. We work with retailers and distributors across Middle Tennessee that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 version and edition, Odoo version and edition, inventory locations, fulfillment routes, and order-routing requirements, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in Nashville',
+      description:
+        'Tell us your Magento edition and Odoo version, and where your orders ship from. We will scope the integration around your locations.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Magento Integration · West Palm Beach',
+      badge: 'Odoo × Magento Integration · West Palm Beach',
+      heading: 'Odoo Magento Integration in West Palm Beach',
+      description:
+        'In-store sales may run through Odoo Point of Sale while online sales run through Magento. Syntecho configures Odoo Magento integration in West Palm Beach so catalog, sellable-stock, customer, pricing, order, and pickup data can move between the systems according to the source-of-truth and timing rules defined for your setup.',
+      bullets: [
+        'Product details and serial-number context kept in Odoo where configured, with listings published to Magento',
+        'Sellable-stock updates exchanged according to configured POS, storefront, and synchronization rules',
+        'Magento orders created or mapped in Odoo, including pickup workflows where supported and required',
+      ],
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Magento', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'POS & Storefront Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Magento integration with Odoo in West Palm Beach for retailers that sell in person and online, configured around point-of-sale, storefront, inventory, and pickup workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect Magento and Odoo so catalog, sellable inventory, customer, pricing, order, and pickup data can follow the source-of-truth and timing rules defined for your boutique and online-store workflow.',
+    painPoints: {
+      title: 'When Magento and Odoo Do not Talk',
+      description:
+        'Imagine a West Palm Beach jewelry and watch retailer with a boutique and a Magento store. Counter sales are handled in Odoo Point of Sale, while many items may also use serial-number tracking in Odoo. If the site is updated on a schedule, a piece sold in the boutique can remain listed online until the next update. Online orders and pickup requests may also need to be entered into Odoo manually, while product details are maintained in both systems.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'A piece sold at the counter can remain available online until the next configured inventory update.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Magento delivery or pickup orders may need to be entered manually in Odoo before fulfillment.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product descriptions and prices can diverge when they are entered separately in Odoo and Magento.',
+        },
+        {
+          title: 'Customers are duplicated.',
+          description:
+            'In-store and online buyers can be created as separate records when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Odoo integration with Magento in West Palm Beach can use Odoo as the source for catalog and sellable-stock data, exchange inventory according to configured timing rules, and pass Magento orders into Odoo where the selected connector and APIs support the workflow.',
+    },
+    businessServices: odooMagentoCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around the Counter',
+          description:
+            'We review how boutique and online sales interact, then configure the inventory-update timing and sellable-stock rules used by the integration.',
+        },
+        {
+          title: 'Connected Through APIs',
+          description:
+            'The integration can use Magento REST or GraphQL APIs and Odoo external APIs. Where an existing connector module covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Confirmed Against Your Versions',
+          description:
+            'Magento Open Source and Adobe Commerce differ in available capabilities, while Odoo features depend on version, edition, and configuration. We confirm the Magento 2 edition and Odoo setup before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Magento or Adobe Commerce and Odoo licenses remain your licenses or subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested against a staging or test setup before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Magento 2 edition, Odoo version and edition, point-of-sale workflow, inventory timing, pickup requirements, and how the boutique and site share stock. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, inventory timing, serial-number context where required, customer matching, and pickup or order flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against a staging or test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative point-of-sale, catalog, sellable-stock, customer, delivery-order, and pickup scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant Magento or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Magento Side', items: ['REST and GraphQL APIs', 'Event and webhook options dependent on the Magento edition and configuration'] },
+        { label: 'Odoo Side', items: ['Point of Sale', 'Inventory with serial-number tracking where configured', 'Sales', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Catalog mapping', 'Sellable-stock timing rules', 'Direction-specific synchronization logic', 'Customer matching', 'Order mapping', 'Pickup handling where supported'] },
+        { label: 'Editions', items: ['Magento Open Source or Adobe Commerce', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once Magento and Odoo are connected?', answer: 'Connecting Magento and Odoo can use Odoo as the source for catalog and sellable-stock data, exchange inventory according to configured timing rules, and pass Magento delivery or pickup orders into Odoo where the selected connector and APIs support the workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What data does the integration handle?', answer: 'The integration can include product listings from Odoo, sellable-stock updates according to configured timing rules, delivery and pickup order flow into Odoo, customer matching, and price or markdown mapping.' },
+        { question: 'What does it run on?', answer: 'The integration can use Magento REST or GraphQL APIs and Odoo external APIs, either through a custom connector or by extending an existing module where appropriate.' },
+        { question: 'Will it work with what we run?', answer: 'It depends on the Magento 2 edition, event or webhook options, pickup capabilities in scope, connector setup, and your Odoo version, edition, and configuration. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Open Source or Adobe Commerce: is there a difference?', answer: 'Yes. Magento Open Source and Adobe Commerce differ in licensing and available features. Adobe Commerce adds capabilities such as B2B features and Adobe Commerce Webhooks. The available event and pickup options can also depend on the Magento version and configuration, so we confirm the setup before defining scope.' },
+        { question: 'Who owns the result?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Magento or Adobe Commerce and Odoo licenses, including Enterprise where applicable, remain your licenses or subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach retailers?', answer: 'Yes. We work with boutiques and online sellers across South Florida that use Magento and Odoo. On-site sessions can be arranged. We start by reviewing the Magento 2 edition, Odoo version and edition, point-of-sale workflow, inventory timing, pickup requirements, and how the boutique and site share stock, then test the integration against a staging or test setup before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Magento and Odoo in West Palm Beach',
+      description:
+        'Share your Magento edition and Odoo version, and tell us how your shop and site sell today. We will scope the integration from there.',
+      ctaLabel: 'Talk to Us About Your Magento + Odoo Setup',
+    },
+  }),
+}
+
+function odooHubspotCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo CRM & Customer Experience Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo HubSpot integration — the marketing, customer support, communication, collaboration, and Odoo development services that help ${cityName} businesses connect customer data with everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with CRM, marketing, support, communication, ecommerce, accounting, and productivity platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo CRM modules, sales workflows, dashboards, automations, and customer management processes.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Klaviyo Integration',
+        description:
+          'Synchronize customer profiles, segments, purchases, and marketing activity between Klaviyo and Odoo.',
+        href: `/odoo-integration/klaviyo/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Freshdesk Integration',
+        description:
+          'Connect customer requests, support tickets, contact data, and service workflows with Odoo.',
+        href: `/odoo-integration/freshdesk/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo 3CX Integration',
+        description:
+          'Connect business calls, contacts, and communication activity with Odoo CRM and customer records.',
+        href: `/odoo-integration/3cx/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Odoo Slack Integration',
+        description:
+          'Send CRM events, lead updates, sales notifications, and customer activity to Slack collaboration channels.',
+        href: `/odoo-integration/slack/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationHubspotCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × HubSpot Integration · Orlando',
+      badge: 'Odoo × HubSpot Integration · Orlando',
+      heading: 'Odoo HubSpot Integration in Orlando',
+      description:
+        'Marketing and sales may manage leads in HubSpot while quotations, orders, and invoices are handled in Odoo. Syntecho configures Odoo HubSpot integration in Orlando so selected lead, customer, deal, order, and invoice data can be mapped between the systems where the configured APIs and workflow support it.',
+      bullets: [
+        'Contact and company data mapped between HubSpot and Odoo in the directions required by the workflow',
+        'HubSpot deals mapped to relevant Odoo opportunities, quotations, or sales orders',
+        'Relevant Odoo order and invoice context surfaced in HubSpot through the configured integration',
+      ],
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+      ctaMicrocopy: 'Contact & deal sync · Odoo + HubSpot',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Contacts & Companies', valueClassName: 'text-base md:text-lg' },
+        { value: 'Deal Mapping', label: 'HubSpot Deals ↔ Odoo Sales', valueClassName: 'text-base md:text-lg' },
+        { value: 'Record Matching', label: 'Deduplication Rules', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'HubSpot Odoo integration in Orlando, configured around how your marketing, sales, and operations teams hand off leads and customers, with support after rollout.',
+    },
+    trustLine:
+      'We connect HubSpot and Odoo so customer, deal, order, and invoice context can be mapped across the workflows your teams use.',
+    painPoints: {
+      title: 'When HubSpot and Odoo Do not Talk',
+      description:
+        'Picture an Orlando manufacturer of commercial kitchen equipment that sells through dealers and directly to restaurant groups. Trade-show and webinar leads are managed in HubSpot, while orders and invoices are handled in Odoo. Without an integration, a won deal may need to be entered again in Odoo, marketing may lack order context, and the same dealer can exist as multiple records across the two systems.',
+      items: [
+        {
+          title: 'Leads do not flow.',
+          description:
+            'Qualified HubSpot leads may require manual entry in Odoo when no lead-to-customer mapping is configured.',
+        },
+        {
+          title: 'Deals are entered twice.',
+          description:
+            'A won HubSpot deal may need to be recreated as an Odoo quotation or sales record.',
+        },
+        {
+          title: 'No order context in HubSpot.',
+          description:
+            'Sales and marketing may not see relevant Odoo order or invoice information from the HubSpot record.',
+        },
+        {
+          title: 'Duplicate contacts.',
+          description:
+            'The same company can exist in both systems under different names or identifiers.',
+        },
+      ],
+      footer:
+        'Connecting the systems can map qualified leads, customers, deals, and Odoo order context between HubSpot and Odoo according to the configured workflow.',
+    },
+    businessServices: odooHubspotCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up Around Your Hand-Off',
+          description:
+            'We map the point where a HubSpot lead becomes an Odoo customer and define the system of record and update direction for each field in scope.',
+        },
+        {
+          title: 'Built on HubSpot and Odoo APIs',
+          description:
+            'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector covers part of the required workflow, we can extend it instead of rebuilding the entire connection.',
+        },
+        {
+          title: 'Matched to Your Tier and Version',
+          description:
+            'HubSpot API limits and automation availability depend on the subscription tier, while Odoo capabilities depend on version and edition. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. HubSpot and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review how leads, deals, customers, and orders move today, along with your HubSpot tier and Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which records exchange data, in which direction, and the matching rules used for existing records. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the HubSpot private app or selected connector and the Odoo side in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative lead, deal, customer, and order-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant HubSpot or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'HubSpot Side', items: ['CRM APIs for contacts, companies, deals, and line items', 'Webhooks where supported by the selected setup'] },
+        { label: 'Odoo Side', items: ['CRM', 'Contacts', 'Sales', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field mapping', 'Direction-specific synchronization logic', 'Record matching', 'Deduplication rules'] },
+        { label: 'Tiers / Editions', items: ['HubSpot under your subscription tier', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting HubSpot and Odoo do?', answer: 'Connecting HubSpot and Odoo allows selected customer, company, lead, deal, order, and invoice data to be exchanged between the systems according to the configured workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include contact and company synchronization in the required directions, HubSpot deal mapping to Odoo sales records, qualified lead flow into Odoo, Odoo order and invoice context in HubSpot, and matching rules that reduce unnecessary duplicate creation.' },
+        { question: 'How does it connect?', answer: 'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector where appropriate.' },
+        { question: 'Does it work with our HubSpot plan and Odoo version?', answer: 'It depends on the HubSpot tier, API limits, automation features in scope, and your Odoo version and edition. HubSpot private apps can be used across tiers, but limits and automation availability vary, so we confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while HubSpot and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Orlando teams?', answer: 'Yes. We work with sales and marketing teams across Central Florida that use Odoo and HubSpot. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your HubSpot tier, Odoo version and edition, and the hand-off from lead to customer. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect HubSpot and Odoo in Orlando',
+      description:
+        'Tell us your HubSpot tier and Odoo edition, and we will scope the integration around how your revenue team works.',
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × HubSpot Integration · Tampa',
+      badge: 'Odoo × HubSpot Integration · Tampa',
+      heading: 'Odoo HubSpot Integration in Tampa',
+      description:
+        'Customer and revenue teams may manage renewals in HubSpot while subscription and invoice data are handled in Odoo. Syntecho configures Odoo HubSpot integration in Tampa so selected customer, deal, subscription, order, and invoice data can be mapped between the systems where the configured APIs and workflow support it.',
+      bullets: [
+        'Contact and company data mapped between HubSpot and Odoo in the directions required by the workflow',
+        'Relevant Odoo subscription and invoice context surfaced on HubSpot records through the configured integration',
+        'Closed HubSpot deals mapped to relevant Odoo quotations or sales records where required',
+      ],
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+      ctaMicrocopy: 'Contact & deal sync · Odoo + HubSpot',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Contacts & Companies', valueClassName: 'text-base md:text-lg' },
+        { value: 'Deal Mapping', label: 'HubSpot Deals ↔ Odoo Sales', valueClassName: 'text-base md:text-lg' },
+        { value: 'Record Matching', label: 'Deduplication Rules', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'HubSpot Odoo integration in Tampa, configured around how your sales, customer, and finance teams share account data, with support after rollout.',
+    },
+    trustLine:
+      'We connect HubSpot and Odoo so customer, deal, subscription, order, and invoice context can be mapped across the workflows your teams use.',
+    painPoints: {
+      title: 'When HubSpot and Odoo Do not Talk',
+      description:
+        'Picture a Tampa software company that sells annual subscriptions to clinics and dental groups. Marketing and sales work in HubSpot, while subscriptions and invoices are managed in Odoo. Without an integration, account managers may prepare renewals without current billing context, marketing may lack subscription details, and finance may need to reconcile customer records across both systems.',
+      items: [
+        {
+          title: 'Leads do not flow.',
+          description:
+            'Signed HubSpot customers may require manual creation in Odoo when no customer-creation or mapping workflow is configured.',
+        },
+        {
+          title: 'Deals are entered twice.',
+          description:
+            'Renewal or expansion deals in HubSpot may need to be recreated as Odoo quotations.',
+        },
+        {
+          title: 'No billing context in HubSpot.',
+          description:
+            'Account managers may not see relevant Odoo subscription or invoice information from the HubSpot record.',
+        },
+        {
+          title: 'Duplicate contacts.',
+          description:
+            'The same clinic can exist in both systems under different names or identifiers.',
+        },
+      ],
+      footer:
+        'Connecting the systems can map customer, deal, subscription, and invoice context between HubSpot and Odoo according to the configured workflow.',
+    },
+    businessServices: odooHubspotCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around the Account Lifecycle',
+          description:
+            'We define the system of record and update direction for each field and stage in scope, from the initial deal through renewal.',
+        },
+        {
+          title: 'HubSpot Private App, Odoo API',
+          description:
+            'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Tier and Edition Checked',
+          description:
+            'HubSpot API limits and automation availability depend on the subscription tier, while Odoo subscription functionality depends on the version and edition in use. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. HubSpot and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review one account from the initial deal through renewal, along with your HubSpot tier and Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, and the matching rules used for existing records. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the HubSpot private app or selected connector and the Odoo side in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative account, renewal, customer, and billing-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant HubSpot or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'HubSpot Side', items: ['CRM APIs for companies, contacts, deals, and line items', 'Webhooks where supported by the selected setup'] },
+        { label: 'Odoo Side', items: ['Contacts', 'Sales', 'Subscription functionality where available in the version and edition in use', 'Invoicing', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field ownership', 'Direction-specific synchronization logic', 'Record matching', 'Deduplication rules'] },
+        { label: 'Tiers / Editions', items: ['HubSpot under your subscription tier', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What do we get by linking HubSpot with Odoo?', answer: 'Connecting HubSpot and Odoo allows selected customer, company, deal, subscription, order, and invoice data to be exchanged between the systems according to the configured workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records are included?', answer: 'The integration can include contact and company synchronization in the required directions, HubSpot deal mapping to Odoo quotations or sales records, customer creation or mapping in Odoo, Odoo subscription and invoice context in HubSpot, and record-matching rules.' },
+        { question: 'How are the systems connected?', answer: 'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector where appropriate.' },
+        { question: 'Will it work with our HubSpot plan and Odoo version?', answer: 'It depends on the HubSpot tier, API limits, automation features in scope, and your Odoo version and edition. Private apps can be used across HubSpot tiers, but limits and automation availability vary, so we confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while HubSpot and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Tampa teams?', answer: 'Yes. We work with sales and customer success teams across Tampa Bay that use Odoo and HubSpot. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about one representative customer lifecycle, your HubSpot tier, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect HubSpot and Odoo in Tampa',
+      description:
+        'Share your HubSpot tier and Odoo edition. We will scope the integration around how your revenue team works.',
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × HubSpot Integration · Raleigh',
+      badge: 'Odoo × HubSpot Integration · Raleigh',
+      heading: 'Odoo HubSpot Integration in Raleigh',
+      description:
+        'Marketing may track engagement in HubSpot while product orders and customer records are managed in Odoo. Syntecho configures Odoo HubSpot integration in Raleigh so selected customer, deal, order, and product-purchase data can be mapped between the systems where the configured APIs and workflow support it.',
+      bullets: [
+        'Contact and company data mapped between HubSpot and Odoo in the directions required by the workflow',
+        'Selected Odoo product-purchase data surfaced in HubSpot properties for segmentation where required',
+        'HubSpot deals mapped to relevant Odoo quotations or sales records, with selected status updates mapped where required',
+      ],
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+      ctaMicrocopy: 'Contact & deal sync · Odoo + HubSpot',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Contacts & Companies', valueClassName: 'text-base md:text-lg' },
+        { value: 'Deal Mapping', label: 'HubSpot Deals ↔ Odoo Sales', valueClassName: 'text-base md:text-lg' },
+        { value: 'Record Matching', label: 'Deduplication Rules', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'HubSpot Odoo integration in Raleigh, configured around how marketing, inside sales, and order processing share account data, with support after rollout.',
+    },
+    trustLine:
+      'We connect HubSpot and Odoo so customer, deal, order, and product-purchase context can be mapped across the workflows your teams use.',
+    painPoints: {
+      title: 'When HubSpot and Odoo Do not Talk',
+      description:
+        'Picture a Raleigh supplier of lab consumables selling to university labs and biotech startups. Webinar and product-launch leads are managed in HubSpot, while institutional pricing and purchase orders are handled in Odoo. Without an integration, marketing may lack product-order context, inside sales may need to create new labs again in Odoo, and departments from the same university may appear as separate or unlinked companies.',
+      items: [
+        {
+          title: 'Leads do not flow.',
+          description:
+            'Qualified HubSpot contacts may require manual creation in Odoo when no customer-creation or mapping workflow is configured.',
+        },
+        {
+          title: 'Deals are entered twice.',
+          description:
+            'A quote request tracked in HubSpot may need to be recreated as an Odoo quotation.',
+        },
+        {
+          title: 'No order context in HubSpot.',
+          description:
+            'Marketing may not see relevant Odoo product-purchase or order information from the HubSpot record.',
+        },
+        {
+          title: 'Duplicate or unlinked companies.',
+          description:
+            'Departments from the same institution can appear as separate records without configured relationship and matching rules.',
+        },
+      ],
+      footer:
+        'Connecting the systems can map selected order-history data into HubSpot for segmentation and apply configured matching or relationship rules across HubSpot and Odoo.',
+    },
+    businessServices: odooHubspotCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Order Data Where Marketing Can Use It',
+          description:
+            'We define which Odoo fields are useful in HubSpot, such as selected product-purchase data or order dates, and map only the fields required by the workflow.',
+        },
+        {
+          title: 'On HubSpot and Odoo APIs',
+          description:
+            'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Fitted to Your Plan and Edition',
+          description:
+            'HubSpot private apps can be used across tiers, but API limits and automation availability depend on the subscription. Odoo capabilities depend on version and edition, so we confirm those constraints before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. HubSpot and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review how an account moves from initial engagement to the first order, along with your HubSpot tier and Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define which fields exchange data, in which direction, and how institution, department, company, and contact records are matched. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the HubSpot private app or selected connector and the Odoo side in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative account, deal, customer, order-context, and relationship-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant HubSpot or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'HubSpot Side', items: ['CRM APIs for contacts, companies, deals, and custom properties', 'Webhooks where supported by the selected setup'] },
+        { label: 'Odoo Side', items: ['CRM', 'Contacts', 'Sales', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field mapping', 'Direction-specific synchronization logic', 'Record matching', 'Parent-child or account-relationship mapping where supported'] },
+        { label: 'Tiers / Editions', items: ['HubSpot under your subscription tier', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when HubSpot is connected to Odoo?', answer: 'Connecting HubSpot and Odoo allows selected customer, company, deal, order, and product-purchase data to be exchanged between the systems according to the configured workflow. Selected Odoo order-history data can also be mapped into HubSpot for segmentation. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly gets synced?', answer: 'The integration can include contact and company synchronization in the required directions, HubSpot deal mapping to Odoo quotations or sales records, customer creation or mapping in Odoo, selected order-history properties in HubSpot, and record-matching rules.' },
+        { question: 'How is it built?', answer: 'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector where appropriate.' },
+        { question: 'Will it work with what we use?', answer: 'It depends on the HubSpot tier, API limits, automation features in scope, and your Odoo version and edition. Private apps can be used across HubSpot tiers, but limits and automation availability vary, so we confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while HubSpot and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Raleigh teams?', answer: 'Yes. We work with marketing and sales teams across the Research Triangle that use Odoo and HubSpot. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about your HubSpot tier, Odoo version and edition, and one representative account path from initial contact to order. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect HubSpot and Odoo in Raleigh',
+      description:
+        'Tell us your HubSpot tier and Odoo edition. We will scope the integration around how your revenue team works.',
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × HubSpot Integration · Nashville',
+      badge: 'Odoo × HubSpot Integration · Nashville',
+      heading: 'Odoo HubSpot Integration in Nashville',
+      description:
+        'Quote requests may be managed in HubSpot while production, sales orders, and invoicing are handled in Odoo. Syntecho configures Odoo HubSpot integration in Nashville so selected customer, deal, order, and invoice data can be mapped between the systems where the configured APIs, HubSpot tier, and workflow support it.',
+      bullets: [
+        'Company and contact data mapped between HubSpot and Odoo in the directions required by the workflow',
+        'Accepted HubSpot deals mapped to relevant Odoo quotations or sales orders where required',
+        'Relevant Odoo order and invoice context surfaced on HubSpot records through the configured integration',
+      ],
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+      ctaMicrocopy: 'Contact & deal sync · Odoo + HubSpot',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Contacts & Companies', valueClassName: 'text-base md:text-lg' },
+        { value: 'Deal Mapping', label: 'HubSpot Deals ↔ Odoo Sales', valueClassName: 'text-base md:text-lg' },
+        { value: 'Record Matching', label: 'Deduplication Rules', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'HubSpot Odoo integration in Nashville, configured around the hand-off from sales to production and order processing, with support after rollout.',
+    },
+    trustLine:
+      'We connect HubSpot and Odoo so customer, deal, order, and invoice context can be mapped across the workflows your teams use.',
+    painPoints: {
+      title: 'When HubSpot and Odoo Do not Talk',
+      description:
+        'Picture a Nashville company that makes branded apparel and merchandise for employers and event organizers. Inquiries and sales activity are managed in HubSpot, while production and invoicing are handled in Odoo. Without an integration, an accepted deal may need to be recreated in Odoo, while sales and marketing may lack relevant order-history or invoice context from Odoo.',
+      items: [
+        {
+          title: 'Leads do not flow.',
+          description:
+            'Approved HubSpot clients may require manual creation in Odoo when no customer-creation or mapping workflow is configured.',
+        },
+        {
+          title: 'Deals are entered twice.',
+          description:
+            'An accepted HubSpot deal may need to be recreated as an Odoo quotation or sales order.',
+        },
+        {
+          title: 'No order context in HubSpot.',
+          description:
+            'Sales reps may not see relevant Odoo order or invoice information from the HubSpot record.',
+        },
+        {
+          title: 'Duplicate contacts.',
+          description:
+            'Repeat clients can be created as new records when no matching rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can map accepted deals to Odoo sales records and surface selected order or invoice context in HubSpot according to the configured workflow.',
+    },
+    businessServices: odooHubspotCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Set Up for Repeat Business',
+          description:
+            'We define which Odoo order and invoice fields are useful in HubSpot and map only the fields required by the sales and marketing workflow.',
+        },
+        {
+          title: 'HubSpot and Odoo APIs Underneath',
+          description:
+            'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Plan and Edition Confirmed First',
+          description:
+            'HubSpot API limits, object availability, and automation features depend on the subscription tier, while Odoo capabilities depend on version and edition. We confirm those constraints before defining the integration scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. HubSpot and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review one client path from inquiry to invoice, along with your HubSpot tier and Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define the system of record and update direction for each field, along with the matching rules used for repeat clients. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the HubSpot private app or selected connector and the Odoo side in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative customer, deal, quotation, order, and invoice-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant HubSpot or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'HubSpot Side', items: ['CRM APIs for contacts, companies, deals, and quote-related data where available under the selected tier', 'Webhooks where supported'] },
+        { label: 'Odoo Side', items: ['CRM', 'Contacts', 'Sales', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field ownership', 'Direction-specific synchronization logic', 'Record matching', 'Deduplication rules'] },
+        { label: 'Tiers / Editions', items: ['HubSpot under your subscription tier', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once HubSpot and Odoo are connected?', answer: 'Connecting HubSpot and Odoo allows selected customer, company, deal, quotation, order, and invoice data to be exchanged between the systems according to the configured workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does the integration include?', answer: 'The integration can include company and contact synchronization in the required directions, accepted-deal mapping to Odoo quotations or sales orders, customer creation or mapping in Odoo, selected order and invoice context in HubSpot, and record-matching rules for repeat clients.' },
+        { question: 'How do the two systems connect?', answer: 'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector where appropriate.' },
+        { question: 'Will it work with our HubSpot plan and Odoo version?', answer: 'It depends on the HubSpot tier, API limits, quote-related objects or fields in scope, automation features, and your Odoo version and edition. Private apps can be used across HubSpot tiers, but availability and limits vary, so we confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while HubSpot and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with Nashville teams?', answer: 'Yes. We work with sales and operations teams across Middle Tennessee that use Odoo and HubSpot. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about one representative client path, your HubSpot tier, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect HubSpot and Odoo in Nashville',
+      description:
+        'Let us know your HubSpot tier and Odoo edition, and we will scope the integration around how your revenue team works.',
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × HubSpot Integration · West Palm Beach',
+      badge: 'Odoo × HubSpot Integration · West Palm Beach',
+      heading: 'Odoo HubSpot Integration in West Palm Beach',
+      description:
+        'Sales teams may work in HubSpot while device, order, and consumable-purchase data are managed in Odoo. Syntecho configures Odoo HubSpot integration in West Palm Beach so selected practice, deal, device, order, and purchase data can be mapped between the systems where the configured APIs, fields, and workflow support it.',
+      bullets: [
+        'Practice and contact data mapped between HubSpot and Odoo in the directions required by the workflow',
+        'Selected Odoo device and consumable-purchase data surfaced on HubSpot records where tracked and required',
+        'Won HubSpot deals mapped to relevant Odoo quotations or sales orders where required',
+      ],
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
+      ctaMicrocopy: 'Contact & deal sync · Odoo + HubSpot',
+      trustStats: [
+        { value: 'Sync Mapping', label: 'Contacts & Companies', valueClassName: 'text-base md:text-lg' },
+        { value: 'Deal Mapping', label: 'HubSpot Deals ↔ Odoo Sales', valueClassName: 'text-base md:text-lg' },
+        { value: 'Record Matching', label: 'Deduplication Rules', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'HubSpot Odoo integration in West Palm Beach, configured around how field sales and order-processing teams share practice and account data, with support after rollout.',
+    },
+    trustLine:
+      'We connect HubSpot and Odoo so practice, deal, device, order, and consumable-purchase context can be mapped across the workflows your teams use.',
+    painPoints: {
+      title: 'When HubSpot and Odoo Do not Talk',
+      description:
+        'Picture a West Palm Beach distributor of aesthetic devices and consumables serving dermatology and plastic surgery practices. Reps manage practice relationships in HubSpot, while device sales and consumable reorders are recorded in Odoo. Without an integration, HubSpot may lack relevant device and purchase context, and a won deal may need to be entered again in Odoo.',
+      items: [
+        {
+          title: 'Leads do not flow.',
+          description:
+            'Practices qualified or signed in HubSpot may require manual creation in Odoo when no customer-creation or mapping workflow is configured.',
+        },
+        {
+          title: 'Deals are entered twice.',
+          description:
+            'A won HubSpot deal may need to be recreated as an Odoo quotation or sales order.',
+        },
+        {
+          title: 'No purchase context in HubSpot.',
+          description:
+            'Sales reps may not see relevant Odoo device, order, or consumable-purchase information from the HubSpot record.',
+        },
+        {
+          title: 'Duplicate or unlinked companies.',
+          description:
+            'Locations from the same practice can appear as separate records when no matching or relationship rules are configured.',
+        },
+      ],
+      footer:
+        'Connecting the systems can map selected device and purchase context into HubSpot and map won deals to Odoo sales records according to the configured workflow.',
+    },
+    businessServices: odooHubspotCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Installed Base in Front of Sales',
+          description:
+            'Our office is in downtown West Palm Beach. We define which Odoo device and purchase fields are useful in HubSpot and map only the fields required by the sales workflow.',
+        },
+        {
+          title: 'Private App and Odoo API',
+          description:
+            'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs. Where an existing connector covers part of the required workflow, we can extend it.',
+        },
+        {
+          title: 'Plan and Edition Verified',
+          description:
+            'HubSpot API limits and automation availability depend on the subscription tier, while Odoo device, inventory, and relationship data depend on the version, edition, and configuration in use. We confirm those constraints before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. HubSpot and Odoo accounts remain your subscriptions with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested in a test environment before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review how a practice moves from initial engagement to device or consumable orders, along with your HubSpot tier and Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, and the matching or relationship rules used for practice locations and parent accounts. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the HubSpot private app or selected connector and the Odoo side in a test environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative practice, contact, deal, device-context, order, and relationship-mapping scenarios end to end before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant HubSpot or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'HubSpot Side', items: ['CRM APIs for contacts, companies, deals, and custom properties', 'Webhooks where supported by the selected setup'] },
+        { label: 'Odoo Side', items: ['CRM', 'Contacts', 'Sales', 'Inventory where used', 'XML-RPC or JSON-RPC API access'] },
+        { label: 'Connector', items: ['Field ownership', 'Direction-specific synchronization logic', 'Record matching', 'Parent-account relationship mapping where supported'] },
+        { label: 'Tiers / Editions', items: ['HubSpot under your subscription tier', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking HubSpot with Odoo do for us?', answer: 'Connecting HubSpot and Odoo allows selected practice, company, deal, device, order, and purchase data to be exchanged between the systems according to the configured workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records are covered?', answer: 'The integration can include contact and company synchronization in the required directions, won-deal mapping to Odoo quotations or sales orders, customer creation or mapping in Odoo, selected device and purchase context in HubSpot, and record-matching or relationship rules.' },
+        { question: 'How is the connection made?', answer: 'The integration can use a HubSpot private app and Odoo XML-RPC or JSON-RPC APIs, either through a custom connector or by extending an existing connector where appropriate.' },
+        { question: 'Will it work with the plans we have?', answer: 'It depends on the HubSpot tier, API limits, automation features in scope, and your Odoo version, edition, and configuration. Private apps can be used across HubSpot tiers, but limits and automation availability vary, so we confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Who owns the setup and the code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while HubSpot and Odoo accounts, including Enterprise where applicable, remain your subscriptions with each vendor.' },
+        { question: 'Do you work with West Palm Beach teams?', answer: 'Yes. Our office is in downtown West Palm Beach, and we work with sales and operations teams that use Odoo and HubSpot. On-site sessions can be arranged.' },
+        { question: 'How do we start?', answer: 'We start with a discovery call about one representative practice lifecycle, your HubSpot tier, and your Odoo version and edition. We then configure and test the integration before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect HubSpot and Odoo in West Palm Beach',
+      description:
+        'Send over your HubSpot tier and Odoo edition, and we will scope the integration around how your revenue team works.',
+      ctaLabel: 'Talk to Us About Your HubSpot + Odoo Setup',
     },
   }),
 }
