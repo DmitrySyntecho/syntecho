@@ -57,6 +57,7 @@ export interface OdooIntegrationPageConfig {
     ctaLabel: string
     ctaMicrocopy: string
     trustStats: CityHubTrustStat[]
+    trustSummary?: string
   }
   trustLine: string
   businessServices?: {
@@ -81,10 +82,12 @@ export interface OdooIntegrationPageConfig {
   }
   process: {
     title: string
+    description?: string
     steps: CityHubProcessStep[]
   }
   techStack: {
     title: string
+    description?: string
     tabs: CityHubTechTab[]
   }
   caseStudy?: CityHubCaseStudiesProps
@@ -151,8 +154,16 @@ export function OdooIntegrationPage({ config }: { config: OdooIntegrationPageCon
         title={config.differentiators.title}
         items={config.differentiators.items}
       />
-      <CityHubProcess title={config.process.title} steps={config.process.steps} />
-      <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
+      <CityHubProcess
+        title={config.process.title}
+        description={config.process.description}
+        steps={config.process.steps}
+      />
+      <CityHubTechStack
+        title={config.techStack.title}
+        description={config.techStack.description}
+        tabs={config.techStack.tabs}
+      />
       {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       <section className="border-t border-border/30 py-20">
