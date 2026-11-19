@@ -3194,6 +3194,1995 @@ export const odooIntegrationMagentoCityPages = {
   }),
 }
 
+function odooQuickBooksCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Accounting & ERP Services in ${cityName}`,
+    description:
+      `Beyond Odoo QuickBooks integration — the ERP, enterprise platform, analytics, and Odoo development services that help ${cityName} businesses connect accounting data with everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with accounting, ERP, ecommerce, CRM, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo accounting modules, financial workflows, dashboards, reports, and business processes.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'ERP Software Development',
+        description:
+          'Build custom ERP systems that connect finance, inventory, procurement, reporting, and operational workflows.',
+        href: `/erp-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+      {
+        title: 'NetSuite Development',
+        description:
+          'Develop and customize NetSuite solutions for finance, inventory, operations, reporting, and automation.',
+        href: `/netsuite-development/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo SAP Integration',
+        description:
+          'Exchange financial, inventory, procurement, customer, and operational data between Odoo and SAP.',
+        href: `/odoo-integration/sap/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Data Analytics',
+        description:
+          'Transform accounting, financial, customer, and operational data into dashboards, forecasts, and actionable insights.',
+        href: `/data-analytics/${citySlug}`,
+        icon: BarChart3,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationQuickbooksCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × QuickBooks Integration · Orlando',
+      badge: 'Odoo × QuickBooks Integration · Orlando',
+      heading: 'Odoo QuickBooks Integration in Orlando',
+      description:
+        'Organizations may manage multiple companies in one Odoo database while keeping separate QuickBooks company accounts or files. Syntecho configures Odoo QuickBooks integration in Orlando so selected invoices, bills, payments, contacts, and account mappings can be routed by company according to the rules approved for your setup.',
+      bullets: [
+        'Invoices and bills created or mapped in the designated QuickBooks company according to configured entity rules',
+        'Payment and deposit data mapped to invoices where source transaction data supports matching, with accounts mapped per company',
+        'QuickBooks Online or Desktop, with on-site sessions available where arranged',
+      ],
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+      ctaMicrocopy: 'Invoices · Payments · Account Mapping',
+      trustStats: [
+        { value: 'Invoice Flow', label: 'Configured by Company', valueClassName: 'text-base md:text-lg' },
+        { value: 'Account Mapping', label: 'Per Company', valueClassName: 'text-base md:text-lg' },
+        { value: 'QBO or Desktop', label: 'Approach Fits Your Edition', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with QuickBooks in Orlando for organizations with more than one entity, configured company by company with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and QuickBooks so invoices, bills, payments, contacts, and account mappings can follow the company-routing rules approved for your accounting workflow.',
+    painPoints: {
+      title: 'When Odoo and QuickBooks Do not Talk',
+      description:
+        'Picture an Orlando hospitality supplier with two companies: one sells linens and uniforms to hotels, while the other runs a laundry service for the same clients. Both operate in one Odoo database, while each has its own QuickBooks Online company. Without an integration, a bookkeeper may need to separate exported invoices by entity before entering them in QuickBooks. Card payouts can also arrive net of fees, which can make deposit-to-invoice matching a manual process.',
+      items: [
+        {
+          title: 'Double entry.',
+          description:
+            'Invoices created in Odoo may need to be entered again in the corresponding QuickBooks company.',
+        },
+        {
+          title: 'Records drift.',
+          description:
+            'Receivables or transaction details can differ between Odoo and QuickBooks when entries are maintained separately.',
+        },
+        {
+          title: 'Deposit matching is manual.',
+          description:
+            'Deposits received net of fees may need to be traced back to the related invoices using the available processor or bank data.',
+        },
+        {
+          title: 'Account mappings differ.',
+          description:
+            'Separate entities may use different QuickBooks accounts for similar types of income or expense.',
+        },
+      ],
+      footer:
+        'With configured company-routing rules, Odoo records can be mapped to the corresponding QuickBooks company and account structure approved for that entity.',
+    },
+    businessServices: odooQuickBooksCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Entity Rules Agreed First',
+          description:
+            'We review the company-routing and account-mapping rules with your accountant before implementation. The approved rules then define how records are routed and mapped.',
+        },
+        {
+          title: 'Online, Company by Company',
+          description:
+            "Odoo QuickBooks Online integration in Orlando can authorize each QuickBooks Online company separately through Intuit's API, with a distinct connection and account map for each company in scope.",
+        },
+        {
+          title: 'Desktop When Needed',
+          description:
+            'QuickBooks Desktop uses the QuickBooks Web Connector with the company file rather than the QuickBooks Online cloud API. We confirm the Desktop edition and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. QuickBooks and Odoo licenses or subscriptions remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with the integration tested and sample records reviewed before live company connections are used.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your QuickBooks edition, Odoo version and edition, company structure, and how sales, purchases, and costs are assigned between entities. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: "We define routing rules per company and an account map for each entity based on your accountant's approval. Deliverable: integration plan." },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector using test connections or file copies where appropriate for the QuickBooks edition in scope. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Reconcile', description: 'We exchange a representative sample of records and compare the resulting company-level data with the approved source and mapping rules before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant QuickBooks or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'QuickBooks Side', items: ['Intuit Accounting API with separate authorization for each QuickBooks Online company in scope', 'QuickBooks Web Connector for Desktop'] },
+        { label: 'Odoo Side', items: ['Invoicing or Accounting capabilities depending on version and edition', 'Multi-company where configured', 'Sales', 'Purchase', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Company-routing rules', 'Per-company account mapping', 'Contact matching', 'Transaction mapping based on the approved accounting structure'] },
+        { label: 'Editions', items: ['QuickBooks Online or supported Desktop setups', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when Odoo and QuickBooks are connected?', answer: 'Selected invoice, bill, payment, contact, and account data can be mapped from Odoo to the corresponding QuickBooks company according to the approved routing and account-mapping rules. This is data integration, not bookkeeping or tax work. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records does it move?', answer: 'The integration can include customer invoices, vendor bills, payment and deposit data, customers and vendors, products or items where required, and a separate account map for each company in scope.' },
+        { question: 'Does it matter if we use QuickBooks Online or Desktop?', answer: "Yes. QuickBooks Online uses Intuit's Accounting API with separate authorization for each company in scope. QuickBooks Desktop uses the QuickBooks Web Connector with the company file. We confirm the edition and connection approach during discovery." },
+        { question: 'How is it built?', answer: "The integration can use the Intuit Accounting API for QuickBooks Online or the QuickBooks Web Connector for Desktop, together with Odoo API access. We can use a custom connector or extend an existing module where appropriate." },
+        { question: 'Can it handle more than one company?', answer: 'Yes, where Odoo multi-company is configured. Records can be routed to the corresponding QuickBooks company according to approved entity and account rules. Your accountant defines how shared or intercompany items are treated, and we configure the integration around those rules.' },
+        { question: 'Is the setup ours?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while QuickBooks and Odoo licenses or subscriptions, including Enterprise where applicable, remain yours with each vendor. We do not provide accounting or tax services.' },
+        { question: 'How do Orlando businesses start?', answer: 'We start with a discovery call about your QuickBooks edition, Odoo version and edition, and company structure. After your accountant approves the routing and account mapping, we test representative records using the appropriate test setup before rollout. We work with companies across Central Florida, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect QuickBooks and Odoo in Orlando',
+      description:
+        'Tell us whether you use QuickBooks Online or Desktop and how many companies are in scope. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × QuickBooks Integration · Tampa',
+      badge: 'Odoo × QuickBooks Integration · Tampa',
+      heading: 'Odoo QuickBooks Integration in Tampa',
+      description:
+        'Sales and purchasing may run in Odoo while accounting records are maintained in QuickBooks. Syntecho configures Odoo QuickBooks integration in Tampa so selected invoices, bills, payments, contacts, and account mappings can move between the systems according to the approved workflow and mapping rules.',
+      bullets: [
+        'Customer invoices and vendor bills created or mapped in QuickBooks from Odoo where required',
+        "Payment and contact data mapped according to configured matching rules, with accounts mapped based on your accountant's approval",
+        'QuickBooks Online or Desktop, with on-site sessions available where arranged',
+      ],
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+      ctaMicrocopy: 'Invoices · Payments · Account Mapping',
+      trustStats: [
+        { value: 'Invoice Flow', label: 'Configured Mapping', valueClassName: 'text-base md:text-lg' },
+        { value: 'Account Mapping', label: 'Accountant-Approved', valueClassName: 'text-base md:text-lg' },
+        { value: 'QBO or Desktop', label: 'Approach Fits Your Edition', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with QuickBooks in Tampa for teams whose accounting workflow uses QuickBooks, with records mapped according to approved account rules and support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and QuickBooks so invoices, bills, payments, contacts, and account mappings can follow the rules approved for your accounting workflow.',
+    painPoints: {
+      title: 'When Odoo and QuickBooks Do not Talk',
+      description:
+        'Take a Tampa building-supply distributor that handles sales and purchasing in Odoo while an outside accounting firm works in QuickBooks Online. Without an integration, invoices and supplier bills may need to be entered again in QuickBooks, while customer payments may be recorded separately in both systems. That can leave transaction and receivables records out of alignment.',
+      items: [
+        {
+          title: 'Double entry.',
+          description:
+            'Invoices and bills created in Odoo may need to be entered again in QuickBooks.',
+        },
+        {
+          title: 'Records drift.',
+          description:
+            'Balances or transaction details can differ when Odoo and QuickBooks are maintained separately.',
+        },
+        {
+          title: 'Record comparison is manual.',
+          description:
+            'Closing a period may require line-by-line comparison between Odoo and QuickBooks.',
+        },
+        {
+          title: 'Account mappings differ.',
+          description:
+            'Odoo and QuickBooks may use different account structures, so mapping rules need to be agreed before records are exchanged.',
+        },
+      ],
+      footer:
+        'The integration can use Odoo as the operational source for selected sales or purchasing records and map those records into QuickBooks according to the account and document rules approved for the workflow.',
+    },
+    businessServices: odooQuickBooksCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Mapped With Your Accountant',
+          description:
+            'Your accountant defines the QuickBooks account and tax mappings used for the records in scope. We configure those approved rules and define the system of record and update direction for each document type.',
+        },
+        {
+          title: 'On Intuit and Odoo APIs',
+          description:
+            "QuickBooks Online can connect through Intuit's Accounting API with OAuth authorization, together with Odoo API access. Where an existing connector covers part of the required workflow, we can extend it.",
+        },
+        {
+          title: 'Online or Desktop',
+          description:
+            "Odoo QuickBooks Online integration in Tampa can use Intuit's Accounting API. QuickBooks Desktop uses the QuickBooks Web Connector with the company file instead of the Online cloud API, so the connection method and available synchronization behavior differ.",
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. QuickBooks and Odoo licenses or subscriptions remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative records tested and reviewed before the live connection is used.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your QuickBooks edition, Odoo version and edition, and the document, payment, contact, and account data in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: "We define document direction, account and tax mapping, contact matching, and payment-handling rules based on your accountant's approval. Deliverable: integration plan." },
+        { number: '03', title: 'Build & Configure', description: 'We configure QuickBooks access and the Odoo connector using the appropriate test connection or company-file copy for the edition in scope. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Reconcile', description: 'We exchange representative invoices, bills, payments, and contacts and compare the resulting data against the approved mapping rules before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant QuickBooks or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'QuickBooks Side', items: ['Intuit Accounting API with OAuth authorization for QuickBooks Online', 'QuickBooks Web Connector for Desktop'] },
+        { label: 'Odoo Side', items: ['Invoicing or Accounting capabilities depending on version and edition', 'Sales', 'Purchase', 'Contacts', 'API access'] },
+        { label: 'Connector', items: ['Document mapping', 'Account and tax mapping', 'Contact matching', 'Payment handling', 'Direction-specific synchronization rules'] },
+        { label: 'Editions', items: ['QuickBooks Online or supported Desktop setups', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Odoo and QuickBooks do?', answer: 'Selected invoices, bills, payments, contacts, and account data can be mapped between Odoo and QuickBooks according to the approved document, account, and tax rules. This is data integration, not bookkeeping or tax work. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What gets synced?', answer: 'The integration can include customer invoices, vendor bills, payment data, customers and vendors, products or items where required, and the approved mapping between Odoo and QuickBooks accounts.' },
+        { question: 'QuickBooks Online or Desktop?', answer: "We work with both using different connection methods. QuickBooks Online uses Intuit's Accounting API with OAuth authorization, while QuickBooks Desktop uses the QuickBooks Web Connector with the company file. We confirm the edition and connection method during discovery." },
+        { question: 'How does it connect?', answer: "The integration can use Intuit's Accounting API for QuickBooks Online or the QuickBooks Web Connector for Desktop, together with Odoo API access, through a custom connector or an existing module extended where appropriate." },
+        { question: 'Will it work with our versions?', answer: 'We confirm compatibility during discovery. What is possible depends on the QuickBooks edition, the connection method, and the Odoo version and edition in use.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while QuickBooks and Odoo licenses or subscriptions, including Enterprise where applicable, remain yours with each vendor. We do not provide accounting or tax services.' },
+        { question: 'How do we start in Tampa?', answer: 'We start with a discovery call about your QuickBooks edition, Odoo version and edition, and the records in scope. Your accountant then approves the account and tax mapping, and we test representative records using the appropriate test setup before rollout. We work with companies across Tampa Bay, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect QuickBooks and Odoo in Tampa',
+      description:
+        'Tell us whether you use QuickBooks Online or Desktop and which Odoo edition you run, and we will scope the integration around how your finance team works.',
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × QuickBooks Integration · Raleigh',
+      badge: 'Odoo × QuickBooks Integration · Raleigh',
+      heading: 'Odoo QuickBooks Integration in Raleigh',
+      description:
+        'Manufacturers may manage production and inventory in Odoo while financial records are maintained in QuickBooks. Syntecho configures Odoo QuickBooks integration in Raleigh so selected sales, purchasing, payment, and inventory-value data can move between the systems according to the accounting structure approved for your setup.',
+      bullets: [
+        'Customer invoices and supplier bills created or mapped in QuickBooks from Odoo where required',
+        'Payment data mapped to related documents where source data supports matching, with accounts mapped based on controller approval',
+        'QuickBooks Online or Desktop, with on-site sessions available where arranged',
+      ],
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+      ctaMicrocopy: 'Invoices · Payments · Account Mapping',
+      trustStats: [
+        { value: 'Invoice Flow', label: 'Configured Mapping', valueClassName: 'text-base md:text-lg' },
+        { value: 'Account Mapping', label: 'Controller-Approved', valueClassName: 'text-base md:text-lg' },
+        { value: 'QBO or Desktop', label: 'Approach Fits Your Edition', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with QuickBooks in Raleigh for manufacturers that use Odoo for production and inventory, configured around the approved accounting and inventory-value workflow with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and QuickBooks so operational documents, account mappings, and selected inventory-value data can follow the accounting structure approved for your manufacturing workflow.',
+    painPoints: {
+      title: 'When Odoo and QuickBooks Do not Talk',
+      description:
+        'Take a Raleigh manufacturer of laboratory-equipment parts. Production runs in Odoo from bills of materials through finished stock, while the controller uses QuickBooks Online for financial reporting. Without an integration, sales invoices and component purchases may be entered again in QuickBooks, and maintaining inventory value in both systems can create differences that require manual review and adjustment.',
+      items: [
+        {
+          title: 'Double entry.',
+          description:
+            'Sales invoices and supplier bills created in Odoo may need to be entered again in QuickBooks.',
+        },
+        {
+          title: 'Values drift.',
+          description:
+            'Inventory and cost-of-goods data can differ when valuation-related records are maintained separately in Odoo and QuickBooks.',
+        },
+        {
+          title: 'Record comparison is manual.',
+          description:
+            'Period-end review may require manual comparison and adjustments based on the accounting policy used by the business.',
+        },
+        {
+          title: 'Account mappings differ.',
+          description:
+            'Material, labor, inventory, and cost-of-goods entries may use different account structures in Odoo and QuickBooks.',
+        },
+      ],
+      footer:
+        'The integration can keep production and inventory operations in Odoo while mapping approved documents and selected value changes into QuickBooks according to the account structure defined by your controller.',
+    },
+    businessServices: odooQuickBooksCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'One Home for Inventory',
+          description:
+            'Your controller defines where inventory is valued and which financial entries should be represented in QuickBooks. We configure the integration around that approved accounting design.',
+        },
+        {
+          title: 'Summary Entries for Online',
+          description:
+            'Odoo QuickBooks Online integration in Raleigh can use summarized journal entries for selected inventory or cost-of-goods value changes where the QuickBooks plan, Odoo setup, and controller-approved accounting design support that approach.',
+        },
+        {
+          title: 'Desktop Supported Differently',
+          description:
+            'QuickBooks Desktop uses the QuickBooks Web Connector with the company file rather than the QuickBooks Online cloud API. We confirm the Desktop edition and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. QuickBooks and Odoo licenses or subscriptions remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative records and value mappings tested and reviewed before the live connection is used.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your QuickBooks edition and plan, Odoo version and edition, production and inventory workflow, and where inventory is valued today. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define document direction, value-change handling, and account mapping based on the accounting design approved by your controller. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector using the appropriate QuickBooks Online test connection or Desktop company-file copy for the setup in scope. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Reconcile', description: 'We exchange representative documents and selected value changes, then compare the resulting data against the approved mapping and accounting rules before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant QuickBooks or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'QuickBooks Side', items: ['Intuit Accounting API for QuickBooks Online, including journal entries where supported by the plan and design', 'QuickBooks Web Connector for Desktop'] },
+        { label: 'Odoo Side', items: ['Manufacturing and Inventory where used', 'Invoicing or Accounting capabilities depending on version and edition', 'Purchase', 'Sales', 'External API access'] },
+        { label: 'Connector', items: ['Document mapping', 'Account mapping', 'Payment handling', 'Optional summarized inventory or cost-of-goods entries where supported and approved'] },
+        { label: 'Editions', items: ['QuickBooks Online or supported Desktop setups', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does an Odoo and QuickBooks connection do?', answer: 'Selected invoices, bills, payments, contacts, account mappings, and approved value-change data can be mapped from Odoo to QuickBooks according to the accounting design in scope. This is data integration, not bookkeeping or tax work. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records are included?', answer: 'The integration can include customer invoices, supplier bills, payment data, customers and suppliers, products or items where required, account mapping, and optional summarized inventory or cost-of-goods entries where supported and approved.' },
+        { question: 'Online or Desktop: which works?', answer: "Both use different connection methods. QuickBooks Online uses Intuit's Accounting API, while QuickBooks Desktop uses the QuickBooks Web Connector with the company file. We confirm the edition and connection method during discovery." },
+        { question: 'How is it connected?', answer: "The integration can use Intuit's Accounting API for QuickBooks Online or the QuickBooks Web Connector for Desktop, together with Odoo API access, through a custom connector or an existing module extended where appropriate." },
+        { question: 'Should inventory live in Odoo or QuickBooks?', answer: 'Your controller determines where inventory is valued and which financial records QuickBooks should receive. The integration can then map the approved documents and selected value changes from Odoo according to that design. Available options depend on the QuickBooks plan and the Odoo version and edition.' },
+        { question: 'Do we own the configuration and code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while QuickBooks and Odoo licenses or subscriptions, including Enterprise where applicable, remain yours with each vendor. We do not provide accounting or tax services.' },
+        { question: 'How do Raleigh manufacturers get started?', answer: 'We start with a discovery call about your QuickBooks edition and plan, Odoo version and edition, and the current inventory-valuation workflow. After your controller approves the account and value mappings, we test representative records using the appropriate test setup before rollout. We work with companies across the Research Triangle, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect QuickBooks and Odoo in Raleigh',
+      description:
+        'Tell us whether you use QuickBooks Online or Desktop and where your inventory is valued today. We will scope the integration around your production and accounting workflow.',
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × QuickBooks Integration · Nashville',
+      badge: 'Odoo × QuickBooks Integration · Nashville',
+      heading: 'Odoo QuickBooks Integration in Nashville',
+      description:
+        'Service teams may create project or contract billing in Odoo while accounting records are maintained in QuickBooks. Syntecho configures Odoo QuickBooks integration in Nashville so selected invoices, payments, contacts, and account mappings can move between the systems according to the approved billing and accounting workflow.',
+      bullets: [
+        'Invoices from Odoo project or contract workflows created or mapped in QuickBooks where required',
+        'Customer payment data mapped to related invoices where source data supports matching, with accounts mapped based on accountant approval',
+        'QuickBooks Desktop or Online, with on-site sessions available where arranged',
+      ],
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+      ctaMicrocopy: 'Invoices · Payments · Account Mapping',
+      trustStats: [
+        { value: 'Invoice Flow', label: 'Configured Mapping', valueClassName: 'text-base md:text-lg' },
+        { value: 'Account Mapping', label: 'Accountant-Approved', valueClassName: 'text-base md:text-lg' },
+        { value: 'QBO or Desktop', label: 'Approach Fits Your Edition', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with QuickBooks in Nashville for service firms that bill from projects or contracts, configured around the approved QuickBooks connection and account structure with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and QuickBooks so invoices, bills, payments, contacts, and account mappings can follow the rules approved for your billing and accounting workflow.',
+    painPoints: {
+      title: 'When Odoo and QuickBooks Do not Talk',
+      description:
+        'Consider a Nashville commercial cleaning company that manages contracts and crew schedules in Odoo while accounting records are maintained in QuickBooks Desktop Enterprise. Without an integration, monthly invoices may need to be entered again in QuickBooks, while ACH payments may be recorded separately in both systems. That can leave receivables records that require manual comparison at period end.',
+      items: [
+        {
+          title: 'Double entry.',
+          description:
+            'Contract or project invoices created in Odoo may need to be entered again in QuickBooks.',
+        },
+        {
+          title: 'Records drift.',
+          description:
+            'Open balances or payment status can differ when Odoo and QuickBooks are maintained separately.',
+        },
+        {
+          title: 'Record comparison is manual.',
+          description:
+            'Closing a period may require invoices and payment data to be compared by hand.',
+        },
+        {
+          title: 'Account mappings differ.',
+          description:
+            'Service revenue and related entries may use different account structures in Odoo and QuickBooks.',
+        },
+      ],
+      footer:
+        'The integration can keep service operations and billing in Odoo while mapping approved invoices, payments, contacts, and account data into QuickBooks according to the structure defined by your accountant.',
+    },
+    businessServices: odooQuickBooksCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Your Accountant Sets the Rules',
+          description:
+            'Your accountant defines the account and tax mappings used for the records in scope. We configure those approved rules and the direction of each document type.',
+        },
+        {
+          title: 'Desktop Handled Properly',
+          description:
+            'QuickBooks Desktop uses the QuickBooks Web Connector with the company file rather than the QuickBooks Online cloud API. Scheduled exchanges depend on the connector configuration and the availability of the machine hosting the company file.',
+        },
+        {
+          title: 'Ready for a Move to Online',
+          description:
+            "If a future move to QuickBooks Online is in scope, that connection uses Intuit's Accounting API instead. The account and field mappings can be reviewed for reuse, but the Online connection is configured and tested separately.",
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. QuickBooks and Odoo licenses or subscriptions remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative records tested and reviewed before the live connection is used.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your QuickBooks edition, Odoo version and edition, and the invoices, bills, payments, contacts, and account data in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: "We define document direction, account and tax mapping, contact matching, and payment-handling rules based on your accountant's approval. Deliverable: integration plan." },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector using the appropriate QuickBooks Online test connection or Desktop company-file copy for the setup in scope. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Reconcile', description: 'We exchange representative invoices, bills, payments, and contacts and compare the resulting data against the approved mapping rules before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant QuickBooks or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'QuickBooks Side', items: ['QuickBooks Web Connector for Desktop', 'Intuit Accounting API with OAuth authorization for QuickBooks Online'] },
+        { label: 'Odoo Side', items: ['Invoicing or Accounting capabilities depending on version and edition', 'Sales', 'Project where used', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Invoice and bill mapping', 'Account and tax mapping', 'Contact matching', 'Payment handling', 'Direction-specific synchronization rules'] },
+        { label: 'Editions', items: ['Supported QuickBooks Desktop setups or QuickBooks Online', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking Odoo with QuickBooks change?', answer: 'Selected invoices, bills, payments, contacts, and account data can be mapped between Odoo and QuickBooks according to the approved document, account, and tax rules. This is data integration, not bookkeeping or tax work. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records are synced?', answer: 'The integration can include customer invoices, vendor bills, payment data, customers and vendors, products or service items where required, and the approved mapping between Odoo and QuickBooks accounts.' },
+        { question: 'We are on QuickBooks Desktop. Can it still connect?', answer: "Yes, using a different connection method. QuickBooks Desktop uses the QuickBooks Web Connector with the company file, and scheduled exchanges depend on the connector configuration and availability of the host machine. QuickBooks Online uses Intuit's Accounting API with OAuth authorization instead. We confirm the edition during discovery." },
+        { question: 'What does the connection run on?', answer: "The integration can use the QuickBooks Web Connector for Desktop or Intuit's Accounting API for QuickBooks Online, together with Odoo API access, through a custom connector or an existing module extended where appropriate." },
+        { question: 'Will it fit our versions?', answer: 'We confirm compatibility during discovery. What is possible depends on the QuickBooks edition and connection method, together with the Odoo version and edition in use.' },
+        { question: 'Who owns the setup and code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while QuickBooks and Odoo licenses or subscriptions, including Enterprise where applicable, remain yours with each vendor. We do not provide accounting or tax services.' },
+        { question: 'How do Nashville companies get started?', answer: 'We start with a discovery call about your QuickBooks edition, Odoo version and edition, and the records in scope. Your accountant then approves the account and tax mapping, and we test representative records using the appropriate Desktop or Online test setup before rollout. We work with firms across Middle Tennessee, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect QuickBooks and Odoo in Nashville',
+      description:
+        'Let us know whether you use QuickBooks Desktop or Online and which Odoo edition you run. We will scope the integration around your billing and accounting workflow.',
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × QuickBooks Integration · West Palm Beach',
+      badge: 'Odoo × QuickBooks Integration · West Palm Beach',
+      heading: 'Odoo QuickBooks Integration in West Palm Beach',
+      description:
+        'Service jobs may be managed and billed in Odoo while accounting records are maintained in QuickBooks. Syntecho configures Odoo QuickBooks integration in West Palm Beach so deposit invoices, progress billing, payments, credit notes, contacts, and account data can move between the systems according to the approved job and accounting workflow.',
+      bullets: [
+        'Deposit and progress invoices from Odoo created or mapped in QuickBooks where required',
+        'Payment and credit-note data mapped to related documents where source data supports matching, with accounts mapped based on bookkeeper approval',
+        'QuickBooks Online or Desktop, with on-site sessions available where arranged',
+      ],
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+      ctaMicrocopy: 'Invoices · Payments · Account Mapping',
+      trustStats: [
+        { value: 'Invoice Flow', label: 'Configured Mapping', valueClassName: 'text-base md:text-lg' },
+        { value: 'Account Mapping', label: 'Bookkeeper-Approved', valueClassName: 'text-base md:text-lg' },
+        { value: 'QBO or Desktop', label: 'Approach Fits Your Edition', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with QuickBooks in West Palm Beach for companies that bill jobs in stages, configured around approved job references, deposit handling, and account mappings with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and QuickBooks so deposit, progress-billing, payment, credit-note, contact, and account data can follow the job references and accounting rules approved for your workflow.',
+    painPoints: {
+      title: 'When Odoo and QuickBooks Do not Talk',
+      description:
+        'Think of a West Palm Beach yacht-maintenance and refit company. Each job may be quoted and billed in Odoo using deposits, progress invoices, and a final invoice. If accounting records are maintained separately in QuickBooks Online, each billing stage may need to be entered again manually. Deposits can also arrive before the corresponding invoice exists in QuickBooks, leaving them unapplied until the appropriate job or document can be identified.',
+      items: [
+        {
+          title: 'Double entry.',
+          description:
+            'Deposit, progress, or final invoices created in Odoo may need to be entered again in QuickBooks.',
+        },
+        {
+          title: 'Records drift.',
+          description:
+            'Customer balances or payment status can differ when Odoo and QuickBooks are maintained separately.',
+        },
+        {
+          title: 'Deposit and credit matching is manual.',
+          description:
+            'Unapplied payments and credits may need to be traced back to the related job or invoice by hand.',
+        },
+        {
+          title: 'Account mappings differ.',
+          description:
+            'Deposits, progress billing, and completed work may use different account structures in Odoo and QuickBooks.',
+        },
+      ],
+      footer:
+        'The integration can keep job and billing-stage context in Odoo while mapping approved invoices, payments, credit notes, contacts, and account data into QuickBooks according to the structure defined by your bookkeeper.',
+    },
+    businessServices: odooQuickBooksCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Stages Kept Together',
+          description:
+            'We can map Odoo job or document references into QuickBooks fields where the selected connector and record structure support them, helping preserve context across billing stages.',
+        },
+        {
+          title: 'Deposits Booked Your Way',
+          description:
+            "Your bookkeeper determines how deposits and advance payments should be recorded. Odoo QuickBooks Online integration in West Palm Beach can then apply the approved mapping through Intuit's Accounting API where the required records and references are available.",
+        },
+        {
+          title: 'Desktop on Request',
+          description:
+            'QuickBooks Desktop uses the QuickBooks Web Connector with the company file rather than the QuickBooks Online cloud API. We confirm the Desktop edition and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. QuickBooks and Odoo licenses or subscriptions remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative deposit, progress-billing, payment, and final-invoice records tested and reviewed before the live connection is used.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your QuickBooks edition, Odoo version and edition, billing stages, deposit workflow, and the documents and account data in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: "We define document direction, deposit and progress-billing handling, account and tax mapping, job references, and payment rules based on your bookkeeper's approval. Deliverable: integration plan." },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector using the appropriate QuickBooks Online test connection or Desktop company-file copy for the setup in scope. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Reconcile', description: 'We exchange representative deposit, progress-invoice, payment, credit-note, and final-invoice records and compare the resulting data against the approved mapping rules before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We make configuration adjustments as needed and review the integration after relevant QuickBooks or Odoo changes. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'QuickBooks Side', items: ['Intuit Accounting API for QuickBooks Online, including invoices, payments, and credit memos where required', 'QuickBooks Web Connector for Desktop'] },
+        { label: 'Odoo Side', items: ['Sales with down-payment workflows where used', 'Invoicing or Accounting capabilities depending on version and edition', 'Purchase', 'Contacts', 'External API access'] },
+        { label: 'Connector', items: ['Document mapping', 'Job-reference mapping where supported', 'Deposit and payment handling', 'Account and tax mapping', 'Direction-specific synchronization rules'] },
+        { label: 'Editions', items: ['QuickBooks Online or supported Desktop setups', 'Odoo Community or Enterprise, with feature availability dependent on version and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Odoo to QuickBooks achieve?', answer: 'Selected deposit, progress-billing, final-invoice, payment, credit-note, contact, and account data can be mapped between Odoo and QuickBooks according to the approved job, document, account, and tax rules. This is data integration, not bookkeeping or tax work. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What does it sync?', answer: 'The integration can include customer invoices, including deposit and progress billing, supplier bills, payment and credit-note data, customers and vendors, job or document references where supported, and approved account mappings.' },
+        { question: 'Do you work with QuickBooks Online and Desktop?', answer: "Yes, using different connection methods. QuickBooks Online uses Intuit's Accounting API with OAuth authorization, while QuickBooks Desktop uses the QuickBooks Web Connector with the company file. We confirm the edition and connection method during discovery." },
+        { question: 'How is the link built?', answer: "The integration can use Intuit's Accounting API for QuickBooks Online or the QuickBooks Web Connector for Desktop, together with Odoo API access, through a custom connector or an existing module extended where appropriate." },
+        { question: 'How are deposits and progress billing handled?', answer: 'Your bookkeeper determines how deposits, advance payments, progress billing, and credits should be recorded. We configure the approved mapping and job or document references where the selected records and connector support them. Applying an unapplied payment or credit depends on the relevant QuickBooks document and available reference data. Available options also depend on the QuickBooks edition and the Odoo version and edition.' },
+        { question: 'Is the setup ours to keep?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while QuickBooks and Odoo licenses or subscriptions, including Enterprise where applicable, remain yours with each vendor. We do not provide accounting or tax services.' },
+        { question: 'How do West Palm Beach companies get started?', answer: 'We start with a discovery call about your QuickBooks edition, Odoo version and edition, billing stages, deposit handling, and the records in scope. After your bookkeeper approves the account, tax, and document mapping, we test representative records using the appropriate test setup before rollout. We work with businesses across South Florida, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect QuickBooks and Odoo in West Palm Beach',
+      description:
+        "Tell us whether you use QuickBooks Online or Desktop and how you bill your jobs. We will scope the integration around your Odoo setup and your bookkeeper's process.",
+      ctaLabel: 'Talk to Us About Your QuickBooks + Odoo Setup',
+    },
+  }),
+}
+
+function odooSapCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Enterprise ERP Integration Services in ${cityName}`,
+    description:
+      `Beyond Odoo SAP integration — the ERP, enterprise software, data, and Odoo development services that help ${cityName} businesses connect large-scale systems and operational workflows.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with ERP, accounting, CRM, ecommerce, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around complex enterprise requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'ERP Software Development',
+        description:
+          'Build custom ERP systems that connect finance, inventory, procurement, reporting, and operational workflows.',
+        href: `/erp-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+      {
+        title: 'Enterprise Software Development',
+        description:
+          'Develop organization-wide systems and integrations that connect applications, departments, workflows, and business data.',
+        href: `/enterprise-software-development/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'NetSuite Development',
+        description:
+          'Develop and customize NetSuite solutions for finance, inventory, operations, reporting, and automation.',
+        href: `/netsuite-development/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Data Analytics',
+        description:
+          'Transform financial, inventory, customer, and operational data into dashboards, forecasts, and actionable business insights.',
+        href: `/data-analytics/${citySlug}`,
+        icon: BarChart3,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationSapCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × SAP Integration · Orlando',
+      badge: 'Odoo × SAP Integration · Orlando',
+      heading: 'Odoo SAP Integration in Orlando',
+      description:
+        'A parent company may run SAP while a local operation uses Odoo for day-to-day work. Syntecho configures Odoo SAP integration in Orlando so selected master data, orders, invoices, inventory context, and related records can move between the systems according to the ownership, direction, and interface rules approved for your ERP landscape.',
+      bullets: [
+        'Product and business-partner data mapped between SAP and Odoo according to the defined source of truth',
+        'Local orders and invoices mapped to corporate SAP in the configured direction where the approved interface supports it',
+        'Scoped to your SAP product, release, deployment model, and available interfaces',
+      ],
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+      ctaMicrocopy: 'Master data · Orders · Inventory',
+      trustStats: [
+        { value: 'Master Data Mapping', label: 'Defined Source of Truth', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders & Invoices', label: 'Configured Directions', valueClassName: 'text-base md:text-lg' },
+        { value: 'B1 or S/4HANA', label: 'Scoped to Your SAP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with SAP in Orlando for operations that exchange data with a corporate SAP system, configured around the interfaces and access approved by your SAP team, with support after rollout.',
+    },
+    trustLine:
+      'We connect SAP and Odoo so shared master data, orders, invoices, inventory context, and related records can follow the ownership and direction rules approved for your ERP landscape.',
+    painPoints: {
+      title: 'When SAP and Odoo Do not Talk',
+      description:
+        'Picture an Orlando facilities-services company that operates locally in Odoo while its parent group uses S/4HANA. Without an integration, product data may be exported from SAP and loaded into Odoo manually, while local orders or invoices may be sent back through spreadsheets. Price changes and reporting data can then reach the two systems at different times.',
+      items: [
+        {
+          title: 'Data is re-entered.',
+          description:
+            'Orders or master-data records may need to be entered or uploaded separately in Odoo and SAP.',
+        },
+        {
+          title: 'Reporting differs.',
+          description:
+            'Corporate and local reports can show different figures when records are exchanged on different schedules or through manual files.',
+        },
+        {
+          title: 'Manual extracts.',
+          description:
+            'Data may move through spreadsheet exports and uploads instead of a configured system interface.',
+        },
+        {
+          title: 'Release cycles differ.',
+          description:
+            'SAP and Odoo changes may follow different governance and deployment schedules, which affects interface planning.',
+        },
+      ],
+      footer:
+        'The integration can keep SAP as the approved source for selected shared records while Odoo supports local operations, with data exchanged in the configured directions and on the schedule approved by both teams.',
+    },
+    businessServices: odooSapCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Working With Your SAP Team',
+          description:
+            'We confirm interface ownership, access, release constraints, and test-environment availability with your SAP or basis team before implementation.',
+        },
+        {
+          title: 'Supported Interfaces Only',
+          description:
+            'We design the integration around the supported interfaces available for your SAP product and release, such as OData, BAPI or RFC, IDocs, or the Business One Service Layer, together with Odoo API access. The design does not rely on screen scraping or direct writes to SAP tables.',
+        },
+        {
+          title: 'Business One or S/4HANA',
+          description:
+            'SAP Business One, SAP ECC, and S/4HANA use different interface options and deployment models. We confirm the SAP product, release, deployment model, allowed interfaces, and Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps. Scope and implementation effort depend on the SAP landscape, interfaces, access, and Odoo setup identified during discovery.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your SAP product, release, deployment model, allowed interfaces, Odoo version and edition, and the records that need to move. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define record ownership, direction, field mapping, and the approved SAP interface or middleware for each flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against the approved SAP test or quality environment and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative master-data and transaction flows end to end with both teams reviewing the resulting records before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant SAP transports, interface changes, or Odoo upgrades and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'SAP Side', items: ['Business One Service Layer or DI API where supported', 'ECC or S/4HANA through available and approved interfaces such as OData, BAPI or RFC, or IDocs'] },
+        { label: 'Odoo Side', items: ['Sales', 'Purchase', 'Inventory', 'Invoicing or Accounting depending on version and edition', 'Contacts', 'API access'] },
+        { label: 'Connector / Middleware', items: ['Record-ownership and direction rules', 'Field mapping', 'Approved middleware such as SAP Integration Suite where it is already part of the client landscape'] },
+        { label: 'Products / Editions', items: ['SAP Business One, ECC, or S/4HANA', 'Odoo Community or Enterprise, with available interfaces and features dependent on product, release, deployment model, version, and edition'] },
+        { label: 'Support', items: ['Interface documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting SAP and Odoo do?', answer: 'The integration can exchange selected shared records between SAP and Odoo according to the approved source-of-truth and direction rules. SAP can remain the corporate source for selected master data while Odoo supports local operations, and local orders or invoices can be mapped back to SAP where the approved interface supports the flow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which SAP products do you work with?', answer: 'We work with SAP Business One, SAP ECC, and S/4HANA integration scenarios. They use different interface options and deployment models, so we confirm the SAP product, release, deployment model, and available interfaces during discovery.' },
+        { question: 'How does it connect?', answer: 'The integration uses interfaces available and approved for the SAP product and release in scope, such as OData, BAPI or RFC, IDocs, or the Business One Service Layer where appropriate, together with Odoo API access. Existing middleware can be used where it is part of the approved client landscape.' },
+        { question: 'Does it replace SAP or Odoo?', answer: 'No. SAP and Odoo can continue serving their defined roles while the integration exchanges the selected records required by each workflow. Replacing either ERP is a separate project.' },
+        { question: 'Will it work with our SAP and Odoo versions?', answer: 'Compatibility depends on the SAP product, release, deployment model, available interfaces, access approved by your SAP team, and the Odoo version and edition. We confirm those constraints during discovery before defining the final integration scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, including any SAP licensing requirements for third-party access.' },
+        { question: 'How do Orlando teams get started?', answer: 'We start with a discovery call about your SAP product, release, deployment model, available interfaces, Odoo version and edition, and the records in scope. We then agree the interface plan with your SAP or basis team and test representative flows in approved non-production environments before rollout. We work with companies across Central Florida, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect SAP and Odoo in Orlando',
+      description:
+        'Tell us which SAP product your group runs and which Odoo edition you use locally. We will scope the integration around your SAP landscape.',
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × SAP Integration · Tampa',
+      badge: 'Odoo × SAP Integration · Tampa',
+      heading: 'Odoo SAP Integration in Tampa',
+      description:
+        'A company may keep SAP Business One as its ERP while using Odoo for a customer-facing portal or online store. Syntecho configures Odoo SAP integration in Tampa so selected item, pricing, inventory, customer, order, and invoice data can move between the systems according to the ownership, timing, and direction rules approved for your setup.',
+      bullets: [
+        'Items and customer pricing data mapped from SAP to Odoo where SAP is the approved source',
+        'Portal and web orders mapped to SAP sales orders where the approved interface supports the flow',
+        'Built around the interfaces available for your SAP product, release, deployment model, and access',
+      ],
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+      ctaMicrocopy: 'Master data · Orders · Inventory',
+      trustStats: [
+        { value: 'Master Data Mapping', label: 'Defined Source of Truth', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders & Invoices', label: 'Configured Directions', valueClassName: 'text-base md:text-lg' },
+        { value: 'B1 or S/4HANA', label: 'Scoped to Your SAP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with SAP in Tampa for businesses that keep selected ERP records in SAP and run customer-facing workflows in Odoo, configured around approved interfaces and supported after rollout.',
+    },
+    trustLine:
+      'We connect SAP and Odoo so item, pricing, inventory, customer, order, and invoice data can follow the ownership, timing, and direction rules approved for your commerce workflow.',
+    painPoints: {
+      title: 'When SAP and Odoo Do not Talk',
+      description:
+        'Imagine a Tampa importer of industrial fasteners that uses SAP Business One and an Odoo B2B portal. Without an integration, items, customer pricing, and inventory may be exported from SAP and loaded into Odoo on a schedule. Price or stock changes can therefore reach the portal later, while portal orders may need to be entered again in SAP as sales orders.',
+      items: [
+        {
+          title: 'Data is re-entered.',
+          description:
+            'Portal orders may need to be entered manually in SAP before fulfillment.',
+        },
+        {
+          title: 'Reporting differs.',
+          description:
+            'SAP and Odoo can show different totals when records are exchanged on different schedules or through manual files.',
+        },
+        {
+          title: 'Manual extracts.',
+          description:
+            'Item, pricing, and inventory data may move through scheduled spreadsheets instead of a configured interface.',
+        },
+        {
+          title: 'Release cycles differ.',
+          description:
+            'SAP and Odoo changes may follow different governance and deployment schedules, which affects interface planning.',
+        },
+      ],
+      footer:
+        'The integration can keep SAP Business One as the approved source for selected item, pricing, and inventory data while Odoo supports the portal, with orders mapped back to SAP in the configured direction and on the approved schedule.',
+    },
+    businessServices: odooSapCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'SAP Stays the Record',
+          description:
+            'We define the source of truth and update direction for each field before implementation. Where SAP Business One is the approved source for item, pricing, or inventory data, Odoo can use those records in the customer-facing workflow.',
+        },
+        {
+          title: "On SAP's Own Interfaces",
+          description:
+            'We design the integration around the supported interfaces available for your SAP product and release, such as the Business One Service Layer or DI API, or approved OData, BAPI or RFC, or IDoc interfaces for ECC or S/4HANA, together with Odoo API access.',
+        },
+        {
+          title: 'Sized to Your Product',
+          description:
+            'SAP Business One, SAP ECC, and S/4HANA use different interface options and deployment models. We confirm the SAP product, release, deployment model, allowed interfaces, and Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps. Scope and implementation effort depend on the SAP landscape, interfaces, access, and Odoo setup identified during discovery.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your SAP product, release, deployment model, allowed interfaces, Odoo version and edition, and the records the portal or store needs. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, price and inventory timing, order mapping, and the approved SAP interface or middleware for each flow. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against the approved SAP test or non-production environment and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative item, pricing, inventory, customer, and order flows end to end with both teams reviewing the results before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant SAP patches, interface changes, or Odoo upgrades and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'SAP Side', items: ['Business One Service Layer or DI API where supported', 'ECC or S/4HANA through available and approved interfaces such as OData, BAPI or RFC, or IDocs'] },
+        { label: 'Odoo Side', items: ['Website or eCommerce where used', 'Sales', 'Inventory', 'Contacts', 'API access, with feature availability dependent on version and edition'] },
+        { label: 'Connector / Middleware', items: ['Field ownership', 'Direction, timing, and mapping rules', 'Scheduled or event-driven exchange where the approved interfaces support it'] },
+        { label: 'Products / Editions', items: ['SAP Business One, ECC, or S/4HANA', 'Odoo Community or Enterprise, with available interfaces and features dependent on product, release, deployment model, version, and edition'] },
+        { label: 'Support', items: ['Interface documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does an SAP and Odoo connection do?', answer: 'The integration can exchange selected records between SAP and Odoo according to approved source-of-truth, direction, and timing rules. SAP can remain the source for selected ERP data while Odoo supports a portal or customer-facing workflow, with orders or other records mapped back where the approved interface supports the flow. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which SAP products do you work with?', answer: 'We work with SAP Business One, SAP ECC, and S/4HANA integration scenarios. They use different interface options and deployment models, so we confirm the SAP product, release, deployment model, and available interfaces during discovery.' },
+        { question: 'How is the connection made?', answer: 'The integration uses interfaces available and approved for the SAP product and release in scope, such as the Business One Service Layer or DI API where appropriate, or approved OData, BAPI or RFC, or IDoc interfaces for ECC or S/4HANA, together with Odoo API access.' },
+        { question: 'Does it replace SAP or Odoo?', answer: 'No. SAP and Odoo can continue serving their defined roles while the integration exchanges selected records required by the workflow. Replacing either ERP is a separate project.' },
+        { question: 'Will it work with our SAP and Odoo versions?', answer: 'Compatibility depends on the SAP product, release, deployment model, available interfaces, access approved by your SAP team, and the Odoo version and edition. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Who owns the configuration and code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, including any SAP licensing requirements for third-party access.' },
+        { question: 'How do Tampa companies get started?', answer: 'We start with a discovery call about your SAP product, release, deployment model, available interfaces, Odoo version and edition, and the records required by the portal or store. We then test representative flows in approved non-production environments before rollout. We work with companies across Tampa Bay, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect SAP and Odoo in Tampa',
+      description:
+        'Tell us which SAP product you run and what Odoo handles for you. We will scope the integration around your SAP setup.',
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × SAP Integration · Raleigh',
+      badge: 'Odoo × SAP Integration · Raleigh',
+      heading: 'Odoo SAP Integration in Raleigh',
+      description:
+        'A major customer may run SAP and send purchase orders through IDoc or EDI workflows while your production and fulfillment run in Odoo. Syntecho configures Odoo SAP integration in Raleigh so customer order data can be mapped into Odoo and approved confirmations, shipping notices, invoices, or other messages can be returned according to the customer’s specifications and connection method.',
+      bullets: [
+        'Customer purchase-order data mapped to Odoo sales orders according to approved message and product mappings',
+        'Order confirmations and shipping notices returned in the message formats required by the customer where supported',
+        'Scoped to the SAP product, message specifications, EDI or provider setup, and interfaces used by the customer or parent company',
+      ],
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+      ctaMicrocopy: 'Master data · Orders · Inventory',
+      trustStats: [
+        { value: 'Master Data Mapping', label: 'Customer-to-Odoo Cross-Reference', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders & Notices', label: 'Configured Message Flows', valueClassName: 'text-base md:text-lg' },
+        { value: 'B1 or S/4HANA', label: 'Scoped to Your SAP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with SAP in Raleigh for suppliers exchanging order and fulfillment data with SAP-run customers, configured around customer material-number mappings and approved message specifications, with support after rollout.',
+    },
+    trustLine:
+      'We connect customer SAP or EDI message flows with Odoo so material-number cross-references, orders, confirmations, shipping notices, invoices, and related records can follow the message specifications approved for the customer relationship.',
+    painPoints: {
+      title: 'When SAP and Odoo Do not Talk',
+      description:
+        'Take a Raleigh contract manufacturer that makes lab consumables for a large life-sciences company. The customer uses S/4HANA and an EDI provider for purchase orders, while the supplier manages production and shipping in Odoo. Without an integration, a planner may need to re-enter each order in Odoo and translate the customer’s material numbers into internal product codes. Confirmations and shipping notices may also be handled separately instead of through the customer’s approved message flow.',
+      items: [
+        {
+          title: 'Data is re-entered.',
+          description:
+            'Incoming purchase orders may need to be entered manually in Odoo.',
+        },
+        {
+          title: 'Order status can diverge.',
+          description:
+            'SAP-side records and Odoo can show different order or shipment details when messages are handled manually or on different schedules.',
+        },
+        {
+          title: 'Manual exchange.',
+          description:
+            'Orders, confirmations, and shipping notices may move through files or email instead of a configured interface.',
+        },
+        {
+          title: 'Message specifications change.',
+          description:
+            'Customer SAP or EDI requirements may change on a schedule outside your control, which affects interface maintenance.',
+        },
+      ],
+      footer:
+        'With a configured integration, incoming customer orders can be mapped into Odoo sales orders, while acknowledgements and shipment messages can be returned through the customer’s approved channel and message types.',
+    },
+    businessServices: odooSapCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around Their Specs',
+          description:
+            'Where a customer provides supplier-integration specifications, we use those documents to define message mappings and test requirements before rollout.',
+        },
+        {
+          title: 'Standard Message Types',
+          description:
+            'Where required by the customer’s specification, the integration can map order, order-response, shipping-notice, and invoice messages using the applicable SAP IDoc or EDI equivalents through the customer’s approved channel. Odoo connects through its available API.',
+        },
+        {
+          title: 'Business One or S/4HANA',
+          description:
+            'The integration approach depends on the SAP product and the channel exposed by the customer. Business One, ECC, and S/4HANA can use different APIs, add-ons, IDoc or EDI arrangements, and provider-managed exchanges. We confirm the SAP product, release, message specifications, access, and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Odoo licensing remains yours, while SAP licensing, EDI-provider access, and third-party access rights remain governed by the agreements of the organizations that hold them. We support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative messages tested and any required customer or provider approval completed before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the SAP product on the other side, the message specifications and provider or channel in scope, and your Odoo version and edition. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define product and material-number cross-references, field mappings, message directions, validation rules, and the mapping for each message type in scope. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against the customer-approved test endpoint, provider channel, or non-production environment and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We exchange representative test messages end to end and complete the required customer or provider validation before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review rejected or failed messages and update mappings when the customer or provider changes an approved specification. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'SAP / Customer Side', items: ['Customer-approved IDoc or EDI message types such as ORDERS, ORDRSP, DESADV, and INVOIC where applicable', 'Direct APIs such as OData only where access is provided'] },
+        { label: 'Odoo Side', items: ['Sales', 'Inventory', 'Manufacturing where used', 'Invoicing or Accounting depending on version and edition', 'Contacts', 'API access'] },
+        { label: 'Connector / Middleware', items: ['Product and material-number cross-references', 'Field and message mapping', 'Validation rules', 'Error reporting'] },
+        { label: 'Products / Editions', items: ['SAP Business One, ECC, or S/4HANA on the customer side', 'Odoo Community or Enterprise, with available flows dependent on the SAP product, release, message channel, Odoo version, and edition'] },
+        { label: 'Support', items: ['Message-specification documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting SAP and Odoo involve?', answer: 'The integration can exchange selected order, fulfillment, invoice, master-data, or related records between Odoo and an SAP-side customer or parent-company workflow according to approved message specifications and directions. SAP may belong to your parent organization or to a major customer. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which SAP products do you work with?', answer: 'We work with SAP Business One, SAP ECC, and S/4HANA integration scenarios. The available interfaces and message channels depend on the SAP product, release, deployment model, and what the SAP-side organization exposes, so we confirm those details during discovery.' },
+        { question: 'How does the data travel?', answer: 'With a customer’s SAP, the flow may use IDoc or EDI messages through the customer’s approved provider or other channel defined in its supplier specifications. Direct SAP APIs such as OData can be used only where the SAP-side organization provides and approves access. Odoo connects through its available API.' },
+        { question: 'Does it replace SAP or Odoo?', answer: 'No. Each organization can keep its own ERP while the integration exchanges only the selected records and messages defined in the approved workflow. Replacing either ERP is a separate project.' },
+        { question: 'Will it work with our SAP and Odoo versions?', answer: 'Compatibility depends on the customer’s message specifications, SAP product and release, EDI or provider channel, available access, and your Odoo version and edition. We review the actual specifications and connection method during discovery before defining scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract. Odoo licensing remains yours, while SAP licensing, EDI-provider access, and related third-party access rights remain governed by the agreements of the organizations that hold them.' },
+        { question: 'How do Raleigh suppliers get started?', answer: 'Share the SAP-side message specifications you have received, the provider or connection details available to you, and your Odoo version and edition. We then configure and test representative messages through the customer-approved test channel or non-production endpoint before rollout. We work with companies across the Research Triangle, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect SAP and Odoo in Raleigh',
+      description:
+        'Tell us which SAP product sits on the other side and which Odoo edition you run. We will scope the integration around the specifications and connection method you already have.',
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × SAP Integration · Nashville',
+      badge: 'Odoo × SAP Integration · Nashville',
+      heading: 'Odoo SAP Integration in Nashville',
+      description:
+        'Purchasing may be controlled centrally in SAP while local units manage day-to-day operations in Odoo. Syntecho configures Odoo SAP integration in Nashville so approved purchasing requests, purchase-order status, receipts, vendor-invoice context, and related master data can move between the systems according to the procurement rules and interfaces defined for your landscape.',
+      bullets: [
+        'Approved Odoo purchasing requests mapped into the SAP procurement process according to configured rules',
+        'Goods-receipt and vendor-invoice data exchanged in the configured directions where required',
+        'Interfaces selected with the current ECC landscape and planned S/4HANA migration in scope',
+      ],
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+      ctaMicrocopy: 'Master data · Orders · Inventory',
+      trustStats: [
+        { value: 'Master Data Mapping', label: 'Defined Source of Truth', valueClassName: 'text-base md:text-lg' },
+        { value: 'Procurement Records', label: 'Configured Directions', valueClassName: 'text-base md:text-lg' },
+        { value: 'B1 or S/4HANA', label: 'Scoped to Your SAP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with SAP in Nashville for organizations that buy centrally and operate locally, configured around the current SAP landscape, procurement rules, and migration roadmap, with support after rollout.',
+    },
+    trustLine:
+      'We connect local Odoo purchasing workflows with central SAP so requests, purchase-order status, receipts, invoices, and related master data can follow the ownership, approval, and direction rules defined for your procurement process.',
+    painPoints: {
+      title: 'When SAP and Odoo Do not Talk',
+      description:
+        'Consider a Nashville group of outpatient clinics whose parent company purchases supplies centrally in SAP ECC while local operations use Odoo for inventory and internal requests. Without an integration, a coordinator may send purchasing requests to central procurement through spreadsheets, while receipts recorded locally may reach SAP later. Vendor-invoice processing can also be delayed when purchasing and receipt data are not aligned. A planned move from ECC to S/4HANA adds another constraint to the interface design.',
+      items: [
+        {
+          title: 'Data is re-entered.',
+          description:
+            'Local purchasing requests may need to be entered manually in SAP from spreadsheets or email.',
+        },
+        {
+          title: 'Status differs.',
+          description:
+            'Odoo and SAP can show different purchasing or receipt status when updates are recorded at different times.',
+        },
+        {
+          title: 'Manual exchange.',
+          description:
+            'Purchasing and receipt data may move through email attachments or spreadsheets instead of a configured interface.',
+        },
+        {
+          title: 'Release cycles differ.',
+          description:
+            'Local Odoo changes and the SAP migration program may follow different governance and deployment schedules, which affects interface planning.',
+        },
+      ],
+      footer:
+        'With a configured integration, approved Odoo purchasing requests can be mapped into the SAP procurement process, while receipt or status data can be returned in the configured direction where the approved interfaces support the flow.',
+    },
+    businessServices: odooSapCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Purchasing Rules Respected',
+          description:
+            'Where SAP owns vendor contracts, approval rules, or purchasing controls, the integration can map Odoo requests into that approved process rather than bypassing it.',
+        },
+        {
+          title: 'Ready for S/4HANA',
+          description:
+            'If an ECC-to-S/4HANA migration is planned, we review interfaces and business objects that may remain relevant across the transition. Reuse depends on the specific SAP objects, target release, deployment model, and released or supported APIs, so the integration may still require redesign or modification after migration.',
+        },
+        {
+          title: 'Matched to Your Product',
+          description:
+            'SAP Business One, SAP ECC, and S/4HANA use different interface options and deployment models. We confirm the SAP product, release, migration target, allowed interfaces, and Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps. Scope and implementation effort depend on the SAP landscape, procurement process, interfaces, migration plan, and Odoo setup identified during discovery.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the current SAP product and release, migration plans, allowed interfaces, Odoo version and edition, and how local units create and receive purchasing requests today. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define record ownership, direction, field and document mapping, and the interfaces appropriate to the current landscape and planned S/4HANA target. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against the approved SAP test or quality environment and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative request, purchase-order, receipt, status, and invoice-related flows end to end with both teams reviewing the results before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant SAP transports, interface changes, Odoo upgrades, and the S/4HANA migration, then make configuration or mapping adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'SAP Side', items: ['ECC or S/4HANA through available and approved interfaces such as OData, BAPI or RFC, or IDocs where applicable', 'Business One through supported interfaces such as the Service Layer or DI API'] },
+        { label: 'Odoo Side', items: ['Purchase', 'Inventory', 'Contacts', 'Invoicing or Accounting depending on version and edition', 'API access'] },
+        { label: 'Connector / Middleware', items: ['Request and document mapping', 'Direction and status rules', 'Field mapping', 'Approved middleware where it is already part of the client landscape'] },
+        { label: 'Products / Editions', items: ['SAP Business One, ECC, or S/4HANA', 'Odoo Community or Enterprise, with available interfaces and features dependent on product, release, deployment model, migration target, version, and edition'] },
+        { label: 'Support', items: ['Interface documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does linking SAP and Odoo accomplish?', answer: 'The integration can exchange selected procurement records between local Odoo workflows and central SAP according to approved ownership, direction, and interface rules. This can include purchasing requests, purchase-order status, receipt data, vendor-invoice context, and related master data. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which SAP products do you work with?', answer: 'We work with SAP Business One, SAP ECC, and S/4HANA integration scenarios. They use different interface options and deployment models, so we confirm the SAP product, release, migration target, and available interfaces during discovery.' },
+        { question: 'How is the connection made?', answer: 'The integration uses interfaces available and approved for the SAP product and release in scope, such as OData, BAPI or RFC, or IDocs where applicable, together with Odoo API access. Existing middleware can be used where it is already part of the approved client landscape.' },
+        { question: 'Does it replace SAP or Odoo?', answer: 'No. Central SAP and local Odoo can continue serving their defined roles while the integration exchanges only the selected records required by the approved procurement workflow.' },
+        { question: 'We are moving from ECC to S/4HANA. Should we wait?', answer: 'Not necessarily. An ECC integration can be designed with the planned S/4HANA target in mind, but every relevant interface, business object, and mapping must be revalidated against the target release and deployment model. Some components may be reusable, while others may require modification or redesign.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by your agreements with each vendor, including any SAP licensing requirements for third-party access.' },
+        { question: 'How do Nashville organizations get started?', answer: 'We start with a discovery call about your current SAP product and release, planned S/4HANA target, available interfaces, Odoo version and edition, and the local procurement workflow. We then agree the interface plan with your SAP or basis team and test representative flows in approved non-production environments before rollout. We work with organizations across Middle Tennessee, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect SAP and Odoo in Nashville',
+      description:
+        'Tell us which SAP product and release your group runs and whether a migration is planned. We will scope the integration around your current landscape and migration target.',
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × SAP Integration · West Palm Beach',
+      badge: 'Odoo × SAP Integration · West Palm Beach',
+      heading: 'Odoo SAP Integration in West Palm Beach',
+      description:
+        'A US sales office may replenish inventory from a parent company that runs SAP while the local team operates in Odoo. Syntecho configures Odoo SAP integration in West Palm Beach so selected intercompany purchase orders, sales orders, shipment status, invoices, product data, and transfer-pricing data can move between the systems according to the ownership, timing, and direction rules approved for the group.',
+      bullets: [
+        'Intercompany purchase-order data from Odoo mapped to SAP sales orders where the approved process supports the flow',
+        'Shipment and invoice data returned to Odoo in the configured direction where the approved interfaces support it',
+        'Product and transfer-pricing data mapped from the parent company’s SAP where SAP is the approved source',
+      ],
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+      ctaMicrocopy: 'Master data · Orders · Inventory',
+      trustStats: [
+        { value: 'Master Data Mapping', label: 'Defined Source of Truth', valueClassName: 'text-base md:text-lg' },
+        { value: 'Intercompany Records', label: 'Configured Directions', valueClassName: 'text-base md:text-lg' },
+        { value: 'B1 or S/4HANA', label: 'Scoped to Your SAP', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Odoo integration with SAP in West Palm Beach for local entities supplied by a parent company abroad, configured around the group’s approved SAP interfaces and intercompany workflow, with support after rollout.',
+    },
+    trustLine:
+      'We connect local Odoo workflows with the parent company’s SAP so products, transfer-pricing data, intercompany orders, shipment status, invoices, and related records can follow the ownership, timing, and direction rules approved for the group.',
+    painPoints: {
+      title: 'When SAP and Odoo Do not Talk',
+      description:
+        'Picture a West Palm Beach sales and distribution office for a European manufacturer of water-treatment equipment. The parent company plans production and shipping in S/4HANA, while the US team manages local sales and stock in Odoo. Without an integration, replenishment orders may be sent to the parent as PDFs and re-entered in SAP, while shipment details and intercompany invoices may be returned separately by email and entered into Odoo manually.',
+      items: [
+        {
+          title: 'Data is re-entered.',
+          description:
+            'Intercompany orders may need to be entered separately in Odoo and SAP.',
+        },
+        {
+          title: 'Status differs.',
+          description:
+            'The parent SAP system and local Odoo can show different order or shipment status when updates are recorded at different times.',
+        },
+        {
+          title: 'Manual exchange.',
+          description:
+            'Orders, shipment updates, and invoices may move through email or PDFs instead of a configured interface.',
+        },
+        {
+          title: 'Release cycles differ.',
+          description:
+            'The group’s SAP and the local Odoo environment may follow different governance and deployment schedules, which affects interface planning.',
+        },
+      ],
+      footer:
+        'With a configured integration, selected Odoo purchase-order data can be mapped to the parent SAP sales-order process, while approved shipment, invoice, and receipt-related data can be returned to Odoo in the configured directions.',
+    },
+    businessServices: odooSapCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Working Across Time Zones',
+          description:
+            'Where the parent SAP team operates in another time zone, test windows, reviews, and approvals can be coordinated around the availability of both teams.',
+        },
+        {
+          title: 'Standard Intercompany Flows',
+          description:
+            'Where SAP already defines the intercompany order-to-invoice process, the integration can map Odoo records into that approved flow. The group’s finance team remains responsible for transfer-pricing and intercompany accounting rules.',
+        },
+        {
+          title: "Matched to the Group's SAP",
+          description:
+            'SAP Business One, SAP ECC, and S/4HANA use different interface options and deployment models. We confirm the parent SAP product, release, deployment model, allowed interfaces, and your Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by the agreements of the organizations that hold them, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps. Scope and implementation effort depend on the parent SAP landscape, intercompany process, interfaces, access, and Odoo setup identified during discovery.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review the parent SAP product, release, deployment model, allowed interfaces, Odoo version and edition, and the current replenishment and intercompany process. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define record ownership, update direction, product and pricing mappings, order mapping, shipment status, invoice handling, and receipt-related flows. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the connector against the approved SAP test or non-production environment and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative intercompany order, confirmation, shipment, invoice, and receipt-related flows end to end with both teams reviewing the results before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant SAP transports, interface changes, or Odoo upgrades and make configuration or mapping adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'SAP Side', items: ['S/4HANA or ECC through available and approved interfaces such as OData, BAPI or RFC, or IDocs where applicable', 'Business One through supported interfaces such as the Service Layer or DI API'] },
+        { label: 'Odoo Side', items: ['Purchase', 'Inventory', 'Sales', 'Invoicing or Accounting depending on version and edition', 'Contacts', 'API access'] },
+        { label: 'Connector / Middleware', items: ['Intercompany order mapping', 'Product and pricing mapping', 'Shipment-status handling', 'Invoice mapping', 'Receipt-related rules', 'Approved middleware where used'] },
+        { label: 'Products / Editions', items: ['SAP Business One, ECC, or S/4HANA', 'Odoo Community or Enterprise, with available interfaces and features dependent on product, release, deployment model, version, and edition'] },
+        { label: 'Support', items: ['Shared interface documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting SAP and Odoo do for a local office?', answer: 'The integration can exchange selected intercompany order, shipment, invoice, receipt-related, product, and pricing data between the parent company’s SAP and local Odoo according to approved ownership, direction, and interface rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which SAP products do you work with?', answer: 'We work with SAP Business One, SAP ECC, and S/4HANA integration scenarios. They use different interface options and deployment models, so we confirm the parent company’s SAP product, release, deployment model, and available interfaces during discovery.' },
+        { question: 'How does it connect?', answer: 'The integration uses interfaces available and approved for the parent SAP product and release in scope, such as OData, BAPI or RFC, or IDocs where applicable. Business One can use supported interfaces such as the Service Layer or DI API. Odoo connects through its available API.' },
+        { question: 'Does it replace SAP or Odoo?', answer: 'No. The parent company can keep SAP and the local office can keep Odoo while the integration exchanges only the selected records required by the approved intercompany workflow.' },
+        { question: 'Will it work with our SAP and Odoo versions?', answer: 'Compatibility depends on the parent SAP product and release, deployment model, available interfaces, access approved by the group’s SAP team, and the Odoo version and edition. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract. SAP and Odoo licenses, subscriptions, and access rights remain governed by the agreements of the organizations that hold them, including any SAP licensing requirements for third-party access.' },
+        { question: 'How do West Palm Beach offices get started?', answer: 'We start with a discovery call about the parent SAP product, release, deployment model, available interfaces, Odoo version and edition, and the current replenishment and intercompany process. We then agree the interface plan with the group’s SAP or basis team and test representative flows in approved non-production environments before rollout. We work with companies across South Florida, and on-site sessions can be arranged.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect SAP and Odoo in West Palm Beach',
+      description:
+        'Tell us which SAP product your parent company runs and which Odoo edition you use locally. We will scope the integration around the group’s SAP landscape and intercompany process.',
+      ctaLabel: 'Talk to Us About Your SAP + Odoo Setup',
+    },
+  }),
+}
+
+function odooShopifyCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Ecommerce & Retail Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Shopify integration — the ecommerce, marketing, storefront, and Odoo development services that help ${cityName} businesses connect online sales with inventory, customers, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with ecommerce, CRM, marketing, accounting, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around ecommerce requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Magento Integration',
+        description:
+          'Synchronize Magento products, customers, orders, inventory, and fulfillment processes with Odoo.',
+        href: `/odoo-integration/magento/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo WooCommerce Integration',
+        description:
+          'Connect WooCommerce storefront data with Odoo sales, inventory, accounting, and delivery workflows.',
+        href: `/odoo-integration/woocommerce/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Klaviyo Integration',
+        description:
+          'Synchronize customer profiles, purchases, segments, and marketing activity between Klaviyo and Odoo.',
+        href: `/odoo-integration/klaviyo/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Ecommerce Software Development',
+        description:
+          'Build connected ecommerce platforms, customer experiences, and operational systems for digital commerce.',
+        href: `/ecommerce-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationShopifyCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Shopify Integration · Orlando',
+      badge: 'Odoo × Shopify Integration · Orlando',
+      heading: 'Odoo Shopify Integration in Orlando',
+      description:
+        'Product drops can create sharp order-volume spikes on Shopify while inventory and fulfillment are managed in Odoo. Syntecho configures Odoo Shopify integration in Orlando so catalog, inventory, customer, order, fulfillment, and tracking data can move between the systems according to the source-of-truth, direction, timing, and API rules defined for your setup.',
+      bullets: [
+        'Products and variants published from Odoo to Shopify where Odoo is the catalog source',
+        'Sellable quantities updated according to configured order, return, and synchronization rules',
+        'Tracking numbers and fulfillment status returned to Shopify where supported and required',
+      ],
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Shopify', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Updates', label: 'Configured Direction & Timing', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Shopify Odoo integration in Orlando for brands with launch-day order spikes, configured around expected volume, API limits, and the selected data flows, with support after rollout.',
+    },
+    trustLine:
+      'We connect Shopify and Odoo so catalog, inventory, customer, order, fulfillment, and tracking data can follow the source-of-truth, direction, and timing rules defined for your store and warehouse workflow.',
+    painPoints: {
+      title: 'When Shopify and Odoo Do not Talk',
+      description:
+        'Imagine an Orlando swimwear brand that releases small collections on Shopify while running warehouse operations in Odoo. If stock is uploaded before a launch and orders are imported into Odoo in batches, Shopify can continue accepting orders before later inventory changes are reflected. Tracking numbers may also need to be entered in Shopify manually, while return-related inventory changes may not reach the storefront through the same workflow.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Shopify can show sellable quantities that no longer match the inventory state in Odoo.',
+        },
+        {
+          title: 'Orders are delayed or re-entered.',
+          description:
+            'Shopify orders may be imported in batches or entered manually instead of moving through a configured order flow.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'New styles, variants, and prices can diverge when they are entered separately in Odoo and Shopify.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Tracking, fulfillment status, and return-related inventory updates may require separate manual handling.',
+        },
+      ],
+      footer:
+        'Odoo integration with Shopify in Orlando can publish catalog data from Odoo, map Shopify orders into Odoo, update sellable quantities according to configured event and timing rules, and return fulfillment or tracking data where supported.',
+    },
+    businessServices: odooShopifyCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built for Launch Days',
+          description:
+            'We review expected peak order volume and configure event handling and API use around the Shopify plan, rate limits, and data flows in scope. Webhooks can be used for supported events where appropriate.',
+        },
+        {
+          title: 'On the Shopify Admin API',
+          description:
+            "The integration can use Shopify's GraphQL Admin API and webhooks together with Odoo API access. Where an existing Odoo connector module covers part of the required workflow, we can configure or extend it.",
+        },
+        {
+          title: 'Shopify or Shopify Plus',
+          description:
+            'Shopify plans differ in API limits and available features, while Odoo capabilities depend on version and edition. We confirm the Shopify plan and Odoo setup before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Shopify and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative catalog, order, inventory, and fulfillment flows tested before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Shopify plan, Odoo version and edition, expected launch-day volume, and the catalog, inventory, order, customer, return, and fulfillment flows in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define field ownership, update direction, variant mapping, inventory timing, customer matching, order handling, and fulfillment rules. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Shopify app or connector against a development or test store and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative launch, order, inventory, return, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant Shopify API-version changes, connector updates, or Odoo changes and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Shopify Side', items: ['GraphQL Admin API and webhooks where applicable', 'Versioned API releases and plan-dependent limits'] },
+        { label: 'Odoo Side', items: ['Inventory', 'Sales', 'Contacts', 'Invoicing or Accounting depending on version and edition', 'API access', 'An existing marketplace connector where appropriate'] },
+        { label: 'Connector', items: ['Catalog and variant mapping', 'Direction-specific order and inventory logic', 'Customer matching', 'Return-related inventory handling', 'Fulfillment or tracking updates where required'] },
+        { label: 'Plans / Editions', items: ['Shopify standard plans or Shopify Plus', 'Odoo Community or Enterprise, with feature availability and API capacity dependent on plan, version, and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Shopify and Odoo do?', answer: 'Connecting Shopify and Odoo can use Odoo as the source for catalog and sellable-inventory data, map Shopify orders into Odoo, and return fulfillment or tracking updates to Shopify according to the configured source-of-truth, direction, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What exactly is synced?', answer: 'The integration can include products and variants from Odoo, sellable-inventory updates, Shopify order flow into Odoo, customer matching, return-related inventory handling, and fulfillment or tracking updates back to Shopify where required.' },
+        { question: 'How does it connect?', answer: "The integration can use a Shopify app with the GraphQL Admin API and webhooks, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it." },
+        { question: 'Will it work with our Shopify plan and Odoo version?', answer: 'Compatibility depends on the Shopify plan, API limits and features in scope, connector approach, and the Odoo version and edition. We confirm those constraints during discovery before defining the final scope.' },
+        { question: 'Shopify or Shopify Plus: does it matter?', answer: 'Shopify plans differ in API capacity and available features. Shopify Plus also includes capabilities such as B2B selling. We confirm the plan and required capabilities before defining event handling, API usage, and the final integration scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Shopify and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.' },
+        { question: 'Do you work with Orlando brands?', answer: 'Yes. We work with DTC brands and retailers across Central Florida that use Shopify and Odoo. On-site sessions can be arranged. We start by reviewing the Shopify plan, Odoo version and edition, launch-day volume, and the data flows in scope, then test representative scenarios against a development or test store before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Shopify and Odoo in Orlando',
+      description:
+        'Tell us your Shopify plan and Odoo edition, and how big your launches get. We will scope the integration around your store and warehouse workflow.',
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Shopify Integration · Tampa',
+      badge: 'Odoo × Shopify Integration · Tampa',
+      heading: 'Odoo Shopify Integration in Tampa',
+      description:
+        'A business may sell through Shopify online and Shopify POS while inventory and fulfillment are managed in Odoo. Syntecho configures Odoo Shopify integration in Tampa so catalog, location-based inventory, customer, order, subscription-order, fulfillment, and tracking data can move between the systems according to the source-of-truth, location, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Products and variants published from Odoo to Shopify where Odoo is the catalog source',
+        'Inventory mapped by location, with Odoo warehouses matched to Shopify locations according to configured rules',
+        'Online and POS orders mapped to Odoo, including subscription-generated orders where the selected subscription app supports the flow',
+      ],
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Shopify', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Location & Timing Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Shopify Odoo integration in Tampa for businesses that sell online and through Shopify POS, configured around location mapping, order flows, and inventory rules, with support after rollout.',
+    },
+    trustLine:
+      'We connect Shopify and Odoo so catalog, location-based inventory, customer, order, subscription-order, fulfillment, and tracking data can follow the source-of-truth, location, direction, and timing rules defined for your retail workflow.',
+    painPoints: {
+      title: 'When Shopify and Odoo Do not Talk',
+      description:
+        'Picture a Tampa specialty coffee roaster with two cafes and an online store on Shopify while roasting and inventory are managed in Odoo. Cafe sales may run through Shopify POS, while recurring orders are created by a Shopify subscription app. Without an integration, store and online sales may be summarized and entered into Odoo later, while location-level inventory and subscription-generated orders can follow separate workflows.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Shopify locations and Odoo warehouses can show different quantities for the same product.',
+        },
+        {
+          title: 'Orders are delayed or re-entered.',
+          description:
+            'POS and online sales may be summarized or entered manually in Odoo instead of moving through a configured order flow.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, variants, and prices can diverge when they are entered separately in Odoo and Shopify.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Subscription-generated or online orders may require separate fulfillment and tracking updates when the systems are not connected.',
+        },
+      ],
+      footer:
+        'Odoo integration with Shopify in Tampa can map Shopify locations to Odoo warehouses, exchange sellable quantities according to configured location and timing rules, and map online, POS, and supported subscription-generated orders into Odoo.',
+    },
+    businessServices: odooShopifyCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Location by Location',
+          description:
+            'We review Shopify locations and Odoo warehouses, then define the location mapping and which locations participate in each online or in-store inventory flow.',
+        },
+        {
+          title: "Through Shopify's APIs",
+          description:
+            "The integration can use Shopify's GraphQL Admin API and webhooks together with Odoo API access. Where an existing Odoo connector module covers part of the required workflow, we can configure or extend it.",
+        },
+        {
+          title: 'Plan and Version Checked',
+          description:
+            'Shopify POS capabilities, location limits, API capacity, and add-ons depend on the Shopify plan and configuration, while Odoo capabilities depend on version and edition. We confirm both setups before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Shopify and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative online, POS, inventory, subscription-order, and fulfillment flows tested before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Shopify plan, POS setup, locations, subscription app where used, Odoo version and edition, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define location mapping, field ownership, update direction, inventory timing, order-channel handling, customer matching, and fulfillment rules. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Shopify app or connector against a development or test store and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative online, POS, inventory-location, subscription-order, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant Shopify API-version changes, connector updates, subscription-app changes, or Odoo changes and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Shopify Side', items: ['GraphQL Admin API and webhooks where applicable', 'Location-based inventory and POS order data where supported'] },
+        { label: 'Odoo Side', items: ['Inventory with multiple warehouses where configured', 'Sales', 'Contacts', 'Invoicing or Accounting depending on version and edition', 'API access'] },
+        { label: 'Connector', items: ['Location mapping', 'Catalog and variant mapping', 'Order-channel handling', 'Subscription-generated order handling where supported', 'Customer matching', 'Inventory timing', 'Fulfillment updates'] },
+        { label: 'Plans / Editions', items: ['Shopify standard plans or Shopify Plus', 'Odoo Community or Enterprise, with feature availability and API capacity dependent on plan, add-ons, version, and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What changes once Shopify and Odoo are connected?', answer: 'Connecting Shopify and Odoo can use Odoo as the source for catalog and location-based sellable inventory, map online and POS orders into Odoo, and return fulfillment or tracking updates according to configured source-of-truth, location, direction, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which records are synced?', answer: 'The integration can include products and variants, location-based inventory updates, online and POS orders, subscription-generated orders where supported by the selected app, customer matching, and fulfillment or tracking updates back to Shopify.' },
+        { question: 'How is it connected?', answer: "The integration can use a Shopify app with the GraphQL Admin API and webhooks, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it." },
+        { question: 'Does it support Shopify POS?', answer: 'Yes, where the Shopify POS setup and connector provide the required order and location data. In-store orders can be mapped to Odoo with their Shopify location, and inventory can follow the configured warehouse-to-location rules. POS capabilities depend on the Shopify plan and add-ons, which we confirm during discovery.' },
+        { question: 'Shopify or Shopify Plus: does it matter?', answer: 'Shopify plans differ in API capacity, location and POS capabilities, and available features. Shopify Plus also includes capabilities such as B2B selling. We confirm the plan, add-ons, required data flows, and Odoo version and edition before defining scope.' },
+        { question: 'Who owns the setup and code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Shopify and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.' },
+        { question: 'Do you work with Tampa businesses?', answer: 'Yes. We work with shops and online sellers across Tampa Bay that use Shopify and Odoo. On-site sessions can be arranged. We start by reviewing the Shopify plan, POS setup, locations, subscription app where used, Odoo version and edition, and the data flows in scope, then test representative scenarios against a development or test store before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Shopify and Odoo in Tampa',
+      description:
+        'Tell us your Shopify plan and how many locations you sell from. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Shopify Integration · Raleigh',
+      badge: 'Odoo × Shopify Integration · Raleigh',
+      heading: 'Odoo Shopify Integration in Raleigh',
+      description:
+        'Gift sets and bundles sold on Shopify may be built from components managed separately in Odoo. Syntecho configures Odoo Shopify integration in Raleigh so catalog, bundle definitions, component-based availability, customer, order, fulfillment, and tracking data can move between the systems according to the source-of-truth, mapping, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Single products and bundles published from Odoo to Shopify where Odoo is the catalog source',
+        'Bundle availability calculated from Odoo component inventory according to configured kit and availability rules',
+        'Shopify orders mapped to Odoo, with bundle components handled according to the configured kit and fulfillment workflow',
+      ],
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Shopify', valueClassName: 'text-base md:text-lg' },
+        { value: 'Bundle Inventory', label: 'Component-Based Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Shopify Odoo integration in Raleigh for brands that sell bundles alongside single products, configured around bundle definitions, component availability, and order mapping, with support after rollout.',
+    },
+    trustLine:
+      'We connect Shopify and Odoo so catalog, bundle definitions, component-based availability, customer, order, fulfillment, and tracking data can follow the source-of-truth, mapping, direction, and timing rules defined for your workflow.',
+    painPoints: {
+      title: 'When Shopify and Odoo Do not Talk',
+      description:
+        'Take a Raleigh home-fragrance brand that sells candles and diffusers individually and in seasonal gift sets. Shopify may represent each set as a separate product, while Odoo manages the underlying components. Without an integration, bundle availability can be maintained separately from component inventory, and Shopify orders may need to be imported into Odoo in batches while warehouse staff determine which components each set requires.',
+      items: [
+        {
+          title: 'Bundle availability drifts.',
+          description:
+            'Shopify can continue showing a set as available after one of its required components is no longer available in Odoo.',
+        },
+        {
+          title: 'Orders are delayed or re-entered.',
+          description:
+            'Shopify orders may be imported in batches, while bundle components may require separate manual handling in Odoo.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Bundle definitions can diverge when sets are configured separately in Shopify and Odoo.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Shipment status and tracking may require separate manual updates when they do not flow back to Shopify.',
+        },
+      ],
+      footer:
+        'Odoo integration with Shopify in Raleigh can use Odoo kit definitions and component inventory to support bundle availability and fulfillment, while Shopify orders are mapped into Odoo according to the configured bundle and order workflow.',
+    },
+    businessServices: odooShopifyCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Bundles Defined Once',
+          description:
+            'Where Odoo kit bills of materials are used, we define the bundle structure and availability logic for the integration based on the selected Odoo and Shopify setup.',
+        },
+        {
+          title: 'Shopify and Odoo APIs',
+          description:
+            "The integration can use Shopify's GraphQL Admin API and webhooks together with Odoo API access. Where an existing Odoo connector module covers part of the required workflow, we can configure or extend it.",
+        },
+        {
+          title: 'Plan and Version First',
+          description:
+            'Shopify bundle options depend on the selected app, plan, and configuration, while Odoo kit handling depends on version, edition, and installed modules. We confirm both setups before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Shopify and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative single-product, bundle, inventory, order, and fulfillment scenarios tested before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Shopify plan, bundle app or representation, Odoo version and edition, kit setup where used, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define bundle and component mappings, field ownership, availability logic, update direction, order handling, and fulfillment rules. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Shopify app or connector against a development or test store and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative single-product, bundle, component-availability, order, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant Shopify API-version changes, bundle-app changes, connector updates, or Odoo changes and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Shopify Side', items: ['GraphQL Admin API and webhooks where applicable', 'Bundle representation dependent on the selected Shopify app or product setup'] },
+        { label: 'Odoo Side', items: ['Inventory', 'Kit bills of materials where configured and supported', 'Sales', 'Contacts', 'API access'] },
+        { label: 'Connector', items: ['Catalog and bundle mapping', 'Component-based availability logic', 'Order mapping', 'Customer matching', 'Fulfillment or tracking updates where required'] },
+        { label: 'Plans / Editions', items: ['Shopify standard plans or Shopify Plus', 'Odoo Community or Enterprise, with feature availability dependent on plan, bundle app, version, edition, and installed modules'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What does connecting Shopify to Odoo do?', answer: 'Connecting Shopify and Odoo can use Odoo as the source for catalog and component-based availability data, map Shopify orders into Odoo according to the configured bundle workflow, and return fulfillment or tracking updates where supported. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What gets synced?', answer: 'The integration can include products and bundles, component-based availability updates, Shopify order flow into Odoo, customer matching, and fulfillment or tracking updates back to Shopify where required.' },
+        { question: 'How does it connect?', answer: "The integration can use a Shopify app with the GraphQL Admin API and webhooks, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it." },
+        { question: 'Can it handle bundles and gift sets?', answer: 'Yes, where the selected Odoo setup supports kit bills of materials and the Shopify bundle setup can be mapped to that structure. Bundle availability can be calculated from component inventory, and order handling can follow the configured kit workflow. Shopify bundle representation depends on the selected app, plan, and configuration, which we confirm during discovery.' },
+        { question: 'Shopify or Shopify Plus: does it matter?', answer: 'Shopify plans differ in API capacity and available features, while bundle behavior can also depend on the selected app. Shopify Plus includes capabilities such as B2B selling. We confirm the plan, bundle setup, required data flows, and Odoo version and edition before defining scope.' },
+        { question: 'Do we own the setup and any custom code?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Shopify and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.' },
+        { question: 'Do you work with Raleigh brands?', answer: 'Yes. We work with brands and retailers across the Research Triangle that use Shopify and Odoo. On-site sessions can be arranged. We start by reviewing the Shopify plan, bundle app or product setup, Odoo version and edition, kit configuration where used, and the data flows in scope, then test representative scenarios against a development or test store before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Shopify and Odoo in Raleigh',
+      description:
+        'Tell us your Shopify plan and Odoo edition, and how your sets are put together. We will scope the integration from there.',
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Shopify Integration · Nashville',
+      badge: 'Odoo × Shopify Integration · Nashville',
+      heading: 'Odoo Shopify Integration in Nashville',
+      description:
+        'A brand may sell to consumers and wholesale buyers through Shopify while products, price lists, payment terms, invoicing, and fulfillment are managed in Odoo. Syntecho configures Odoo Shopify integration in Nashville so catalog, pricing, customer, inventory, order, payment-term, fulfillment, and tracking data can move between the systems according to the source-of-truth, account, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Retail and wholesale catalog data published from Odoo to Shopify where Odoo is the catalog source',
+        'Trade pricing and payment-term data mapped from Odoo to Shopify where the selected B2B setup supports those fields',
+        'Wholesale orders mapped to Odoo for invoicing according to the configured customer and payment-term rules',
+      ],
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Shopify', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Retail & Trade Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Shopify Odoo integration in Nashville for brands with consumer and trade customers, configured around account-level pricing, customer mapping, order flow, and invoicing rules, with support after rollout.',
+    },
+    trustLine:
+      'We connect Shopify and Odoo so catalog, pricing, customer, inventory, order, payment-term, fulfillment, and tracking data can follow the source-of-truth, account, direction, and timing rules defined for your retail and wholesale workflow.',
+    painPoints: {
+      title: 'When Shopify and Odoo Do not Talk',
+      description:
+        'Consider a Nashville hot-sauce maker that sells bottles to consumers on Shopify and cases to grocers and restaurants. Retail orders may flow through Shopify while trade buyers use a separate manual process when their negotiated pricing or payment terms are not represented in the storefront. Without an integration, trade orders may be entered manually in Odoo, while products and naming can be maintained separately for retail and wholesale.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Retail and wholesale channels can show different sellable quantities when they do not follow the same inventory source and update rules.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'Trade orders may arrive through email or another manual channel and then be entered into Odoo.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Product names, variants, and pricing can diverge when retail and wholesale data are maintained separately.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Wholesale shipment status and tracking may require separate manual updates when they do not flow back to Shopify.',
+        },
+      ],
+      footer:
+        'Odoo integration with Shopify in Nashville can use Odoo as the source for catalog, customer, price-list, and payment-term data, map retail and supported wholesale orders into Odoo, and return fulfillment or tracking updates according to the configured Shopify B2B or wholesale setup.',
+    },
+    businessServices: odooShopifyCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Trade Pricing Kept in Odoo',
+          description:
+            'Where Odoo is the source for trade pricing and payment terms, we map those rules to the selected Shopify B2B or wholesale setup where the required fields and features are available.',
+        },
+        {
+          title: 'Admin API and Webhooks',
+          description:
+            "The integration can use Shopify's GraphQL Admin API and webhooks together with Odoo API access. Where an existing Odoo connector module covers part of the required workflow, we can configure or extend it.",
+        },
+        {
+          title: 'Depends on Your Plan',
+          description:
+            'Shopify B2B or wholesale capabilities depend on the plan, enabled features, and storefront setup, while Odoo price-list and invoicing behavior depends on version and edition. We confirm both setups before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Shopify and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative retail and wholesale catalog, pricing, customer, order, invoicing, and fulfillment flows tested before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Shopify plan and wholesale setup, Odoo version and edition, customer and price-list structure, payment terms, and the retail and trade flows in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define catalog ownership, customer and company matching, price-list mapping, payment-term handling, order direction, inventory rules, and fulfillment updates. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Shopify app or connector against a development or test store and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative retail and wholesale catalog, pricing, customer, order, invoice, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant Shopify API-version changes, B2B or wholesale configuration changes, connector updates, or Odoo changes and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Shopify Side', items: ['GraphQL Admin API and webhooks where applicable', 'B2B company, catalog, pricing, and payment-term capabilities dependent on the plan and enabled features'] },
+        { label: 'Odoo Side', items: ['Sales with price lists and payment terms where configured', 'Inventory', 'Contacts', 'Invoicing or Accounting depending on version and edition', 'API access'] },
+        { label: 'Connector', items: ['Catalog and price-list mapping', 'Company and buyer matching', 'Payment-term handling', 'Inventory rules', 'Order mapping', 'Fulfillment updates where required'] },
+        { label: 'Plans / Editions', items: ['Shopify standard plans or Shopify Plus', 'Odoo Community or Enterprise, with feature availability dependent on plan, enabled B2B or wholesale features, version, and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'How does linking Shopify with Odoo help?', answer: 'Connecting Shopify and Odoo can use Odoo as the source for catalog, pricing, customer, and sellable-inventory data, map retail and supported wholesale orders into Odoo, and return fulfillment or tracking updates according to the configured account, source-of-truth, direction, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'Which data moves between them?', answer: 'The integration can include products, retail and wholesale pricing data, sellable-inventory updates, retail and supported trade orders, wholesale company and buyer matching, payment terms, and fulfillment or tracking updates back to Shopify where required.' },
+        { question: 'What does it run on?', answer: "The integration can use a Shopify app with the GraphQL Admin API and webhooks, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it." },
+        { question: 'Can the integration support wholesale pricing?', answer: 'Yes, where the selected Shopify setup provides the required B2B or wholesale pricing features. Odoo price lists and payment terms can be mapped to the corresponding Shopify company, catalog, or wholesale structure where those fields are available. If the native B2B features required by the workflow are not available, a separate wholesale configuration may be needed.' },
+        { question: 'Shopify or Shopify Plus: does it matter?', answer: 'Shopify plans differ in API capacity and available B2B features. We confirm the plan, enabled company or catalog capabilities, wholesale workflow, required data flows, and Odoo version and edition before defining scope.' },
+        { question: 'Is the setup ours?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Shopify and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.' },
+        { question: 'Do you work with Nashville brands?', answer: 'Yes. We work with brands and distributors across Middle Tennessee that use Shopify and Odoo. On-site sessions can be arranged. We start by reviewing the Shopify plan and B2B or wholesale setup, Odoo version and edition, customer and price-list structure, payment terms, and the data flows in scope, then test representative scenarios against a development or test store before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Shopify and Odoo in Nashville',
+      description:
+        'Tell us your Shopify plan and how your wholesale customers order today. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Shopify Integration · West Palm Beach',
+      badge: 'Odoo × Shopify Integration · West Palm Beach',
+      heading: 'Odoo Shopify Integration in West Palm Beach',
+      description:
+        'International Shopify sales can introduce multiple markets, currencies, country-specific pricing, and fulfillment details while Odoo manages operations and accounting workflows. Syntecho configures Odoo Shopify integration in West Palm Beach so catalog, market pricing, inventory, customer, order, currency, fulfillment, and tracking data can move between the systems according to the source-of-truth, market, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Products and market-specific pricing data published from Odoo to Shopify where Odoo is the approved source',
+        'Shopify orders mapped to Odoo with available market and currency data according to the configured order and accounting workflow',
+        'Fulfillment status and tracking returned to Shopify where supported and required',
+      ],
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → Shopify', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Mapping', label: 'Market & Timing Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Shopify Odoo integration in West Palm Beach for stores selling across multiple markets, configured around market pricing, currency handling, order flow, and fulfillment rules, with support after rollout.',
+    },
+    trustLine:
+      'We connect Shopify and Odoo so catalog, market pricing, inventory, customer, order, currency, fulfillment, and tracking data can follow the source-of-truth, market, direction, and timing rules defined for your international sales workflow.',
+    painPoints: {
+      title: 'When Shopify and Odoo Do not Talk',
+      description:
+        'Picture a West Palm Beach maker of performance fishing apparel that sells across the US and Latin America through Shopify Markets. Without an integration, foreign-currency orders may be re-entered in Odoo manually, while country-specific pricing can be maintained separately in Shopify. International fulfillment and tracking may also require separate manual steps when the systems are not connected.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'Shopify markets can show sellable quantities that no longer match the inventory state in Odoo.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'International Shopify orders may need to be entered manually in Odoo, including their market and currency context.',
+        },
+        {
+          title: 'Catalog and pricing data are maintained twice.',
+          description:
+            'Base product data and market-specific pricing can diverge when they are managed separately.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'International fulfillment status and tracking may require separate manual updates.',
+        },
+      ],
+      footer:
+        'Odoo integration with Shopify in West Palm Beach can use Odoo as the source for catalog data, map market-specific pricing where configured, carry available Shopify market and currency data into Odoo, and return fulfillment or tracking updates where supported.',
+    },
+    businessServices: odooShopifyCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Market by Market',
+          description:
+            'We review the markets in scope and define which system is the source for base and market-specific pricing, together with the mapping rules used by the integration.',
+        },
+        {
+          title: 'Currency Kept as Paid',
+          description:
+            "The integration can carry available Shopify order-currency data into Odoo and use the Odoo multi-currency configuration available for the selected version and edition. Shopify connectivity can use the GraphQL Admin API and webhooks, while an existing Odoo connector module can be configured or extended where appropriate.",
+        },
+        {
+          title: 'Checked Against Your Plan',
+          description:
+            'Shopify market capabilities and API limits depend on the plan and configuration, while Odoo multi-currency and accounting capabilities depend on version and edition. We confirm both setups before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Shopify and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative market, currency, order, inventory, fulfillment, and tracking scenarios tested before rollout.',
+      steps: [
+        { number: '01', title: 'Discovery', description: 'We review your Shopify plan, markets and currencies, Odoo version and edition, pricing ownership, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.' },
+        { number: '02', title: 'Design', description: 'We define market and price ownership, order-currency mapping, inventory rules, customer matching, order direction, and fulfillment updates. Deliverable: integration plan.' },
+        { number: '03', title: 'Build & Configure', description: 'We configure the Shopify app or connector against a development or test store with the required market setup and a staging or test Odoo environment. Deliverable: working integration.' },
+        { number: '04', title: 'Test & Deploy', description: 'We test representative market, pricing, currency, order, inventory, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.' },
+        { number: '05', title: 'Support', description: 'We review the integration after relevant Shopify market or API changes, new-market configuration, connector updates, or Odoo changes and make configuration adjustments as needed. Deliverable: support and notes.' },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        { label: 'Shopify Side', items: ['GraphQL Admin API and webhooks where applicable', 'Market, order-currency, and market-pricing data available according to the Shopify setup'] },
+        { label: 'Odoo Side', items: ['Sales', 'Inventory', 'Contacts', 'Invoicing or Accounting and multi-currency capabilities depending on version and edition', 'API access'] },
+        { label: 'Connector', items: ['Market and pricing mapping', 'Order-currency handling', 'Inventory rules', 'Customer matching', 'Order mapping', 'Fulfillment updates where required'] },
+        { label: 'Plans / Editions', items: ['Shopify standard plans or Shopify Plus', 'Odoo Community or Enterprise, with feature availability dependent on plan, market configuration, version, and edition'] },
+        { label: 'Support', items: ['Configuration documentation', 'Post-rollout maintenance'] },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        { question: 'What happens when Shopify and Odoo are linked?', answer: 'Connecting Shopify and Odoo can use Odoo as the source for catalog and sellable-inventory data, map Shopify market and currency information into Odoo orders, and return fulfillment or tracking updates according to configured source-of-truth, market, direction, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.' },
+        { question: 'What is synced?', answer: 'The integration can include products and variants, market-specific pricing data, sellable-inventory updates, Shopify orders with available market and currency data, international customer records, and fulfillment or tracking updates back to Shopify.' },
+        { question: 'How does the connection work?', answer: "The integration can use a Shopify app with the GraphQL Admin API and webhooks, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it." },
+        { question: 'Can it handle orders in other currencies?', answer: 'Yes, where the Shopify order data and selected Odoo version and edition support the required currency fields and workflow. The integration can pass available market and order-currency data into Odoo, while exchange-rate policy, accounting treatment, taxes, duties, and customs remain outside the integration scope.' },
+        { question: 'Shopify or Shopify Plus: does it matter?', answer: 'Shopify plans differ in API capacity and market capabilities. We confirm the plan, market configuration, required data flows, and Odoo version and edition before defining scope.' },
+        { question: 'Who owns the result?', answer: 'Ownership of the configuration and any custom connector code is defined in your contract, while Shopify and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.' },
+        { question: 'Do you work with West Palm Beach sellers?', answer: 'Yes. We work with brands and online sellers across South Florida that use Shopify and Odoo. On-site sessions can be arranged. We start by reviewing the Shopify plan and market setup, Odoo version and edition, pricing ownership, currencies, and the data flows in scope, then test representative scenarios against a development or test store before rollout.' },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Shopify and Odoo in West Palm Beach',
+      description:
+        'Tell us your Shopify plan and which countries you sell to. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your Shopify + Odoo Setup',
+    },
+  }),
+}
+
 function odooHubspotCityServices(
   citySlug: string,
   cityName: string,
