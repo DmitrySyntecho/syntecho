@@ -5183,6 +5183,2210 @@ export const odooIntegrationShopifyCityPages = {
   }),
 }
 
+function odooSlackCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Collaboration & Workflow Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo Slack integration - the productivity, CRM, customer support, and Odoo development services that help ${cityName} businesses connect team communication with everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with collaboration, productivity, CRM, support, accounting, ecommerce, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, alerts, and automations around team collaboration requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Google Integration',
+        description:
+          'Connect Odoo with Google email, calendars, documents, productivity tools, and collaborative workflows.',
+        href: `/odoo-integration/google/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Microsoft 365 Integration',
+        description:
+          'Integrate Odoo with Microsoft email, calendars, documents, productivity applications, and business processes.',
+        href: `/odoo-integration/microsoft-365/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo HubSpot Integration',
+        description:
+          'Synchronize contacts, leads, deals, and customer activity between HubSpot and Odoo workflows.',
+        href: `/odoo-integration/hubspot/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Odoo Freshdesk Integration',
+        description:
+          'Connect customer requests, support tickets, contacts, and service workflows between Freshdesk and Odoo.',
+        href: `/odoo-integration/freshdesk/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationSlackCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Slack Integration · Orlando',
+      badge: 'Odoo × Slack Integration · Orlando',
+      heading: 'Odoo Slack Integration in Orlando',
+      description:
+        'Field managers may work in Slack while purchase approvals, service requests, orders, and other operational events are recorded in Odoo. Syntecho configures Odoo Slack integration in Orlando so selected events can be routed to the appropriate Slack channels and configured actions can be sent back to Odoo where the workflow supports them.',
+      bullets: [
+        'Selected Odoo orders, service requests, and other events posted to configured Slack channels',
+        'Configured purchase-approval actions triggered from Slack where the Odoo workflow and callback setup support them',
+        'Channel routing and alert rules configured around the events and teams in scope',
+      ],
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+      ctaMicrocopy: 'Alerts · Approvals · Channels',
+      trustStats: [
+        { value: 'Event Alerts', label: 'Odoo → Slack Channels', valueClassName: 'text-base md:text-lg' },
+        { value: 'Slack Actions', label: 'Configured Approval Callbacks', valueClassName: 'text-base md:text-lg' },
+        { value: 'Routed by Channel', label: 'Right Alert, Right Place', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Slack Odoo integration in Orlando for field and office teams, configured around selected events, channel routing, reminders, and approval actions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and Slack so selected events, reminders, and approval actions can follow the channel, permission, callback, and workflow rules defined for your team.',
+    painPoints: {
+      title: 'When Odoo Events Never Reach the Team',
+      description:
+        'Picture an Orlando commercial HVAC contractor whose managers spend much of the day at job sites while purchase approvals and service requests are managed in Odoo. Without an integration, managers may need to open Odoo separately to review approvals, while dispatchers may rely on repeated checks or email notifications to notice new requests.',
+      items: [
+        {
+          title: 'Events are missed.',
+          description:
+            'A new service request or order may remain unnoticed until someone checks Odoo.',
+        },
+        {
+          title: 'Repeated checking.',
+          description:
+            'Office staff may keep Odoo open or refresh it frequently to catch changes.',
+        },
+        {
+          title: 'Approvals are delayed.',
+          description:
+            'Purchase orders may wait when the responsible manager is away from Odoo.',
+        },
+        {
+          title: 'Email alerts are easy to miss.',
+          description:
+            'Odoo notifications can be mixed with other email and require separate monitoring.',
+        },
+      ],
+      footer:
+        'The integration can route selected Odoo events to configured Slack channels and allow supported approval or update actions to call back into Odoo without requiring the user to open the Odoo interface for that specific action.',
+    },
+    businessServices: odooSlackCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Less Noise, Not More',
+          description:
+            'We define which Odoo events should create Slack messages, which channels receive them, and which events do not need a Slack notification.',
+        },
+        {
+          title: 'On Slack and Odoo APIs',
+          description:
+            'The integration can use a Slack app with Block Kit messages and interactive controls, while Odoo automation or event logic determines when a message is sent. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          title: 'Discuss or Slack?',
+          description:
+            'Odoo includes Discuss, and third-party Slack modules may also be available. If your team already works in Slack, we review whether an existing module covers part of the required workflow before extending or building a connector.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Slack and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative notifications and interactive actions tested in a separate Slack workspace or test setup before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the Odoo events, reminders, approval actions, channel requirements, responsible users, and the Odoo version and edition in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define event triggers, channel routing, message content, interactive actions, callback behavior, and the Odoo workflow behind each action. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the Slack app and Odoo event logic against a test Slack workspace or app setup and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative notifications, channel routing, approval callbacks, and other configured actions end to end before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review message volume, routing, callback behavior, and the integration after relevant Slack or Odoo changes, then make configuration adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'Slack Side',
+          items: [
+            'Slack app with bot access',
+            'Block Kit messages',
+            'Interactive controls',
+            'Incoming webhooks where appropriate',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Automation or event rules depending on version and edition',
+            'Purchase',
+            'Sales',
+            'Project where used',
+            'Discuss',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Event triggers',
+            'Channel mapping',
+            'Message formatting',
+            'Interactive callbacks',
+            'Workflow-specific update rules',
+          ],
+        },
+        {
+          label: 'Editions',
+          items: [
+            'Slack Free or paid plans',
+            'Odoo Community or Enterprise, with available app, automation, and approval capabilities dependent on plan, version, edition, and configuration',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does connecting Odoo and Slack do?',
+          answer:
+            'The integration can post selected Odoo events to configured Slack channels and allow supported interactive actions to call back into the relevant Odoo workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which events can go to Slack?',
+          answer:
+            'Events can include orders, leads, service requests, tasks, purchase-approval requests, and overdue reminders where the relevant Odoo modules and event logic are available. The selected events are mapped to configured Slack channels or recipients.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use a Slack app for messages and interactive controls together with Odoo automation or event logic and API access. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          question: 'Can configured approval actions be triggered from Slack?',
+          answer:
+            'Yes, where the Odoo approval workflow, permissions, Slack interaction, and callback path are configured to support the action. A Slack message can present selected details and interactive controls, while the resulting action is validated and applied through the configured Odoo workflow. More complex approval logic is reviewed during discovery.',
+        },
+        {
+          question: 'Does Odoo already have Discuss?',
+          answer:
+            'Yes. Odoo includes Discuss. A Slack integration is relevant when the team already works in Slack and needs selected Odoo events or actions surfaced there instead of relying on another communication interface.',
+        },
+        {
+          question: 'Do we own the setup and any custom code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract, while Slack and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.',
+        },
+        {
+          question: 'How do Orlando teams get started?',
+          answer:
+            'We start with a discovery call about the Odoo events, reminders, approval actions, Slack channels, and Odoo version and edition in scope. We then test representative notifications and interactive actions in a separate Slack workspace or test setup before rollout. We work with companies across Central Florida, and on-site sessions can be arranged.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Slack and Odoo in Orlando',
+      description:
+        'Tell us which Odoo events your team needs to see and which actions should be available in Slack. We will scope the integration around your workflow.',
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Slack Integration · Tampa',
+      badge: 'Odoo × Slack Integration · Tampa',
+      heading: 'Odoo Slack Integration in Tampa',
+      description:
+        'Sales, warehouse, and purchasing teams may work in Slack while confirmed orders, inventory events, quotes, leads, and approvals are recorded in Odoo. Syntecho configures Odoo Slack integration in Tampa so selected events can be routed to the appropriate channels or users according to the timing, recipient, permission, and workflow rules defined for your operation.',
+      bullets: [
+        'Selected confirmed orders posted to the warehouse channel with the relevant shipping-cutoff or ship-by context',
+        'Low-stock events from configured Odoo inventory or reordering rules routed to purchasing',
+        'Selected quote and lead updates routed to the mapped Slack user or channel responsible for the account',
+      ],
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+      ctaMicrocopy: 'Alerts · Approvals · Channels',
+      trustStats: [
+        { value: 'Event Alerts', label: 'Odoo → Slack Channels', valueClassName: 'text-base md:text-lg' },
+        { value: 'Slack Actions', label: 'Configured Approval Callbacks', valueClassName: 'text-base md:text-lg' },
+        { value: 'Routed by Channel', label: 'Right Alert, Right Place', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Slack Odoo integration in Tampa for sales, warehouse, and purchasing teams, configured around selected events, recipients, timing rules, direct messages, reminders, and approval actions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and Slack so selected order, inventory, quote, lead, reminder, and approval events can follow the channel, recipient, timing, permission, and callback rules defined for your team.',
+    painPoints: {
+      title: 'When Odoo Events Never Reach the Team',
+      description:
+        'Think of a Tampa distributor of restaurant supplies. Sales reps confirm orders in Odoo throughout the day, while the warehouse works from pick lists and a shared Slack channel. Without an integration, the warehouse may not see a newly confirmed order until a later check, purchasing may learn about low inventory through a manual report, and account reps may need to check Odoo separately for quote or lead changes.',
+      items: [
+        {
+          title: 'Events are missed.',
+          description:
+            'A confirmed order may remain unnoticed until the warehouse checks Odoo or prints another batch.',
+        },
+        {
+          title: 'Repeated checking.',
+          description:
+            'A supervisor may refresh Odoo frequently around shipping cutoffs to catch new orders or status changes.',
+        },
+        {
+          title: 'Approvals are delayed.',
+          description:
+            'Orders that require a configured approval or credit-related review may wait when the responsible manager is away from Odoo.',
+        },
+        {
+          title: 'Email alerts are easy to miss.',
+          description:
+            'Reorder, quote, or other Odoo notifications may be mixed with other email and require separate monitoring.',
+        },
+      ],
+      footer:
+        'The integration can route selected Odoo events to the configured channel or user responsible for them, with timing rules based on operational cutoffs where required.',
+    },
+    businessServices: odooSlackCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Built Around Your Cutoffs',
+          description:
+            'We review operational cutoffs and define alert timing, routing, and escalation rules around the events that require attention.',
+        },
+        {
+          title: 'Slack App and Odoo Rules',
+          description:
+            'The integration can use Odoo automation or event logic to determine when a Slack message is sent, with a Slack app presenting Block Kit messages and interactive controls. Interactive actions require a callback path that can reach the configured Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          title: 'Ready Module First',
+          description:
+            'Odoo includes Discuss, and third-party Slack modules may also be available. We review whether an existing module covers part of the required workflow for the Odoo version and edition in use before extending or building a connector.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Slack and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative notifications, direct messages, routing rules, and interactive actions tested in a separate Slack workspace or test setup before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the Odoo events, recipients, shipping cutoffs, reminders, approval actions, Slack user or channel requirements, and the Odoo version and edition in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define event triggers, recipient and channel mapping, timing rules, direct-message behavior, message content, interactive actions, callbacks, and the Odoo workflow behind each action. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the Slack app and Odoo event logic against a test Slack workspace or app setup and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative order, inventory, quote, lead, routing, direct-message, reminder, and interactive-action scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review message volume, routing, user mapping, callback behavior, and the integration after relevant Slack or Odoo changes, then make configuration adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'Slack Side',
+          items: [
+            'Slack app with bot access',
+            'Block Kit messages and interactive controls',
+            'Direct messages where the app and workspace permissions allow them',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Automation or event rules depending on version and edition',
+            'Sales',
+            'Inventory with configured reordering logic where used',
+            'Purchase',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Event triggers',
+            'Timing conditions',
+            'User and channel mapping',
+            'Direct-message routing',
+            'Interactive callbacks',
+            'Workflow-specific update rules',
+          ],
+        },
+        {
+          label: 'Editions',
+          items: [
+            'Slack Free or paid plans',
+            'Odoo Community or Enterprise, with available app, messaging, automation, and approval capabilities dependent on plan, version, edition, and configuration',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does an Odoo and Slack connection do?',
+          answer:
+            'The integration can post selected Odoo events to configured Slack channels or mapped users and allow supported interactive actions to call back into the relevant Odoo workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which Odoo events can be sent?',
+          answer:
+            'Events can include confirmed orders, accepted quotes, leads, low-inventory conditions, late receipts, approval requests, and other configured events where the relevant Odoo modules and event logic are available. The selected events are mapped to the appropriate channel or recipient.',
+        },
+        {
+          question: 'How is it set up?',
+          answer:
+            'The integration can use a Slack app for messages and interactive controls together with Odoo automation or event logic and API access. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          question: 'Can alerts go to one person instead of a channel?',
+          answer:
+            'Yes, where the Odoo user and Slack account can be matched using an available identifier and the Slack app has permission to send the message. Account-specific events can then be routed to a mapped user, while warehouse or purchasing events can go to shared channels.',
+        },
+        {
+          question: 'Does Odoo already have Discuss?',
+          answer:
+            'Yes. Odoo includes Discuss. A Slack integration is relevant when sales, warehouse, or purchasing teams already work in Slack and need selected Odoo events or actions surfaced there.',
+        },
+        {
+          question: 'Is the setup ours?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract, while Slack and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.',
+        },
+        {
+          question: 'How do Tampa teams get started?',
+          answer:
+            'We start with a discovery call about the Odoo events, recipients, shipping cutoffs, reminders, approval actions, Slack user or channel requirements, and the Odoo version and edition in scope. We then test representative notifications, direct messages, routing rules, and interactive actions in a separate Slack workspace or test setup before rollout. We work with companies across Tampa Bay, and on-site sessions can be arranged.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Slack and Odoo in Tampa',
+      description:
+        'Tell us which Odoo events each team needs, which users or channels should receive them, and when your shipping cutoffs fall. We will scope the integration around your workflow.',
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Slack Integration · Raleigh',
+      badge: 'Odoo × Slack Integration · Raleigh',
+      heading: 'Odoo Slack Integration in Raleigh',
+      description:
+        'Project teams may plan work, tasks, deadlines, and timesheets in Odoo while coordinating day to day in Slack. Syntecho configures Odoo Slack integration in Raleigh so selected project events can be routed to mapped Slack channels or digests according to the project, permission, timing, and workflow rules defined for your team.',
+      bullets: [
+        'Project-to-channel mapping, with channel creation available where Slack permissions and the configured workflow support it',
+        'Selected task assignments, stage changes, and deadline updates posted to the mapped project channel',
+        'Scheduled digests available for routine project events according to configured timing rules',
+      ],
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+      ctaMicrocopy: 'Alerts · Approvals · Channels',
+      trustStats: [
+        { value: 'Event Alerts', label: 'Odoo → Slack Channels', valueClassName: 'text-base md:text-lg' },
+        { value: 'Slack Actions', label: 'Configured Approval Callbacks', valueClassName: 'text-base md:text-lg' },
+        { value: 'Routed by Channel', label: 'Right Alert, Right Place', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Slack Odoo integration in Raleigh for firms managing multiple projects, configured around project-to-channel mapping, selected events, digests, reminders, and approval actions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and Slack so selected project events, digests, reminders, budget or timesheet conditions, and approval actions can follow the project, channel, permission, timing, and workflow rules defined for your team.',
+    painPoints: {
+      title: 'When Odoo Events Never Reach the Team',
+      description:
+        'Take a Raleigh engineering consultancy managing many client projects in Odoo Project while the team coordinates in Slack. Without an integration, project channels may be created and maintained separately, task assignments or deadline changes may not be reflected in Slack, and project managers may need to open Odoo reports to review timesheet or budget-related conditions. Broad email notifications can also create more noise than useful project context.',
+      items: [
+        {
+          title: 'Project events are missed.',
+          description:
+            'A task assignment or change may remain unnoticed until the assignee checks Odoo.',
+        },
+        {
+          title: 'Repeated checking.',
+          description:
+            'Project managers may open Odoo frequently to review task, stage, deadline, or timesheet changes.',
+        },
+        {
+          title: 'Approvals are delayed.',
+          description:
+            'Extra hours, change requests, or other configured approvals may wait until the responsible manager reviews them.',
+        },
+        {
+          title: 'Email alerts create noise.',
+          description:
+            'Routine project notifications can be mixed with other email and may be filtered or ignored.',
+        },
+      ],
+      footer:
+        'The integration can map Odoo projects to Slack channels, route selected project events to those channels, and collect routine changes into scheduled digests according to configured rules.',
+    },
+    businessServices: odooSlackCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Digest or Instant',
+          description:
+            'We define which project events should create individual Slack messages and which can be collected into a scheduled digest, with timing configured by event type.',
+        },
+        {
+          title: 'Client Channels Kept Separate',
+          description:
+            'Where client-facing or shared Slack channels are used, routing rules can keep internal project data such as hours or budget-related information within designated internal channels.',
+        },
+        {
+          title: "Built on the Platforms' APIs",
+          description:
+            'The integration can use a Slack app to post messages and create channels where its permissions allow, while Odoo automation, scheduled actions, or project event logic supply the configured events. Where Discuss or an existing Slack module covers part of the required workflow, we can use or extend that approach.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Slack and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative project channels, notifications, digests, and interactive actions tested before broader rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the project events, channel structure, digest needs, timesheet or budget conditions, approval actions, Slack permissions, and the Odoo version and edition in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define project-to-channel mapping, individual-message versus digest rules, internal and client-facing routing, reminders, interactive actions, callbacks, and the Odoo workflow behind each action. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the Slack app and Odoo project event logic against a test Slack workspace or app setup and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative project-channel mapping, task and deadline events, digests, reminders, and configured interactive actions before broader rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review message volume, digest content, routing, channel mapping, callback behavior, and the integration after relevant Slack or Odoo changes, then make configuration adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'Slack Side',
+          items: [
+            'Slack app with channel and messaging capabilities where permitted',
+            'Block Kit messages',
+            'Interactive controls where the workflow requires them',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Project',
+            'Timesheets where available and configured',
+            'Automation or event rules',
+            'Scheduled actions',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Project-to-channel mapping',
+            'Event filtering',
+            'Digest scheduling',
+            'Internal or client-facing routing rules',
+            'Interactive callbacks',
+            'Workflow-specific update logic',
+          ],
+        },
+        {
+          label: 'Editions',
+          items: [
+            'Slack Free or paid plans',
+            'Odoo Community or Enterprise, with available channel, Slack Connect, timesheet, automation, and approval capabilities dependent on plan, version, edition, permissions, and configuration',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does linking Odoo with Slack do for project teams?',
+          answer:
+            'The integration can route selected Odoo project events, such as task assignments, stage changes, or deadline updates, to mapped Slack channels and allow supported interactive actions to call back into the relevant Odoo workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which Odoo events can reach Slack?',
+          answer:
+            'Events can include task assignments, stage changes, deadline updates, approval requests, and timesheet- or budget-related conditions where the relevant Odoo data and rules are available. The selected events are assigned to individual messages, digests, or reminders according to the configured routing.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use a Slack app for channel and messaging actions where permitted, while Odoo automation, scheduled actions, or project event logic supply the configured events. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          question: 'Can updates come as a daily summary?',
+          answer:
+            'Yes. Selected events can create individual Slack messages, while routine project events can be collected into a scheduled digest. The event groups and digest timing are defined during configuration.',
+        },
+        {
+          question: 'Does Odoo already have Discuss?',
+          answer:
+            'Yes. Odoo includes Discuss. A Slack integration is relevant when the team already works in Slack and needs selected Odoo project events, digests, or actions surfaced there. Client-facing or shared channels are handled according to the Slack plan, permissions, and routing rules in scope.',
+        },
+        {
+          question: 'Do we own the setup and any custom code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract, while Slack and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.',
+        },
+        {
+          question: 'How do Raleigh firms get started?',
+          answer:
+            'We start with a discovery call about the project events, channel structure, digest needs, timesheet or budget conditions, approval actions, Slack permissions, and the Odoo version and edition in scope. We then test representative project-channel mapping, notifications, digests, and interactive actions before broader rollout. We work with companies across the Research Triangle, and on-site sessions can be arranged.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Slack and Odoo in Raleigh',
+      description:
+        'Tell us how many projects you run, how your Slack channels are organized, and which Odoo events or digests the team needs. We will scope the integration around your workflow.',
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Slack Integration · Nashville',
+      badge: 'Odoo × Slack Integration · Nashville',
+      heading: 'Odoo Slack Integration in Nashville',
+      description:
+        'Support teams may manage tickets, priorities, SLA rules, and follow-up in Odoo while engineers coordinate in Slack. Syntecho configures Odoo Slack integration in Nashville so selected ticket and SLA events can be routed to the appropriate Slack channels or recipients, with supported thread or approval actions sent back to Odoo where the configured workflow allows them.',
+      bullets: [
+        'Selected high-priority or urgent ticket events posted to configured support channels',
+        'SLA warnings and after-hours escalation events routed according to configured priority, timing, and recipient rules',
+        'Selected Slack thread replies appended to the related Odoo ticket where message mapping and callback rules support it',
+      ],
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+      ctaMicrocopy: 'Alerts · Approvals · Channels',
+      trustStats: [
+        { value: 'Event Alerts', label: 'Odoo → Slack Channels', valueClassName: 'text-base md:text-lg' },
+        { value: 'Slack Actions', label: 'Configured Approval Callbacks', valueClassName: 'text-base md:text-lg' },
+        { value: 'Routed by Channel', label: 'Right Alert, Right Place', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Slack Odoo integration in Nashville for support desks working with response-time and escalation rules, configured around ticket priority, routing, reminders, thread handling, and approval actions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and Slack so selected ticket, SLA, escalation, reminder, thread, and approval events can follow the priority, channel, recipient, timing, permission, and workflow rules defined for your support process.',
+    painPoints: {
+      title: 'When Odoo Events Never Reach the Team',
+      description:
+        'Consider a Nashville managed IT services company that uses Odoo Helpdesk for support while engineers coordinate in Slack. Without an integration, high-priority tickets may remain visible only in Odoo, after-hours cases may rely on manual monitoring, and troubleshooting discussed in Slack may not be reflected on the related ticket. Out-of-scope work or on-site visits may also follow a separate approval process.',
+      items: [
+        {
+          title: 'Ticket events are missed.',
+          description:
+            'A high-priority case may remain unnoticed until someone checks Odoo.',
+        },
+        {
+          title: 'Repeated checking.',
+          description:
+            'Team leads may keep the Helpdesk queue open or refresh it frequently to catch priority changes.',
+        },
+        {
+          title: 'Approvals are delayed.',
+          description:
+            'Out-of-scope work or other configured exceptions may wait until the responsible manager reviews them.',
+        },
+        {
+          title: 'Email alerts are easy to miss.',
+          description:
+            'SLA or ticket notifications can be mixed with other email and require separate monitoring.',
+        },
+      ],
+      footer:
+        'The integration can route selected ticket and SLA events to configured Slack channels or recipients and append selected thread replies to the related Odoo ticket where the message and workflow rules support it.',
+    },
+    businessServices: odooSlackCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Escalation You Define',
+          description:
+            'We define which ticket priorities and SLA conditions create Slack messages, which channels or recipients receive them, and how after-hours routing works for the support process in scope.',
+        },
+        {
+          title: 'History Stays on the Ticket',
+          description:
+            'Selected Slack thread replies can be appended to the related Odoo ticket where the Events API, message mapping, permissions, and callback flow are configured to support that history.',
+        },
+        {
+          title: 'Discuss First, Then Slack',
+          description:
+            'Odoo includes Discuss, and third-party Slack modules may also be available. We review whether an existing module covers part of the required support workflow before extending or building a connector.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Slack and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative ticket, SLA, escalation, thread, and approval scenarios tested before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the Helpdesk teams, ticket priorities, SLA policies where used, after-hours routing, approval actions, Slack channel or recipient requirements, and the Odoo version and edition in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define event triggers, priority and SLA routing, after-hours recipient rules, message content, thread mapping, interactive actions, callbacks, and the Odoo workflow behind each action. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the Slack app and Odoo support event logic against a test Slack workspace or app setup and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative ticket-priority, SLA, escalation, thread-reply, routing, and configured approval scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review thresholds, routing, thread mapping, callback behavior, and the integration after relevant Slack or Odoo changes, then make configuration adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'Slack Side',
+          items: [
+            'Slack app with Block Kit messages and Events API subscriptions for thread events where required',
+            'Subject to workspace permissions and app configuration',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Helpdesk and SLA capabilities where available in the selected Odoo edition and version',
+            'Automation or event rules',
+            'Chatter',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Ticket-priority filtering',
+            'Channel and recipient routing',
+            'SLA and escalation rules',
+            'Thread-to-ticket mapping',
+            'Interactive callbacks',
+            'Workflow-specific update logic',
+          ],
+        },
+        {
+          label: 'Editions',
+          items: [
+            'Slack Free or paid plans',
+            'Odoo edition and version appropriate to the Helpdesk, SLA, automation, and chatter capabilities required by the workflow',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does an Odoo and Slack link do for support teams?',
+          answer:
+            'The integration can route selected high-priority ticket and SLA events from Odoo to configured Slack channels or recipients and append selected thread replies to the related ticket where the message mapping, permissions, and callback flow support it. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which events can be sent?',
+          answer:
+            'Events can include high-priority tickets, SLA or deadline conditions, approval requests for extra work, and other configured support events where the relevant Odoo data and rules are available. The selected events are mapped to configured channels or recipients.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use a Slack app for messages and Events API subscriptions for selected thread events, together with Odoo automation or event logic and API access. Interactive or thread-to-ticket actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          question: 'Can after-hours tickets follow on-call routing rules?',
+          answer:
+            'Yes, where the support workflow has an available on-call schedule or recipient mapping. Routing rules can use priority, timing, and the configured schedule or recipient data to select the appropriate Slack channel or user.',
+        },
+        {
+          question: 'Does Odoo already have Discuss?',
+          answer:
+            'Yes. Odoo includes Discuss. A Slack integration is relevant when engineers already coordinate in Slack and need selected Odoo support events, thread actions, or escalations surfaced there.',
+        },
+        {
+          question: 'Who owns the setup?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract, while Slack and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.',
+        },
+        {
+          question: 'How do Nashville teams get started?',
+          answer:
+            'We start with a discovery call about the Helpdesk setup, ticket priorities, SLA policies where used, after-hours routing, approval actions, Slack channels or recipients, and the Odoo version and edition in scope. We then test representative ticket, SLA, escalation, thread, and approval scenarios before rollout. We work with companies across Middle Tennessee, and on-site sessions can be arranged.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Slack and Odoo in Nashville',
+      description:
+        'Tell us how your support desk is organized, which ticket or SLA events matter, and how after-hours routing works. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × Slack Integration · West Palm Beach',
+      badge: 'Odoo × Slack Integration · West Palm Beach',
+      heading: 'Odoo Slack Integration in West Palm Beach',
+      description:
+        'Website inquiries may enter Odoo CRM while sales reps spend much of the day working from Slack on their phones. Syntecho configures Odoo Slack integration in West Palm Beach so selected lead, reminder, deal-stage, handoff, and approval events can be routed to configured Slack channels or users, with supported actions sent back to Odoo through the defined workflow.',
+      bullets: [
+        'Selected new-lead events from Odoo CRM posted to configured Slack channels or users',
+        'A configured Claim action that requests lead assignment in Odoo and returns the current assignment result',
+        'Configured reminders for untouched leads and won-deal notifications routed to the relevant sales or operations recipients',
+      ],
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+      ctaMicrocopy: 'Alerts · Approvals · Channels',
+      trustStats: [
+        { value: 'Event Alerts', label: 'Odoo → Slack Channels', valueClassName: 'text-base md:text-lg' },
+        { value: 'Slack Actions', label: 'Configured Claim & Approval Callbacks', valueClassName: 'text-base md:text-lg' },
+        { value: 'Routed by Channel', label: 'Right Alert, Right Place', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'Slack Odoo integration in West Palm Beach for sales teams working across mobile and desktop, configured around lead routing, assignment, reminders, won-deal handoff, and approval actions, with support after rollout.',
+    },
+    trustLine:
+      'We connect Odoo and Slack so selected lead, reminder, deal-stage, handoff, and approval events can follow the channel, recipient, permission, timing, and workflow rules defined for your sales process.',
+    painPoints: {
+      title: 'When Odoo Events Never Reach the Team',
+      description:
+        'Picture a West Palm Beach company that installs impact windows and doors. Quote requests from the website enter Odoo CRM while sales reps spend much of the day visiting customers and checking Slack between appointments. Without an integration, a new lead may wait for manual assignment, reps may need to open Odoo to see which leads are still unassigned, and operations may learn about a won deal through a separate handoff.',
+      items: [
+        {
+          title: 'Lead events are missed.',
+          description:
+            'New inquiries may remain unassigned until someone checks the Odoo pipeline.',
+        },
+        {
+          title: 'Repeated checking.',
+          description:
+            'A sales manager may open or refresh Odoo CRM frequently to review new inquiries and assignment status.',
+        },
+        {
+          title: 'Approvals are delayed.',
+          description:
+            'Discount requests or other configured sales exceptions may wait until the responsible manager reviews them.',
+        },
+        {
+          title: 'Email alerts are easy to miss.',
+          description:
+            'Lead-assignment or follow-up notifications can be mixed with other email and require separate monitoring.',
+        },
+      ],
+      footer:
+        'The integration can route selected lead events to the configured sales channel or users, allow a supported Claim action to request assignment in Odoo, and notify operations about won deals according to the defined routing rules.',
+    },
+    businessServices: odooSlackCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Speed to Lead',
+          description:
+            'We define which lead events should create Slack messages, which channels or users receive them, and how the Claim action should behave when more than one rep may respond.',
+        },
+        {
+          title: 'Rules You Set',
+          description:
+            'We configure reminder intervals and supported approval conditions around the lead-assignment and sales rules already defined for the Odoo workflow in scope.',
+        },
+        {
+          title: "Slack App on Odoo's API",
+          description:
+            'The integration can use a Slack app with Block Kit messages and interactive Claim or approval controls, while Odoo automation or event logic supplies the configured events. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service. Where Discuss or an existing Slack module covers part of the workflow, we can use or extend that approach.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. Slack and Odoo subscriptions or licenses remain yours with each vendor, and we support the setup after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative lead, assignment, reminder, won-deal, and approval scenarios tested before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review lead sources, current assignment rules, reminder needs, won-deal handoff, approval actions, Slack channels or users, and the Odoo version and edition in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define lead-event triggers, channel and user routing, Claim behavior, duplicate-claim handling, reminder timing, approval callbacks, and the Odoo workflow behind each action. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the Slack app and Odoo CRM event logic against a test Slack workspace or app setup and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative lead creation, routing, Claim, duplicate-claim, reminder, won-deal, and approval scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review routing, reminder timing, assignment behavior, callback handling, and the integration after relevant Slack or Odoo changes, then make configuration adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'Slack Side',
+          items: [
+            'Slack app with Block Kit messages and interactive Claim or approval controls',
+            'Direct messages where the app and workspace permissions allow them',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'CRM with lead assignment and automation or event rules depending on version and edition',
+            'Sales where used',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Lead-event triggers',
+            'Channel and user mapping',
+            'Claim handling',
+            'Duplicate-claim validation',
+            'Reminder timing',
+            'Won-deal routing',
+            'Interactive callbacks',
+            'Workflow-specific update rules',
+          ],
+        },
+        {
+          label: 'Editions',
+          items: [
+            'Slack Free or paid plans',
+            'Odoo Community or Enterprise, with available messaging, automation, CRM assignment, and approval capabilities dependent on plan, version, edition, permissions, and configuration',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does connecting Odoo and Slack do for a sales team?',
+          answer:
+            'The integration can route selected Odoo CRM and sales events to configured Slack channels or users and allow supported Claim or approval actions to call back into the relevant Odoo workflow. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which events can be sent to Slack?',
+          answer:
+            'Events can include new leads, untouched-lead reminders, discount approval requests, won deals, and other configured CRM or sales events where the relevant Odoo data and rules are available. The selected events are mapped to configured channels or users.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use a Slack app for messages and interactive controls together with Odoo automation or event logic and API access. Interactive actions require a callback path that can reach the Odoo workflow directly or through an intermediary service.',
+        },
+        {
+          question: 'What happens if two reps tap Claim at once?',
+          answer:
+            'Where Claim is configured with assignment validation, Odoo checks the current lead state before applying the requested assignment. If the lead has already been assigned, a later Claim request can return the current assignment instead of overwriting it.',
+        },
+        {
+          question: 'Does Odoo already have Discuss?',
+          answer:
+            'Yes. Odoo includes Discuss. A Slack integration is relevant when sales reps already work in Slack and need selected Odoo CRM events or actions surfaced there.',
+        },
+        {
+          question: 'Who owns the setup and code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract, while Slack and Odoo subscriptions or licenses, including Enterprise where applicable, remain yours with each vendor.',
+        },
+        {
+          question: 'How do West Palm Beach teams get started?',
+          answer:
+            'We start with a discovery call about lead sources, assignment rules, reminder needs, won-deal handoff, approval actions, Slack channels or users, and the Odoo version and edition in scope. We then test representative lead, Claim, reminder, handoff, and approval scenarios before rollout. We work with companies across South Florida, and on-site sessions can be arranged.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect Slack and Odoo in West Palm Beach',
+      description:
+        'Tell us where your leads come from, how they are assigned today, and which Slack channels or users should receive the relevant events. We will scope the integration around your Odoo setup.',
+      ctaLabel: 'Talk to Us About Your Slack + Odoo Setup',
+    },
+  }),
+}
+
+function odooWoocommerceCityServices(
+  citySlug: string,
+  cityName: string,
+): OdooIntegrationPageConfig['businessServices'] {
+  return {
+    title: `Odoo Ecommerce & Retail Integrations in ${cityName}`,
+    description:
+      `Beyond Odoo WooCommerce integration - the ecommerce, marketing, storefront, and Odoo development services that help ${cityName} businesses connect online sales with inventory, customers, and everyday operations.`,
+    items: [
+      {
+        title: 'Odoo Integration',
+        description:
+          'Connect Odoo with ecommerce, CRM, marketing, accounting, productivity, and enterprise platforms.',
+        href: `/odoo-integration/${citySlug}`,
+        icon: Database,
+      },
+      {
+        title: 'Odoo Development',
+        description:
+          'Customize Odoo modules, workflows, dashboards, and business processes around ecommerce requirements.',
+        href: `/odoo-development/${citySlug}`,
+        icon: Building2,
+      },
+      {
+        title: 'Odoo Shopify Integration',
+        description:
+          'Synchronize Shopify products, customers, orders, inventory, and fulfillment processes with Odoo.',
+        href: `/odoo-integration/shopify/${citySlug}`,
+        icon: Cloud,
+      },
+      {
+        title: 'Odoo Magento Integration',
+        description:
+          'Connect Magento storefront data with Odoo sales, inventory, accounting, and delivery workflows.',
+        href: `/odoo-integration/magento/${citySlug}`,
+        icon: ShieldCheck,
+      },
+      {
+        title: 'Odoo Klaviyo Integration',
+        description:
+          'Synchronize customer profiles, purchases, segments, and marketing activity between Klaviyo and Odoo.',
+        href: `/odoo-integration/klaviyo/${citySlug}`,
+        icon: Users,
+      },
+      {
+        title: 'Ecommerce Software Development',
+        description:
+          'Build connected ecommerce platforms, customer experiences, and operational systems for digital commerce.',
+        href: `/ecommerce-software-development/${citySlug}`,
+        icon: Briefcase,
+      },
+    ],
+  }
+}
+
+export const odooIntegrationWoocommerceCityPages = {
+  orlando: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × WooCommerce Integration · Orlando',
+      badge: 'Odoo × WooCommerce Integration · Orlando',
+      heading: 'Odoo WooCommerce Integration in Orlando',
+      description:
+        'WooCommerce stores may collect personalization, add-on, or variation data that also needs to reach Odoo for order handling and production. Syntecho configures Odoo WooCommerce integration in Orlando so selected catalog, inventory, customer, order, personalization, fulfillment, and tracking data can move between the systems according to the source-of-truth, field-mapping, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Products and variations published from Odoo to WooCommerce where Odoo is the catalog source',
+        'WooCommerce orders mapped to Odoo with supported personalization or add-on fields where the active plugin exposes them',
+        'Inventory and fulfillment updates exchanged according to configured direction and timing rules',
+      ],
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → WooCommerce', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Updates', label: 'Configured Direction & Timing', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'WooCommerce Odoo integration in Orlando for WordPress stores that rely on plugins and custom order fields, configured around the data structures your store actually uses, with support after rollout.',
+    },
+    trustLine:
+      'We connect WooCommerce and Odoo so catalog, variation, inventory, customer, order, personalization, fulfillment, and tracking data can follow the source-of-truth, field-mapping, direction, and timing rules defined for your store.',
+    painPoints: {
+      title: 'When WooCommerce and Odoo Do not Talk',
+      description:
+        'Picture a medical uniform supplier selling scrubs and lab coats through WooCommerce, with embroidery options collected at checkout through a product add-ons plugin while production and invoicing are handled in Odoo. Without an integration, orders and personalization details may be copied into Odoo manually, while website inventory can be updated separately from the inventory state in Odoo.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'WooCommerce can show sellable quantities that no longer match the inventory state in Odoo.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'WooCommerce orders and personalization details may need to be copied into Odoo manually.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, variations, colors, or sizes can diverge when they are managed separately in Odoo and WooCommerce.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Shipment status and tracking may require separate manual updates when they do not flow back to WooCommerce.',
+        },
+      ],
+      footer:
+        'To integrate Odoo with WooCommerce in Orlando, we start with the WordPress and WooCommerce plugins in use, then map supported add-on or custom fields into the appropriate Odoo order data where the plugin and API structure expose them.',
+    },
+    businessServices: odooWoocommerceCityServices('orlando', 'Orlando'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Plugins Reviewed First',
+          description:
+            'Shipping, product add-on, and other WooCommerce plugins can change the order data structure. We review the active plugins and the fields they expose before defining the mapping to Odoo.',
+        },
+        {
+          title: 'On the WooCommerce REST API',
+          description:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it.',
+        },
+        {
+          title: 'Fitted to Your Hosting',
+          description:
+            'WordPress hosting, caching, WooCommerce configuration, and installed plugins can affect webhook delivery and connector behavior. We review the store environment together with the Odoo version and edition before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses remain governed by your agreements with the relevant providers, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative catalog, personalization, order, inventory, and fulfillment scenarios tested in a staging or test setup before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the WordPress and WooCommerce versions, active plugins, custom or add-on fields, Odoo version and edition, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define field ownership, product and variation mapping, add-on or custom field mapping, inventory direction, customer matching, order handling, and fulfillment rules. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the selected connector approach against a staging or test WooCommerce store and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative product, variation, personalization, order, inventory, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review the integration after relevant WooCommerce, WordPress, plugin, connector, or Odoo changes and make configuration or mapping adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'WooCommerce Side',
+          items: [
+            'REST API and webhooks where applicable',
+            'Add-on or custom order data mapped from the fields exposed by the active plugins',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Sales',
+            'Inventory',
+            'Contacts',
+            'Manufacturing or work-order flows where used and supported',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Product and variation mapping',
+            'Plugin-specific add-on or custom field mapping',
+            'Inventory rules',
+            'Customer matching',
+            'Order mapping',
+            'Fulfillment or tracking updates where required',
+          ],
+        },
+        {
+          label: 'Environment',
+          items: [
+            'WordPress and WooCommerce versions',
+            'Hosting and plugin configuration',
+            'Odoo Community or Enterprise, with available features dependent on version, edition, plugins, and connector approach',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does connecting WooCommerce and Odoo do?',
+          answer:
+            'Connecting WooCommerce and Odoo can use Odoo as the source for catalog and sellable-inventory data, map WooCommerce orders and supported custom fields into Odoo, and return fulfillment or tracking updates according to configured source-of-truth, field-mapping, direction, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'What gets synced?',
+          answer:
+            'The integration can include products and variations, sellable-inventory updates, WooCommerce orders, supported add-on or custom fields, customer matching, and fulfillment or tracking updates back to WooCommerce.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it.',
+        },
+        {
+          question: 'Will it work with our WooCommerce and Odoo versions?',
+          answer:
+            'Compatibility depends on the WordPress and WooCommerce versions, hosting and caching setup, active plugins, fields exposed through the WooCommerce order structure or API, connector approach, and the Odoo version and edition. We confirm those constraints during discovery before defining the final scope.',
+        },
+        {
+          question: 'Our store has many plugins. Does that matter?',
+          answer:
+            'Yes. Shipping, product add-on, and other plugins can change how order data is stored or exposed. We review the active plugins and their available fields before defining which personalization or add-on data can be mapped to Odoo.',
+        },
+        {
+          question: 'Do we own the setup and any custom code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses, including Enterprise where applicable, remain governed by your agreements with the relevant providers.',
+        },
+        {
+          question: 'Do you work with Orlando stores?',
+          answer:
+            'Yes. We work with retailers and brands across Central Florida that use WooCommerce and Odoo. On-site sessions can be arranged. We start by reviewing the WordPress and WooCommerce setup, active plugins, custom fields, Odoo version and edition, and the data flows in scope, then test representative scenarios in a staging or test setup before rollout.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect WooCommerce and Odoo in Orlando',
+      description:
+        'Tell us about your WordPress and WooCommerce setup, the plugins and custom fields it uses, and your Odoo edition. We will scope the integration around the data flows your store requires.',
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+    },
+  }),
+  tampa: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × WooCommerce Integration · Tampa',
+      badge: 'Odoo × WooCommerce Integration · Tampa',
+      heading: 'Odoo WooCommerce Integration in Tampa',
+      description:
+        'WooCommerce stores may collect delivery dates, pickup times, or fulfillment methods through checkout plugins while Odoo manages sales and inventory workflows. Syntecho configures Odoo WooCommerce integration in Tampa so selected catalog, inventory, customer, order, delivery or pickup, fulfillment, and tracking data can move between the systems according to the source-of-truth, field-mapping, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Delivery or pickup slot data mapped to Odoo where the active checkout plugin exposes the required fields',
+        'Sellable quantities updated according to configured inventory, reservation, direction, and timing rules',
+        'WooCommerce order status updated from Odoo where the configured fulfillment workflow and status mapping support it',
+      ],
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → WooCommerce', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Updates', label: 'Configured Direction & Timing', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'WooCommerce Odoo integration in Tampa for stores offering local delivery or pickup, configured around checkout fields, inventory rules, order status, and fulfillment workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect WooCommerce and Odoo so catalog, inventory, customer, order, delivery or pickup, fulfillment, and tracking data can follow the source-of-truth, field-mapping, direction, and timing rules defined for your store.',
+    painPoints: {
+      title: 'When WooCommerce and Odoo Do not Talk',
+      description:
+        'Imagine a specialty seafood and provisions market that sells online through WooCommerce and uses a checkout plugin for delivery dates, time windows, or store pickup while purchasing and inventory are managed in Odoo. Without an integration, orders and selected slots may be re-entered manually, while website inventory can be updated separately from the inventory state in Odoo.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'WooCommerce can show sellable quantities that no longer match the inventory state in Odoo.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'WooCommerce orders and their delivery or pickup details may need to be copied into Odoo manually.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, daily specials, or prices can diverge when they are managed separately in Odoo and WooCommerce.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Ready-for-pickup, delivery, or tracking updates may require separate manual handling.',
+        },
+      ],
+      footer:
+        'To integrate Odoo with WooCommerce in Tampa for this type of store, we review the active delivery or pickup plugin and map its supported order fields to the appropriate Odoo date, order, or fulfillment fields where the selected Odoo workflow supports them.',
+    },
+    businessServices: odooWoocommerceCityServices('tampa', 'Tampa'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Slots That Mean Something',
+          description:
+            'Delivery-date and pickup plugins can store checkout selections in different order fields or metadata. We review the active plugin and define how its supported fields map to the relevant Odoo order or fulfillment data.',
+        },
+        {
+          title: 'On the WooCommerce REST API',
+          description:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. Where an existing connector module covers part of the required workflow and plugin setup, we can configure or extend it.',
+        },
+        {
+          title: 'Checked Against Your Site',
+          description:
+            'WordPress hosting, caching, WooCommerce configuration, and plugin versions can affect webhook delivery and connector behavior, while Odoo capabilities depend on version and edition. We confirm these constraints before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses remain governed by your agreements with the relevant providers, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative delivery, pickup, inventory, order, and fulfillment scenarios tested in a staging or test setup before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the WordPress and WooCommerce versions, hosting, active checkout and delivery plugins, exposed slot fields, Odoo version and edition, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define field ownership, product and pricing mapping, delivery or pickup field mapping, inventory direction, customer matching, order handling, and fulfillment or status rules. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the selected connector approach against a staging or test WooCommerce store and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative delivery, pickup, slot-field, inventory, order, fulfillment, and status scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review the integration after relevant WooCommerce, WordPress, plugin, connector, or Odoo changes and make configuration or mapping adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'WooCommerce Side',
+          items: [
+            'REST API and webhooks where applicable',
+            'Delivery or pickup data mapped from the order fields or metadata exposed by the active plugin',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Sales',
+            'Inventory',
+            'Purchase where used',
+            'Contacts',
+            'Relevant date or fulfillment fields where supported by the selected workflow',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Delivery or pickup field mapping',
+            'Inventory rules',
+            'Customer matching',
+            'Order mapping',
+            'Fulfillment or order-status updates where required',
+          ],
+        },
+        {
+          label: 'Environment',
+          items: [
+            'WordPress and WooCommerce versions',
+            'Hosting and plugin configuration',
+            'Odoo Community or Enterprise, with available features dependent on version, edition, plugins, and connector approach',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What changes once WooCommerce and Odoo are connected?',
+          answer:
+            'Connecting WooCommerce and Odoo can use Odoo as the source for catalog and sellable-inventory data, map WooCommerce orders and supported delivery or pickup fields into Odoo, and return configured fulfillment or status updates to the store. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which data is synced?',
+          answer:
+            'The integration can include products and pricing data, sellable-inventory updates, WooCommerce orders with supported delivery or pickup fields, customer matching, and configured fulfillment or order-status updates back to WooCommerce.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. Where an existing connector module covers part of the required workflow and plugin setup, we can configure or extend it.',
+        },
+        {
+          question: 'Can delivery dates and pickup times come across?',
+          answer:
+            'Yes, where the active delivery or pickup plugin exposes the required fields and the selected Odoo workflow has an appropriate target field or mapping. The exact approach depends on the plugin, its order-data structure, and the Odoo version and edition, so we confirm those details during discovery.',
+        },
+        {
+          question: 'Our store has many plugins. Does that matter?',
+          answer:
+            'Yes. Shipping, delivery, pickup, and other checkout plugins can change how order data is stored or exposed. We review the active plugins and their available fields before defining which data can be mapped to Odoo.',
+        },
+        {
+          question: 'Who owns the setup and code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses, including Enterprise where applicable, remain governed by your agreements with the relevant providers.',
+        },
+        {
+          question: 'Do you work with Tampa stores?',
+          answer:
+            'Yes. We work with shops and online sellers across Tampa Bay that use WooCommerce and Odoo. On-site sessions can be arranged. We start by reviewing the WordPress and WooCommerce setup, delivery or pickup plugins, exposed fields, Odoo version and edition, and the data flows in scope, then test representative scenarios in a staging or test setup before rollout.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect WooCommerce and Odoo in Tampa',
+      description:
+        'Tell us how customers choose delivery or pickup in your store, which plugins provide those fields, and which Odoo edition you run. We will scope the integration around the required data flows.',
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+    },
+  }),
+  raleigh: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × WooCommerce Integration · Raleigh',
+      badge: 'Odoo × WooCommerce Integration · Raleigh',
+      heading: 'Odoo WooCommerce Integration in Raleigh',
+      description:
+        'Businesses may run multiple WooCommerce storefronts while using one Odoo environment for sales, inventory, customers, and fulfillment. Syntecho configures Odoo WooCommerce integration in Raleigh so selected catalog, inventory, customer, order, store, fulfillment, and tracking data can move between the systems according to the source-of-truth, store-mapping, deduplication, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Multiple WooCommerce sites connected to one Odoo environment with store-specific mapping',
+        'Sellable quantities distributed to configured stores according to inventory source and timing rules',
+        'WooCommerce orders mapped to Odoo with the originating store identified',
+      ],
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → WooCommerce', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Updates', label: 'Multi-Store Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'WooCommerce Odoo integration in Raleigh for businesses with multiple storefronts, configured around store mapping, inventory rules, order origin, customer matching, and migration from existing connectors, with support after rollout.',
+    },
+    trustLine:
+      'We connect multiple WooCommerce stores to Odoo so catalog, inventory, customer, order, store, fulfillment, and tracking data can follow the source-of-truth, store-mapping, deduplication, direction, and timing rules defined for your setup.',
+    painPoints: {
+      title: 'When WooCommerce and Odoo Do not Talk',
+      description:
+        'Take a company that sells pet supplies through two WooCommerce sites, both fulfilled from a warehouse managed in Odoo. One storefront may rely on an older connector while another uses manual imports or exports. Without a consistent integration, the stores can follow different inventory timing, orders may be imported through different paths, and customer records can be created separately across storefronts.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'One storefront can show sellable quantities that no longer match the inventory state used by the other store or Odoo.',
+        },
+        {
+          title: 'Order handling differs by store.',
+          description:
+            'One storefront may use manual imports while another connector may create repeat records if its identifiers or retry behavior are not handled correctly.',
+        },
+        {
+          title: 'Catalog data is maintained multiple times.',
+          description:
+            'Shared products can diverge when they are edited separately in Odoo and each WooCommerce storefront.',
+        },
+        {
+          title: 'Fulfillment data is inconsistent.',
+          description:
+            'Shipment status or tracking may return to one storefront but require separate handling on another.',
+        },
+      ],
+      footer:
+        'To integrate Odoo with WooCommerce in Raleigh across multiple storefronts, we define store-specific identifiers and mappings, review existing connector records, and configure one integration approach for the stores in scope.',
+    },
+    businessServices: odooWoocommerceCityServices('raleigh', 'Raleigh'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'One Odoo, Many Stores',
+          description:
+            'We define how each WooCommerce storefront is identified in Odoo and how orders, reporting fields, catalog data, and inventory rules are separated or shared for the workflow in scope.',
+        },
+        {
+          title: 'Replacing Fragile Plugins',
+          description:
+            'When replacing an existing connector, we review previously transferred records and identifiers before cutover so the new integration can distinguish existing data from new transactions. The retirement sequence depends on the current plugin and store setup.',
+        },
+        {
+          title: 'Built on Documented APIs',
+          description:
+            'The integration can use the WooCommerce REST API and webhooks for each storefront together with Odoo API access. We review the WordPress, WooCommerce, plugin, and Odoo versions and configurations before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses remain governed by your agreements with the relevant providers, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative storefront, inventory, order, customer, and fulfillment scenarios tested in staging or test environments before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the WooCommerce storefronts in scope, their current connectors or manual processes, WordPress and WooCommerce versions, active plugins, Odoo version and edition, and the catalog, inventory, order, customer, and fulfillment flows. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define store identifiers, product and catalog rules, inventory ownership, order-origin tagging, duplicate checks, customer matching, existing-record matching, and fulfillment routing. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the selected connector approach against staging or test copies of the WooCommerce stores and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative multi-store catalog, inventory, order-origin, duplicate-check, customer-matching, fulfillment, and tracking scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review the integration after relevant WooCommerce, WordPress, plugin, connector, or Odoo changes and make configuration or mapping adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'WooCommerce Side',
+          items: [
+            'REST API access and webhooks where applicable',
+            'Configured separately for each storefront',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Sales',
+            'Inventory',
+            'Contacts',
+            'Store or channel identifiers configured using the fields available in the selected version and edition',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Store identification',
+            'Product and inventory mapping',
+            'Order-origin tagging',
+            'Duplicate checks',
+            'Customer matching',
+            'Fulfillment or tracking updates where required',
+          ],
+        },
+        {
+          label: 'Environment',
+          items: [
+            'WordPress and WooCommerce versions',
+            'Hosting and plugin configuration for each storefront',
+            'Odoo Community or Enterprise, with available features dependent on version, edition, plugins, and connector approach',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does connecting WooCommerce to Odoo do?',
+          answer:
+            'Connecting multiple WooCommerce stores to Odoo can use Odoo as the source for selected catalog and inventory data, map orders with an originating-store identifier, match customers according to configured rules, and return fulfillment or tracking updates to the relevant storefront. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'What is synced?',
+          answer:
+            'The integration can include products, sellable-inventory updates, orders with store identifiers, customer matching, and fulfillment or tracking updates returned to the originating storefront where required.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'Each WooCommerce storefront can use its own REST API access and webhooks where applicable, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it.',
+        },
+        {
+          question: 'Can several WooCommerce stores share one Odoo?',
+          answer:
+            'Yes. Multiple WooCommerce storefronts can be connected to one Odoo environment when each store has a defined identifier and mapping. Orders and reporting fields can remain store-specific, while inventory can follow the shared warehouse or source rules configured for the setup.',
+        },
+        {
+          question: 'We already have a sync plugin. Can we switch?',
+          answer:
+            'Usually, where the existing connector and records can be identified. We review orders and other records already transferred by the old plugin, define matching and duplicate-check rules, test the replacement in staging or a test setup, and plan the cutover sequence around the current WordPress and connector configuration.',
+        },
+        {
+          question: 'Who owns the configuration and code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses, including Enterprise where applicable, remain governed by your agreements with the relevant providers.',
+        },
+        {
+          question: 'Do you work with Raleigh businesses?',
+          answer:
+            'Yes. We work with retailers and brands across the Research Triangle that use WooCommerce and Odoo. On-site sessions can be arranged. We start by reviewing the storefronts, current connectors or manual processes, WordPress and WooCommerce versions, active plugins, Odoo version and edition, and the data flows in scope, then test representative scenarios in staging or test environments before rollout.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect WooCommerce and Odoo in Raleigh',
+      description:
+        'Tell us how many WooCommerce storefronts you run, how they exchange data with Odoo today, and which catalog, inventory, order, customer, or fulfillment flows need to be connected. We will scope the integration around your setup.',
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+    },
+  }),
+  nashville: buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × WooCommerce Integration · Nashville',
+      badge: 'Odoo × WooCommerce Integration · Nashville',
+      heading: 'Odoo WooCommerce Integration in Nashville',
+      description:
+        'Brands may take WooCommerce preorders while incoming purchase quantities, expected dates, sales orders, refunds, and returns are managed in Odoo. Syntecho configures Odoo WooCommerce integration in Nashville so selected catalog, on-hand and incoming-inventory context, customer, order, preorder, fulfillment, refund, and return data can move between the systems according to the source-of-truth, mapping, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Preorder availability derived from configured incoming purchase quantities where the selected WooCommerce setup supports the rule',
+        'Expected-date data mapped from Odoo purchasing to the storefront where the selected theme or plugin supports the display',
+        'Refund and return data mapped to Odoo, with inventory adjusted only through the configured return or receipt workflow',
+      ],
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → WooCommerce', valueClassName: 'text-base md:text-lg' },
+        { value: 'Preorder Inventory', label: 'Configured Incoming-Stock Rules', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'WooCommerce Odoo integration in Nashville for brands that sell ahead of incoming deliveries, configured around preorder rules, expected-date data, refund handling, and return workflows, with support after rollout.',
+    },
+    trustLine:
+      'We connect WooCommerce and Odoo so catalog, on-hand and incoming-inventory context, customer, order, preorder, fulfillment, refund, and return data can follow the source-of-truth, mapping, direction, and timing rules defined for your setup.',
+    painPoints: {
+      title: 'When WooCommerce and Odoo Do not Talk',
+      description:
+        'Consider a kitchenware brand that launches new cast-iron products through WooCommerce while purchasing and receiving are managed in Odoo. If backorders or preorders are handled separately from incoming purchase quantities, the storefront can accept more demand than the configured incoming supply. Expected dates may also be maintained manually, while refunds and physical returns can follow separate processes in WooCommerce and Odoo.',
+      items: [
+        {
+          title: 'Preorder availability drifts.',
+          description:
+            'The storefront can accept preorder demand that no longer matches the incoming quantities used by the Odoo workflow.',
+        },
+        {
+          title: 'Orders and refunds are re-entered.',
+          description:
+            'WooCommerce transactions may need to be copied into Odoo manually when the systems are not connected.',
+        },
+        {
+          title: 'Catalog data is maintained twice.',
+          description:
+            'Products, prices, and preorder-related fields can diverge when they are managed separately in Odoo and WooCommerce.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Shipment status and tracking for preorder items may require separate manual updates.',
+        },
+      ],
+      footer:
+        'To integrate Odoo with WooCommerce in Nashville for preorders, we define how selected incoming purchase quantities affect storefront availability, how expected-date data is exposed, and how preorder orders move through the configured Odoo fulfillment workflow when inventory becomes available.',
+    },
+    businessServices: odooWoocommerceCityServices('nashville', 'Nashville'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Preorders Within Limits',
+          description:
+            'We define how selected incoming purchase quantities can contribute to preorder availability, together with the WooCommerce backorder or preorder rules used by the storefront.',
+        },
+        {
+          title: 'Dates From Purchasing',
+          description:
+            'Where the storefront supports an expected-date field or display, selected purchasing dates from Odoo can be mapped to that field according to the configured product and purchase workflow.',
+        },
+        {
+          title: 'On the WooCommerce REST API',
+          description:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. We review the WordPress, WooCommerce, plugin, and Odoo versions and configurations before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses remain governed by your agreements with the relevant providers, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative preorder, incoming-supply, expected-date, fulfillment, refund, and return scenarios tested before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review the WooCommerce preorder or backorder setup, active plugins, incoming purchase workflow, expected-date fields, refund and return handling, Odoo version and edition, and the data flows in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define product and field ownership, preorder-availability rules, qualifying incoming quantities, expected-date mapping, order handling, refund mapping, and return or inventory-adjustment rules. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the selected connector approach against a staging or test WooCommerce store and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative preorder, incoming-purchase, expected-date, receipt, fulfillment, refund, return, and tracking scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review the integration after relevant WooCommerce, WordPress, plugin, connector, or Odoo changes and make configuration or mapping adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'WooCommerce Side',
+          items: [
+            'REST API and webhooks where applicable',
+            'Backorder or preorder settings and refund data mapped according to the active storefront configuration',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Purchase with available expected-date data',
+            'Inventory',
+            'Sales',
+            'Invoicing or Accounting for refund or credit-note workflows where used',
+            'Return operations where configured',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Preorder-availability rules using selected incoming quantities',
+            'Expected-date mapping',
+            'Order handling',
+            'Refund mapping',
+            'Return or inventory-update logic where required',
+          ],
+        },
+        {
+          label: 'Environment',
+          items: [
+            'WordPress and WooCommerce versions',
+            'Hosting and plugin configuration',
+            'Odoo Community or Enterprise, with available features dependent on version, edition, plugins, and connector approach',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What does linking WooCommerce with Odoo do?',
+          answer:
+            'Connecting WooCommerce and Odoo can map orders into Odoo, use selected on-hand and incoming inventory data in configured preorder-availability rules, and return fulfillment or tracking updates to the store. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'Which data is synced?',
+          answer:
+            'The integration can include products, on-hand inventory, selected incoming quantities, orders and supported preorder flows, customer matching, fulfillment or tracking updates, refund data, and return-related data where required.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use the WooCommerce REST API and webhooks together with Odoo API access. Where an existing connector module covers part of the required workflow and plugin setup, we can configure or extend it.',
+        },
+        {
+          question: 'Can preorder availability use incoming purchase quantities?',
+          answer:
+            'Yes, where the WooCommerce setup supports the required preorder or backorder rule. Selected incoming purchase quantities from Odoo can contribute to configured preorder availability, and expected-date data can be mapped to the storefront where the active plugin or theme exposes an appropriate field or display.',
+        },
+        {
+          question: 'Our store has many plugins. Does that matter?',
+          answer:
+            'Yes. Preorder, backorder, refund, and related plugins can change how order and product data is stored or exposed. We review the active plugins and their available fields before defining the mapping to Odoo.',
+        },
+        {
+          question: 'Do we own the setup and any custom code?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses, including Enterprise where applicable, remain governed by your agreements with the relevant providers.',
+        },
+        {
+          question: 'Do you work with Nashville brands?',
+          answer:
+            'Yes. We work with brands and retailers across Middle Tennessee that use WooCommerce and Odoo. On-site sessions can be arranged. We start by reviewing the preorder or backorder setup, active plugins, incoming purchase workflow, refund and return handling, Odoo version and edition, and the data flows in scope, then test representative scenarios in a staging or test setup before rollout.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect WooCommerce and Odoo in Nashville',
+      description:
+        'Tell us how you handle preorders today, which WooCommerce plugins are involved, and which Odoo edition you run. We will scope the integration around the required data flows.',
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+    },
+  }),
+  'west-palm-beach': buildPage({
+    hero: {
+      breadcrumbLabel: 'Odoo × WooCommerce Integration · West Palm Beach',
+      badge: 'Odoo × WooCommerce Integration · West Palm Beach',
+      heading: 'Odoo WooCommerce Integration in West Palm Beach',
+      description:
+        'Large WooCommerce catalogs can require frequent product, attribute, image, pricing, and inventory updates while Odoo remains the operational source for selected records. Syntecho configures Odoo WooCommerce integration in West Palm Beach so catalog, pricing, inventory, customer, order, fulfillment, and tracking data can move between the systems according to the source-of-truth, change-tracking, batch, direction, and timing rules defined for your setup.',
+      bullets: [
+        'Large product catalogs published from Odoo to WooCommerce using configured batch and field-mapping rules',
+        'WooCommerce selling-price updates derived from Odoo where the configured pricing rules define the relationship',
+        'WooCommerce orders mapped to Odoo with inventory updates returned according to configured rules',
+      ],
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+      ctaMicrocopy: 'Catalog · Stock · Orders',
+      trustStats: [
+        { value: 'Catalog Sync', label: 'Odoo → WooCommerce', valueClassName: 'text-base md:text-lg' },
+        { value: 'Inventory Updates', label: 'Configured Direction & Timing', valueClassName: 'text-base md:text-lg' },
+        { value: 'Orders to Odoo', label: 'Configured Flow', valueClassName: 'text-base md:text-lg' },
+      ],
+      trustSummary:
+        'WooCommerce Odoo integration in West Palm Beach for stores with large catalogs, configured around batch sizing, change tracking, hosting constraints, and the product and pricing fields in scope, with support after rollout.',
+    },
+    trustLine:
+      'We connect WooCommerce and Odoo so catalog, attributes, images, pricing, inventory, customer, order, fulfillment, and tracking data can follow the source-of-truth, change-tracking, batch, direction, and timing rules defined for your setup.',
+    painPoints: {
+      title: 'When WooCommerce and Odoo Do not Talk',
+      description:
+        'Picture a pool and spa supply distributor with a large parts catalog in Odoo and a WooCommerce store for contractors and homeowners. Supplier pricing may be updated in Odoo while storefront product and selling-price updates still depend on separate spreadsheet imports or plugins. Large imports can fail or complete only partially, while orders and inventory changes may also require separate manual handling.',
+      items: [
+        {
+          title: 'Inventory drifts.',
+          description:
+            'WooCommerce can show sellable quantities that no longer match the inventory state in Odoo.',
+        },
+        {
+          title: 'Orders are re-entered.',
+          description:
+            'WooCommerce orders may need to be entered into Odoo manually.',
+        },
+        {
+          title: 'Catalog and pricing data are maintained twice.',
+          description:
+            'Product or selling-price changes can require separate updates in Odoo and WooCommerce.',
+        },
+        {
+          title: 'Fulfillment data is out of sync.',
+          description:
+            'Shipment status and tracking may require separate manual updates when they do not flow back to WooCommerce.',
+        },
+      ],
+      footer:
+        'To integrate Odoo with WooCommerce in West Palm Beach for a large catalog, we define which records and fields need to be published, how changes are identified, and how update batches are sized and scheduled for the available hosting environment.',
+    },
+    businessServices: odooWoocommerceCityServices('west-palm-beach', 'West Palm Beach'),
+    differentiators: {
+      title: 'Why Work With Syntecho',
+      items: [
+        {
+          title: 'Change-Based Updates',
+          description:
+            'Where the required change data is available, the integration can identify selected records or fields that changed in Odoo and publish those updates without requiring a full catalog refresh each time.',
+        },
+        {
+          title: 'Batch Pacing',
+          description:
+            'WooCommerce runs on your hosting, so batch size, update frequency, image handling, and heavier catalog operations are configured around the capacity and behavior observed in the store environment.',
+        },
+        {
+          title: 'Documented APIs',
+          description:
+            'The integration can use the WooCommerce REST API, including batch operations where appropriate, and webhooks together with Odoo API access. We review the WordPress, WooCommerce, plugin, hosting, and Odoo versions and configurations before defining scope.',
+        },
+        {
+          title: 'Supported Setup',
+          description:
+            'Ownership of the configuration and any custom code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses remain governed by your agreements with the relevant providers, and we support the integration after rollout.',
+        },
+      ],
+    },
+    process: {
+      title: 'How We Work',
+      description:
+        'The process has five steps, with representative catalog, pricing, inventory, order, fulfillment, and batch-update scenarios tested in a staging or test setup before rollout.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discovery',
+          description:
+            'We review catalog size, product and pricing ownership, update frequency, hosting, WordPress and WooCommerce versions, active plugins, Odoo version and edition, and the catalog, inventory, order, customer, and fulfillment flows in scope. Deliverable: scope.',
+        },
+        {
+          number: '02',
+          title: 'Design',
+          description:
+            'We define product, attribute, image, and pricing mapping, change-tracking rules, inventory direction, customer matching, order handling, batch size, and update timing. Deliverable: integration plan.',
+        },
+        {
+          number: '03',
+          title: 'Build & Configure',
+          description:
+            'We configure the selected connector approach against a staging or test WooCommerce store and a staging or test Odoo environment. Deliverable: working integration.',
+        },
+        {
+          number: '04',
+          title: 'Test & Deploy',
+          description:
+            'We test representative catalog, pricing, image, inventory, order, fulfillment, tracking, and batch-update scenarios before rollout. Deliverable: deployed, documented setup.',
+        },
+        {
+          number: '05',
+          title: 'Support',
+          description:
+            'We review the integration after relevant WooCommerce, WordPress, plugin, hosting, connector, or Odoo changes and make configuration, mapping, or batch adjustments as needed. Deliverable: support and notes.',
+        },
+      ],
+    },
+    techStack: {
+      title: 'How It Connects',
+      tabs: [
+        {
+          label: 'WooCommerce Side',
+          items: [
+            'REST API with batch operations where appropriate',
+            'Webhooks where used',
+          ],
+        },
+        {
+          label: 'Odoo Side',
+          items: [
+            'Inventory',
+            'Purchase with vendor pricing where used',
+            'Sales and pricing rules where applicable',
+            'Contacts',
+            'API access',
+          ],
+        },
+        {
+          label: 'Connector',
+          items: [
+            'Product and pricing field mapping',
+            'Change tracking where available',
+            'Inventory rules',
+            'Customer and order mapping',
+            'Batch scheduling',
+            'Fulfillment or tracking updates where required',
+          ],
+        },
+        {
+          label: 'Environment',
+          items: [
+            'WordPress and WooCommerce versions',
+            'Hosting and plugin configuration',
+            'Odoo Community or Enterprise, with available features dependent on version, edition, plugins, and connector approach',
+          ],
+        },
+        {
+          label: 'Support',
+          items: ['Configuration documentation', 'Post-rollout maintenance'],
+        },
+      ],
+    },
+    caseStudy,
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          question: 'What changes once WooCommerce and Odoo are linked?',
+          answer:
+            'Connecting WooCommerce and Odoo can use Odoo as the source for selected catalog and pricing data, map WooCommerce orders into Odoo, and return inventory, fulfillment, or tracking updates according to configured field, direction, batch, and timing rules. Other Odoo connectors and custom modules fall under Odoo development and integration.',
+        },
+        {
+          question: 'What is synced?',
+          answer:
+            'The integration can include products, attributes, images, pricing data, sellable-inventory updates, orders, customer matching, and fulfillment or tracking updates back to WooCommerce.',
+        },
+        {
+          question: 'How does it connect?',
+          answer:
+            'The integration can use the WooCommerce REST API, including batch operations where appropriate, together with Odoo API access. Where an existing connector module covers part of the required workflow, we can configure or extend it.',
+        },
+        {
+          question: 'Will a large catalog slow our site down?',
+          answer:
+            'Catalog size and update volume can affect store performance. We review hosting capacity, plugin behavior, image handling, batch size, and update timing during discovery and testing, then configure the integration around the environment in scope.',
+        },
+        {
+          question: 'Our store has many plugins. Does that matter?',
+          answer:
+            'Yes. Plugins that add product fields, filters, pricing logic, or other catalog behavior can change how data is stored or exposed. We review the active plugins and their available fields before defining the mapping.',
+        },
+        {
+          question: 'Who owns the result?',
+          answer:
+            'Ownership of the configuration and any custom connector code is defined in your contract. WordPress hosting, WooCommerce or plugin licenses, and Odoo subscriptions or licenses, including Enterprise where applicable, remain governed by your agreements with the relevant providers.',
+        },
+        {
+          question: 'Do you work with West Palm Beach businesses?',
+          answer:
+            'Yes. We work with distributors and retailers across South Florida that use WooCommerce and Odoo. On-site sessions can be arranged. We start by reviewing catalog size, pricing ownership, hosting, WordPress and WooCommerce versions, active plugins, Odoo version and edition, and the data flows in scope, then test representative scenarios in a staging or test setup before rollout.',
+        },
+      ],
+    },
+    finalCta: {
+      title: 'Connect WooCommerce and Odoo in West Palm Beach',
+      description:
+        'Tell us roughly how many products you manage, how often catalog or pricing data changes, and what hosting and Odoo setup you use. We will scope the integration around the required data flows and update volume.',
+      ctaLabel: 'Talk to Us About Your WooCommerce + Odoo Setup',
+    },
+  }),
+}
+
 function odooHubspotCityServices(
   citySlug: string,
   cityName: string,
