@@ -415,3 +415,66 @@
 .team-marquee__viewport:hover .team-marquee__track {
   animation-play-state: paused;
 }
+
+/* ── Homepage v2 — "the machine" ───────────────────────────────────────────
+   Scoped to .hv2 so the redesign cannot leak into the other 600+ pages while
+   it is being reviewed. Warm studio neutrals, one violet accent in the chrome,
+   and the cyan sphere as the single signature detail. */
+.hv2 {
+  --hv-bg: #F3F1EC;
+  --hv-surface: #FBFAF8;
+  --hv-ink: #16151A;
+  --hv-ink-2: #55525C;
+  --hv-ink-3: #84818C;
+  --hv-line: rgb(22 21 26 / 0.1);
+  --hv-accent: #6D28D9;
+  --hv-accent-deep: #5B21B6;
+  --hv-cyan: #14C8CC;
+  --hv-night: #131217;
+  --hv-night-2: #1D1B22;
+}
+.hv-sphere {
+  background: radial-gradient(circle at 32% 30%, #C4F7F7 0%, #2FD3D6 38%, #0A8F94 100%);
+  box-shadow: inset -1px -1px 2px rgb(0 0 0 / 0.25);
+}
+@keyframes hv-word {
+  from { transform: translateY(105%); }
+  to   { transform: none; }
+}
+.hv-word { animation: hv-word 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+/* A soft light that follows the cursor across a card. */
+.hv-spot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(260px circle at var(--mx, -200px) var(--my, -200px), rgb(109 40 217 / 0.09), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+.hv-spot:hover::before { opacity: 1; }
+
+/* Industry rows fill with ink from the bottom edge on hover. */
+.hv-row::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  background: var(--hv-night);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hv-row:hover::before { transform: scaleY(1); }
+
+.hv-noscroll { scrollbar-width: none; }
+.hv-noscroll::-webkit-scrollbar { display: none; }
+
+/* Process rail: --p (0..1) is written by ScrollTrigger. */
+.hv-process-fill { transform: scaleY(var(--p, 0)); }
+.hv-process-ball { left: 0; top: calc(var(--p, 0) * 100%); transform: translateY(-50%); }
+@media (min-width: 1024px) {
+  .hv-process-fill { transform: scaleX(var(--p, 0)); }
+  .hv-process-ball { top: 0; left: calc(var(--p, 0) * 100%); transform: translateX(-50%); }
+}
