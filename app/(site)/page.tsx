@@ -1,7 +1,5 @@
-import { SmoothScroll } from '@/components/home-v2/kit';
-import { Hero, Testimonials, Problem, Solution, Industries, Faq, Closing } from '@/components/home-v2/sections';
-import { ServicesRail, ProcessRail } from '@/components/home-v2/rails';
-// Rebuild trigger — deploy
+import { HomeV3 } from '@/components/home-v3/home';
+// v2 (components/home-v2) is kept in the repo for comparison; v3 replaces it here.
 
 export const metadata = {
   title: { absolute: 'Custom Software Development Company in USA | Syntecho' },
@@ -22,19 +20,5 @@ export const metadata = {
 };
 
 export default function HomePage() {
-  return (
-    <div className="hv2">
-      <SmoothScroll />
-      {/* Offer → proof → pain → fix → what we build → who for → how → answers → ask */}
-      <Hero />
-      <Testimonials />
-      <Problem />
-      <Solution />
-      <ServicesRail />
-      <Industries />
-      <ProcessRail />
-      <Faq />
-      <Closing />
-    </div>
-  );
+  return <HomeV3 />;
 }

@@ -478,3 +478,102 @@
   .hv-process-fill { transform: scaleX(var(--p, 0)); }
   .hv-process-ball { top: 0; left: calc(var(--p, 0) * 100%); transform: translateX(-50%); }
 }
+
+/* ── Homepage v3 — "the machine, alive" ──────────────────────────────────────
+   Scoped to .hx (homepage only). Bright studio paper, ink, brushed chrome,
+   one violet and one cyan. Display type is a variable grotesque whose weight
+   and width are driven by the cursor. */
+.hx {
+  --hx-bg: #F3F1EC;
+  --hx-paper: #FBFAF8;
+  --hx-ink: #16151A;
+  --hx-ink-2: #4F4C57;
+  --hx-ink-3: #8A8792;
+  --hx-line: rgb(22 21 26 / 0.12);
+  --hx-violet: #6D28D9;
+  --hx-violet-2: #8B5CF6;
+  --hx-cyan: #14C8CC;
+  --hx-night: #0F0E12;
+  --hx-night-2: #1A1820;
+  --hx-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --hx-ease-io: cubic-bezier(0.76, 0, 0.24, 1);
+  background: var(--hx-bg);
+  color: var(--hx-ink);
+  font-family: var(--hx-display), ui-sans-serif, system-ui, sans-serif;
+  font-variation-settings: 'wdth' 100, 'opsz' 32;
+  overflow-x: clip;
+}
+.hx ::selection { background: var(--hx-cyan); color: var(--hx-ink); }
+.hx .font-mono, .hx-mono { font-family: var(--hx-mono), ui-monospace, monospace; }
+
+/* type scale */
+.hx-mega { font-size: clamp(3.4rem, 10.5vw, 11.5rem); line-height: 0.86; letter-spacing: -0.045em; font-weight: 520; font-variation-settings: 'wdth' 82, 'opsz' 96; }
+.hx-h1 { font-size: clamp(2.8rem, 6.6vw, 7rem); line-height: 0.92; letter-spacing: -0.04em; font-weight: 500; font-variation-settings: 'wdth' 86, 'opsz' 96; }
+.hx-h2 { font-size: clamp(2.2rem, 4.6vw, 4.6rem); line-height: 0.98; letter-spacing: -0.035em; font-weight: 500; font-variation-settings: 'wdth' 88, 'opsz' 72; }
+.hx-h3 { font-size: clamp(1.35rem, 1.8vw, 1.75rem); line-height: 1.15; letter-spacing: -0.02em; font-weight: 520; }
+.hx-lead { font-size: clamp(1.05rem, 1.25vw, 1.25rem); line-height: 1.55; color: var(--hx-ink-2); max-width: 36rem; }
+.hx-label { font-family: var(--hx-mono), ui-monospace, monospace; font-size: 12px; letter-spacing: 0.02em; color: var(--hx-ink-3); }
+.hx-dark { background: var(--hx-night); color: #F3F1EC; --hx-ink: #F3F1EC; --hx-ink-2: rgb(243 241 236 / 0.68); --hx-ink-3: rgb(243 241 236 / 0.45); --hx-line: rgb(243 241 236 / 0.12); }
+
+/* kinetic type: every char is its own box */
+.hx-char { display: inline-block; will-change: transform; transform-origin: 50% 100%; }
+.hx-line-mask { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+
+/* custom cursor: hide the system arrow only when ours is running on a fine pointer */
+html.hx-cursor-on, html.hx-cursor-on * { cursor: none !important; }
+html.hx-cursor-on input, html.hx-cursor-on textarea { cursor: text !important; }
+
+/* magnetic button */
+.hx-btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: .6rem; height: 3.5rem; padding: 0 1.6rem; border-radius: 999px; font-weight: 520; font-size: 15px; white-space: nowrap; }
+.hx-btn .hx-btn-fill { position: absolute; inset: 0; border-radius: inherit; z-index: -1; overflow: hidden; }
+.hx-btn .hx-btn-fill::after { content: ''; position: absolute; left: var(--lx, 50%); top: var(--ly, 50%); width: 260%; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; scale: 0; background: radial-gradient(circle, rgb(255 255 255 / .55), transparent 60%); transition: scale .6s var(--hx-ease); }
+.hx-btn:hover .hx-btn-fill::after { scale: 1; }
+
+.hx-noscroll { scrollbar-width: none; }
+.hx-noscroll::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hx *, .hx *::before, .hx *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* v3 — cursor */
+.hx-cursor-dot { position: fixed; left: 0; top: 0; width: 6px; height: 6px; border-radius: 50%; background: #fff; mix-blend-mode: difference; will-change: transform; }
+.hx-cursor-ring { position: fixed; left: 0; top: 0; display: flex; align-items: center; justify-content: center; border: 1px solid rgb(255 255 255 / calc(1 - var(--fill, 0))); background: rgb(255 255 255 / var(--fill, 0)); mix-blend-mode: difference; will-change: transform, width, height; }
+.hx-cursor-ring[data-mode='label'] { mix-blend-mode: normal; background: rgb(22 21 26 / calc(var(--fill, 0) * 0.92)); border-color: transparent; backdrop-filter: blur(6px); }
+.hx-cursor-label { font: 500 13px/1 var(--hx-mono, ui-monospace), monospace; color: #F3F1EC; opacity: 0; transition: opacity .2s; white-space: nowrap; }
+.hx-cursor-ring[data-mode='label'] .hx-cursor-label { opacity: 1; }
+.hx-cursor-lens { position: fixed; left: 0; top: 0; width: 200px; height: 200px; border-radius: 50%; background-repeat: no-repeat; box-shadow: 0 0 0 1px rgb(255 255 255 / .7), 0 20px 60px -10px rgb(15 14 18 / .45), inset 0 0 30px rgb(255 255 255 / .25); opacity: 0; will-change: transform; }
+/* hidden content revealed under the pointer: give any layer .hx-reveal */
+.hx-reveal { -webkit-mask-image: radial-gradient(circle 140px at var(--cx, -999px) var(--cy, -999px), #000 40%, transparent 100%); mask-image: radial-gradient(circle 140px at var(--cx, -999px) var(--cy, -999px), #000 40%, transparent 100%); }
+
+/* v3 — small pieces */
+@keyframes hx-cue { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(200%); } }
+.hx-cue { animation: hx-cue 1.8s var(--hx-ease) infinite; }
+.hx-navlink::after { content: ''; position: absolute; left: 0; bottom: 2px; height: 1px; width: 100%; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .5s var(--hx-ease); }
+.hx-navlink:hover::after { transform: scaleX(1); transform-origin: left; }
+.hx-checks li { transition: color .5s var(--hx-ease); color: var(--hx-ink-3); }
+.hx-checks li.is-on { color: var(--hx-ink); }
+.hx-check { transition: background-color .5s var(--hx-ease), border-color .5s, color .5s, scale .5s var(--hx-ease); color: transparent; }
+.hx-checks li.is-on .hx-check { background: var(--hx-violet); border-color: var(--hx-violet); color: #fff; scale: 1.08; }
+
+/* v3 — dark theme for the homepage (toggle in the header) */
+.dark .hx {
+  --hx-bg: #0F0E12;
+  --hx-paper: #1A1820;
+  --hx-ink: #F3F1EC;
+  --hx-ink-2: rgb(243 241 236 / 0.68);
+  --hx-ink-3: rgb(243 241 236 / 0.45);
+  --hx-line: rgb(243 241 236 / 0.12);
+}
+.dark .hx .hx-dark { --hx-night: #050407; background: #050407; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* v3 — undo the marketing pages' element defaults inside the homepage.
+   Same layer as those defaults, so Tailwind utilities still win over it. */
+@layer base {
+  .hx :is(h1, h2, h3, h4, p, li, dd, dt, figcaption) { color: inherit; }
+  .hx :is(h1, h2, h3, h4) { font-weight: inherit; margin-bottom: 0; font-size: inherit; }
+  .hx p { font-size: inherit; line-height: inherit; }
+}
+.hx .hx-h2, .hx .hx-h1, .hx .hx-mega { font-weight: 500; }
+.hx .hx-h3 { font-weight: 520; }

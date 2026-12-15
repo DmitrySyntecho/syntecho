@@ -366,7 +366,9 @@ export function SiteHeader() {
   // explicitly or the header reappears after hydration (and mismatches SSR).
   // /styleguide brings its own sticky bar and sidebar, so the marketing header
   // would fight it for the top of the viewport.
+  // The v3 homepage brings its own header (components/home-v3/core/chrome.tsx).
   if (
+    pathname === '/' ||
     pathname?.startsWith('/techgap') ||
     pathname?.startsWith('/card') ||
     pathname?.startsWith('/styleguide') ||
