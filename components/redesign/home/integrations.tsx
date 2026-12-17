@@ -18,11 +18,11 @@ const row2 = pick(
   si.siNextdotjs, si.siPython,
 )
 
-/** Dark brand colors would vanish on ink, so hover falls back to white for them. */
+/** Lit color for a logo on the light section: near-black brands (Notion, GitHub…) use the ink tone. */
 function hoverColor(hex: string) {
   const n = parseInt(hex, 16)
   const lum = (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255
-  return lum < 0.28 ? '#ffffff' : `#${hex}`
+  return lum < 0.15 ? '#0d0b1a' : `#${hex}`
 }
 
 function Track({ icons, hidden }: { icons: Icon[]; hidden?: boolean }) {
