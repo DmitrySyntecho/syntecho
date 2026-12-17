@@ -51,13 +51,13 @@ export function RdFaq() {
                     aria-expanded={isOpen}
                     aria-controls={`faq-${i}`}
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="group flex w-full items-center justify-between gap-6 py-6 text-left"
+                    className="group flex w-full items-center justify-between gap-4 py-5 text-left md:gap-6 md:py-6"
                   >
-                    <span className="text-[18px] font-medium leading-snug tracking-[-0.01em] transition-colors duration-500 group-hover:text-[color:var(--rd-accent)] md:text-[20px]">
+                    <span className="text-[17px] font-medium leading-snug md:text-[18px] tracking-[-0.01em] transition-colors duration-500 group-hover:text-[color:var(--rd-accent)] lg:text-[20px]">
                       {f.q}
                     </span>
                     <span
-                      className="grid h-10 w-10 flex-none place-items-center rounded-full transition-all duration-500 [transition-timing-function:var(--rd-ease)]"
+                      className="grid h-9 w-9 flex-none md:h-10 md:w-10 place-items-center rounded-full transition-all duration-500 [transition-timing-function:var(--rd-ease)]"
                       style={{
                         background: isOpen ? 'var(--rd-accent)' : 'var(--rd-paper)',
                         color: isOpen ? '#fff' : 'var(--rd-text)',

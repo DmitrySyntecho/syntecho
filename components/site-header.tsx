@@ -17,6 +17,7 @@ import { rescanCtm } from '@/lib/ctm-client'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { RegionSwitcher } from '@/components/region-switcher'
 import { findCity, regionAwareHref, type City } from '@/lib/locations'
+import { MegaNav, MenuIcon } from '@/components/redesign/mega-menu'
 
 /* ────────────────────────────────────────────
    DROPDOWN DATA
@@ -94,7 +95,6 @@ const companyItems = [
    TYPES
    ──────────────────────────────────────────── */
 
-type DropdownKey = 'services' | 'solutions' | 'industries' | 'resources' | 'company'
 
 interface NavDropdownItem {
   name: string
@@ -103,164 +103,6 @@ interface NavDropdownItem {
   color: string
 }
 
-interface DesktopDropdownProps {
-  label: string
-  id: DropdownKey
-  icon: React.ComponentType<{ className?: string }>
-  items?: NavDropdownItem[]
-  itemsColumn1?: NavDropdownItem[]
-  itemsColumn2?: NavDropdownItem[]
-  hubHref?: string
-  openDropdown: DropdownKey | null
-  setOpenDropdown: (key: DropdownKey | null) => void
-  wide?: boolean
-  lightMode?: boolean
-}
-
-/* ────────────────────────────────────────────
-   MEGA MENU DROPDOWN (2-column)
-   ──────────────────────────────────────────── */
-
-function MegaMenuDropdown({ label, id, icon: Icon, itemsColumn1, itemsColumn2, hubHref, openDropdown, setOpenDropdown, lightMode }: DesktopDropdownProps & { itemsColumn1: NavDropdownItem[], itemsColumn2: NavDropdownItem[] }) {
-  return (
-    <div
-      className="group relative"
-      onMouseEnter={() => setOpenDropdown(id)}
-      onMouseLeave={() => setOpenDropdown(null)}
-    >
-      <Link
-        href={hubHref || '#'}
-        className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
-      >
-        <Icon className="h-4 w-4 shrink-0 text-primary" />
-        <span>{label}</span>
-        <ChevronDown
-          className={cn(
-            'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
-            openDropdown === id && 'rotate-180'
-          )}
-        />
-      </Link>
-      <div
-        className={cn(
-          'absolute top-full left-0 pt-2 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:translate-y-0 group-focus-within:opacity-100',
-          openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
-        )}
-      >
-        <div className="rounded-xl p-3 shadow-xl glass border border-border/50 shadow-black/10 w-[700px]">
-          <div className="grid grid-cols-2 gap-6">
-            <div className="space-y-1">
-              {itemsColumn1.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
-                >
-                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                  {item.name}
-                </Link>
-              ))}
-            </div>
-            <div className="space-y-1">
-              {itemsColumn2.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
-                >
-                  <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                  {item.name}
-                </Link>
-              ))}
-            </div>
-          </div>
-          {hubHref && (
-            <Link
-              href={hubHref}
-              className="mt-3 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
-            >
-              View All Services <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          )}
-        </div>
-      </div>
-    </div>
-  )
-}
-
-/* ────────────────────────────────────────────
-   DESKTOP DROPDOWN
-   ──────────────────────────────────────────── */
-
-function DesktopDropdown({ label, id, icon: Icon, items, hubHref, openDropdown, setOpenDropdown, wide, lightMode }: DesktopDropdownProps) {
-  return (
-    <div
-      className="group relative"
-      onMouseEnter={() => setOpenDropdown(id)}
-      onMouseLeave={() => setOpenDropdown(null)}
-    >
-      {hubHref ? (
-        <Link
-          href={hubHref}
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
-        >
-          <Icon className="h-4 w-4 shrink-0 text-primary" />
-          <span>{label}</span>
-          <ChevronDown
-            className={cn(
-              'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
-              openDropdown === id && 'rotate-180'
-            )}
-          />
-        </Link>
-      ) : (
-        <button
-          type="button"
-          className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-foreground/80 hover:text-foreground"
-        >
-          <Icon className="h-4 w-4 shrink-0 text-primary" />
-          <span>{label}</span>
-          <ChevronDown
-            className={cn(
-              'h-3.5 w-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180',
-              openDropdown === id && 'rotate-180'
-            )}
-          />
-        </button>
-      )}
-      <div
-        className={cn(
-          'absolute top-full left-0 pt-2 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:translate-y-0 group-focus-within:opacity-100',
-          openDropdown === id ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-2 opacity-0'
-        )}
-      >
-        <div className={cn(
-          'rounded-xl p-2 shadow-xl glass border border-border/50 shadow-black/10',
-          wide ? 'w-80' : 'w-72'
-        )}>
-          {(items ?? []).map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm transition-colors text-foreground/70 hover:bg-secondary hover:text-foreground"
-            >
-              <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-              {item.name}
-            </Link>
-          ))}
-          {hubHref && (
-            <Link
-              href={hubHref}
-              className="mt-1 flex items-center gap-2 rounded-lg border-t border-border/30 px-3 pt-3 pb-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
-            >
-              View All <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          )}
-        </div>
-      </div>
-    </div>
-  )
-}
 
 /* ────────────────────────────────────────────
    MOBILE ACCORDION
@@ -286,7 +128,7 @@ function MobileAccordion({ label, id, items, openKey, toggle, onNavigate }: Mobi
         {label}
         <ChevronDown className={cn('h-4 w-4 transition-transform', openKey === id && 'rotate-180')} />
       </button>
-      <div className={cn('space-y-0.5 overflow-hidden transition-all duration-300', openKey === id ? 'max-h-[500px]' : 'max-h-0')}>
+      <div className={cn('space-y-0.5 overflow-hidden transition-all duration-300', openKey === id ? 'max-h-[900px]' : 'max-h-0')}>
         {items.map((item) => (
           <Link
             key={item.href}
@@ -294,7 +136,7 @@ function MobileAccordion({ label, id, items, openKey, toggle, onNavigate }: Mobi
             onClick={onNavigate}
             className="flex items-center gap-3 rounded-lg py-2 pl-6 pr-3 text-sm text-foreground/70 transition-colors hover:bg-secondary hover:text-foreground"
           >
-            <item.icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
+            <MenuIcon href={item.href} size={32} />
             {item.name}
           </Link>
         ))}
@@ -310,7 +152,6 @@ function MobileAccordion({ label, id, items, openKey, toggle, onNavigate }: Mobi
 export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const [openDropdown, setOpenDropdown] = useState<DropdownKey | null>(null)
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null)
   const pathname = usePathname()
 
@@ -320,8 +161,6 @@ export function SiteHeader() {
   const withCity = (items: NavDropdownItem[]) =>
     items.map((i) => ({ ...i, href: regionAwareHref(i.href, city) }))
 
-  // Theme-aware styling handled via CSS variables now
-  const isLightPage = false // Deprecated - using CSS theme variables instead
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
@@ -331,7 +170,6 @@ export function SiteHeader() {
 
   useEffect(() => {
     setMobileMenuOpen(false)
-    setOpenDropdown(null)
     setMobileAccordion(null)
 
     if (document.activeElement instanceof HTMLElement) {
@@ -393,7 +231,7 @@ export function SiteHeader() {
             : 'bg-background/90 backdrop-blur-sm border-b border-border/20'
       )}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <div className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
         <Link href="/" onClick={closeMobileMenu} className="flex items-center">
           <Image
@@ -406,14 +244,16 @@ export function SiteHeader() {
           />
         </Link>
 
-        {/* Desktop Nav — 6 dropdowns */}
-        <nav className="hidden items-center gap-0.5 lg:flex">
-          <MegaMenuDropdown label="Services" id="services" icon={Cog} itemsColumn1={withCity(servicesItemsColumn1)} itemsColumn2={withCity(servicesItemsColumn2)} hubHref="/services" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="Solutions" id="solutions" icon={Workflow} items={solutionsItems} hubHref="/solutions" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <MegaMenuDropdown label="Industries" id="industries" icon={Briefcase} itemsColumn1={withCity(industriesItemsColumn1)} itemsColumn2={withCity(industriesItemsColumn2)} hubHref="/industries" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="Resources" id="resources" icon={BookOpen} items={resourcesItems} hubHref="/resources" openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-          <DesktopDropdown label="Company" id="company" icon={Users} items={companyItems} openDropdown={openDropdown} setOpenDropdown={setOpenDropdown} lightMode={isLightPage} />
-        </nav>
+        {/* Desktop nav — image mega menus */}
+        <MegaNav
+          menus={[
+            { id: 'services', label: 'Services', hubHref: '/services', items: withCity(servicesItems) },
+            { id: 'solutions', label: 'Solutions', hubHref: '/solutions', items: solutionsItems },
+            { id: 'industries', label: 'Industries', hubHref: '/industries', items: withCity(industriesItems) },
+            { id: 'resources', label: 'Resources', hubHref: '/resources', hubLabel: 'All resources', items: resourcesItems },
+            { id: 'company', label: 'Company', items: companyItems },
+          ]}
+        />
 
         {/* CTA + Theme Toggle + Mobile Toggle */}
         <div className="flex items-center gap-3">
@@ -460,7 +300,7 @@ export function SiteHeader() {
           mobileMenuOpen ? 'max-h-[85vh] opacity-100' : 'max-h-0 opacity-0'
         )}
       >
-        <div className="glass border-t border-border/50">
+        <div className="border-t border-border/50 bg-background">
           <div className="mx-auto max-w-7xl space-y-1 overflow-y-auto px-6 py-4" style={{ maxHeight: '75vh' }}>
             <div className="mb-1 border-b border-border/30 pb-2">
               <RegionSwitcher />

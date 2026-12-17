@@ -25,21 +25,38 @@ function hoverColor(hex: string) {
   return lum < 0.28 ? '#ffffff' : `#${hex}`
 }
 
-function Row({ icons, dir, dur }: { icons: Icon[]; dir: 'left' | 'right'; dur: string }) {
-  const items = icons.map((i) => (
-    <li key={i.title} className="rd-logo" style={{ ['--brand' as string]: hoverColor(i.hex) }}>
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d={i.path} />
-      </svg>
-      {i.title}
-    </li>
-  ))
+function Track({ icons, hidden }: { icons: Icon[]; hidden?: boolean }) {
   return (
-    <div className="rd-marquee" data-dir={dir} style={{ ['--dur' as string]: dur }}>
-      <ul className="rd-marquee-track">{items}</ul>
-      <ul className="rd-marquee-track" aria-hidden="true">
-        {items}
-      </ul>
+    <ul className="rd-marquee-track" aria-hidden={hidden || undefined}>
+      {icons.map((i) => (
+        <li key={i.title} className="rd-logo" style={{ ['--brand' as string]: hoverColor(i.hex) }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d={i.path} />
+          </svg>
+          {i.title}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+/**
+ * Two identical layers run the same animation: muted underneath, full brand
+ * color on top. The top layer is masked to the middle, so a logo lights up as
+ * it passes the center and fades back to grey on the way out.
+ */
+function Row({ icons, dir, dur }: { icons: Icon[]; dir: 'left' | 'right'; dur: string }) {
+  const style = { ['--dur' as string]: dur }
+  return (
+    <div className="rd-marquee-row">
+      <div className="rd-marquee" data-dir={dir} style={style}>
+        <Track icons={icons} />
+        <Track icons={icons} hidden />
+      </div>
+      <div className="rd-marquee rd-marquee-lit" data-dir={dir} style={style} aria-hidden="true">
+        <Track icons={icons} hidden />
+        <Track icons={icons} hidden />
+      </div>
     </div>
   )
 }

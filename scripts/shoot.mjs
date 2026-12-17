@@ -225,6 +225,21 @@ async function run(ws) {
       ? `HORIZONTAL OVERFLOW: +${overflow}px (scrollWidth ${metrics.sw}, body ${metrics.bsw})`
       : 'no horizontal overflow'
   )
+  // Heading rule: no h1–h4 may wrap past 3 lines (pass --max-lines=N to change).
+  const maxLines = Number(flag('max-lines', 3))
+  const tall = await evaluate(`[...document.querySelectorAll('h1,h2,h3,h4')]
+    .filter((h) => h.offsetParent !== null && h.textContent.trim())
+    .map((h) => {
+      const r = document.createRange(); r.selectNodeContents(h)
+      const tops = new Set([...r.getClientRects()].filter((x) => x.width > 1).map((x) => Math.round(x.top)))
+      return { tag: h.tagName.toLowerCase(), lines: tops.size, text: h.textContent.trim().slice(0, 70) }
+    })
+    .filter((h) => h.lines > ${maxLines})`)
+  console.log(
+    tall?.length
+      ? `${tall.length} heading(s) over ${maxLines} lines:\n  ${tall.map((h) => `${h.tag} ${h.lines}L  ${h.text}`).join('\n  ')}`
+      : `all headings ≤ ${maxLines} lines`
+  )
   console.log(
     consoleErrors.length
       ? `${consoleErrors.length} console error(s):\n  ${consoleErrors.slice(0, 8).join('\n  ')}`

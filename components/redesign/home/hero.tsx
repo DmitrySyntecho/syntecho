@@ -1,14 +1,12 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import Image from 'next/image'
-import { ArrowRight, Check, Play, X } from 'lucide-react'
-import MuxPlayer from '@mux/mux-player-react'
-import { siHubspot, siOdoo, siStripe, siQuickbooks, siZapier } from 'simple-icons'
+import { ArrowRight, Check, Play } from 'lucide-react'
+import { siHubspot, siOdoo, siStripe, siZapier } from 'simple-icons'
 import { QuoteFormModal } from '@/components/quote-form-modal'
 
-const MUX_PLAYBACK_ID = '02US7f7KvjI00O9mdLK3u9WkSWLib3YLzp8gInDJQdaOw'
-const POSTER = `https://image.mux.com/${MUX_PLAYBACK_ID}/thumbnail.webp?width=1920&time=2`
+import { PLAY_VIDEO_EVENT, VideoFrame } from '@/components/redesign/home/video'
 
 const points = [
   'Custom software built for your exact workflows',
@@ -96,53 +94,8 @@ function SystemMap() {
   )
 }
 
-function VideoModal({ onClose }: { onClose: () => void }) {
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
-    document.addEventListener('keydown', onKey)
-    const prev = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    return () => {
-      document.removeEventListener('keydown', onKey)
-      document.body.style.overflow = prev
-    }
-  }, [onClose])
-
-  return (
-    <div
-      className="fixed inset-0 z-[100] flex items-center justify-center p-4 backdrop-blur-sm"
-      style={{ background: 'rgba(8, 6, 18, 0.92)' }}
-      role="dialog"
-      aria-modal="true"
-      aria-label="Syntecho overview video"
-      onClick={onClose}
-    >
-      <button
-        type="button"
-        aria-label="Close video"
-        onClick={onClose}
-        className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20"
-      >
-        <X className="h-5 w-5" />
-      </button>
-      <div className="w-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
-        <MuxPlayer
-          playbackId={MUX_PLAYBACK_ID}
-          streamType="on-demand"
-          autoPlay
-          accentColor="#7c3aed"
-          poster={POSTER}
-          className="overflow-hidden rounded-2xl"
-          style={{ width: '100%', aspectRatio: '16 / 9' }}
-        />
-      </div>
-    </div>
-  )
-}
-
 export function RdHero() {
   const [quoteOpen, setQuoteOpen] = useState(false)
-  const [videoOpen, setVideoOpen] = useState(false)
 
   return (
     <section className="rd-dark relative overflow-hidden">
@@ -175,7 +128,7 @@ export function RdHero() {
           </span>
 
           <h1 className="rd-h1 rd-in text-white" style={{ ['--d' as string]: '0.12s' }}>
-            Software development company in the United States, built for business growth
+            Software development company in the US, built for growth
           </h1>
 
           <p className="rd-lead rd-in max-w-[560px]" style={{ ['--d' as string]: '0.22s', color: 'var(--rd-on-dark-2)' }}>
@@ -188,7 +141,7 @@ export function RdHero() {
               Get a free consultation
               <ArrowRight className="h-4 w-4" />
             </button>
-            <button type="button" onClick={() => setVideoOpen(true)} className="rd-btn rd-btn-ghost">
+            <button type="button" onClick={() => window.dispatchEvent(new Event(PLAY_VIDEO_EVENT))} className="rd-btn rd-btn-ghost hidden lg:inline-flex">
               <Play className="h-4 w-4 fill-current" />
               Watch the overview
             </button>
@@ -196,6 +149,11 @@ export function RdHero() {
           <p className="rd-in text-[14px]" style={{ ['--d' as string]: '0.38s', color: 'var(--rd-on-dark-3)' }}>
             No credit card. A 30-minute call. A custom roadmap.
           </p>
+
+          {/* phones: the video plays as its own block inside the hero */}
+          <div className="rd-in pt-2 lg:hidden" style={{ ['--d' as string]: '0.42s' }}>
+            <VideoFrame compact />
+          </div>
 
           <ul className="rd-in grid gap-x-8 gap-y-3 pt-2 sm:grid-cols-2" style={{ ['--d' as string]: '0.45s' }}>
             {points.map((p) => (
@@ -228,7 +186,6 @@ export function RdHero() {
         </div>
       </div>
 
-      {videoOpen && <VideoModal onClose={() => setVideoOpen(false)} />}
       <QuoteFormModal isOpen={quoteOpen} onClose={() => setQuoteOpen(false)} />
     </section>
   )
