@@ -15,8 +15,9 @@ import { TESTIMONIALS, SOLUTION, SERVICES } from '@/lib/home-v3'
 import { ShatterImage } from '../gl/shatter-image'
 import { ParticleImage } from '../gl/particle-image'
 import { LiquidRail } from '../gl/liquid-rail'
-import { KineticHeading, Kicker, Reveal, MagneticButton, VelocityStretch, WRAP, gsap, ScrollTrigger } from '../core/ui'
+import { KineticHeading, Kicker, Reveal, Button, VelocityStretch, WRAP, gsap, ScrollTrigger } from '../core/ui'
 import { env, scroll, initInput } from '../core/store'
+import { Deferred } from '../core/deferred'
 import { cn } from '@/lib/utils'
 
 /* ── Velocity marquee ───────────────────────────────────────────────────── */
@@ -107,7 +108,9 @@ export function ProofSection() {
                   <video src={t.video} poster={t.poster} controls playsInline className="h-full w-full rounded-[22px] object-cover" />
                 ) : (
                   <>
-                    <ShatterImage src={t.poster} assemble={assemble} className="absolute inset-0" alt="" />
+                    <Deferred className="absolute inset-0">
+                      <ShatterImage src={t.poster} assemble={assemble} className="absolute inset-0" alt="" />
+                    </Deferred>
                     <div className="pointer-events-none absolute inset-x-4 bottom-4 z-[3] flex items-center justify-between gap-4 rounded-2xl bg-[#0F0E12]/80 px-5 py-4 text-[#F3F1EC] backdrop-blur-md">
                       <span className="flex items-center gap-3">
                         <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F3F1EC]/10">
@@ -187,23 +190,25 @@ export function SolutionSection() {
           <Reveal>
             <p className="mt-8 text-lg font-medium">{SOLUTION.close}</p>
             <div className="mt-6">
-              <MagneticButton href={SOLUTION.link.href} variant="ink">
+              <Button href={SOLUTION.link.href} variant="ink">
                 {SOLUTION.link.label}
                 <ArrowUpRight className="h-4 w-4" strokeWidth={1.75} />
-              </MagneticButton>
+              </Button>
             </div>
           </Reveal>
         </div>
         <div className="md:col-span-7">
           <div className="sticky top-[12vh]">
             <div className="relative aspect-[4/5] w-full" data-cursor="explore" data-cursor-label="Stir">
-              <ParticleImage
-                src="/images/home-v2/part-gears.webp"
-                toSrc={SOLUTION.image}
-                morph={morph}
-                alt="Separate machine parts assembling into one running mechanism"
-                className="absolute inset-0"
-              />
+              <Deferred className="absolute inset-0">
+                <ParticleImage
+                  src="/images/home-v2/part-gears.webp"
+                  toSrc={SOLUTION.image}
+                  morph={morph}
+                  alt="Separate machine parts assembling into one running mechanism"
+                  className="absolute inset-0"
+                />
+              </Deferred>
             </div>
             <div className="mt-4 flex justify-between">
               <span className="hx-label">Parts</span>
@@ -277,7 +282,9 @@ export function ServicesSection() {
         ref={track}
         className="hx-noscroll relative mt-12 flex gap-6 overflow-x-auto px-5 pb-2 will-change-transform [scroll-snap-type:x_mandatory] md:px-10 lg:w-max lg:overflow-visible lg:pr-[20vw] lg:[scroll-snap-type:none]"
       >
-        <LiquidRail container={track} />
+        <Deferred className="pointer-events-none absolute inset-0">
+          <LiquidRail container={track} />
+        </Deferred>
         {SERVICES.map((s, i) => (
           <Link
             key={s.title}

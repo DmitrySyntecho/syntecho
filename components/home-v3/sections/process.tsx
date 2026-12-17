@@ -12,6 +12,7 @@ import dynamic from 'next/dynamic'
 import { cn } from '@/lib/utils'
 import { PROCESS } from '@/lib/home-v3'
 import { env, initInput } from '../core/store'
+import { Deferred } from '../core/deferred'
 import { Kicker, KineticHeading, Reveal, Sphere, WRAP, gsap, ScrollTrigger } from '../core/ui'
 
 const STATION_COUNT = 5
@@ -99,7 +100,9 @@ function PinnedProcess() {
   return (
     <section ref={section} className="hx-dark relative" aria-labelledby="process-title">
       <div ref={stage} className="relative h-[100svh] overflow-hidden">
-        <ProcessFlight path={path} />
+        <Deferred className="absolute inset-0">
+          <ProcessFlight path={path} />
+        </Deferred>
         {/* legibility bed on the text side */}
         <div className="pointer-events-none absolute inset-y-0 left-0 w-[55%] bg-gradient-to-r from-[#0F0E12]/85 via-[#0F0E12]/40 to-transparent" />
 

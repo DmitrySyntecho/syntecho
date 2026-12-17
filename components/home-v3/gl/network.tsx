@@ -11,7 +11,7 @@
 
 import * as React from 'react'
 import { NET_EDGES, NET_NODES, type NodeKind } from '@/lib/home-v3'
-import { env, initInput, pointer, visibleTicker } from '../core/store'
+import { env, initInput, pointer, visibleTicker, pick } from '../core/store'
 
 type Vec = { x: number; y: number }
 type SimNode = {
@@ -147,7 +147,7 @@ export function NetworkCanvas({
     }
 
     /* ambient particles */
-    const COUNT = env.touch ? 140 : 380
+    const COUNT = pick(120, 240, 380)
     const px = new Float32Array(COUNT)
     const py = new Float32Array(COUNT)
     const pl = new Float32Array(COUNT) // life

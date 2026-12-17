@@ -1,101 +1,43 @@
 'use client'
 
 /* ── v3 UI primitives ─────────────────────────────────────────────────────────
-   Magnetic interface + kinetic typography. Everything reads the shared
-   pointer/scroll store and animates on the GSAP ticker, so there is exactly
-   one loop driving the page. All text stays real DOM text (SEO, a11y); the
-   per-char boxes are aria-hidden duplicates of an sr-only original. */
+   Buttons and kinetic typography. Anything that animates per frame reads the
+   shared pointer/scroll store and runs on the GSAP ticker, so one loop drives
+   the page. All text stays real DOM text (SEO, a11y); the per-char boxes are
+   aria-hidden duplicates of an sr-only original.
+
+   Performance rules followed here:
+   - never read layout (getBoundingClientRect) inside a scroll handler or a
+     frame loop; measure on resize and convert with the cached scroll offset
+   - per-frame work only while the element is on screen
+   - write transforms / opacity / font-variation only, nothing that reflows */
 
 import * as React from 'react'
 import Link from 'next/link'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { cn } from '@/lib/utils'
-import { pointer, scroll, env, Spring, initInput } from './store'
+import { pointer, scroll, env, initInput } from './store'
 
 gsap.registerPlugin(ScrollTrigger)
 export { gsap, ScrollTrigger }
 
-/* ── Magnetic ───────────────────────────────────────────────────────────────
-   Pulls its child toward the cursor inside a radius, with a spring, and lets
-   go with inertia. The inner element stretches along the pull direction, which
-   is what makes the surface read as elastic. */
+/* ── Button ─────────────────────────────────────────────────────────────────
+   Static: it never moves toward the cursor. The hover is the interaction —
+   a fill floods in from the exact point the pointer entered and drains out
+   toward where it left, while the label rolls to its twin. Two pointer
+   events, no frame loop. Styles: .hx-btn in app/globals.css. */
 
-export function Magnetic({
-  children,
-  strength = 0.35,
-  radius = 1.6,
-  className,
-}: {
-  children: React.ReactElement
-  strength?: number
-  radius?: number
-  className?: string
-}) {
-  const ref = React.useRef<HTMLSpanElement>(null)
-  React.useEffect(() => {
-    initInput()
-    const el = ref.current
-    if (!el || env.touch || env.reduced) return
-    const sx = new Spring(0.14, 0.7)
-    const sy = new Spring(0.14, 0.7)
-    const ss = new Spring(0.16, 0.62)
-    const inner = el.firstElementChild as HTMLElement | null
-    let rect = el.getBoundingClientRect()
-    let ox = 0
-    let oy = 0
-    const measure = () => {
-      rect = el.getBoundingClientRect()
-      // remove our own current offset so the rest position is measured
-      rect = new DOMRect(rect.left - ox, rect.top - oy, rect.width, rect.height)
-    }
-    const ro = new ResizeObserver(measure)
-    ro.observe(el)
-    window.addEventListener('scroll', measure, { passive: true })
-    const tick = () => {
-      const cx = rect.left + rect.width / 2
-      const cy = rect.top + rect.height / 2
-      const dx = pointer.x - cx
-      const dy = pointer.y - cy
-      const reach = Math.max(rect.width, rect.height) * radius
-      const d = Math.hypot(dx, dy)
-      const inside = d < reach && pointer.active
-      sx.target = inside ? dx * strength : 0
-      sy.target = inside ? dy * strength : 0
-      ss.target = inside ? Math.min(d / reach, 1) * 0.12 : 0
-      ox = sx.step()
-      oy = sy.step()
-      const s = ss.step()
-      if (Math.abs(ox) < 0.01 && Math.abs(oy) < 0.01 && Math.abs(s) < 0.0005 && !inside) {
-        el.style.transform = ''
-        if (inner) inner.style.transform = ''
-        return
-      }
-      const ang = Math.atan2(dy, dx)
-      el.style.transform = `translate3d(${ox}px,${oy}px,0)`
-      if (inner) {
-        inner.style.transform = `rotate(${ang}rad) scale(${1 + s * 0.6}, ${1 - s * 0.35}) rotate(${-ang}rad)`
-        inner.style.setProperty('--lx', `${((pointer.x - rect.left) / rect.width) * 100}%`)
-        inner.style.setProperty('--ly', `${((pointer.y - rect.top) / rect.height) * 100}%`)
-      }
-    }
-    gsap.ticker.add(tick)
-    return () => {
-      gsap.ticker.remove(tick)
-      ro.disconnect()
-      window.removeEventListener('scroll', measure)
-    }
-  }, [radius, strength])
-  return (
-    <span ref={ref} className={cn('inline-block will-change-transform', className)}>
-      {children}
-    </span>
-  )
+type Variant = 'ink' | 'violet' | 'ghost' | 'paper'
+
+function setOrigin(e: React.PointerEvent<HTMLElement>) {
+  const el = e.currentTarget
+  const r = el.getBoundingClientRect()
+  el.style.setProperty('--lx', `${e.clientX - r.left}px`)
+  el.style.setProperty('--ly', `${e.clientY - r.top}px`)
 }
 
-/** Pill button/link: magnetic, elastic, with a light that follows the cursor
- *  inside it and a label that rolls to a duplicate on hover. */
-export function MagneticButton({
+export function Button({
   href,
   onClick,
   children,
@@ -103,47 +45,44 @@ export function MagneticButton({
   className,
   type,
   disabled,
+  ...rest
 }: {
   href?: string
-  onClick?: (e: React.MouseEvent) => void
+  onClick?: (e: React.MouseEvent<HTMLElement>) => void
   children: React.ReactNode
-  variant?: 'ink' | 'violet' | 'ghost' | 'paper'
+  variant?: Variant
   className?: string
   type?: 'button' | 'submit'
   disabled?: boolean
-}) {
-  const tone = {
-    ink: 'text-[#FBFAF8] [&>.hx-btn-fill]:bg-[#16151A]',
-    violet: 'text-white [&>.hx-btn-fill]:bg-[var(--hx-violet)]',
-    paper: 'text-[#16151A] [&>.hx-btn-fill]:bg-[#FBFAF8]',
-    ghost: 'text-[var(--hx-ink)] [&>.hx-btn-fill]:border [&>.hx-btn-fill]:border-[var(--hx-line)]',
-  }[variant]
+} & Omit<React.HTMLAttributes<HTMLElement>, 'onClick' | 'children' | 'className'>) {
   const inner = (
     <>
       <span className="hx-btn-fill" aria-hidden />
-      <span className="relative block overflow-hidden">
-        <span className="flex items-center gap-2 transition-transform duration-500 group-hover/btn:-translate-y-full" style={{ transitionTimingFunction: 'var(--hx-ease)' }}>
-          {children}
-        </span>
-        <span aria-hidden className="absolute inset-0 flex translate-y-full items-center gap-2 transition-transform duration-500 group-hover/btn:translate-y-0" style={{ transitionTimingFunction: 'var(--hx-ease)' }}>
+      <span className="hx-btn-label">
+        <span className="hx-btn-a">{children}</span>
+        <span className="hx-btn-b" aria-hidden>
           {children}
         </span>
       </span>
     </>
   )
-  const cls = cn('hx-btn group/btn transition-[scale,opacity] duration-200 active:scale-[0.95] disabled:opacity-60', tone, className)
-  return (
-    <Magnetic>
-      {href ? (
-        <Link href={href} className={cls} data-cursor="hide">
-          {inner}
-        </Link>
-      ) : (
-        <button type={type ?? 'button'} onClick={onClick} className={cls} data-cursor="hide" disabled={disabled}>
-          {inner}
-        </button>
-      )}
-    </Magnetic>
+  const cls = cn('hx-btn', `hx-btn--${variant}`, className)
+  return href ? (
+    <Link href={href} onClick={onClick} className={cls} onPointerEnter={setOrigin} onPointerLeave={setOrigin} {...rest}>
+      {inner}
+    </Link>
+  ) : (
+    <button
+      type={type ?? 'button'}
+      onClick={onClick}
+      className={cls}
+      disabled={disabled}
+      onPointerEnter={setOrigin}
+      onPointerLeave={setOrigin}
+      {...rest}
+    >
+      {inner}
+    </button>
   )
 }
 
@@ -178,8 +117,7 @@ export function ScrambleText({ text, className, trigger = 'view' }: { text: stri
       frame++
       let out = ''
       for (let i = 0; i < text.length; i++) {
-        const settle = i + 8
-        if (text[i] === ' ' || frame >= settle) out += text[i]
+        if (text[i] === ' ' || frame >= i + 8) out += text[i]
         else out += GLYPHS[(Math.random() * GLYPHS.length) | 0]
       }
       el.textContent = out
@@ -221,7 +159,10 @@ export function ScrambleText({ text, className, trigger = 'view' }: { text: stri
    - enters with a per-char rise through a line mask (staggered)
    - each char's weight and width respond to cursor distance (variable font)
    - chars lean away from a fast-moving cursor
-   Text is real: an sr-only copy is the accessible name. */
+   Char centres are measured once (and on resize) and converted with the
+   cached scroll offset each frame — no layout reads while scrolling. Inside a
+   sticky stage (.hx-sticky) the chars move with the viewport, so the
+   measured viewport position is used as is. */
 
 export function KineticHeading({
   text,
@@ -253,35 +194,54 @@ export function KineticHeading({
     const chars = Array.from(el.querySelectorAll<HTMLElement>('.hx-char'))
     if (env.reduced) return
 
+    const sticky = !!el.closest('.hx-sticky')
+    const cx = new Float32Array(chars.length)
+    const cy = new Float32Array(chars.length)
+    const measure = () => {
+      const sy = sticky ? 0 : window.scrollY
+      for (let i = 0; i < chars.length; i++) {
+        const r = chars[i].getBoundingClientRect()
+        cx[i] = r.left + r.width / 2
+        cy[i] = r.top + r.height / 2 + sy
+      }
+    }
+
     gsap.set(chars, { yPercent: 115, rotate: 7 })
+    let entered = false
     const play = () =>
-      gsap.to(chars, { yPercent: 0, rotate: 0, duration: 1.15, ease: 'expo.out', stagger: 0.016, delay: delay / 1000 })
+      gsap.to(chars, {
+        yPercent: 0,
+        rotate: 0,
+        duration: 1.15,
+        ease: 'expo.out',
+        stagger: 0.016,
+        delay: delay / 1000,
+        onComplete: () => {
+          entered = true
+          measure()
+        },
+      })
     let st: ScrollTrigger | null = null
     if (immediate) play()
     else st = ScrollTrigger.create({ trigger: el, start: 'top 88%', once: true, onEnter: play })
 
     if (!proximity || env.touch) return () => st?.kill()
 
-    let rects: DOMRect[] = []
-    const measure = () => (rects = chars.map((c) => c.getBoundingClientRect()))
-    measure()
-    const ro = new ResizeObserver(measure)
+    const ro = new ResizeObserver(() => entered && measure())
     ro.observe(el)
-    window.addEventListener('scroll', measure, { passive: true })
-    const cur = chars.map(() => 0)
+    const cur = new Float32Array(chars.length)
     let visible = false
     const io = new IntersectionObserver(([e]) => (visible = e.isIntersecting))
     io.observe(el)
+    const R = 240
     const tick = () => {
-      if (!visible) return
-      const R = 240
+      if (!visible || !entered) return
+      const sy = sticky ? 0 : scroll.y
       for (let i = 0; i < chars.length; i++) {
-        const r = rects[i]
-        if (!r) continue
-        const cx = r.left + r.width / 2
-        const cy = r.top + r.height / 2
-        const d = Math.hypot(pointer.x - cx, pointer.y - cy)
-        const t = pointer.active ? Math.max(0, 1 - d / R) : 0
+        const x = cx[i]
+        const y = cy[i] - sy
+        const d = Math.hypot(pointer.x - x, pointer.y - y)
+        const t = pointer.active && d < R ? 1 - d / R : 0
         const prev = cur[i]
         cur[i] += (t * t - cur[i]) * 0.14
         const k = cur[i]
@@ -296,7 +256,7 @@ export function KineticHeading({
         const wd = base.wdth + (peak.wdth - base.wdth) * k
         chars[i].style.fontVariationSettings = `'wght' ${w.toFixed(0)}, 'wdth' ${wd.toFixed(1)}, 'opsz' 96`
         const push = Math.min(pointer.speed, 40) * k
-        const ang = Math.atan2(cy - pointer.y, cx - pointer.x)
+        const ang = Math.atan2(y - pointer.y, x - pointer.x)
         chars[i].style.translate = `${(Math.cos(ang) * push * 0.35).toFixed(2)}px ${(Math.sin(ang) * push * 0.35 - k * 5).toFixed(2)}px`
       }
     }
@@ -305,7 +265,6 @@ export function KineticHeading({
       st?.kill()
       ro.disconnect()
       io.disconnect()
-      window.removeEventListener('scroll', measure)
       gsap.ticker.remove(tick)
     }
   }, [base.wdth, base.wght, delay, immediate, peak.wdth, peak.wght, proximity])
@@ -318,9 +277,12 @@ export function KineticHeading({
           <span key={li} className="hx-line-mask">
             {line.split(' ').map((word, wi, arr) => (
               <span key={wi} className="inline-block whitespace-nowrap">
+                {/* two layers per char: .hx-char takes the entrance and the cursor,
+                    .hx-glyph is free for other effects (e.g. the hero's scroll scatter)
+                    so no two animations ever own the same transform */}
                 {Array.from(word).map((ch, ci) => (
                   <span key={ci} className="hx-char">
-                    {ch}
+                    <span className="hx-glyph">{ch}</span>
                   </span>
                 ))}
                 {wi < arr.length - 1 ? <span className="hx-char">&nbsp;</span> : null}
@@ -341,13 +303,20 @@ export function VelocityStretch({ children, className, amount = 1 }: { children:
     const el = ref.current
     if (!el || env.reduced) return
     let s = 0
+    let visible = false
+    const io = new IntersectionObserver(([e]) => (visible = e.isIntersecting))
+    io.observe(el)
     const tick = () => {
+      if (!visible) return
       s += (scroll.v - s) * 0.12
       const v = Math.max(-60, Math.min(60, s)) * amount
       el.style.transform = Math.abs(v) < 0.05 ? '' : `skewY(${(v * 0.05).toFixed(3)}deg) scaleY(${(1 + Math.abs(v) * 0.004).toFixed(4)})`
     }
     gsap.ticker.add(tick)
-    return () => gsap.ticker.remove(tick)
+    return () => {
+      io.disconnect()
+      gsap.ticker.remove(tick)
+    }
   }, [amount])
   return (
     <div ref={ref} className={cn('origin-center will-change-transform', className)}>
@@ -369,7 +338,17 @@ export function Reveal({ children, className, delay = 0, y = 40 }: { children: R
       start: 'top 92%',
       once: true,
       onEnter: () =>
-        gsap.to(el, { y: 0, opacity: 1, clipPath: 'inset(0 0 0% 0)', duration: 1.1, ease: 'expo.out', delay: delay / 1000, clearProps: 'clipPath' }),
+        gsap.to(el, {
+          y: 0,
+          opacity: 1,
+          clipPath: 'inset(0 0 0% 0)',
+          duration: 1.1,
+          ease: 'expo.out',
+          delay: delay / 1000,
+          // leave no transform behind: a transformed ancestor would break
+          // position:fixed children (toasts, dialogs) and costs a layer
+          clearProps: 'clipPath,transform',
+        }),
     })
     return () => st.kill()
   }, [delay, y])

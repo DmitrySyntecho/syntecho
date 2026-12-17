@@ -11,7 +11,7 @@ import * as React from 'react'
 import Link from 'next/link'
 import { useTheme } from 'next-themes'
 import { ArrowUpRight } from 'lucide-react'
-import { MagneticButton, Magnetic, gsap } from './ui'
+import { Button, gsap } from './ui'
 import { scroll, env, initInput } from './store'
 import { cn } from '@/lib/utils'
 
@@ -52,12 +52,11 @@ function ThemeToggle() {
     })
   }
   return (
-    <Magnetic strength={0.4}>
       <button
         type="button"
         onClick={flip}
         aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-        className="relative flex h-11 w-11 items-center justify-center rounded-full border border-[var(--hx-line)] bg-[var(--hx-bg)]/60 backdrop-blur"
+        className="hx-icon-btn border border-[var(--hx-line)] bg-[var(--hx-bg)]/60 backdrop-blur"
       >
         {/* sun ↔ moon: a second disc slides over the first to bite out a crescent */}
         <span className="relative block h-[16px] w-[16px] overflow-hidden rounded-full bg-[var(--hx-ink)]">
@@ -67,7 +66,6 @@ function ThemeToggle() {
           />
         </span>
       </button>
-    </Magnetic>
   )
 }
 
@@ -159,11 +157,10 @@ export function HomeHeader() {
               <ThemeToggle />
             </span>
             <span className="hidden md:block">
-              <MagneticButton href="/contact" variant="violet" className="h-11 px-5 text-[14px]">
+              <Button href="/contact" variant="violet" className="h-11 px-5 text-[14px]">
                 Start a project
-              </MagneticButton>
+              </Button>
             </span>
-            <Magnetic strength={0.4}>
               <button
                 ref={btn}
                 type="button"
@@ -171,10 +168,7 @@ export function HomeHeader() {
                 aria-controls="hx-menu"
                 aria-label={open ? 'Close menu' : 'Open menu'}
                 onClick={() => setOpen((v) => !v)}
-                className={cn(
-                  'relative flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-500',
-                  open ? 'bg-[#F3F1EC] text-[#16151A]' : 'bg-[#16151A] text-[#F3F1EC]'
-                )}
+                className={cn('hx-icon-btn transition-colors duration-500', open ? 'bg-[#F3F1EC] text-[#16151A]' : 'bg-[#16151A] text-[#F3F1EC]')}
               >
                 <span className="relative block h-3 w-5">
                   <span
@@ -187,7 +181,6 @@ export function HomeHeader() {
                   />
                 </span>
               </button>
-            </Magnetic>
           </div>
         </div>
       </header>

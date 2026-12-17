@@ -13,6 +13,7 @@
 
 import * as React from 'react'
 import * as THREE from 'three'
+import { rendererIn, releaseRenderer } from '../core/renderer'
 import { pointer, scroll, env, initInput, visibleTicker } from '../core/store'
 import { COVER_UV } from '../core/glsl'
 
@@ -132,7 +133,7 @@ export function LiquidRail({ container }: { container: React.RefObject<HTMLEleme
 
     let renderer: THREE.WebGLRenderer
     try {
-      renderer = new THREE.WebGLRenderer({ canvas: cv, alpha: true, antialias: true })
+      renderer = rendererIn(cv, { alpha: true, antialias: true })
     } catch {
       return
     }
@@ -295,8 +296,7 @@ export function LiquidRail({ container }: { container: React.RefObject<HTMLEleme
         if (it.img) it.img.style.opacity = ''
       }
       geo.dispose()
-      renderer.dispose()
-      renderer.forceContextLoss()
+      releaseRenderer(renderer)
     }
   }, [container])
 

@@ -10,8 +10,9 @@ import * as React from 'react'
 import { ArrowRight } from 'lucide-react'
 import { HERO, STATS, DIRECTIONS } from '@/lib/home-v3'
 import { HeroCore, type Anchor } from '../gl/hero-core'
-import { KineticHeading, MagneticButton, Kicker, ScrambleText, WRAP, gsap, ScrollTrigger } from '../core/ui'
+import { KineticHeading, Button, Kicker, ScrambleText, WRAP, gsap, ScrollTrigger } from '../core/ui'
 import { env, initInput } from '../core/store'
+import { Deferred } from '../core/deferred'
 import { cn } from '@/lib/utils'
 
 export function HeroSection({ onReady }: { onReady?: () => void }) {
@@ -38,7 +39,8 @@ export function HeroSection({ onReady }: { onReady?: () => void }) {
     // headline + copy scatter: chars fly off on their own 3D vectors and blur out
     const ctx = gsap.context(() => {
       if (env.reduced) return
-      const chars = title.current?.querySelectorAll<HTMLElement>('h1 .hx-char') ?? []
+      // the inner glyph layer: the outer .hx-char belongs to the entrance + cursor
+      const chars = title.current?.querySelectorAll<HTMLElement>('h1 .hx-glyph') ?? []
       const tl = gsap.timeline({
         scrollTrigger: { trigger: el, start: 'top top', end: '26% top', scrub: 0.6 },
       })
@@ -94,8 +96,10 @@ export function HeroSection({ onReady }: { onReady?: () => void }) {
 
   return (
     <section ref={stage} className="relative h-[320vh]" aria-label="Introduction">
-      <div className="sticky top-0 h-[100svh] overflow-hidden">
-        <HeroCore progress={progress} anchors={anchors} onReady={onReady} className="absolute inset-0" />
+      <div className="hx-sticky sticky top-0 h-[100svh] overflow-hidden">
+        <Deferred className="absolute inset-0" ahead={1} behind={2}>
+          <HeroCore progress={progress} anchors={anchors} onReady={onReady} className="absolute inset-0" />
+        </Deferred>
         {/* narrow screens: the core sits behind the type, so give the type a calm bed */}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[72%] bg-gradient-to-t from-[var(--hx-bg)] via-[var(--hx-bg)]/85 to-transparent md:hidden" />
 
@@ -132,17 +136,18 @@ export function HeroSection({ onReady }: { onReady?: () => void }) {
           </div>
           <div ref={copy} className="pointer-events-auto mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <div className="max-w-md">
-              <p className="hx-lead mb-6">{HERO.body}</p>
+              <p className="hx-lead mb-5 md:mb-6">{HERO.body}</p>
               <div className="flex flex-wrap items-center gap-3">
-                <MagneticButton href={HERO.primary.href} variant="violet">
+                <Button href={HERO.primary.href} variant="violet">
                   {HERO.primary.label}
                   <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-                </MagneticButton>
-                <MagneticButton href={HERO.secondary.href} variant="ghost">
+                </Button>
+                <Button href={HERO.secondary.href} variant="ghost" className="hidden sm:inline-flex">
                   {HERO.secondary.label}
-                </MagneticButton>
+                </Button>
               </div>
-              <p className="hx-label mb-0 mt-4 max-w-none">{HERO.note}</p>
+              {/* short phones (SE): the note is the first thing to give way */}
+              <p className="hx-label mb-0 mt-4 hidden max-w-none [@media(min-height:740px)]:block">{HERO.note}</p>
             </div>
             <dl className="grid grid-cols-4 gap-3 sm:gap-5 md:gap-8 [&_dt]:truncate">
               {STATS.map((s) => (

@@ -14,6 +14,7 @@ import { INDUSTRIES } from '@/lib/home-v3'
 import { KineticHeading, Kicker, Reveal, WRAP } from '../core/ui'
 import { env, initInput } from '../core/store'
 import { TransitionStage } from '../gl/transition-stage'
+import { Deferred } from '../core/deferred'
 import { TRANSITIONS } from '../gl/transitions'
 
 const IMAGES = INDUSTRIES.map((x) => x.image)
@@ -74,13 +75,15 @@ export function IndustriesSection() {
           <div className="order-first lg:order-last">
             <div className="lg:sticky lg:top-24">
               <div className="relative overflow-hidden rounded-[22px] bg-[var(--hx-paper)]">
-                <TransitionStage
-                  images={IMAGES}
-                  index={active}
-                  effect={effect}
-                  onEffect={setFx}
-                  className="aspect-[4/3] w-full lg:aspect-[4/5]"
-                />
+                <Deferred className="relative aspect-[4/3] w-full lg:aspect-[4/5]">
+                  <TransitionStage
+                    images={IMAGES}
+                    index={active}
+                    effect={effect}
+                    onEffect={setFx}
+                    className="absolute inset-0"
+                  />
+                </Deferred>
                 {/* corner registration marks: the stage reads as an instrument */}
                 <span aria-hidden className="pointer-events-none absolute left-4 top-4 h-3 w-3 border-l border-t border-[var(--hx-ink)]/30" />
                 <span aria-hidden className="pointer-events-none absolute right-4 top-4 h-3 w-3 border-r border-t border-[var(--hx-ink)]/30" />

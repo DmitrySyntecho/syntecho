@@ -10,8 +10,9 @@
 
 import * as React from 'react'
 import * as THREE from 'three'
+import { rendererIn, releaseRenderer } from '../core/renderer'
 import gsap from 'gsap'
-import { pointer, scroll, env, initInput } from '../core/store'
+import { pointer, scroll, env, initInput, pick } from '../core/store'
 
 const VERT = /* glsl */ `
 varying vec2 vUv; varying vec2 vL; varying vec2 vR; varying vec2 vT; varying vec2 vB;
@@ -135,7 +136,7 @@ export function FluidBackground({ className }: { className?: string }) {
 
     let renderer: THREE.WebGLRenderer
     try {
-      renderer = new THREE.WebGLRenderer({ canvas, alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'high-performance' })
+      renderer = rendererIn(canvas, { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'high-performance' })
     } catch {
       return
     }
@@ -143,8 +144,10 @@ export function FluidBackground({ className }: { className?: string }) {
     renderer.autoClear = false
     renderer.setClearColor(0x000000, 0)
 
-    const SIM = env.touch ? 96 : 128
-    const DYE = env.touch ? 384 : 640
+    // same look on every device; weaker GPUs get coarser grids and fewer solver passes
+    const SIM = pick(64, 96, 128)
+    const DYE = pick(256, 448, 640)
+    const ITERS = pick(8, 14, 20)
     const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1)
     const scene = new THREE.Scene()
     const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2))
@@ -330,7 +333,7 @@ export function FluidBackground({ className }: { className?: string }) {
       pres.swap()
 
       m.pressure.uniforms.uDivergence.value = divRT.texture
-      for (let i = 0; i < 20; i++) {
+      for (let i = 0; i < ITERS; i++) {
         m.pressure.uniforms.uPressure.value = pres.read.texture
         pass(m.pressure, pres.write, simW, simH)
         pres.swap()
@@ -373,8 +376,7 @@ export function FluidBackground({ className }: { className?: string }) {
       all.forEach((r) => r.dispose())
       Object.values(m).forEach((x) => x.dispose())
       quad.geometry.dispose()
-      renderer.dispose()
-      renderer.forceContextLoss()
+      releaseRenderer(renderer)
     }
   }, [])
 

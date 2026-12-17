@@ -10,8 +10,9 @@
 
 import * as React from 'react'
 import * as THREE from 'three'
+import { rendererIn, releaseRenderer } from '../core/renderer'
 import { cn } from '@/lib/utils'
-import { pointer, env, initInput, visibleTicker, Spring } from '../core/store'
+import { pointer, env, initInput, visibleTicker, Spring, pick } from '../core/store'
 import { COVER_UV } from '../core/glsl'
 
 /** Extra canvas around the image so flying shards aren't clipped (each side). */
@@ -237,7 +238,7 @@ export function ShatterImage({
 
       let renderer: THREE.WebGLRenderer
       try {
-        renderer = new THREE.WebGLRenderer({ canvas: cv, alpha: true, antialias: true })
+        renderer = rendererIn(cv, { alpha: true, antialias: true })
       } catch {
         tex.dispose()
         setFallback(true)
@@ -247,7 +248,7 @@ export function ShatterImage({
       renderer.setClearColor(0x000000, 0)
 
       const r0 = el.getBoundingClientRect()
-      const geo = buildShards(Math.max(0.3, r0.width / Math.max(1, r0.height)), env.touch ? 120 : 190)
+      const geo = buildShards(Math.max(0.3, r0.width / Math.max(1, r0.height)), pick(90, 140, 190))
       const mat = new THREE.ShaderMaterial({
         vertexShader: VERT,
         fragmentShader: FRAG,
@@ -325,8 +326,7 @@ export function ShatterImage({
         geo.dispose()
         mat.dispose()
         tex.dispose()
-        renderer.dispose()
-        renderer.forceContextLoss()
+        releaseRenderer(renderer)
       }
       if (disposed) cleanup()
     })()

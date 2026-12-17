@@ -15,7 +15,7 @@
 import * as React from 'react'
 import * as THREE from 'three'
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
-import { pointer, env, initInput, visibleTicker } from '../core/store'
+import { pointer, env, initInput, visibleTicker, pick } from '../core/store'
 import { SIMPLEX3, CURL3 } from '../core/glsl'
 import { fluid } from './fluid'
 
@@ -152,7 +152,7 @@ export function HeroCore({
     const bands: THREE.Mesh[] = []
     for (let i = 0; i < BANDS; i++) {
       const t0 = (i / BANDS) * Math.PI
-      const g = new THREE.SphereGeometry(R, env.touch ? 96 : 160, env.touch ? 24 : 40, 0, Math.PI * 2, t0 + 0.012, Math.PI / BANDS - 0.024)
+      const g = new THREE.SphereGeometry(R, pick(72, 112, 160), pick(18, 28, 40), 0, Math.PI * 2, t0 + 0.012, Math.PI / BANDS - 0.024)
       const mesh = new THREE.Mesh(g, chrome)
       machine.add(mesh)
       bands.push(mesh)
@@ -207,8 +207,8 @@ export function HeroCore({
     nucleus.scale.setScalar(0.001)
 
     /* particles — surface shed + orbit dust */
-    const SURF = env.touch ? 4000 : 9000
-    const ORB = env.touch ? 2500 : 6000
+    const SURF = pick(3500, 6000, 9000)
+    const ORB = pick(2000, 4000, 6000)
     const N = SURF + ORB
     const aPos = new Float32Array(N * 3)
     const aData = new Float32Array(N * 4) // kind, seed, radius, speed

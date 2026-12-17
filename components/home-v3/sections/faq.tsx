@@ -11,6 +11,7 @@ import dynamic from 'next/dynamic'
 import { cn } from '@/lib/utils'
 import { FAQS } from '@/lib/home-v3'
 import { env, initInput, Spring } from '../core/store'
+import { Deferred } from '../core/deferred'
 import { Kicker, KineticHeading, Reveal, WRAP, gsap } from '../core/ui'
 
 const ReactionDiffusion = dynamic(() => import('../gl/reaction-diffusion').then((m) => m.ReactionDiffusion), { ssr: false })
@@ -139,7 +140,9 @@ export function FaqSection() {
   const [open, setOpen] = React.useState<number | null>(0)
   return (
     <section className="relative isolate overflow-hidden bg-[var(--hx-paper)] py-28 md:py-40" aria-labelledby="faq-title">
-      <ReactionDiffusion className="pointer-events-none absolute inset-0 -z-10" />
+      <Deferred className="pointer-events-none absolute inset-0 -z-10">
+        <ReactionDiffusion className="pointer-events-none absolute inset-0" />
+      </Deferred>
       <div className={cn(WRAP, 'grid gap-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20')}>
         <div className="lg:sticky lg:top-32 lg:self-start">
           <Kicker>Answers</Kicker>

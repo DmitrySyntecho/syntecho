@@ -17,3 +17,8 @@ node_modules/
 
 # Local dev artifacts (font cache, verification screenshots)
 scripts/.cache/
+
+# Playwright output
+test-results/
+playwright-report/
+tests/visual/__shots__/

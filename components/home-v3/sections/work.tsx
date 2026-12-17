@@ -11,7 +11,7 @@ import * as React from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { PROJECTS } from '@/lib/home-v3'
-import { KineticHeading, Kicker, MagneticButton, Reveal, ScrambleText, WRAP, gsap } from '../core/ui'
+import { KineticHeading, Kicker, Button, Reveal, ScrambleText, WRAP, gsap } from '../core/ui'
 import { env, initInput } from '../core/store'
 import { WorkCarousel, type WorkCarouselHandle } from '../gl/work-carousel'
 
@@ -108,17 +108,17 @@ export function WorkSection() {
           <span className="hx-label mr-3 tabular-nums" aria-hidden>
             <span className="text-[var(--hx-ink)]">{pad(active + 1)}</span> / {pad(PROJECTS.length)}
           </span>
-          <MagneticButton variant="ghost" onClick={() => carousel.current?.go(-1)} className="h-12 w-12 justify-center px-0">
+          <Button variant="ghost" onClick={() => carousel.current?.go(-1)} className="h-12 w-12 justify-center px-0">
             <ArrowLeft className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden />
             <span className="sr-only">Previous project</span>
-          </MagneticButton>
-          <MagneticButton variant="ghost" onClick={() => carousel.current?.go(1)} className="h-12 w-12 justify-center px-0">
+          </Button>
+          <Button variant="ghost" onClick={() => carousel.current?.go(1)} className="h-12 w-12 justify-center px-0">
             <ArrowRight className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden />
             <span className="sr-only">Next project</span>
-          </MagneticButton>
-          <MagneticButton variant="paper" onClick={() => void openCase(active)}>
+          </Button>
+          <Button variant="paper" onClick={() => void openCase(active)}>
             Open case <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden />
-          </MagneticButton>
+          </Button>
         </div>
       </div>
 
@@ -392,9 +392,9 @@ function CaseOverlay({
           </div>
 
           <div data-case-chrome className="mt-10">
-            <MagneticButton href="/work" variant="paper">
+            <Button href="/work" variant="paper">
               All case studies <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden />
-            </MagneticButton>
+            </Button>
           </div>
         </div>
 

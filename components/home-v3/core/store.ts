@@ -34,11 +34,39 @@ export const scroll = {
   progress: 0,
 }
 
+export type Tier = 'low' | 'mid' | 'high'
+
 export const env = {
   touch: false,
   reduced: false,
-  /** device pixel ratio clamped for GL buffers */
+  /** device class: same animations everywhere, cheaper buffers on weaker hardware */
+  tier: 'high' as Tier,
+  /** device pixel ratio clamped for GL buffers (by tier) */
   dpr: 1,
+}
+
+/** Choose a quality value for the current device tier. */
+export const pick = <T,>(low: T, mid: T, high: T): T => (env.tier === 'low' ? low : env.tier === 'mid' ? mid : high)
+
+/* Budget phones are mostly limited by GPU fill-rate and memory, not by the
+   effects themselves. So the tier scales resolution, particle counts and
+   solver iterations; it never removes an animation. */
+function detectTier(): Tier {
+  const nav = navigator as Navigator & { deviceMemory?: number }
+  const mem = nav.deviceMemory ?? 8
+  const cores = nav.hardwareConcurrency ?? 8
+  const small = Math.min(screen.width, screen.height) < 500
+  let gpuWeak = false
+  try {
+    const gl = document.createElement('canvas').getContext('webgl')
+    const ext = gl?.getExtension('WEBGL_debug_renderer_info')
+    const name = ext && gl ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : ''
+    gpuWeak = /mali-[gt]\d|adreno \(tm\) [1-5]\d\d|powervr|swiftshader|llvmpipe|intel\(r\) hd graphics [2-5]/i.test(name)
+    ;(gl?.getExtension('WEBGL_lose_context') as { loseContext?: () => void } | null)?.loseContext?.()
+  } catch {}
+  if (mem <= 3 || cores <= 4 || gpuWeak) return 'low'
+  if (mem <= 4 || small || env.touch) return 'mid'
+  return 'high'
 }
 
 let started = false
@@ -52,7 +80,8 @@ export function initInput() {
 
   env.touch = window.matchMedia('(hover: none), (pointer: coarse)').matches
   env.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  env.dpr = Math.min(window.devicePixelRatio || 1, 1.75)
+  env.tier = detectTier()
+  env.dpr = Math.min(window.devicePixelRatio || 1, pick(1, 1.25, 1.5))
 
   const move = (e: PointerEvent) => {
     pointer.x = e.clientX

@@ -17,7 +17,8 @@ import { CTA } from '@/lib/home-v3'
 import { getCtmEmbedUrl, prepareCtmAttribution } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
 import { env } from '../core/store'
-import { Kicker, KineticHeading, MagneticButton, Reveal, WRAP, gsap } from '../core/ui'
+import { Deferred } from '../core/deferred'
+import { Kicker, KineticHeading, Button, Reveal, WRAP, gsap } from '../core/ui'
 
 const ClothBanner = dynamic(() => import('../gl/cloth').then((m) => m.ClothBanner), { ssr: false })
 
@@ -276,7 +277,7 @@ function ClosingForm() {
       <FloatField name="phone" label="Phone" type="tel" autoComplete="tel" value={values.phone} error={errors.phone} onChange={set('phone')} onBlur={blur('phone')} />
       <FloatField name="message" label="What’s slowing the business down?" textarea value={values.message} error={errors.message} onChange={set('message')} onBlur={blur('message')} />
       <div className="mt-3 flex flex-wrap items-center gap-6">
-        <MagneticButton
+        <Button
           type="submit"
           variant="violet"
           disabled={busy}
@@ -291,7 +292,7 @@ function ClosingForm() {
               Get the free assessment <ArrowRight className="h-[18px] w-[18px]" strokeWidth={1.5} />
             </>
           )}
-        </MagneticButton>
+        </Button>
         <Link href="/contact" className="group/l inline-flex items-center gap-1.5 text-[15px] text-white/70 transition-colors hover:text-white">
           Or book a 30-min call
           <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover/l:-translate-y-0.5 group-hover/l:translate-x-0.5" strokeWidth={1.5} />
@@ -307,7 +308,9 @@ export function ClosingSection() {
     <section className="hx-dark relative overflow-hidden py-24 md:py-36" aria-labelledby="closing-title">
       <div className={cn(WRAP, 'grid items-center gap-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16')}>
         <Reveal className="relative aspect-[8/5.6] w-full">
-          <ClothBanner className="absolute inset-0" />
+          <Deferred className="absolute inset-0">
+            <ClothBanner className="absolute inset-0" />
+          </Deferred>
         </Reveal>
         <div>
           <Kicker>{CTA.kicker}</Kicker>

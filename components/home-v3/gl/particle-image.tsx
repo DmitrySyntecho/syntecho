@@ -13,9 +13,10 @@
 
 import * as React from 'react'
 import * as THREE from 'three'
+import { rendererIn, releaseRenderer } from '../core/renderer'
 import { GPUComputationRenderer, type Variable } from 'three/examples/jsm/misc/GPUComputationRenderer.js'
 import { cn } from '@/lib/utils'
-import { pointer, env, initInput, visibleTicker } from '../core/store'
+import { pointer, env, initInput, visibleTicker, pick } from '../core/store'
 import { SIMPLEX3, CURL3 } from '../core/glsl'
 
 type Sampled = { homes: Float32Array; colors: Float32Array; aspect: number; coverage: number }
@@ -228,7 +229,7 @@ export function ParticleImage({
       }
       if (disposed) return
 
-      const SIZE = env.touch ? 160 : 224
+      const SIZE = pick(128, 176, 224)
       const N = SIZE * SIZE
       const A = sampleImage(imgA, N)
       const B = imgB ? sampleImage(imgB, N) : null
@@ -236,7 +237,7 @@ export function ParticleImage({
 
       let renderer: THREE.WebGLRenderer
       try {
-        renderer = new THREE.WebGLRenderer({ canvas: cv, alpha: true, antialias: false, powerPreference: 'high-performance' })
+        renderer = rendererIn(cv, { alpha: true, antialias: false, powerPreference: 'high-performance' })
       } catch {
         setFallback(true)
         return
@@ -401,8 +402,7 @@ export function ParticleImage({
         pos0.dispose()
         vel0.dispose()
         gpu.dispose()
-        renderer.dispose()
-        renderer.forceContextLoss()
+        releaseRenderer(renderer)
       }
       if (disposed) cleanup()
     })()

@@ -23,6 +23,7 @@
 import * as React from 'react'
 import { ExperienceShell } from './core/experience'
 import { HomeHeader } from './core/chrome'
+import { LeadModalProvider } from './core/lead-modal'
 import { HeroSection } from './sections/hero'
 import { ProofSection, SolutionSection, ServicesSection, Marquee } from './sections/story'
 import { ProblemSection } from './sections/problem'
@@ -40,6 +41,7 @@ export function HomeV3() {
   const onReady = React.useCallback(() => setReady(true), [])
   return (
     <div className={cn('hx relative', display.variable, mono.variable)}>
+      <LeadModalProvider>
       <ExperienceShell ready={ready} />
       <HomeHeader />
       <main className="relative z-10">
@@ -60,7 +62,9 @@ export function HomeV3() {
         <div id="work">
           <WorkSection />
         </div>
-        <IndustriesSection />
+        <div id="industries">
+          <IndustriesSection />
+        </div>
         <div id="process">
           <ProcessSection />
         </div>
@@ -69,6 +73,7 @@ export function HomeV3() {
         </div>
         <ClosingSection />
       </main>
+      </LeadModalProvider>
     </div>
   )
 }

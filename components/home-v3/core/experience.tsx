@@ -132,8 +132,6 @@ export function Cursor() {
       const l = lens.current
       if (!d || !r || !l) return
       shown += ((pointer.active ? 1 : 0) - shown) * 0.2
-      html.style.setProperty('--cx', `${pointer.x}px`)
-      html.style.setProperty('--cy', `${pointer.y}px`)
 
       const sizeT =
         mode === 'link' ? 64 : mode === 'label' ? 104 : mode === 'lens' ? 200 : mode === 'hide' ? 0 : mode === 'text' ? 30 : 36

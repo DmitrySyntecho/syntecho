@@ -507,7 +507,7 @@
 .hx .font-mono, .hx-mono { font-family: var(--hx-mono), ui-monospace, monospace; }
 
 /* type scale */
-.hx-mega { font-size: clamp(3.4rem, 10.5vw, 11.5rem); line-height: 0.86; letter-spacing: -0.045em; font-weight: 520; font-variation-settings: 'wdth' 82, 'opsz' 96; }
+.hx-mega { font-size: clamp(2.5rem, 10.5vw, 11.5rem); line-height: 0.86; letter-spacing: -0.045em; font-weight: 520; font-variation-settings: 'wdth' 82, 'opsz' 96; }
 .hx-h1 { font-size: clamp(2.8rem, 6.6vw, 7rem); line-height: 0.92; letter-spacing: -0.04em; font-weight: 500; font-variation-settings: 'wdth' 86, 'opsz' 96; }
 .hx-h2 { font-size: clamp(2.2rem, 4.6vw, 4.6rem); line-height: 0.98; letter-spacing: -0.035em; font-weight: 500; font-variation-settings: 'wdth' 88, 'opsz' 72; }
 .hx-h3 { font-size: clamp(1.35rem, 1.8vw, 1.75rem); line-height: 1.15; letter-spacing: -0.02em; font-weight: 520; }
@@ -516,18 +516,44 @@
 .hx-dark { background: var(--hx-night); color: #F3F1EC; --hx-ink: #F3F1EC; --hx-ink-2: rgb(243 241 236 / 0.68); --hx-ink-3: rgb(243 241 236 / 0.45); --hx-line: rgb(243 241 236 / 0.12); }
 
 /* kinetic type: every char is its own box */
-.hx-char { display: inline-block; will-change: transform; transform-origin: 50% 100%; }
+.hx-char, .hx-glyph { display: inline-block; transform-origin: 50% 100%; }
+/* locking scroll for a dialog must not change the page width (that would
+   shift the layout and make ScrollTrigger re-measure every scene) */
+html:has(.hx) { scrollbar-gutter: stable; }
 .hx-line-mask { display: block; overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 
 /* custom cursor: hide the system arrow only when ours is running on a fine pointer */
 html.hx-cursor-on, html.hx-cursor-on * { cursor: none !important; }
 html.hx-cursor-on input, html.hx-cursor-on textarea { cursor: text !important; }
 
-/* magnetic button */
-.hx-btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: .6rem; height: 3.5rem; padding: 0 1.6rem; border-radius: 999px; font-weight: 520; font-size: 15px; white-space: nowrap; }
-.hx-btn .hx-btn-fill { position: absolute; inset: 0; border-radius: inherit; z-index: -1; overflow: hidden; }
-.hx-btn .hx-btn-fill::after { content: ''; position: absolute; left: var(--lx, 50%); top: var(--ly, 50%); width: 260%; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; scale: 0; background: radial-gradient(circle, rgb(255 255 255 / .55), transparent 60%); transition: scale .6s var(--hx-ease); }
-.hx-btn:hover .hx-btn-fill::after { scale: 1; }
+/* button — static; the hover is a fill that floods in from the point the
+   pointer entered (--lx/--ly, set on pointerenter/leave) while the label
+   rolls to its twin. Hover only on real hover devices so taps never stick.
+   In the components layer so Tailwind utilities (hidden, h-11, px-5…) still
+   override it per instance. */
+@layer components {
+.hx-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; height: 3.5rem; padding: 0 1.6rem; border-radius: 999px; font-weight: 520; font-size: 15px; white-space: nowrap; color: var(--b-fg); background: var(--b-bg); box-shadow: inset 0 0 0 1px var(--b-line, transparent); transition: scale .25s var(--hx-ease), color .45s var(--hx-ease), box-shadow .45s var(--hx-ease); -webkit-tap-highlight-color: transparent; }
+.hx-btn:active { scale: .96; }
+.hx-btn:focus-visible { outline: 2px solid var(--hx-cyan); outline-offset: 3px; }
+.hx-btn:disabled { opacity: .6; pointer-events: none; }
+.hx-btn-fill { position: absolute; left: var(--lx, 50%); top: var(--ly, 50%); z-index: -1; width: 250%; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; scale: 0; background: var(--b-hover); pointer-events: none; transition: scale .6s var(--hx-ease); }
+.hx-btn-label { position: relative; display: block; overflow: hidden; }
+.hx-btn-a, .hx-btn-b { display: flex; align-items: center; gap: .5rem; transition: translate .55s var(--hx-ease); }
+.hx-btn-b { position: absolute; inset: 0; translate: 0 110%; }
+@media (hover: hover) {
+  .hx-btn:hover { color: var(--b-hover-fg); box-shadow: inset 0 0 0 1px transparent; }
+  .hx-btn:hover .hx-btn-fill { scale: 1; }
+  .hx-btn:hover .hx-btn-a { translate: 0 -110%; }
+  .hx-btn:hover .hx-btn-b { translate: 0 0; }
+}
+.hx-btn--ink { --b-bg: #16151A; --b-fg: #FBFAF8; --b-hover: var(--hx-violet); --b-hover-fg: #fff; }
+.hx-btn--violet { --b-bg: var(--hx-violet); --b-fg: #fff; --b-hover: #16151A; --b-hover-fg: #fff; }
+.hx-btn--paper { --b-bg: #FBFAF8; --b-fg: #16151A; --b-hover: var(--hx-cyan); --b-hover-fg: #16151A; }
+.hx-btn--ghost { --b-bg: transparent; --b-fg: var(--hx-ink); --b-line: var(--hx-line); --b-hover: var(--hx-ink); --b-hover-fg: var(--hx-bg); }
+.hx-icon-btn { position: relative; display: flex; height: 2.75rem; width: 2.75rem; align-items: center; justify-content: center; border-radius: 999px; transition: scale .25s var(--hx-ease); -webkit-tap-highlight-color: transparent; }
+.hx-icon-btn:active { scale: .92; }
+@media (hover: hover) { .hx-icon-btn:hover { scale: 1.06; } }
+}
 
 .hx-noscroll { scrollbar-width: none; }
 .hx-noscroll::-webkit-scrollbar { display: none; }
@@ -543,8 +569,6 @@ html.hx-cursor-on input, html.hx-cursor-on textarea { cursor: text !important; }
 .hx-cursor-label { font: 500 13px/1 var(--hx-mono, ui-monospace), monospace; color: #F3F1EC; opacity: 0; transition: opacity .2s; white-space: nowrap; }
 .hx-cursor-ring[data-mode='label'] .hx-cursor-label { opacity: 1; }
 .hx-cursor-lens { position: fixed; left: 0; top: 0; width: 200px; height: 200px; border-radius: 50%; background-repeat: no-repeat; box-shadow: 0 0 0 1px rgb(255 255 255 / .7), 0 20px 60px -10px rgb(15 14 18 / .45), inset 0 0 30px rgb(255 255 255 / .25); opacity: 0; will-change: transform; }
-/* hidden content revealed under the pointer: give any layer .hx-reveal */
-.hx-reveal { -webkit-mask-image: radial-gradient(circle 140px at var(--cx, -999px) var(--cy, -999px), #000 40%, transparent 100%); mask-image: radial-gradient(circle 140px at var(--cx, -999px) var(--cy, -999px), #000 40%, transparent 100%); }
 
 /* v3 — small pieces */
 @keyframes hx-cue { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(200%); } }
@@ -577,3 +601,31 @@ html.hx-cursor-on input, html.hx-cursor-on textarea { cursor: text !important; }
 }
 .hx .hx-h2, .hx .hx-h1, .hx .hx-mega { font-weight: 500; }
 .hx .hx-h3 { font-weight: 520; }
+
+/* v3 — lead modal pieces (components layer: utilities still override) */
+@layer components {
+  .hx-chip { display: inline-flex; align-items: center; gap: .5rem; height: 2.75rem; padding: 0 1.1rem 0 .55rem; border-radius: 999px; font-size: 15px; font-weight: 500; color: var(--hx-ink); box-shadow: inset 0 0 0 1px var(--hx-line); transition: background-color .35s var(--hx-ease), color .35s var(--hx-ease), box-shadow .35s var(--hx-ease), scale .2s var(--hx-ease); -webkit-tap-highlight-color: transparent; }
+  .hx-chip:active { scale: .95; }
+  .hx-chip:focus-visible { outline: 2px solid var(--hx-cyan); outline-offset: 2px; }
+  @media (hover: hover) { .hx-chip:hover { box-shadow: inset 0 0 0 1px var(--hx-ink); } }
+  .hx-chip-tick { display: flex; height: 1.6rem; width: 1.6rem; align-items: center; justify-content: center; border-radius: 999px; color: transparent; box-shadow: inset 0 0 0 1px var(--hx-line); transition: background-color .35s var(--hx-ease), color .35s, scale .45s cubic-bezier(.34,1.56,.64,1); }
+  .hx-chip.is-on { background: var(--hx-ink); color: var(--hx-bg); box-shadow: none; }
+  .hx-chip.is-on .hx-chip-tick { background: var(--hx-cyan); color: #16151A; box-shadow: none; scale: 1.08; }
+
+  .hx-field { position: relative; display: block; padding-bottom: 1.25rem; }
+  .hx-field-input { display: block; width: 100%; min-height: 3.6rem; padding: 1.55rem 1rem .5rem; border-radius: 14px; background: var(--hx-bg); color: var(--hx-ink); font-size: 16px; box-shadow: inset 0 0 0 1px var(--hx-line); outline: none; resize: vertical; transition: box-shadow .3s var(--hx-ease), background-color .3s; }
+  .hx-field-input:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hx-ink) 35%, transparent); }
+  .hx-field-input:focus { background: var(--hx-paper); box-shadow: inset 0 0 0 1px var(--hx-ink); }
+  .hx-field-label { position: absolute; left: 1rem; top: 1.15rem; font-size: 16px; color: var(--hx-ink-3); pointer-events: none; transform-origin: left top; transition: translate .35s var(--hx-ease), scale .35s var(--hx-ease), color .3s; }
+  .hx-field-input:focus + .hx-field-label, .hx-field-input:not(:placeholder-shown) + .hx-field-label { translate: 0 -.62rem; scale: .76; color: var(--hx-ink-2); }
+  /* focus line draws from the left under the field */
+  .hx-field-line { position: absolute; left: 14px; right: 14px; bottom: calc(1.25rem - 1px); height: 2px; border-radius: 2px; background: var(--hx-violet); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--hx-ease); }
+  .hx-field-input:focus ~ .hx-field-line { transform: scaleX(1); }
+  .hx-field.is-error .hx-field-input { box-shadow: inset 0 0 0 1px #C2410C; }
+  .hx-field.is-error .hx-field-line { background: #C2410C; }
+  .hx-field-err { position: absolute; left: 1rem; bottom: 0; font-size: 12.5px; color: #C2410C; animation: hx-err .4s var(--hx-ease) both; }
+  @keyframes hx-err { from { opacity: 0; translate: 0 -4px; } }
+
+  .hx-draw { stroke-dasharray: 24; stroke-dashoffset: 24; animation: hx-draw .6s .25s var(--hx-ease) forwards; }
+  @keyframes hx-draw { to { stroke-dashoffset: 0; } }
+}
