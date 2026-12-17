@@ -189,3 +189,14 @@ test('project brief modal: opens, validates every step, closes', async ({ page }
   expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe('')
   expect(errors, errors.join('\n')).toEqual([])
 })
+
+test('closing block has no form of its own and opens the brief dialog', async ({ page }) => {
+  await ready(page)
+  const closing = page.locator('[aria-labelledby="closing-title"]')
+  await closing.scrollIntoViewIfNeeded()
+  await expect(closing.locator('form, input, textarea')).toHaveCount(0)
+  await closing.getByRole('link', { name: /Get the free assessment/ }).click()
+  await expect(page.getByRole('dialog', { name: 'What should we build?' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0, { timeout: 5_000 })
+})
