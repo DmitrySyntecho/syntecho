@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Phone, MapPin } from 'lucide-react';
 import { ContactForm } from '@/components/contact-form';
 import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
@@ -175,12 +176,9 @@ export function SiteFooter({ contactContent = defaultFooterContactContent }: Sit
       <div className="mx-auto max-w-7xl px-6 py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-6">
           <div className="space-y-5 lg:col-span-1">
-            <div>
-              <h3 className="text-2xl font-bold text-foreground">Syntecho</h3>
-              <p className="mt-1 text-xs font-medium uppercase tracking-wide text-foreground/60">
-                Custom Software Development Company
-              </p>
-            </div>
+            <Link href="/" aria-label="Syntecho home" className="inline-flex">
+              <Image src="/images/syntecho-logo.svg" alt="Syntecho, software development company" width={162} height={65} className="h-12 w-auto" />
+            </Link>
             <p className="text-sm leading-relaxed text-foreground/70">
               We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
             </p>

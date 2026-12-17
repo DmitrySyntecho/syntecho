@@ -12,6 +12,7 @@
  *   --targets=a,b,c     element ids to scroll to, one PNG each
  *   --scrolls=0,2000    absolute scroll offsets in px, one PNG each
  *   --click=<selector>  click an element before capturing (drawers, toggles)
+ *   --click-wait=700    ms to wait after the click (catch an animation mid-way)
  *   --width=1600 --height=1000
  *   --dark              force the .dark theme
  *   --wait=2500         ms to settle after navigation
@@ -169,7 +170,15 @@ async function run(ws) {
          if (!el) return false; el.click(); return true; })()`
     )
     if (!hit) console.error(`  ! nothing matched ${click}`)
-    await sleep(700)
+    // --probe=<js expr>: sample it every 60 ms for a second after the click
+    const probe = flag('probe', null)
+    if (probe) {
+      for (let t = 0; t <= 1000; t += 60) {
+        console.log(`  t+${t}ms`, JSON.stringify(await evaluate(probe)))
+        await sleep(60)
+      }
+    }
+    await sleep(Number(flag('click-wait', 700)))
   }
 
   fs.mkdirSync(outDir, { recursive: true })
