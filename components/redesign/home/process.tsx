@@ -10,38 +10,38 @@ const steps = [
 
 export function RdProcess() {
   return (
-    <section className="rd-paper py-24 md:py-32">
+    <section className="rd-dark py-24 md:py-32">
       <div className="rd-container flex flex-col gap-14 md:gap-20">
         <Reveal from="left" className="flex max-w-[720px] flex-col gap-5">
           <span className="rd-kicker">
             <span className="rd-shard" aria-hidden="true" />
             Our process
           </span>
-          <h2 className="rd-h2">From discovery to delivery and beyond</h2>
+          <h2 className="rd-h2 text-white">From discovery to delivery and beyond</h2>
         </Reveal>
 
         <div className="relative">
           {/* desktop rail */}
-          <div className="absolute left-0 right-0 top-[36px] hidden h-px lg:block" style={{ background: 'var(--rd-line)' }}>
-            <DrawLine className="h-px w-full bg-[color:var(--rd-accent)]" axis="x" />
+          <div className="absolute left-0 right-0 top-[36px] hidden h-px lg:block" style={{ background: 'var(--rd-line-dark)' }}>
+            <DrawLine className="h-px w-full bg-[color:var(--rd-accent-soft)]" axis="x" />
           </div>
           {/* mobile rail */}
-          <div className="absolute bottom-0 left-[35px] top-0 w-px lg:hidden" style={{ background: 'var(--rd-line)' }}>
-            <DrawLine className="h-full w-px bg-[color:var(--rd-accent)]" axis="y" />
+          <div className="absolute bottom-0 left-[35px] top-0 w-px lg:hidden" style={{ background: 'var(--rd-line-dark)' }}>
+            <DrawLine className="h-full w-px bg-[color:var(--rd-accent-soft)]" axis="y" />
           </div>
 
           <Reveal from="up" stagger={0.12} as="ol" className="relative grid gap-10 lg:grid-cols-5 lg:gap-6">
             {steps.map((s, i) => (
               <li key={s.title} data-reveal-item className="flex gap-6 lg:flex-col">
-                <div className="rd-icon relative h-[72px] w-[72px]" style={{ boxShadow: '0 0 0 6px var(--rd-paper)' }}>
+                <div className="rd-icon relative h-[72px] w-[72px]" style={{ boxShadow: '0 0 0 6px var(--rd-ink)' }}>
                   <img src={`/icons/home/${s.icon}.svg`} alt="" width={50} height={50} />
                 </div>
                 <div className="flex flex-col gap-2 pt-1 lg:pt-0">
-                  <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent)' }}>
+                  <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="rd-h3">{s.title}</h3>
-                  <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
+                  <h3 className="rd-h3 text-white">{s.title}</h3>
+                  <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
                     {s.text}
                   </p>
                 </div>

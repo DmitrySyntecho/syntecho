@@ -64,7 +64,7 @@ export function MobileDock() {
               key={href}
               href={href}
               className="flex flex-1 flex-col items-center gap-1 rounded-[14px] py-2 text-[11px] font-medium transition-colors"
-              style={{ color: active ? '#fff' : 'var(--rd-on-dark-2)', background: active ? 'rgba(255,255,255,0.06)' : undefined }}
+              style={{ color: active ? 'var(--rd-text)' : 'var(--rd-text-2)', background: active ? 'var(--rd-paper)' : undefined }}
             >
               <Icon className="h-5 w-5" />
               {label}
@@ -74,7 +74,7 @@ export function MobileDock() {
         <a
           href={PHONE_TEL}
           className="flex flex-1 flex-col items-center gap-1 rounded-[14px] py-2 text-[11px] font-medium"
-          style={{ color: 'var(--rd-on-dark-2)' }}
+          style={{ color: 'var(--rd-text-2)' }}
         >
           <Phone className="h-5 w-5" />
           Call

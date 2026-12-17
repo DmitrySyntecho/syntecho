@@ -51,7 +51,7 @@ export function VideoFrame({ compact = false }: { compact?: boolean }) {
     <div ref={boxRef}>
     <div
       className={`relative aspect-video overflow-hidden ${compact ? 'rounded-[18px]' : 'rounded-[24px]'}`}
-      style={{ background: '#08060f', boxShadow: '0 0 0 1px var(--rd-line-dark), 0 40px 120px -40px rgba(124, 58, 237, 0.45)' }}
+      style={{ background: '#08060f', boxShadow: '0 0 0 1px rgba(13,11,26,0.08), 0 40px 100px -40px rgba(45, 22, 110, 0.55)' }}
     >
       {playing ? (
         <MuxPlayer
@@ -117,7 +117,7 @@ export function VideoFrame({ compact = false }: { compact?: boolean }) {
 
 export function RdVideo() {
   return (
-    <section id="watch" className="rd-dark hidden pb-32 lg:block">
+    <section id="watch" className="rd-paper hidden py-32 lg:block">
       <div className="rd-container flex flex-col gap-12">
         <div className="grid grid-cols-[1.1fr_1fr] items-end gap-16">
           <Reveal from="left" className="flex flex-col gap-5">
@@ -125,10 +125,10 @@ export function RdVideo() {
               <span className="rd-shard" aria-hidden="true" />
               In action
             </span>
-            <h2 className="rd-h2 text-white">From scattered tools to one connected business</h2>
+            <h2 className="rd-h2">From scattered tools to one connected business</h2>
           </Reveal>
           <Reveal from="right">
-            <p className="rd-lead" style={{ color: 'var(--rd-on-dark-2)' }}>
+            <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
               How we rebuild the systems behind a company, and a word from Marc LoPresti, CEO of Market Rebellion,
               on working with us.
             </p>

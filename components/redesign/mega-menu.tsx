@@ -64,7 +64,7 @@ export function MenuIcon({ href, size = 40 }: { href: string; size?: number }) {
   return (
     <span
       className="grid flex-none place-items-center rounded-[10px]"
-      style={{ width: size, height: size, background: '#0a0816', boxShadow: '0 0 0 1px rgba(255,255,255,0.08) inset' }}
+      style={{ width: size, height: size, background: 'var(--rd-ink)' }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={`/icons/home/${icon}.svg`} alt="" width={size * 0.7} height={size * 0.7} />
@@ -114,7 +114,7 @@ function Panel({ menu, open }: { menu: Menu; open: boolean }) {
           {menu.hubHref && (
             <Link
               href={menu.hubHref}
-              className="mt-auto flex items-center gap-2 px-2 pt-4 text-[14px] font-medium text-[#a78bfa] transition-colors hover:text-white"
+              className="mt-auto flex items-center gap-2 px-2 pt-4 text-[14px] font-medium text-[color:var(--rd-accent)] transition-colors hover:text-[color:var(--rd-text)]"
             >
               {menu.hubLabel ?? `View all ${menu.label.toLowerCase()}`}
               <ArrowRight className="h-4 w-4" />
@@ -187,10 +187,7 @@ export function MegaNav({ menus }: { menus: Menu[] }) {
               type="button"
               aria-expanded={isOpen}
               onClick={() => setOpen(isOpen ? null : m.id)}
-              className={cn(
-                'flex items-center gap-1.5 rounded-[10px] px-3 py-2 text-[14px] font-medium transition-colors',
-                isOpen ? 'bg-foreground/[0.06] text-foreground' : 'text-foreground/75 hover:text-foreground',
-              )}
+              className="rd-nav-link flex items-center gap-1.5 rounded-[10px] px-3 py-2 text-[14px] font-medium"
             >
               {m.label}
               <ChevronDown className={cn('h-3.5 w-3.5 transition-transform duration-300', isOpen && 'rotate-180')} />

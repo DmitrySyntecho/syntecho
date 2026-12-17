@@ -63,7 +63,7 @@ function Row({ icons, dir, dur }: { icons: Icon[]; dir: 'left' | 'right'; dur: s
 
 export function RdIntegrations() {
   return (
-    <section className="rd-dark relative overflow-hidden pt-8 pb-24 md:pt-12 md:pb-32">
+    <section className="rd-white relative overflow-hidden py-24 md:py-32">
       <div className="rd-container">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:items-end lg:gap-16">
           <Reveal from="left" className="flex flex-col gap-5">
@@ -71,14 +71,14 @@ export function RdIntegrations() {
               <span className="rd-shard" aria-hidden="true" />
               Integrations
             </span>
-            <h2 className="rd-h2 text-white">Connect your systems. Centralize your data. Automate decisions.</h2>
+            <h2 className="rd-h2">Connect your systems. Centralize your data. Automate decisions.</h2>
           </Reveal>
           <Reveal from="right" className="flex flex-col items-start gap-6">
-            <p className="rd-lead" style={{ color: 'var(--rd-on-dark-2)' }}>
+            <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
               We build secure connections between ERP, CRM, finance, marketing and internal tools, so data flows
               automatically and AI can work on top of it.
             </p>
-            <Link href="/tools/ai-readiness-assessment" className="rd-btn rd-btn-ghost">
+            <Link href="/tools/ai-readiness-assessment" className="rd-btn rd-btn-outline">
               Get an integration assessment
               <ArrowRight className="h-4 w-4" />
             </Link>
