@@ -2,11 +2,11 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
-import { ArrowRight, Check, Play } from 'lucide-react'
+import { ArrowRight, Check } from 'lucide-react'
 import { siHubspot, siOdoo, siStripe, siZapier } from 'simple-icons'
 import { QuoteFormModal } from '@/components/quote-form-modal'
 
-import { PLAY_VIDEO_EVENT, VideoFrame } from '@/components/redesign/home/video'
+import { VideoFrame } from '@/components/redesign/home/video'
 
 const points = [
   'Custom software built for your exact workflows',
@@ -121,13 +121,14 @@ export function RdHero() {
       </div>
 
       <div className="rd-container relative pt-[132px] pb-16 md:pt-[160px] md:pb-24">
-        <div className="flex max-w-[760px] flex-col gap-6">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] xl:grid-cols-[minmax(0,1fr)_minmax(0,560px)] xl:gap-16">
+        <div className="flex flex-col gap-6">
           <span className="rd-kicker rd-in" style={{ ['--d' as string]: '0.05s' }}>
             <span className="rd-shard" aria-hidden="true" />
             Custom software · AI automation · ERP · Integrations
           </span>
 
-          <h1 className="rd-h1 rd-in text-white" style={{ ['--d' as string]: '0.12s' }}>
+          <h1 className="rd-h1 rd-hero-h1 rd-in text-white" style={{ ['--d' as string]: '0.12s' }}>
             Software development company in the US, built for growth
           </h1>
 
@@ -140,10 +141,6 @@ export function RdHero() {
             <button type="button" onClick={() => setQuoteOpen(true)} className="rd-btn rd-btn-primary">
               Get a free consultation
               <ArrowRight className="h-4 w-4" />
-            </button>
-            <button type="button" onClick={() => window.dispatchEvent(new Event(PLAY_VIDEO_EVENT))} className="rd-btn rd-btn-ghost hidden lg:inline-flex">
-              <Play className="h-4 w-4 fill-current" />
-              Watch the overview
             </button>
           </div>
           <p className="rd-in text-[14px]" style={{ ['--d' as string]: '0.38s', color: 'var(--rd-on-dark-3)' }}>
@@ -163,6 +160,15 @@ export function RdHero() {
               </li>
             ))}
           </ul>
+        </div>
+
+        {/* desktop: the video lives in the hero's right column and starts on its own */}
+        <div className="rd-in relative hidden lg:block" style={{ ['--d' as string]: '0.3s' }}>
+          <VideoFrame compact />
+          <p className="mt-4 text-[14px] leading-snug" style={{ color: 'var(--rd-on-dark-3)' }}>
+            Our story in a few minutes, with a word from Marc LoPresti, CEO of Market Rebellion.
+          </p>
+        </div>
         </div>
 
         <dl

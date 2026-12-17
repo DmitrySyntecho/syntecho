@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import MuxPlayer, { type MuxPlayerProps } from '@mux/mux-player-react'
-import { Play } from 'lucide-react'
+import { Play, Volume2 } from 'lucide-react'
 import { Reveal } from '@/components/redesign/motion'
 
 const PLAYBACK_ID = '02US7f7KvjI00O9mdLK3u9WkSWLib3YLzp8gInDJQdaOw'
@@ -87,6 +87,8 @@ export function VideoFrame({ compact = false }: { compact?: boolean }) {
                 {
                   '--controls': 'none',
                   '--media-object-fit': 'cover',
+                  '--media-background-color': 'transparent',
+                  background: 'transparent',
                   width: '100%',
                   height: '100%',
                 } as MuxPlayerProps['style']
@@ -94,19 +96,17 @@ export function VideoFrame({ compact = false }: { compact?: boolean }) {
             />
           )}
           <span
-            className="absolute inset-0 transition-opacity duration-700 [transition-timing-function:var(--rd-ease)] group-hover:opacity-70"
-            style={{ background: 'linear-gradient(180deg, rgba(13,11,26,0.1) 30%, rgba(13,11,26,0.85) 100%)' }}
+            className="absolute inset-0"
+            style={{ background: 'linear-gradient(180deg, rgba(13,11,26,0) 55%, rgba(13,11,26,0.75) 100%)' }}
           />
-          <span className="absolute inset-0 grid place-items-center">
-            <span className="rd-play grid h-20 w-20 place-items-center rounded-full md:h-24 md:w-24">
-              <Play className="ml-1 h-7 w-7 fill-white text-white md:h-8 md:w-8" />
+          <span className="absolute inset-0 grid place-items-center opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+            <span className="grid h-16 w-16 place-items-center rounded-full bg-white/15 backdrop-blur-md">
+              <Play className="ml-0.5 h-6 w-6 fill-white text-white" />
             </span>
           </span>
-          <span className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-4 md:inset-x-8 md:bottom-7">
-            <span className="text-[15px] font-medium text-white md:text-[17px]">Watch with sound</span>
-            <span className="hidden font-mono text-[13px] sm:inline" style={{ color: 'var(--rd-on-dark-2)' }}>
-              Preview playing muted
-            </span>
+          <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white/12 py-2 pl-3 pr-4 text-[13px] font-medium text-white backdrop-blur-md transition-colors group-hover:bg-[#7c3aed] md:bottom-5 md:left-5">
+            <Volume2 className="h-4 w-4" />
+            Watch with sound
           </span>
         </button>
       )}
