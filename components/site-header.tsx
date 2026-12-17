@@ -374,13 +374,23 @@ export function SiteHeader() {
   )
     return null
 
+  // Redesign: the homepage runs on ink, so its header uses the dark token set.
+  const isRedesign = pathname === '/'
+
   return (
     <header
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        scrolled
-          ? 'glass border-b border-border/50 shadow-lg shadow-black/5'
-          : 'bg-background/90 backdrop-blur-sm border-b border-border/20'
+        isRedesign
+          ? cn(
+              'dark text-foreground',
+              scrolled
+                ? 'border-b border-white/10 bg-[#0d0b1a]/95 backdrop-blur-xl'
+                : 'border-b border-transparent bg-transparent'
+            )
+          : scrolled
+            ? 'glass border-b border-border/50 shadow-lg shadow-black/5'
+            : 'bg-background/90 backdrop-blur-sm border-b border-border/20'
       )}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
@@ -421,7 +431,12 @@ export function SiteHeader() {
           </Link>
           <Link
             href="/contact"
-            className="hidden rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 lg:block"
+            className={cn(
+              'hidden lg:inline-flex',
+              isRedesign
+                ? 'rd-btn rd-btn-primary rd-btn-sm'
+                : 'rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25'
+            )}
           >
             Get a Quote
           </Link>

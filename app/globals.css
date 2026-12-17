@@ -415,3 +415,120 @@
 .team-marquee__viewport:hover .team-marquee__track {
   animation-play-state: paused;
 }
+
+/* ──────────────────────────────────────────────────────────────
+   Redesign 2026 — homepage system ("rd-")
+   Ink + one violet accent, tinted neutrals, 4px grid, one easing.
+   ────────────────────────────────────────────────────────────── */
+:root {
+  --rd-ink: #0d0b1a;
+  --rd-ink-2: #14112a;
+  --rd-ink-3: #1c1838;
+  --rd-paper: #f6f5fa;
+  --rd-white: #ffffff;
+  --rd-text: #0d0b1a;
+  --rd-text-2: #4d4a62;
+  --rd-text-3: #7a778f;
+  --rd-line: #e4e2ee;
+  --rd-line-dark: rgba(255, 255, 255, 0.09);
+  --rd-on-dark: #f4f3fa;
+  --rd-on-dark-2: rgba(244, 243, 250, 0.68);
+  --rd-on-dark-3: rgba(244, 243, 250, 0.46);
+  --rd-accent: #7c3aed;
+  --rd-accent-soft: #a78bfa;
+  --rd-signal: #0cd8d8;
+  --rd-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  .rd h1, .rd h2, .rd h3, .rd h4, .rd p { margin: 0; max-width: none; color: inherit; font-size: inherit; font-weight: inherit; line-height: inherit; }
+}
+
+@layer components {
+.rd { font-feature-settings: 'ss01', 'cv11'; overflow-x: clip; }
+.rd-dark { background: var(--rd-ink); color: var(--rd-on-dark); }
+.rd-paper { background: var(--rd-paper); color: var(--rd-text); }
+.rd-white { background: var(--rd-white); color: var(--rd-text); }
+
+.rd-container { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 20px; }
+@media (min-width: 768px) { .rd-container { padding-inline: 32px; } }
+
+.rd-h1 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 500; text-wrap: balance; }
+.rd-h2 { font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 500; text-wrap: balance; }
+.rd-h3 { font-size: 19px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 500; }
+.rd-lead { font-size: clamp(17px, 1.5vw, 19px); line-height: 1.6; text-wrap: pretty; }
+.rd-body { font-size: 15px; line-height: 1.6; text-wrap: pretty; }
+
+/* kicker: small facet shard + sentence-case label */
+.rd-kicker { display: inline-flex; align-items: center; gap: 10px; font-family: 'Geist Mono', 'Geist Mono Fallback', ui-monospace, monospace; font-size: 13px; line-height: 1; letter-spacing: 0; color: var(--rd-accent); }
+.rd-dark .rd-kicker { color: var(--rd-accent-soft); }
+.rd-shard { width: 10px; height: 10px; flex: none; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%); }
+
+/* buttons: the light follows the pointer, the edge picks up the accent */
+.rd-btn { --x: 50%; --y: 50%; position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 52px; padding-inline: 24px; border-radius: 12px; font-size: 15px; font-weight: 500; line-height: 1; white-space: nowrap; overflow: hidden; cursor: pointer;
+  transition: transform 0.4s var(--rd-ease), box-shadow 0.4s var(--rd-ease), background-color 0.4s var(--rd-ease), border-color 0.4s var(--rd-ease), color 0.4s var(--rd-ease); }
+.rd-btn::before { content: ''; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity 0.4s var(--rd-ease);
+  background: radial-gradient(160px circle at var(--x) var(--y), rgba(255, 255, 255, 0.28), transparent 70%); }
+.rd-btn:hover::before, .rd-btn:focus-visible::before { opacity: 1; }
+.rd-btn:hover { transform: translateY(-1px); }
+.rd-btn:active { transform: translateY(0); }
+.rd-btn svg { transition: transform 0.4s var(--rd-ease); }
+.rd-btn:hover svg { transform: translateX(3px); }
+.rd-btn-primary { background: var(--rd-accent); color: #fff; box-shadow: 0 1px 0 rgba(255,255,255,0.18) inset, 0 0 0 1px rgba(124,58,237,0.6); }
+.rd-btn-primary:hover { box-shadow: 0 1px 0 rgba(255,255,255,0.24) inset, 0 0 0 1px #a78bfa, 0 8px 28px -6px rgba(124,58,237,0.65); }
+.rd-btn-ghost { background: rgba(255,255,255,0.04); color: var(--rd-on-dark); box-shadow: 0 0 0 1px rgba(255,255,255,0.16) inset; }
+.rd-btn-ghost::before { background: radial-gradient(140px circle at var(--x) var(--y), rgba(167, 139, 250, 0.3), transparent 70%); }
+.rd-btn-ghost:hover { box-shadow: 0 0 0 1px rgba(167,139,250,0.7) inset, 0 8px 28px -10px rgba(124,58,237,0.55); }
+.rd-btn-ink { background: var(--rd-ink); color: #fff; }
+.rd-btn-ink::before { background: radial-gradient(140px circle at var(--x) var(--y), rgba(167, 139, 250, 0.45), transparent 70%); }
+.rd-btn-ink:hover { box-shadow: 0 0 0 1px var(--rd-accent), 0 8px 28px -8px rgba(124,58,237,0.55); }
+.rd-btn:focus-visible { outline: 2px solid var(--rd-accent-soft); outline-offset: 3px; }
+
+.rd-link { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; color: var(--rd-accent); }
+.rd-dark .rd-link { color: var(--rd-accent-soft); }
+.rd-link svg { transition: transform 0.4s var(--rd-ease); }
+.rd-link:hover svg { transform: translateX(4px); }
+
+/* cards: a soft spotlight follows the pointer */
+.rd-card { --x: 50%; --y: 50%; position: relative; isolation: isolate; border-radius: 16px; transition: transform 0.5s var(--rd-ease), border-color 0.5s var(--rd-ease), box-shadow 0.5s var(--rd-ease); }
+.rd-card::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: 0; transition: opacity 0.5s var(--rd-ease);
+  background: radial-gradient(320px circle at var(--x) var(--y), rgba(124, 58, 237, 0.08), transparent 70%); }
+.rd-card:hover::before { opacity: 1; }
+.rd-card-light { background: #fff; border: 1px solid var(--rd-line); }
+.rd-card-light:hover { border-color: #cbbdf7; box-shadow: 0 18px 40px -24px rgba(45, 22, 110, 0.35); transform: translateY(-2px); }
+.rd-card-dark { background: var(--rd-ink-2); border: 1px solid var(--rd-line-dark); }
+.rd-card-dark::before { background: radial-gradient(320px circle at var(--x) var(--y), rgba(167, 139, 250, 0.12), transparent 70%); }
+.rd-card-dark:hover { border-color: rgba(167, 139, 250, 0.4); transform: translateY(-2px); }
+
+.rd-icon { flex: none; display: grid; place-items: center; border-radius: 14px; background: var(--rd-ink); }
+.rd-icon img { width: 70%; height: 70%; transition: transform 0.6s var(--rd-ease); }
+.rd-card:hover .rd-icon img { transform: scale(1.06); }
+.rd-dark .rd-icon { background: #0a0816; box-shadow: 0 0 0 1px var(--rd-line-dark) inset; }
+
+/* marquee */
+.rd-marquee { --gap: 12px; display: flex; overflow: hidden; user-select: none; gap: var(--gap);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.rd-marquee-track { flex: none; display: flex; gap: var(--gap); min-width: 100%; animation: rd-scroll var(--dur, 48s) linear infinite; }
+.rd-marquee[data-dir='right'] .rd-marquee-track { animation-direction: reverse; }
+.rd-marquee:hover .rd-marquee-track { animation-play-state: paused; }
+@keyframes rd-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap))); } }
+.rd-logo { display: inline-flex; align-items: center; gap: 12px; height: 64px; padding-inline: 22px; border-radius: 14px; background: var(--rd-ink-2); box-shadow: 0 0 0 1px var(--rd-line-dark) inset; color: var(--rd-on-dark-2); font-size: 15px; font-weight: 500; white-space: nowrap; transition: color 0.4s var(--rd-ease), box-shadow 0.4s var(--rd-ease); }
+.rd-logo svg { width: 22px; height: 22px; fill: currentColor; transition: fill 0.4s var(--rd-ease); }
+.rd-logo:hover { color: var(--rd-on-dark); box-shadow: 0 0 0 1px rgba(167,139,250,0.45) inset; }
+.rd-logo:hover svg { fill: var(--brand); }
+
+/* system map pulses */
+.rd-wire { position: relative; height: 1px; background: rgba(255,255,255,0.14); overflow: hidden; }
+.rd-wire::after { content: ''; position: absolute; top: -1px; left: -30%; width: 30%; height: 3px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--rd-signal), transparent); animation: rd-pulse 2.8s var(--rd-ease) infinite; animation-delay: var(--d, 0s); }
+@keyframes rd-pulse { from { left: -30%; } to { left: 100%; } }
+.rd-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rd-signal); box-shadow: 0 0 0 3px rgba(12, 216, 216, 0.16); }
+
+/* hero entrance — pure CSS so the first paint is already animating */
+@keyframes rd-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes rd-fade { from { opacity: 0; } to { opacity: 1; } }
+.rd-in { animation: rd-rise 1s var(--rd-ease) both; animation-delay: var(--d, 0s); }
+.rd-in-fade { animation: rd-fade 1.6s var(--rd-ease) both; animation-delay: var(--d, 0s); }
+
+.rd-btn-sm { height: 40px; padding-inline: 18px; font-size: 14px; border-radius: 10px; }
+}
