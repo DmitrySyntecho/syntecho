@@ -5,7 +5,7 @@ Reference section components: `components/city/city-hub-*.tsx`.
 
 ## Rules (non-negotiable)
 
-1. **Keep every word of copy, every link, every metadata export, JSON-LD and form logic.** Only markup and styling change. Do not delete sections; rebuild them.
+1. **Keep every word of copy, every link, every metadata export, JSON-LD and form logic.** Only markup and styling change. Do not delete sections; rebuild them. This includes capitalization (Title Case stays Title Case), commas and button labels: the live text is the SEO baseline. Verify with `scripts/qa/copy-diff.mjs` (live vs local build).
 2. **No old styling** in converted markup: no `font-bold`/`font-semibold` on headings, no `uppercase tracking-*`, no `bg-gradient-*`, no `gradient-text*`, no `text-muted-foreground`/`border-border` tokens, no `FadeIn`, no lucide icons in coloured tiles, no emoji, no `animate-pulse`, no glow shadows.
 3. Every section is a full-width band with a tone: `white` / `paper` (light) or `dark` (ink). Light bands dominate; at most one dark band between hero and the closing CTA. The hero is always dark (`PageHero`/`HeroWithAnimation`), the page ends with `CtaBand` (dark) when it has a closing call to action.
 4. Headings: sentence case is fine to leave as written (do not rewrite copy). The global HeadingGuard keeps h1–h3 within 3 lines; do not add your own font-size hacks.

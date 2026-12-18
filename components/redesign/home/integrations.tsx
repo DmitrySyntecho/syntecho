@@ -75,11 +75,10 @@ export function RdIntegrations() {
           </Reveal>
           <Reveal from="right" className="flex flex-col items-start gap-6">
             <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
-              We build secure connections between ERP, CRM, finance, marketing and internal tools, so data flows
-              automatically and AI can work on top of it.
+              We integrate and build secure connections between ERP, CRM, finance, marketing, and internal tools -- so data flows automatically and AI can work on top of it.
             </p>
             <Link href="/tools/ai-readiness-assessment" className="rd-btn rd-btn-outline">
-              Get an integration assessment
+              Get an Integration Assessment
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>

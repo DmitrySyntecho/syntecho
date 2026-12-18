@@ -5,7 +5,7 @@ import { Reveal } from '@/components/redesign/motion'
 
 const capabilities = [
   'Custom software tailored to your processes',
-  'AI automation to remove repetitive work',
+  'AI automation to eliminate repetitive work',
   'ERP systems to centralize operations',
   'API integrations to connect everything',
   'Dashboards for real-time visibility',
@@ -41,13 +41,12 @@ export function RdSolution() {
         <Reveal from="right" className="flex flex-col gap-6">
           <span className="rd-kicker">
             <span className="rd-shard" aria-hidden="true" />
-            How we help
+            How We Help
           </span>
-          <h2 className="rd-h2 text-white">We build the systems that run your business</h2>
+          <h2 className="rd-h2 text-white">We Build the Systems That Run Your Business</h2>
           <p className="text-[22px] font-medium leading-snug text-white">We don&apos;t sell software.</p>
           <p className="rd-lead" style={{ color: 'var(--rd-on-dark-2)' }}>
-            We design and implement the infrastructure behind your business: the systems that connect your
-            operations, automate workflows and give you full control.
+            We design and implement the infrastructure behind your business — the systems that connect your operations, automate workflows, and give you full control.
           </p>
           <ul className="flex flex-col gap-3 pt-2">
             {capabilities.map((c) => (
@@ -57,7 +56,7 @@ export function RdSolution() {
               </li>
             ))}
           </ul>
-          <p className="pt-2 text-[17px] font-medium text-white">Everything works together, as one system.</p>
+          <p className="pt-2 text-[17px] font-medium text-white">Everything works together — as one system.</p>
           <div className="pt-2">
             <Link href="/how-we-work" className="rd-link">
               See how we work

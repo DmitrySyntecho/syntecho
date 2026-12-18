@@ -7,19 +7,19 @@ import { Reveal } from '@/components/redesign/motion'
 const faqs = [
   {
     q: 'What does Syntecho do?',
-    a: 'Syntecho helps growing businesses design, build and improve custom software systems. We specialize in custom software development, internal business systems, client and vendor portals, workflow automation, CRM and ERP integrations, dashboards and reporting, and AI automation. We focus on systems that solve real operational problems, not generic software.',
+    a: 'Syntecho helps growing businesses design, build, and improve custom software systems. We specialize in custom software development, internal business systems, client and vendor portals, workflow automation, CRM and ERP integrations, dashboards and reporting, and AI automation. We focus on systems that solve real operational problems, not generic software.',
   },
   {
     q: 'What types of businesses does Syntecho work with?',
-    a: 'We work with growing companies ($5M–$50M+), professional services firms (law, consulting, accounting) and organizations in digital transition. Our clients typically have outgrown off-the-shelf platforms, need tight integrations across multiple systems, or need software designed around their own workflows.',
+    a: 'We work with growing companies ($5M-$50M+), professional services firms (law, consulting, accounting), and organizations in digital transition. Our clients typically have outgrown off-the-shelf platforms, need tight integrations across multiple systems, or require software specifically designed around their unique workflows.',
   },
   {
     q: 'Can Syntecho integrate with our current systems?',
-    a: 'Yes. Integration is a core part of our approach. We build systems that connect with your CRM, ERP, accounting software, payment processing and custom systems, so data flows cleanly across your stack without manual entry.',
+    a: 'Yes. Integration is a core part of our approach. We build systems that connect seamlessly with your CRM, ERP, accounting software, payment processing, and custom systems. Data flows cleanly across your entire tech stack without manual entry.',
   },
   {
     q: 'How long does a typical project take?',
-    a: 'Discovery and planning usually take 2–4 weeks. Development depends on scope: small integrations or automations can ship in 4–6 weeks, while full custom platforms typically take 3–6 months. We give you a detailed timeline after discovery.',
+    a: 'Discovery and planning typically takes 2-4 weeks. Development timelines vary based on scope: small integrations or automations can be delivered in 4-6 weeks, while full custom platforms typically take 3-6 months. We provide detailed timelines after discovery.',
   },
 ]
 
@@ -34,9 +34,9 @@ export function RdFaq() {
             <span className="rd-shard" aria-hidden="true" />
             FAQ
           </span>
-          <h2 className="rd-h2">Frequently asked questions</h2>
+          <h2 className="rd-h2">Frequently Asked Questions</h2>
           <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
-            Everything you need to know about working with Syntecho.
+            Everything you need to know about working with Syntecho
           </p>
         </Reveal>
 

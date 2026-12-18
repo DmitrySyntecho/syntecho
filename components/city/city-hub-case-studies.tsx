@@ -28,7 +28,7 @@ export function CityHubCaseStudies({ title, description, href, ctaLabel }: CityH
               ) : null}
             </div>
             <Link href={href} className="rd-btn rd-btn-ink justify-self-start lg:justify-self-end">
-              {ctaLabel ?? 'View case studies'}
+              {ctaLabel ?? 'View Case Studies'}
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

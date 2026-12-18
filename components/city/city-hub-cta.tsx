@@ -25,7 +25,7 @@ export function CityHubCta({ title, description, ctaLabel, microcopy }: CityHubC
             <ArrowRight className="h-4 w-4" />
           </button>
         }
-        secondary={{ label: 'View case studies', href: '/work' }}
+        secondary={{ label: 'View Case Studies', href: '/work' }}
       />
       <QuoteFormModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
     </>

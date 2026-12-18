@@ -10,16 +10,16 @@ import { VideoFrame } from '@/components/redesign/home/video'
 
 const points = [
   'Custom software built for your exact workflows',
-  'AI automation that removes repetitive manual work',
-  'ERP and CRM integrations that connect all your tools',
+  'AI automation that eliminates repetitive manual tasks',
+  'ERP & CRM integrations that connect all your tools',
   'Systems designed to scale as your business grows',
 ]
 
 const stats = [
-  { value: '50+', label: 'Projects delivered' },
-  { value: '99%', label: 'Client satisfaction' },
+  { value: '50+', label: 'Projects' },
+  { value: '99%', label: 'Satisfaction' },
   { value: '24/7', label: 'Support' },
-  { value: '3x', label: 'Faster operations' },
+  { value: '3x', label: 'Faster' },
 ]
 
 type Node = { tag: string; name: string; metric: string; icon?: { path: string; hex: string }; core?: boolean }
@@ -125,11 +125,11 @@ export function RdHero() {
         <div className="flex flex-col gap-6">
           <span className="rd-kicker rd-in" style={{ ['--d' as string]: '0.05s' }}>
             <span className="rd-shard" aria-hidden="true" />
-            Custom software · AI automation · ERP · Integrations
+            Custom Software • AI Automation • ERP Solutions • Integrations
           </span>
 
           <h1 className="rd-h1 rd-hero-h1 rd-in text-white" style={{ ['--d' as string]: '0.12s' }}>
-            Software development company in the US, built for growth
+            Software Development Company in United States Built for Business Growth
           </h1>
 
           <p className="rd-lead rd-in max-w-[560px]" style={{ ['--d' as string]: '0.22s', color: 'var(--rd-on-dark-2)' }}>
@@ -139,12 +139,12 @@ export function RdHero() {
 
           <div className="rd-in flex flex-col gap-3 pt-2 sm:flex-row sm:items-center" style={{ ['--d' as string]: '0.32s' }}>
             <button type="button" onClick={() => setQuoteOpen(true)} className="rd-btn rd-btn-primary">
-              Get a free consultation
+              Get a Free Consultation
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
           <p className="rd-in text-[14px]" style={{ ['--d' as string]: '0.38s', color: 'var(--rd-on-dark-3)' }}>
-            No credit card. A 30-minute call. A custom roadmap.
+            No credit card. 30-min call. Get a custom roadmap.
           </p>
 
           {/* phones: the video plays as its own block inside the hero */}

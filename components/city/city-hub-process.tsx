@@ -8,7 +8,7 @@ export interface CityHubProcessStep {
 
 export function CityHubProcess({ title, description, steps }: { title: string; description?: string; steps: CityHubProcessStep[] }) {
   return (
-    <Section tone="paper" kicker="How we work" title={title} lead={description}>
+    <Section tone="paper" kicker="How We Work" title={title} lead={description}>
       <Steps dark={false} items={steps.map((s) => ({ title: s.title, description: s.description }))} />
     </Section>
   )

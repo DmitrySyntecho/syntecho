@@ -67,36 +67,39 @@ const industries = [
   },
 ]
 
-export function ClientLogoBanner({ 
-  title = 'Industries We Serve', 
+export function ClientLogoBanner({
+  title = 'Industries We Serve',
   subtitle,
 }: IndustryBannerProps) {
   return (
-    <section className="py-16 bg-slate-50">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <p className="text-center text-sm font-medium uppercase tracking-widest text-slate-500 mb-10">{title}</p>
-        
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-6">
-          {industries.map((industry, index) => {
+    <section className="rd rd-paper py-14 md:py-16">
+      <div className="rd-container flex flex-col gap-8">
+        <p className="rd-kicker justify-center self-center">
+          <span className="rd-shard" aria-hidden="true" />
+          {title}
+        </p>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+          {industries.map((industry) => {
             const Icon = industry.icon
             return (
-              <Link 
-                key={index} 
+              <Link
+                key={industry.href}
                 href={industry.href}
-                className="group flex flex-col items-center justify-center gap-3 p-4 rounded-xl bg-white border border-slate-100 hover:border-violet-200 hover:shadow-lg hover:shadow-violet-100/50 transition-all duration-300"
+                className="rd-card rd-card-light group flex flex-col items-center justify-center gap-3 px-3 py-5 text-center"
               >
-                <div className={`p-3 rounded-lg bg-slate-50 group-hover:bg-violet-50 transition-colors ${industry.color}`}>
-                  <Icon className="h-6 w-6" />
-                </div>
-                <span className="text-xs font-medium text-slate-600 text-center group-hover:text-violet-700 transition-colors">
+                <span className="rd-icon h-11 w-11 rounded-[12px]">
+                  <Icon className="h-5 w-5" style={{ color: '#a78bfa' }} strokeWidth={1.75} />
+                </span>
+                <span className="text-[14px] font-medium leading-tight transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]" style={{ color: 'var(--rd-text)' }}>
                   {industry.name}
                 </span>
               </Link>
             )
           })}
         </div>
-        
-        {subtitle && <p className="text-center text-slate-500 text-sm mt-8">{subtitle}</p>}
+
+        {subtitle && <p className="text-center text-[14px]" style={{ color: 'var(--rd-text-3)' }}>{subtitle}</p>}
       </div>
     </section>
   )

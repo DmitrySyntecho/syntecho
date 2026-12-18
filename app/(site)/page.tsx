@@ -1,4 +1,5 @@
 import { RdHero } from '@/components/redesign/home/hero'
+import { ClientLogoBanner } from '@/components/client-logo-banner'
 import { RdIntegrations } from '@/components/redesign/home/integrations'
 import { RdProblem } from '@/components/redesign/home/problem'
 import { RdSolution } from '@/components/redesign/home/solution'
@@ -32,6 +33,7 @@ export default function HomePage() {
     <div className="rd">
       <PointerLight />
       <RdHero />
+      <ClientLogoBanner />
       <RdIntegrations />
       <RdProblem />
       <RdSolution />

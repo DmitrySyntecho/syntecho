@@ -7,7 +7,7 @@ export function CityFinalCta({ title, description, ctaLabel }: { title: string; 
       title={title}
       text={description}
       action={<CtaLink href="/contact">{ctaLabel}</CtaLink>}
-      secondary={{ label: 'View case studies', href: '/work' }}
+      secondary={{ label: 'View Case Studies', href: '/work' }}
     />
   )
 }

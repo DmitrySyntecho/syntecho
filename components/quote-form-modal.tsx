@@ -203,7 +203,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                 {"You're all set!"}
               </h2>
               <p className="max-w-sm text-[16px] leading-relaxed" style={{ color: 'var(--rd-text-2)' }}>
-                {"We've received your request and will be in touch within 24 hours with a custom roadmap for your project."}
+                {"We've received your details. A member of our team will reach out within 1 business day."}
               </p>
               <button onClick={onClose} className="rd-btn rd-btn-ink mt-2">
                 Close
@@ -217,7 +217,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                   Step {stepNo} of {totalSteps}
                 </span>
                 <h2 id="quote-form-title" className="text-[26px] font-medium leading-tight tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>
-                  Where should we send your roadmap?
+                  Where should we send your quote?
                 </h2>
               </div>
               <form onSubmit={handleSubmit} className="flex flex-col gap-4">
@@ -230,7 +230,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                       type="text"
                       required
                       autoComplete="name"
-                      placeholder="Jane Smith"
+                      placeholder="John Smith"
                       value={formData.name}
                       onChange={e => setFormData(p => ({ ...p, name: e.target.value }))}
                     />
@@ -244,7 +244,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                       inputMode="tel"
                       required
                       autoComplete="tel"
-                      placeholder="(561) 555-0142"
+                      placeholder="(555) 000-0000"
                       value={formData.phone}
                       onChange={e => setFormData(p => ({ ...p, phone: formatUsPhone(e.target.value) }))}
                     />
@@ -258,7 +258,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                     type="email"
                     required
                     autoComplete="email"
-                    placeholder="jane@company.com"
+                    placeholder="john@company.com"
                     value={formData.email}
                     onChange={e => setFormData(p => ({ ...p, email: e.target.value }))}
                   />
@@ -267,7 +267,7 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
                   <span>Anything else we should know?</span>
                   <textarea
                     rows={3}
-                    placeholder="Current tools, deadlines, what is not working…"
+                    placeholder="Tell us about your project, timeline, or any questions..."
                     value={formData.details}
                     onChange={e => setFormData(p => ({ ...p, details: e.target.value }))}
                   />

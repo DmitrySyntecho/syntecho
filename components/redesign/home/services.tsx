@@ -3,14 +3,14 @@ import { ArrowUpRight } from 'lucide-react'
 import { Reveal } from '@/components/redesign/motion'
 
 const services = [
-  { icon: 'web', title: 'Web development', text: 'Scalable web applications built with modern technology.', href: '/web-development' },
-  { icon: 'mobile', title: 'Mobile development', text: 'Native iOS and Android apps that people enjoy using.', href: '/mobile-app-development' },
-  { icon: 'ai', title: 'AI software development', text: 'Machine learning and AI-powered solutions.', href: '/ai-software-development' },
-  { icon: 'cloud', title: 'Cloud solutions', text: 'AWS, Azure and Google Cloud expertise.', href: '/cloud-migration' },
-  { icon: 'custom', title: 'Custom software', text: 'Enterprise-grade custom software systems.', href: '/custom-software-development' },
-  { icon: 'data', title: 'Data & analytics', text: 'Turn data into business intelligence you can act on.', href: '/data-analytics' },
-  { icon: 'saas', title: 'SaaS development', text: 'Build and scale multi-tenant platforms.', href: '/saas-development' },
-  { icon: 'consulting', title: 'IT consulting', text: 'Strategic technology guidance and support.', href: '/it-consulting' },
+  { icon: 'web', title: 'Web Development', text: 'Scalable web applications built with modern technology', href: '/web-development' },
+  { icon: 'mobile', title: 'Mobile Development', text: 'Native iOS and Android apps that users love', href: '/mobile-app-development' },
+  { icon: 'ai', title: 'AI Software Development', text: 'Machine learning and AI-powered solutions', href: '/ai-software-development' },
+  { icon: 'cloud', title: 'Cloud Solutions', text: 'AWS, Azure, and Google Cloud expertise', href: '/cloud-migration' },
+  { icon: 'custom', title: 'Custom Software', text: 'Enterprise-grade custom software systems', href: '/custom-software-development' },
+  { icon: 'data', title: 'Data & Analytics', text: 'Turn data into actionable business intelligence', href: '/data-analytics' },
+  { icon: 'saas', title: 'SaaS Development', text: 'Build and scale multi-tenant platforms', href: '/saas-development' },
+  { icon: 'consulting', title: 'IT Consulting', text: 'Strategic technology guidance and support', href: '/it-consulting' },
 ]
 
 export function RdServices() {
@@ -23,11 +23,11 @@ export function RdServices() {
               <span className="rd-shard" aria-hidden="true" />
               Services
             </span>
-            <h2 className="rd-h2">Core services we offer</h2>
+            <h2 className="rd-h2">Core Services We Offer</h2>
           </Reveal>
           <Reveal from="right">
             <p className="rd-lead lg:max-w-[460px] lg:justify-self-end" style={{ color: 'var(--rd-text-2)' }}>
-              Software development services shaped around how your business actually runs.
+              Comprehensive software development services tailored to your business needs
             </p>
           </Reveal>
         </div>
@@ -50,6 +50,9 @@ export function RdServices() {
                   <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
                     {s.text}
                   </p>
+                  <span className="text-[14px] font-medium" style={{ color: 'var(--rd-accent)' }}>
+                    Learn more →
+                  </span>
                 </div>
               </Link>
             </Reveal>

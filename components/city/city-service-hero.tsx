@@ -43,10 +43,19 @@ export function CityServiceHero({
         title={h1 ?? `${service} Company in ${city}`}
         description={description}
         bullets={bullets}
-        cta={{ label: 'Get a free consultation', onClick: () => setModalOpen(true) }}
-        secondary={{ label: `All ${city} services`, href: `/${citySlug}`, icon: <MapPin className="h-4 w-4" /> }}
+        cta={{ label: 'Get a Free Consultation', onClick: () => setModalOpen(true) }}
+        secondary={{ label: `All ${city} Services`, href: `/${citySlug}`, icon: <MapPin className="h-4 w-4" /> }}
         microcopy="No credit card required. Free 30-min call."
         asideBelow={
+          <div className="flex flex-col gap-4">
+          <div>
+            <h3 className="text-[20px] font-medium leading-tight tracking-[-0.01em] text-white">
+              {service} in {city}
+            </h3>
+            <p className="mt-2 text-[15px] leading-relaxed" style={{ color: 'var(--rd-on-dark-2)' }}>
+              Syntecho delivers {service.toLowerCase()} services for businesses across {city}, {region}, and beyond. Every engagement starts with a free consultation.
+            </p>
+          </div>
           <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[16px] sm:grid-cols-4" style={{ background: 'var(--rd-line-dark)' }}>
             {[
               { value: '50+', label: 'Projects delivered' },
@@ -69,6 +78,7 @@ export function CityServiceHero({
               View all {service} services
               <ArrowRight className="h-4 w-4" />
             </Link>
+          </div>
           </div>
         }
       />

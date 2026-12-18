@@ -2,31 +2,31 @@ import { Reveal } from '@/components/redesign/motion'
 
 const symptoms = [
   'Your data is spread across multiple tools',
-  'Your team does manual work that should be automated',
-  'Your reports are delayed, inaccurate or incomplete',
+  'Your team is doing manual work that should be automated',
+  'Your reports are delayed, inaccurate, or incomplete',
   "Your sales and operations don't connect",
-  "You're scaling, but your systems aren't",
+  "You're scaling… but your systems aren't",
 ]
 
 const fixes = [
   {
     icon: 'data-infra',
-    title: 'Connected data infrastructure',
-    text: 'CRM, billing and operations unified into a single source of truth with automated data pipelines.',
+    title: 'Connected Data Infrastructure',
+    text: 'CRM, billing, and operations unified into a single source of truth with automated data pipelines.',
   },
   {
     icon: 'workflows',
-    title: 'Integrated business workflows',
-    text: 'Lead-to-cash, onboarding, fulfillment and support workflows that run end to end without manual handoffs.',
+    title: 'Integrated Business Workflows',
+    text: 'Lead-to-cash, onboarding, fulfillment, and support workflows that run end-to-end without manual handoffs.',
   },
   {
     icon: 'automation',
-    title: 'AI-powered automation',
-    text: 'Intelligent routing, document processing and decision automation that remove repetitive work.',
+    title: 'AI-Powered Automation',
+    text: 'Intelligent routing, document processing, and decision automation that eliminate repetitive work.',
   },
   {
     icon: 'visibility',
-    title: 'Real-time visibility',
+    title: 'Real-Time Visibility',
     text: 'Dashboards and portals that give your team and customers live access to the data that matters.',
   },
 ]
@@ -38,9 +38,9 @@ export function RdProblem() {
         <Reveal from="left" className="flex flex-col gap-6 lg:sticky lg:top-32 lg:self-start">
           <span className="rd-kicker">
             <span className="rd-shard" aria-hidden="true" />
-            What we build
+            What We Build
           </span>
-          <h2 className="rd-h2">Your business is running on broken systems</h2>
+          <h2 className="rd-h2">Your Business Is Running on Broken Systems</h2>
           <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
             If you&apos;re like most companies we work with:
           </p>
@@ -57,7 +57,7 @@ export function RdProblem() {
             ))}
           </ul>
           <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
-            This creates bottlenecks, missed opportunities and constant operational friction.
+            This creates bottlenecks, missed opportunities, and constant operational friction.
           </p>
         </Reveal>
 

@@ -1,11 +1,11 @@
 import { Reveal, DrawLine } from '@/components/redesign/motion'
 
 const steps = [
-  { icon: 'discovery', title: 'Discovery', text: 'We map your systems, workflows and pain points to define a clear technical roadmap.' },
-  { icon: 'architecture', title: 'Architecture', text: 'We design the system architecture, data flows and integration strategy before writing code.' },
-  { icon: 'build', title: 'Build & integrate', text: 'Agile sprints deliver working software with continuous feedback and iteration.' },
-  { icon: 'launch', title: 'Test & launch', text: 'QA, security audits and performance testing before a smooth, monitored launch.' },
-  { icon: 'support', title: 'Support & improve', text: 'Ongoing monitoring, maintenance and improvements keep systems at peak performance.' },
+  { icon: 'discovery', title: 'Discovery', text: 'We map your systems, workflows, and pain points to define a clear technical roadmap.' },
+  { icon: 'architecture', title: 'Architecture', text: 'We design the system architecture, data flows, and integration strategy before writing code.' },
+  { icon: 'build', title: 'Build & Integrate', text: 'Agile sprints deliver working software with continuous feedback and iteration.' },
+  { icon: 'launch', title: 'Test & Launch', text: 'Rigorous QA, security audits, and performance testing before a smooth, monitored launch.' },
+  { icon: 'support', title: 'Support & Improve', text: 'Ongoing monitoring, maintenance, and improvements to keep systems at peak performance.' },
 ]
 
 export function RdProcess() {
@@ -15,7 +15,7 @@ export function RdProcess() {
         <Reveal from="left" className="flex max-w-[720px] flex-col gap-5">
           <span className="rd-kicker">
             <span className="rd-shard" aria-hidden="true" />
-            Our process
+            Our Process
           </span>
           <h2 className="rd-h2 text-white">From discovery to delivery and beyond</h2>
         </Reveal>

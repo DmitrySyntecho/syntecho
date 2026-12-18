@@ -5,38 +5,38 @@ import { Reveal } from '@/components/redesign/motion'
 const industries = [
   {
     icon: 'professional',
-    title: 'Professional services',
-    text: 'Project management, time tracking, client portals and proposal-to-invoice workflows for firms that run on systems.',
+    title: 'Professional Services',
+    text: 'Project management, time tracking, client portals, and proposal-to-invoice workflows for firms that run on systems.',
     href: '/industries/professional-services-software-development',
   },
   {
     icon: 'marketing',
-    title: 'Marketing agencies',
-    text: 'Client reporting, campaign automation, CRM pipelines and multi-platform integrations for agencies at scale.',
+    title: 'Marketing Agencies',
+    text: 'Client reporting, campaign automation, CRM pipelines, and multi-platform integrations for agencies at scale.',
     href: '/industries/marketing-agencies-software-development',
   },
   {
     icon: 'healthcare',
     title: 'Healthcare',
-    text: 'HIPAA-compliant patient portals, EHR integrations, scheduling automation and operations dashboards.',
+    text: 'HIPAA-compliant patient portals, EHR integrations, scheduling automation, and operations dashboards.',
     href: '/industries/healthcare-software-development',
   },
   {
     icon: 'finance',
-    title: 'Finance & lending',
-    text: 'Loan origination, compliance workflows, payment automation and financial reporting dashboards.',
+    title: 'Finance & Lending',
+    text: 'Loan origination, compliance workflows, payment automation, and financial reporting dashboards.',
     href: '/industries/finance-lending-operations-software',
   },
   {
     icon: 'construction',
-    title: 'Construction & trades',
-    text: 'Job management, estimating, scheduling, dispatch and field-to-office workflow automation.',
+    title: 'Construction & Trades',
+    text: 'Job management, estimating, scheduling, dispatch, and field-to-office workflow automation.',
     href: '/industries/construction-trades-software',
   },
   {
     icon: 'events',
-    title: 'Events & operations',
-    text: 'Venue management, event scheduling, vendor coordination and attendee engagement platforms.',
+    title: 'Events & Operations',
+    text: 'Venue management, event scheduling, vendor coordination, and attendee engagement platforms.',
     href: '/industries/events-operations-software',
   },
 ]
@@ -55,7 +55,7 @@ export function RdIndustries() {
           </Reveal>
           <Reveal from="right" className="flex flex-col items-start gap-5">
             <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
-              Deep expertise in the industries where operational efficiency and system integration matter most.
+              We bring deep expertise in the industries where operational efficiency and system integration matter most.
             </p>
             <Link href="/industries" className="rd-link">
               See all industries
@@ -82,6 +82,9 @@ export function RdIndustries() {
                   <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
                     {it.text}
                   </p>
+                  <span className="mt-auto inline-flex items-center gap-1 text-[14px] font-medium" style={{ color: 'var(--rd-accent)' }}>
+                    Learn more <ArrowRight className="h-3.5 w-3.5" />
+                  </span>
                 </div>
               </Link>
             </Reveal>
