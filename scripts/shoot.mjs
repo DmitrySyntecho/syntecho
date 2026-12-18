@@ -239,8 +239,9 @@ async function run(ws) {
   const tall = await evaluate(`[...document.querySelectorAll('h1,h2,h3,h4')]
     .filter((h) => h.offsetParent !== null && h.textContent.trim())
     .map((h) => {
-      const r = document.createRange(); r.selectNodeContents(h)
-      const tops = new Set([...r.getClientRects()].filter((x) => x.width > 1).map((x) => Math.round(x.top)))
+      const tops = new Set(); const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); const r = document.createRange()
+      for (let n = w.nextNode(); n; n = w.nextNode()) { if (!n.textContent.trim()) continue; r.selectNodeContents(n)
+        for (const x of r.getClientRects()) if (x.width > 1) tops.add(Math.round(x.top / 4)) }
       return { tag: h.tagName.toLowerCase(), lines: tops.size, text: h.textContent.trim().slice(0, 70) }
     })
     .filter((h) => h.lines > ${maxLines})`)

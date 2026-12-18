@@ -156,7 +156,7 @@ export function PageHero({
             {aside ??
               (sceneName && (
                 <div
-                  className="relative aspect-[4/3] overflow-hidden rounded-[22px]"
+                  className={`relative overflow-hidden rounded-[22px] ${asideBelow ? 'aspect-[16/10]' : 'aspect-[4/3]'}`}
                   style={{ boxShadow: '0 0 0 1px rgba(255,255,255,0.08), 0 40px 100px -40px rgba(124,58,237,0.55)' }}
                 >
                   <Image src={sceneSrc(sceneName)} alt="" fill priority sizes="(min-width: 1280px) 540px, (min-width: 1024px) 460px, 100vw" className="object-cover" />

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Reveal } from '@/components/redesign/motion'
 
 export interface CityHubCaseStudiesProps {
   title?: string
@@ -10,38 +10,29 @@ export interface CityHubCaseStudiesProps {
 }
 
 export function CityHubCaseStudies({ title, description, href, ctaLabel }: CityHubCaseStudiesProps) {
-  const hasCopy = Boolean(title || description)
-  const linkLabel = ctaLabel ?? 'View Case Studies'
-
   return (
-    <section className="border-t border-border/30 py-20">
-      <div className="mx-auto max-w-7xl px-6">
-        <FadeIn className="rounded-2xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-10 lg:p-14">
-          <div className={`grid gap-8 ${hasCopy ? 'lg:grid-cols-[1.2fr_0.8fr] lg:items-center' : ''}`}>
-            {hasCopy ? (
-              <div>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Case Studies</span>
-                {title ? <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">{title}</h2> : null}
-                {description ? (
-                  <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">{description}</p>
-                ) : null}
-              </div>
-            ) : (
-              <div>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Case Studies</span>
-              </div>
-            )}
-            <div className={`flex flex-col gap-4 sm:flex-row ${hasCopy ? 'lg:justify-end' : ''}`}>
-              <Link
-                href={href}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-              >
-                {linkLabel}
-                <ArrowRight className="h-5 w-5" />
-              </Link>
+    <section className="rd rd-paper py-20">
+      <div className="rd-container">
+        <Reveal from="up">
+          <div className="grid items-center gap-8 rounded-[24px] bg-white p-8 md:p-12 lg:grid-cols-[1.3fr_auto]" style={{ boxShadow: '0 0 0 1px var(--rd-line)' }}>
+            <div className="flex flex-col gap-4">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                Case studies
+              </span>
+              {title ? <h2 className="rd-h2">{title}</h2> : null}
+              {description ? (
+                <p className="rd-lead max-w-[640px]" style={{ color: 'var(--rd-text-2)' }}>
+                  {description}
+                </p>
+              ) : null}
             </div>
+            <Link href={href} className="rd-btn rd-btn-ink justify-self-start lg:justify-self-end">
+              {ctaLabel ?? 'View case studies'}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
-        </FadeIn>
+        </Reveal>
       </div>
     </section>
   )

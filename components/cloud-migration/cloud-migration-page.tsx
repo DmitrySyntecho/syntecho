@@ -1,5 +1,4 @@
-import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import { CityFinalCta } from '@/components/city/city-final-cta'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import { CityHubCaseStudies, type CityHubCaseStudiesProps } from '@/components/city/city-hub-case-studies'
 import { CityHubDifferentiators, type CityHubDifferentiator } from '@/components/city/city-hub-differentiators'
@@ -10,7 +9,6 @@ import { CityHubServices, type CityHubServiceCard } from '@/components/city/city
 import { CityHubTechStack, type CityHubTechTab } from '@/components/city/city-hub-tech-stack'
 import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
-import { FadeIn } from '@/components/fade-in'
 
 export interface CloudMigrationPageConfig {
   hero: {
@@ -84,33 +82,7 @@ export function CloudMigrationPage({
       {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
       {config.finalCta ? (
-        <section className="border-t border-border/30 py-20">
-          <div className="mx-auto max-w-7xl px-6">
-            <FadeIn className="rounded-2xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-10 lg:p-14">
-              <h2 className="text-3xl font-bold text-foreground text-balance lg:text-4xl">
-                {config.finalCta.title}
-              </h2>
-              <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-                {config.finalCta.description}
-              </p>
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-                >
-                  {config.finalCta.ctaLabel ?? config.hero.ctaLabel}
-                  <ArrowRight className="h-5 w-5" />
-                </Link>
-                <Link
-                  href="/work"
-                  className="inline-flex items-center gap-2 rounded-xl border border-primary/30 bg-background/80 px-6 py-3 text-base font-medium text-foreground transition-all hover:border-primary/50 hover:bg-primary/5"
-                >
-                  View Case Studies
-                </Link>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+        <CityFinalCta title={config.finalCta.title} description={config.finalCta.description} ctaLabel={config.finalCta.ctaLabel ?? config.hero.ctaLabel} />
       ) : null}
     </>
   )

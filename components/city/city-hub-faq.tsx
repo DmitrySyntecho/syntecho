@@ -1,5 +1,5 @@
-import { FadeIn } from '@/components/fade-in'
-import { ServiceFAQ } from '@/components/service-faq'
+import { Reveal } from '@/components/redesign/motion'
+import { FaqList } from '@/components/redesign/kit/faq'
 
 export interface CityHubFaq {
   question: string
@@ -8,14 +8,16 @@ export interface CityHubFaq {
 
 export function CityHubFaqSection({ title, faqs }: { title: string; faqs: CityHubFaq[] }) {
   return (
-    <section className="border-t border-border/30 py-20">
-      <div className="mx-auto max-w-4xl px-6">
-        <FadeIn className="text-center">
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQ</span>
-          <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">{title}</h2>
-        </FadeIn>
-
-        <ServiceFAQ faqs={faqs} />
+    <section className="rd rd-white py-24 md:py-28">
+      <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+          <span className="rd-kicker">
+            <span className="rd-shard" aria-hidden="true" />
+            FAQ
+          </span>
+          <h2 className="rd-h2">{title}</h2>
+        </Reveal>
+        <FaqList items={faqs.map((f) => ({ q: f.question, a: f.answer }))} />
       </div>
     </section>
   )
