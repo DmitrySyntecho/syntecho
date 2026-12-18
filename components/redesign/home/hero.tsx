@@ -6,7 +6,6 @@ import { ArrowRight, Check } from 'lucide-react'
 import { siHubspot, siOdoo, siStripe, siZapier } from 'simple-icons'
 import { QuoteFormModal } from '@/components/quote-form-modal'
 
-import { VideoFrame } from '@/components/redesign/home/video'
 
 const points = [
   'Custom software built for your exact workflows',
@@ -121,7 +120,7 @@ export function RdHero() {
       </div>
 
       <div className="rd-container relative pt-[132px] pb-16 md:pt-[160px] md:pb-24">
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] xl:grid-cols-[minmax(0,1fr)_minmax(0,560px)] xl:gap-16">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,640px)_1fr]">
         <div className="flex flex-col gap-6">
           <span className="rd-kicker rd-in" style={{ ['--d' as string]: '0.05s' }}>
             <span className="rd-shard" aria-hidden="true" />
@@ -147,11 +146,6 @@ export function RdHero() {
             No credit card. 30-min call. Get a custom roadmap.
           </p>
 
-          {/* phones: the video plays as its own block inside the hero */}
-          <div className="rd-in pt-2 lg:hidden" style={{ ['--d' as string]: '0.42s' }}>
-            <VideoFrame compact />
-          </div>
-
           <ul className="rd-in grid gap-x-8 gap-y-3 pt-2 sm:grid-cols-2" style={{ ['--d' as string]: '0.45s' }}>
             {points.map((p) => (
               <li key={p} className="flex items-start gap-3 text-[15px] leading-snug" style={{ color: 'var(--rd-on-dark-2)' }}>
@@ -162,13 +156,6 @@ export function RdHero() {
           </ul>
         </div>
 
-        {/* desktop: the video lives in the hero's right column and starts on its own */}
-        <div className="rd-in relative hidden lg:block" style={{ ['--d' as string]: '0.3s' }}>
-          <VideoFrame compact />
-          <p className="mt-4 text-[14px] leading-snug" style={{ color: 'var(--rd-on-dark-3)' }}>
-            Our story in a few minutes, with a word from Marc LoPresti, CEO of Market Rebellion.
-          </p>
-        </div>
         </div>
 
         <dl
