@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ArrowRight, CheckCircle2 } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ArrowRight, ArrowUpRight } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { CtaBand, CtaLink, IconTile } from '@/components/redesign/kit/blocks'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -62,156 +64,92 @@ const industries = [
   },
 ]
 
+const industryIcons: Record<string, string> = {
+  'Professional Services': 'professional',
+  'Marketing Agencies': 'marketing',
+  Healthcare: 'healthcare',
+  'Finance & Lending': 'finance',
+  'Construction & Trades': 'construction',
+  'Events & Operations': 'events',
+}
+
 export default function IndustriesPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div
-            className="absolute inset-0"
-            style={{
-              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
-            }}
-          />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
-            <div className="flex flex-col gap-5">
-              <FadeIn>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Industries</span>
-              </FadeIn>
-              <FadeIn delay={100}>
-                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  Software Built for Your Industry
-                </h1>
-              </FadeIn>
-              <FadeIn delay={180}>
-                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                  We bring domain knowledge to every engagement — understanding the tools, workflows, and compliance requirements specific to your industry before writing a line of code.
-                </p>
-              </FadeIn>
-              <FadeIn delay={250}>
-                <ul className="space-y-2.5">
-                  {[
-                    'Deep expertise across 10+ industry verticals',
-                    'Industry-specific compliance and security built in',
-                    'Pre-vetted integrations for your sector\'s toolstack',
-                    'Systems designed around how your business actually works',
-                  ].map((item) => (
-                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-              <FadeIn delay={330}>
-                <div className="pt-2 flex flex-wrap gap-4">
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-                  >
-                    Discuss Your Industry <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <Link
-                    href="/tools/ai-readiness-assessment"
-                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-                  >
-                    Get an Assessment
-                  </Link>
-                </div>
-              </FadeIn>
-            </div>
-            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
-              {[
-                { value: '10+', label: 'Industries Served' },
-                { value: '50+', label: 'Projects Delivered' },
-                { value: '99%', label: 'Client Retention' },
-                { value: 'HIPAA', label: 'Compliance Ready' },
-              ].map((s) => (
-                <div key={s.label} className="rounded-xl border border-border/50 bg-card/60 p-6 backdrop-blur-sm">
-                  <div className="gradient-text-bright text-3xl font-bold">{s.value}</div>
-                  <div className="mt-1 text-sm font-semibold text-foreground">{s.label}</div>
-                </div>
-              ))}
-            </FadeIn>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        kicker="Industries"
+        title="Software Built for Your Industry"
+        description="We bring domain knowledge to every engagement — understanding the tools, workflows, and compliance requirements specific to your industry before writing a line of code."
+        bullets={[
+          'Deep expertise across 10+ industry verticals',
+          'Industry-specific compliance and security built in',
+          'Pre-vetted integrations for your sector\'s toolstack',
+          'Systems designed around how your business actually works',
+        ]}
+        cta={{ label: 'Discuss Your Industry', href: '/contact' }}
+        secondary={{ label: 'Get an Assessment', href: '/tools/ai-readiness-assessment' }}
+        asideBelow={
+          <dl className="grid grid-cols-2 gap-3">
+            {[
+              { value: '10+', label: 'Industries Served' },
+              { value: '50+', label: 'Projects Delivered' },
+              { value: '99%', label: 'Client Retention' },
+              { value: 'HIPAA', label: 'Compliance Ready' },
+            ].map((s) => (
+              <div key={s.label} className="rd-card rd-card-dark flex flex-col gap-1 p-5">
+                <dd className="order-1 text-[28px] font-medium leading-none tracking-[-0.03em] text-white">{s.value}</dd>
+                <dt className="order-2 text-[14px]" style={{ color: 'var(--rd-on-dark-3)' }}>
+                  {s.label}
+                </dt>
+              </div>
+            ))}
+          </dl>
+        }
+      />
 
-      {/* Industries Grid */}
-      <section className="relative pb-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container">
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((industry, index) => (
-              <FadeIn key={industry.title} delay={index * 80}>
-                <Link
-                  href={industry.href}
-                  className="card-glow group flex h-full flex-col rounded-2xl border border-border/50 bg-card p-8"
-                >
-                  <div
-                    className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl ring-1"
-                    style={{
-                      backgroundColor: industry.color.replace(')', ' / 0.15)'),
-                      boxShadow: `0 0 0 1px ${industry.color.replace(')', ' / 0.25)')}`,
-                    }}
-                  >
-                    <industry.icon className="h-7 w-7" style={{ color: industry.color }} />
+              <Reveal key={industry.title} from={index % 3 === 0 ? 'left' : index % 3 === 2 ? 'right' : 'up'} delay={Math.floor(index / 3) * 0.08}>
+                <Link href={industry.href} className="rd-card rd-card-light group flex h-full flex-col gap-6 p-7">
+                  <IconTile icon={industryIcons[industry.title]} size={56} />
+                  <div className="flex flex-1 flex-col gap-3">
+                    <div className="flex items-start justify-between gap-3">
+                      <h2 className="rd-h3 transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{industry.title}</h2>
+                      <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
+                    </div>
+                    <p className="rd-body flex-1" style={{ color: 'var(--rd-text-2)' }}>
+                      {industry.description}
+                    </p>
                   </div>
-                  <h2 className="text-xl font-bold text-foreground">{industry.title}</h2>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-foreground/60">
-                    {industry.description}
-                  </p>
-                  <div className="mt-5 flex flex-wrap gap-2">
+                  <div className="flex flex-wrap gap-2">
                     {industry.highlights.map((h) => (
-                      <span key={h} className="rounded-lg border border-border/50 bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground">
+                      <span
+                        key={h}
+                        className="rounded-[10px] px-3 py-1.5 text-[13px] font-medium"
+                        style={{ background: 'var(--rd-paper)', color: 'var(--rd-text-2)' }}
+                      >
                         {h}
                       </span>
                     ))}
                   </div>
-                  <div className="mt-5 flex items-center gap-1.5 text-sm font-semibold opacity-0 transition-opacity group-hover:opacity-100" style={{ color: industry.color }}>
-                    View solutions <ArrowRight className="h-4 w-4" />
-                  </div>
+                  <span className="flex items-center gap-1.5 text-[14px] font-medium" style={{ color: 'var(--rd-accent)' }}>
+                    View solutions <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-0.5" />
+                  </span>
                 </Link>
-              </FadeIn>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Don&apos;t see your industry?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-foreground/60">
-              We work with businesses across many verticals. Get an assessment
-              and we&apos;ll show you how we can help.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Get a Free Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Don't see your industry?"
+        text="We work with businesses across many verticals. Get an assessment and we'll show you how we can help."
+        action={<CtaLink href="/contact">Book a Call</CtaLink>}
+        secondary={{ label: 'Get a Free Assessment', href: '/tools/ai-readiness-assessment' }}
+      />
     </>
   )
 }

@@ -1,8 +1,8 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Code, ArrowRight, Database, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +20,26 @@ export const metadata: Metadata = {
 
 const problemsSolved = [
   {
-    icon: AlertCircle,
     title: 'Work Lives in Spreadsheets',
     description: 'Teams manage operations through unstructured spreadsheets. This creates inconsistency, version control problems, and operational risk.',
   },
   {
-    icon: Users,
     title: 'No Clear Process Structure',
     description: 'Processes depend on people remembering the next step. There\'s no system to enforce workflows, approvals, or accountability.',
   },
   {
-    icon: Database,
     title: 'Systems Don\'t Talk to Each Other',
     description: 'Your CRM, ERP, accounting, and operational tools operate in silos. Data exists in multiple places with inconsistent versions.',
   },
   {
-    icon: Clock,
     title: 'No Single Operational Hub',
     description: 'There\'s no unified place to manage activity, track status, or see what\'s happening across your business.',
   },
   {
-    icon: TrendingUp,
     title: 'Generic Software Doesn\'t Fit',
     description: 'Off-the-shelf platforms force you into their workflows. You either compromise operations or accept manual workarounds.',
   },
   {
-    icon: BarChart3,
     title: 'Growth Creates Complexity',
     description: 'As you scale, manual processes break. You need operational systems designed to grow with your business.',
   },
@@ -53,42 +47,34 @@ const problemsSolved = [
 
 const applicationTypes = [
   {
-    icon: Workflow,
     title: 'Internal Operations Systems',
     description: 'Custom applications for resource management, inventory tracking, project coordination, team scheduling, and operational control—built around your specific workflows.',
   },
   {
-    icon: CheckCircle2,
     title: 'Approval Workflow Applications',
     description: 'Form submission, routing, approvals, and execution—all in one system with full audit trails and notification management.',
   },
   {
-    icon: Users,
     title: 'Client and Customer Portals',
     description: 'Self-service applications where clients track orders, manage accounts, submit requests, and access data—improving satisfaction while reducing support costs.',
   },
   {
-    icon: Database,
     title: 'Vendor and Partner Portals',
     description: 'Applications for vendors, partners, and suppliers to collaborate—supply chain visibility, order management, real-time communication, and performance tracking.',
   },
   {
-    icon: BarChart3,
     title: 'Reporting and Dashboard Applications',
     description: 'Real-time dashboards pulling from multiple systems. KPI tracking, business intelligence, operational visibility, and executive reporting in one unified place.',
   },
   {
-    icon: Code,
     title: 'Field and Service Workflow Apps',
     description: 'Applications for field teams, service coordinators, or mobile workers. Real-time task assignment, location services, photo capture, reporting, and time tracking.',
   },
   {
-    icon: Zap,
     title: 'Finance and Back-Office Tools',
     description: 'Expense management, reimbursement tracking, invoice processing, procurement workflows, and financial controls built into custom applications.',
   },
   {
-    icon: TrendingUp,
     title: 'Multi-User Business Management Apps',
     description: 'Complex applications managing multiple user groups, roles, permissions, and workflows. Quote management, order processing, resource allocation, and business coordination.',
   },
@@ -156,7 +142,7 @@ export default function CustomApplicationDevelopment() {
         })}
       </script>
 
-      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <main>
         <HeroWithAnimation
           title="Custom Application Development Services for Tailored Business Software"
           description="We design and build custom applications that help businesses streamline operations, replace manual workflows, connect systems, and support growth with software built around how the business actually works."
@@ -171,261 +157,99 @@ export default function CustomApplicationDevelopment() {
         />
 
         {/* Why Custom Applications Section */}
-        <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-t border-border/50">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <div className="mb-12">
-                <h2 className="text-4xl font-bold text-foreground mb-4">
-                  Custom Application Development for Real Business Operations
-                </h2>
-                <p className="text-lg text-foreground/70 text-balance leading-relaxed">
-                  Many businesses outgrow spreadsheets, fragmented tools, manual approvals, and disconnected workflows. Custom application development gives businesses a way to create software that matches how their operations actually work. Instead of forcing your business into a platform, we build a platform around your business.
-                </p>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+        <Section
+          tone="white"
+          title="Custom Application Development for Real Business Operations"
+          lead="Many businesses outgrow spreadsheets, fragmented tools, manual approvals, and disconnected workflows. Custom application development gives businesses a way to create software that matches how their operations actually work. Instead of forcing your business into a platform, we build a platform around your business."
+        />
 
         {/* What Custom Applications Can Include */}
-        <section className="py-20 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                What Custom Application Development Can Include
-              </h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {[
-                { title: 'Internal Business Applications', desc: 'Operations management, inventory tracking, project management, resource scheduling, and process control' },
-                { title: 'Workflow and Process Management Apps', desc: 'Request submission, intelligent routing, approval workflows, and execution with audit trails' },
-                { title: 'Dashboards and Reporting Applications', desc: 'Real-time dashboards, KPI tracking, business intelligence, and operational visibility' },
-                { title: 'Customer, Vendor, and Partner Portals', desc: 'Self-service applications for clients and partners to manage accounts, track status, and collaborate' },
-                { title: 'Operations and Back-Office Systems', desc: 'Finance, expense management, procurement, invoice processing, and financial controls' },
-                { title: 'Connected Business Applications', desc: 'Multi-user systems integrated with CRM, ERP, accounting software, and other platforms' },
-              ].map((item, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/50 hover:border-primary/30 transition-colors">
-                    <h3 className="font-semibold text-foreground mb-2">{item.title}</h3>
-                    <p className="text-foreground/70 text-sm">{item.desc}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="paper" title="What Custom Application Development Can Include">
+          <FeatureGrid
+            cols={2}
+            items={[
+              { title: 'Internal Business Applications', desc: 'Operations management, inventory tracking, project management, resource scheduling, and process control' },
+              { title: 'Workflow and Process Management Apps', desc: 'Request submission, intelligent routing, approval workflows, and execution with audit trails' },
+              { title: 'Dashboards and Reporting Applications', desc: 'Real-time dashboards, KPI tracking, business intelligence, and operational visibility' },
+              { title: 'Customer, Vendor, and Partner Portals', desc: 'Self-service applications for clients and partners to manage accounts, track status, and collaborate' },
+              { title: 'Operations and Back-Office Systems', desc: 'Finance, expense management, procurement, invoice processing, and financial controls' },
+              { title: 'Connected Business Applications', desc: 'Multi-user systems integrated with CRM, ERP, accounting software, and other platforms' },
+            ].map((item) => ({ title: item.title, description: item.desc }))}
+          />
+        </Section>
 
         {/* Problems Solved */}
-        <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-y border-border/50">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Common Business Problems a Custom Application Can Solve
-              </h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {problemsSolved.map((problem, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-background/50">
-                    <problem.icon className="h-10 w-10 text-primary mb-4" />
-                    <h3 className="font-semibold text-foreground mb-3">{problem.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{problem.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="white" title="Common Business Problems a Custom Application Can Solve">
+          <FeatureGrid items={problemsSolved.map((problem) => ({ title: problem.title, description: problem.description }))} />
+        </Section>
 
         {/* Benefits */}
-        <section className="py-20 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Benefits of Custom Application Development
-              </h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {benefits.map((benefit, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="flex gap-4 items-start p-4 rounded-lg border border-border/30 bg-card/30">
-                    <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-foreground/80 leading-relaxed">{benefit}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="paper" title="Benefits of Custom Application Development">
+          <CheckList cols={1} items={benefits} />
+        </Section>
 
         {/* Types of Applications */}
-        <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-y border-border/50">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Types of Custom Applications We Build
-              </h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {applicationTypes.map((app, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-background/50 hover:border-primary/30 transition-colors">
-                    <div className="flex items-start gap-4">
-                      <app.icon className="h-8 w-8 text-primary flex-shrink-0 mt-1" />
-                      <div>
-                        <h3 className="font-semibold text-foreground mb-2">{app.title}</h3>
-                        <p className="text-foreground/70 text-sm leading-relaxed">{app.description}</p>
-                      </div>
-                    </div>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="white" title="Types of Custom Applications We Build">
+          <FeatureGrid cols={2} items={applicationTypes.map((app) => ({ title: app.title, description: app.description }))} />
+        </Section>
 
         {/* Our Approach */}
-        <section className="py-20 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Our Approach to Custom Application Development
-              </h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {[
-                { step: 'Start with the Workflow', desc: 'We understand your current process, pain points, and ideal outcomes before designing anything.' },
-                { step: 'Define Users, Actions, and Logic', desc: 'Clear specification of who uses the app, what they do, what decisions get made, and how data flows.' },
-                { step: 'Design for Usability and Adoption', desc: 'User experience design focused on adoption. Your team needs to actually use the application.' },
-                { step: 'Build with Integrations in Mind', desc: 'Applications designed to connect cleanly with your existing systems—CRM, ERP, accounting, custom tools.' },
-                { step: 'Support Phased Implementation', desc: 'Core features first, additional features as you scale. Your application grows with your business.' },
-              ].map((item, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="p-6 rounded-lg border border-border/30 bg-card/50">
-                    <div className="flex gap-4">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 flex-shrink-0">
-                        <span className="text-sm font-semibold text-primary">{i + 1}</span>
-                      </div>
-                      <div>
-                        <h3 className="font-semibold text-foreground mb-2">{item.step}</h3>
-                        <p className="text-foreground/70 text-sm">{item.desc}</p>
-                      </div>
-                    </div>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="dark" title="Our Approach to Custom Application Development">
+          <Steps
+            items={[
+              { step: 'Start with the Workflow', desc: 'We understand your current process, pain points, and ideal outcomes before designing anything.' },
+              { step: 'Define Users, Actions, and Logic', desc: 'Clear specification of who uses the app, what they do, what decisions get made, and how data flows.' },
+              { step: 'Design for Usability and Adoption', desc: 'User experience design focused on adoption. Your team needs to actually use the application.' },
+              { step: 'Build with Integrations in Mind', desc: 'Applications designed to connect cleanly with your existing systems—CRM, ERP, accounting, custom tools.' },
+              { step: 'Support Phased Implementation', desc: 'Core features first, additional features as you scale. Your application grows with your business.' },
+            ].map((item) => ({ title: item.step, description: item.desc }))}
+          />
+        </Section>
 
         {/* Who This Is For */}
-        <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-y border-border/50">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-6 text-center">
-                Who This Service Is For
-              </h2>
-              <p className="text-lg text-foreground/70 text-center mb-12 text-balance leading-relaxed">
-                Custom application development is a strong fit for businesses that need a tailored application to support a critical workflow, improve visibility, and reduce operational friction. This service works for teams of any size that have specific operational needs that generic platforms don't address.
-              </p>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {[
-                'Operations-heavy businesses with complex workflows',
-                'Companies managing approvals or multi-step processes',
-                'Teams replacing spreadsheet-driven operations',
-                'Businesses needing custom client, vendor, or internal portals',
-                'Leadership teams that need better reporting and operational control',
-                'Companies growing faster than their current tools can support',
-              ].map((fit, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <div className="flex gap-3 items-start p-4 rounded-lg border border-border/30 bg-background/50">
-                    <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/80">{fit}</span>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section
+          tone="paper"
+          title="Who This Service Is For"
+          lead="Custom application development is a strong fit for businesses that need a tailored application to support a critical workflow, improve visibility, and reduce operational friction. This service works for teams of any size that have specific operational needs that generic platforms don't address."
+        >
+          <CheckList
+            items={[
+              'Operations-heavy businesses with complex workflows',
+              'Companies managing approvals or multi-step processes',
+              'Teams replacing spreadsheet-driven operations',
+              'Businesses needing custom client, vendor, or internal portals',
+              'Leadership teams that need better reporting and operational control',
+              'Companies growing faster than their current tools can support',
+            ]}
+          />
+        </Section>
 
         {/* FAQ */}
-        <section className="py-20 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Frequently Asked Questions
-              </h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {faqs.map((faq, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <details className="group p-6 rounded-lg border border-border/30 bg-card/50 cursor-pointer hover:border-primary/30 transition-colors">
-                    <summary className="flex items-start justify-between font-semibold text-foreground">
-                      {faq.question}
-                      <span className="group-open:rotate-180 transition-transform">▼</span>
-                    </summary>
-                    <p className="mt-4 text-foreground/70 text-sm leading-relaxed">{faq.answer}</p>
-                  </details>
-                </FadeIn>
-              ))}
-            </div>
+        <section className="rd rd-white py-24 md:py-28">
+          <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                FAQ
+              </span>
+              <h2 className="rd-h2">Frequently Asked Questions</h2>
+            </Reveal>
+            <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
           </div>
         </section>
 
         {/* Related Services */}
-        <section className="py-20 px-4 md:px-6 lg:px-8 bg-card/30 border-t border-border/50">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-                Related Services
-              </h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {relatedServices.map((service, i) => (
-                <FadeIn key={i} delay={0.05 * i}>
-                  <Link href={service.href} className="p-6 rounded-lg border border-border/50 bg-background/50 hover:border-primary/30 hover:bg-card/50 transition-all group">
-                    <div className="flex items-center justify-between">
-                      <span className="font-semibold text-foreground group-hover:text-primary transition-colors">{service.title}</span>
-                      <ArrowRight className="h-4 w-4 text-foreground/40 group-hover:text-primary transition-colors" />
-                    </div>
-                  </Link>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Section tone="paper" title="Related Services">
+          <FeatureGrid items={relatedServices.map((service) => ({ title: service.title, href: service.href }))} />
+        </Section>
 
         {/* Final CTA */}
-        <section className="py-20 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-6 text-balance leading-tight">
-                Need a Business Application Built Around How Your Company Actually Works?
-              </h2>
-              <p className="text-lg text-foreground/70 mb-12 text-balance leading-relaxed">
-                Replace spreadsheets, disconnected tools, and generic software with a tailored application that supports real workflows and long-term growth. Let's talk about what you need and how custom application development can help.
-              </p>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/qualify?type=custom-application" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                  Book a Strategy Call
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-                <Link href="#contact" className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all duration-200">
-                  Discuss Your Application
-                </Link>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+        <CtaBand
+          title="Need a Business Application Built Around How Your Company Actually Works?"
+          text="Replace spreadsheets, disconnected tools, and generic software with a tailored application that supports real workflows and long-term growth. Let's talk about what you need and how custom application development can help."
+          action={<CtaLink href="/qualify?type=custom-application">Book a Strategy Call</CtaLink>}
+          secondary={{ label: 'Discuss Your Application', href: '#contact' }}
+        />
       </main>
     </>
   )

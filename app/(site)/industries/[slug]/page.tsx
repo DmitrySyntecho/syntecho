@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ShieldCheck } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowRight, Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, CalendarCheck, ShieldCheck } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { Reveal } from '@/components/redesign/motion'
 
 type IndustryData = {
   icon: typeof Briefcase
@@ -301,177 +303,64 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
-        </div>
-        <div className="relative mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <Link href="/industries" className="inline-flex items-center gap-1.5 text-sm text-foreground/50 transition-colors hover:text-primary">
-              <ArrowRight className="h-3.5 w-3.5 rotate-180" /> All Industries
-            </Link>
-            <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              {data.title}
-            </h1>
-            <p className="mt-4 text-xl text-primary font-medium">{data.subtitle}</p>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-foreground/60">
-              {data.description}
-            </p>
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                {data.ctaLabel} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Book a Call
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHero
+        kicker={
+          <Link href="/industries" className="inline-flex items-center gap-1.5 transition-colors hover:text-white">
+            <ArrowRight className="h-3.5 w-3.5 rotate-180" /> All Industries
+          </Link>
+        }
+        title={data.title}
+        description={
+          <>
+            <p className="text-white">{data.subtitle}</p>
+            <p className="mt-4">{data.description}</p>
+          </>
+        }
+        cta={{ label: data.ctaLabel, href: '/tools/ai-readiness-assessment' }}
+        secondary={{ label: 'Book a Call', href: '/contact' }}
+      />
 
-      {/* Problems */}
-      <section className="relative py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mx-auto max-w-2xl text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Common Challenges</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-                Problems we solve for {data.title.toLowerCase()} companies
-              </h2>
-            </div>
-          </FadeIn>
-          <div className="mx-auto mt-12 grid max-w-4xl gap-4 md:grid-cols-2">
-            {data.problems.map((problem, i) => (
-              <FadeIn key={i} delay={i * 60}>
-                <div className="flex items-start gap-3 rounded-xl border border-border/50 bg-card p-4">
-                  <div className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-destructive/15">
-                    <div className="h-1.5 w-1.5 rounded-full bg-destructive" />
-                  </div>
-                  <p className="text-sm leading-relaxed text-foreground/70">{problem}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" kicker="Common Challenges" title={`Problems we solve for ${data.title.toLowerCase()} companies`}>
+        <Reveal from="up" stagger={0.06} as="ul" className="grid gap-4 md:grid-cols-2">
+          {data.problems.map((problem, i) => (
+            <li key={i} data-reveal-item className="rd-card rd-card-light flex items-start gap-4 p-5">
+              <span className="mt-2 h-2 w-2 flex-none rounded-[2px]" style={{ background: 'var(--rd-accent)' }} aria-hidden="true" />
+              <span className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
+                {problem}
+              </span>
+            </li>
+          ))}
+        </Reveal>
+      </Section>
 
-      {/* Systems Built */}
-      <section className="relative py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mx-auto max-w-2xl text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">What We Build</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-                Systems engineered for {data.title.toLowerCase()}
-              </h2>
-            </div>
-          </FadeIn>
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {data.systemsBuilt.map((system, i) => (
-              <FadeIn key={i} delay={i * 80}>
-                <div className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{system.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground/60">{system.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="What We Build" title={`Systems engineered for ${data.title.toLowerCase()}`}>
+        <FeatureGrid cols={2} items={data.systemsBuilt.map((system) => ({ title: system.title, description: system.description }))} />
+      </Section>
 
-      {/* AI & Automation */}
-      <section className="relative py-20">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-accent/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mx-auto max-w-2xl text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">AI & Automation</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-                Automation examples for {data.title.toLowerCase()}
-              </h2>
-            </div>
-          </FadeIn>
-          <div className="mx-auto mt-12 max-w-2xl space-y-3">
-            {data.automationExamples.map((example, i) => (
-              <FadeIn key={i} delay={i * 60}>
-                <div className="flex items-center gap-3 rounded-xl border border-border/50 bg-card p-4">
-                  <Check className="h-5 w-5 shrink-0 text-accent" />
-                  <p className="text-sm leading-relaxed text-foreground/70">{example}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="dark" kicker="AI & Automation" title={`Automation examples for ${data.title.toLowerCase()}`}>
+        <CheckList dark items={data.automationExamples} />
+      </Section>
 
-      {/* Platforms */}
-      <section className="relative py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mx-auto max-w-2xl text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Platforms</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-                Tools and platforms we work with
-              </h2>
-            </div>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <div className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-3">
-              {data.platforms.map((platform) => (
-                <span
-                  key={platform}
-                  className="rounded-lg border border-border/50 bg-secondary px-4 py-2 text-sm font-medium text-secondary-foreground"
-                >
-                  {platform}
-                </span>
-              ))}
-            </div>
-          </FadeIn>
+      <Section tone="white" kicker="Platforms" title="Tools and platforms we work with">
+        <div className="flex flex-wrap gap-2.5 rounded-[18px] p-6 md:p-8" style={{ background: 'var(--rd-paper)' }}>
+          {data.platforms.map((platform) => (
+            <span
+              key={platform}
+              className="rounded-[10px] bg-white px-4 py-2.5 text-[14px] font-medium"
+              style={{ boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-text)' }}
+            >
+              {platform}
+            </span>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* Bottom CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to transform your {data.title.toLowerCase()} operations?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-foreground/60">
-              Get a free industry-specific assessment. We&apos;ll map your current systems
-              and show you exactly where automation and AI will have the biggest impact.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                {data.ctaLabel} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Book a Call
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title={`Ready to transform your ${data.title.toLowerCase()} operations?`}
+        text="Get a free industry-specific assessment. We'll map your current systems and show you exactly where automation and AI will have the biggest impact."
+        action={<CtaLink href="/tools/ai-readiness-assessment">{data.ctaLabel}</CtaLink>}
+        secondary={{ label: 'Book a Call', href: '/contact' }}
+      />
     </>
   )
 }

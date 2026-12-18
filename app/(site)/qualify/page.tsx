@@ -2,6 +2,7 @@
 
 import { useRouter } from 'next/navigation'
 import { FormModal } from '@/components/forms/form-modal'
+import { PageHero } from '@/components/redesign/kit/page-hero'
 import { homeFormConfig, customSoftwareFormConfig, odooFormConfig, aiAutomationFormConfig, apiIntegrationFormConfig, softwareConsultingFormConfig, customApplicationFormConfig, portalDevelopmentFormConfig } from '@/lib/form-configs'
 
 export default function QualifyPage() {
@@ -28,16 +29,15 @@ export default function QualifyPage() {
   }
 
   return (
-    <div className="min-h-screen bg-background py-16">
-      <div className="max-w-7xl mx-auto px-4">
-        <h1 className="text-4xl font-bold text-foreground mb-4">Qualification Forms</h1>
-        <p className="text-lg text-foreground/60 mb-12">Test all form configurations below</p>
+    <>
+      <PageHero title="Qualification Forms" description="Test all form configurations below" scene="assessment" />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid grid-cols-1 gap-4 md:grid-cols-2">
           {/* Home Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{homeFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{homeFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{homeFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{homeFormConfig.description}</p>
             <FormModal
               config={homeFormConfig}
               onComplete={handleFormComplete}
@@ -46,9 +46,9 @@ export default function QualifyPage() {
           </div>
 
           {/* Custom Software Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{customSoftwareFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{customSoftwareFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{customSoftwareFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{customSoftwareFormConfig.description}</p>
             <FormModal
               config={customSoftwareFormConfig}
               onComplete={handleFormComplete}
@@ -57,9 +57,9 @@ export default function QualifyPage() {
           </div>
 
           {/* Odoo Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{odooFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{odooFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{odooFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{odooFormConfig.description}</p>
             <FormModal
               config={odooFormConfig}
               onComplete={handleFormComplete}
@@ -68,9 +68,9 @@ export default function QualifyPage() {
           </div>
 
           {/* AI Automation Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{aiAutomationFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{aiAutomationFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{aiAutomationFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{aiAutomationFormConfig.description}</p>
             <FormModal
               config={aiAutomationFormConfig}
               onComplete={handleFormComplete}
@@ -79,9 +79,9 @@ export default function QualifyPage() {
           </div>
 
           {/* API Integration Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{apiIntegrationFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{apiIntegrationFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{apiIntegrationFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{apiIntegrationFormConfig.description}</p>
             <FormModal
               config={apiIntegrationFormConfig}
               onComplete={handleFormComplete}
@@ -90,9 +90,9 @@ export default function QualifyPage() {
           </div>
 
           {/* Software Development Consulting Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{softwareConsultingFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{softwareConsultingFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{softwareConsultingFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{softwareConsultingFormConfig.description}</p>
             <FormModal
               config={softwareConsultingFormConfig}
               onComplete={handleFormComplete}
@@ -101,9 +101,9 @@ export default function QualifyPage() {
           </div>
 
           {/* Custom Application Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{customApplicationFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{customApplicationFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{customApplicationFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{customApplicationFormConfig.description}</p>
             <FormModal
               config={customApplicationFormConfig}
               onComplete={handleFormComplete}
@@ -112,9 +112,9 @@ export default function QualifyPage() {
           </div>
 
           {/* Portal Development Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{portalDevelopmentFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{portalDevelopmentFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{portalDevelopmentFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{portalDevelopmentFormConfig.description}</p>
             <FormModal
               config={portalDevelopmentFormConfig}
               onComplete={handleFormComplete}
@@ -123,9 +123,9 @@ export default function QualifyPage() {
           </div>
 
           {/* AI Automation Form */}
-          <div className="p-6 border border-border rounded-lg bg-background/50 backdrop-blur">
-            <h2 className="text-xl font-semibold text-foreground mb-2">{aiAutomationFormConfig.title}</h2>
-            <p className="text-sm text-foreground/60 mb-4">{aiAutomationFormConfig.description}</p>
+          <div className="rd-card rd-card-light flex h-full flex-col items-start gap-3 p-6 md:p-8">
+            <h2 className="rd-h3">{aiAutomationFormConfig.title}</h2>
+            <p className="rd-body mb-3 flex-1" style={{ color: 'var(--rd-text-2)' }}>{aiAutomationFormConfig.description}</p>
             <FormModal
               config={aiAutomationFormConfig}
               onComplete={handleFormComplete}
@@ -133,7 +133,7 @@ export default function QualifyPage() {
             />
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </>
   )
 }

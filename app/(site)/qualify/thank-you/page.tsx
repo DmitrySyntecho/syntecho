@@ -2,7 +2,7 @@
 
 import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
-import { ArrowRight, Calendar, CheckCircle, Lock, Clock, DollarSign, TrendingUp } from 'lucide-react'
+import { ArrowRight, Calendar, Check, CheckCircle, Lock, Clock, DollarSign, TrendingUp } from 'lucide-react'
 import Link from 'next/link'
 import { formatCurrency, getCategoryLabel, LeadScoreCategory } from '@/lib/lead-scoring'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
@@ -117,151 +117,132 @@ function FormThankYouInner() {
   const config = formConfigs[formType] || formConfigs['home-qualification']
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background py-12 px-4">
-      <div className="max-w-3xl mx-auto">
-        {/* Success Icon */}
-        <div className="flex justify-center mb-8">
-          <div className="relative">
-            {/* Animated background circle */}
-            <div className="absolute inset-0 rounded-full bg-primary/10 blur-xl animate-pulse" />
-            {/* Icon container */}
-            <div className="relative p-5 rounded-full bg-primary/5 border border-primary/20 backdrop-blur-sm">
-              <CheckCircle size={48} className="text-primary" strokeWidth={1.5} />
-            </div>
-          </div>
-        </div>
+    <main>
+      <section className="rd rd-dark relative overflow-hidden">
+        <div className="rd-container relative flex flex-col items-center gap-6 pt-[124px] pb-16 text-center md:pt-[148px] md:pb-24">
+          <span className="rd-icon rd-in" style={{ width: 64, height: 64 }}>
+            <CheckCircle size={30} strokeWidth={1.5} style={{ color: 'var(--rd-signal)' }} />
+          </span>
 
-        {/* Main Content */}
-        <div className="text-center mb-12">
-          {/* Headline */}
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 text-balance leading-tight">
+          <h1 className="rd-h1 rd-in max-w-[880px] text-white" style={{ ['--d' as string]: '0.1s' }}>
             {config.headline}
           </h1>
 
-          {/* Body Message */}
-          <p className="text-lg text-foreground/70 mb-10 text-balance leading-relaxed max-w-2xl mx-auto">
+          <p className="rd-lead rd-in max-w-[680px]" style={{ ['--d' as string]: '0.18s', color: 'var(--rd-on-dark-2)' }}>
             {config.message}
           </p>
-          
+        </div>
+      </section>
+
+      <section className="rd rd-paper py-20 md:py-24">
+        <div className="rd-container flex max-w-[800px] flex-col gap-6">
           {/* Estimated Project Range Card */}
           {hasScoreData && (
-            <div className="bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 border border-primary/20 rounded-2xl p-6 md:p-8 mb-10">
-              <div className="flex items-center justify-center gap-2 mb-4">
-                <DollarSign size={20} className="text-primary" />
-                <h2 className="text-sm font-semibold uppercase tracking-wider text-foreground/70">
-                  Estimated Project Investment
-                </h2>
+            <div className="rd-card rd-card-light flex flex-col items-center gap-3 p-6 text-center md:p-8">
+              <div className="flex items-center justify-center gap-2" style={{ color: 'var(--rd-text-3)' }}>
+                <DollarSign size={16} style={{ color: 'var(--rd-accent)' }} />
+                <h2 className="font-mono text-[12px] font-normal">Estimated Project Investment</h2>
               </div>
-              
-              <div className="text-3xl md:text-4xl font-bold text-foreground mb-3">
+
+              <div className="text-[36px] font-medium leading-none tracking-[-0.03em] md:text-[44px]" style={{ color: 'var(--rd-text)' }}>
                 {formatCurrency(Number(rangeMin))} - {formatCurrency(Number(rangeMax))}
               </div>
-              
-              <div className="flex items-center justify-center gap-2 mb-4">
-                <TrendingUp size={16} className="text-primary/70" />
-                <span className="text-sm font-medium text-primary/90">
+
+              <div className="flex items-center justify-center gap-2">
+                <TrendingUp size={16} style={{ color: 'var(--rd-accent)' }} />
+                <span className="text-[14px] font-medium" style={{ color: 'var(--rd-accent)' }}>
                   {getCategoryLabel(category)}
                 </span>
               </div>
-              
-              <p className="text-xs text-foreground/50 max-w-md mx-auto">
+
+              <p className="max-w-md text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
                 This is a preliminary estimate based on your responses. Final scope and investment will be refined during your strategy call.
               </p>
             </div>
           )}
 
           {/* What We'll Cover Section */}
-          <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/50 p-8 md:p-10 mb-10">
-            <h2 className="text-sm font-semibold uppercase tracking-wider text-foreground/60 mb-6 text-left">
+          <div className="rd-card rd-card-light flex flex-col gap-4 p-6 md:p-10">
+            <h2 className="rd-kicker font-normal">
+              <span className="rd-shard" aria-hidden="true" />
               What We'll Cover
             </h2>
-            <div className="space-y-4">
+            <ul className="flex flex-col">
               {config.bullets.map((bullet: string, index: number) => (
-                <div key={index} className="flex gap-4 text-left">
-                  <div className="flex-shrink-0 mt-1">
-                    <div className="flex items-center justify-center h-6 w-6 rounded-full bg-primary/15 border border-primary/30">
-                      <span className="text-xs font-semibold text-primary">✓</span>
-                    </div>
-                  </div>
-                  <div className="flex-1">
-                    <p className="text-foreground/80 font-medium">{bullet}</p>
-                  </div>
-                </div>
+                <li key={index} className="flex items-start gap-4 border-b py-4 text-[16px] leading-snug last:border-b-0" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-text)' }}>
+                  <Check className="mt-0.5 h-4 w-4 flex-none" style={{ color: 'var(--rd-accent)' }} />
+                  <span>{bullet}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
 
           {/* Urgency Block */}
-          <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 md:p-8 mb-12">
-            <div className="flex gap-3 items-start">
-              <Clock size={20} className="text-primary flex-shrink-0 mt-0.5" />
-              <p className="text-foreground/85 font-medium text-sm md:text-base text-left leading-relaxed">
-                {config.urgency}
-              </p>
-            </div>
+          <div className="flex items-start gap-3 rounded-[16px] border p-6" style={{ borderColor: 'var(--rd-line)', background: 'rgba(124,58,237,0.05)' }}>
+            <Clock size={18} className="mt-0.5 flex-none" style={{ color: 'var(--rd-accent)' }} />
+            <p className="text-left text-[15px] leading-relaxed md:text-[16px]" style={{ color: 'var(--rd-text)' }}>
+              {config.urgency}
+            </p>
           </div>
 
           {/* CTA Section */}
-          <div className="mb-8">
+          <div className="flex flex-col items-center gap-5 pt-4 text-center">
             <a
               href="https://app.iclosed.io/e/igorulasenka/systems-strategy-session"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200 active:scale-95 shadow-lg hover:shadow-xl text-lg w-full md:w-auto"
+              className="rd-btn rd-btn-primary w-full md:w-auto"
             >
-              <Calendar size={20} />
+              <Calendar size={18} />
               Book My Free Strategy Call
             </a>
-          </div>
 
-          {/* Trust Text */}
-          <div className="space-y-4 mb-10">
-            <p className="text-xs text-foreground/50 flex items-center justify-center gap-2">
-              <Lock size={14} className="text-primary/60" />
+            {/* Trust Text */}
+            <p className="flex items-center justify-center gap-2 text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
+              <Lock size={14} style={{ color: 'var(--rd-accent)' }} />
               No generic sales pitch — this is a focused strategy conversation
             </p>
-            <p className="text-sm text-foreground/60 text-center leading-relaxed">
+            <p className="text-[14px] leading-relaxed" style={{ color: 'var(--rd-text-2)' }}>
               We'll discuss your goals, systems, and the right next step for your business.
               <br />
               Your information stays private and is only used for your request.
             </p>
+
+            {/* Alternative Contact */}
+            {email && (
+              <div className="w-full rounded-[16px] border bg-white p-4" style={{ borderColor: 'var(--rd-line)' }}>
+                <p className="text-[14px]" style={{ color: 'var(--rd-text-2)' }}>
+                  We've sent confirmation details to <span className="font-medium" style={{ color: 'var(--rd-text)' }}>{email}</span>
+                </p>
+              </div>
+            )}
+
+            {/* Secondary CTA */}
+            <Link href="/" className="inline-flex items-center gap-2 text-[14px] font-medium transition-colors hover:text-[color:var(--rd-accent)]" style={{ color: 'var(--rd-text-2)' }}>
+              Return to Site <ArrowRight size={16} />
+            </Link>
           </div>
-
-          {/* Alternative Contact */}
-          {email && (
-            <div className="mb-8 p-4 bg-background/50 rounded-lg border border-border/30">
-              <p className="text-sm text-foreground/70">
-                We've sent confirmation details to <span className="font-medium text-foreground">{email}</span>
-              </p>
-            </div>
-          )}
-
-          {/* Secondary CTA */}
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-foreground/60 hover:text-foreground font-medium transition-colors duration-200 text-sm"
-          >
-            Return to Site <ArrowRight size={16} />
-          </Link>
         </div>
+      </section>
 
-        {/* Estimator Teaser - Alternative Path */}
-        {!hasScoreData && (
-          <div className="mt-12 pt-8 border-t border-border/30">
-            <p className="text-sm text-foreground/60 text-center mb-6">
+      {/* Estimator Teaser - Alternative Path */}
+      {!hasScoreData && (
+        <section className="rd rd-white py-20 md:py-24">
+          <div className="rd-container flex max-w-[800px] flex-col gap-6">
+            <p className="text-center text-[15px]" style={{ color: 'var(--rd-text-2)' }}>
               Want a quick estimate before your call?
             </p>
-            <EstimatorTeaser 
+            <EstimatorTeaser
               variant="compact"
               headline="Get a Quick Cost Estimate"
               ctaText="Start Estimate"
             />
           </div>
-        )}
+        </section>
+      )}
 
-        {/* Hidden iClosed Calendar - loaded in background */}
-        <script async src="https://app.iclosed.io/assets/widget.js" />
-      </div>
+      {/* Hidden iClosed Calendar - loaded in background */}
+      <script async src="https://app.iclosed.io/assets/widget.js" />
     </main>
   )
 }

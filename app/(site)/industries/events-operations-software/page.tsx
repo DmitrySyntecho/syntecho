@@ -1,7 +1,9 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Ticket, ArrowRight, CheckCircle2, Calendar, Users, Zap, TrendingUp, AlertCircle, BarChart3, Workflow, MapPin } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Ticket, Calendar, Users, Zap, TrendingUp, AlertCircle, BarChart3, Workflow, MapPin } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -192,244 +194,87 @@ export default function EventsOperationsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <FadeIn>
-            <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl text-balance">
-              Software Development for Events and Operations Businesses
-            </h1>
-          </FadeIn>
-          <FadeIn delay={0.1}>
-            <p className="mt-6 text-lg leading-relaxed text-foreground/70 max-w-3xl mx-auto text-pretty">
-              Ticketing platforms, attendee management systems, venue operations dashboards, and real-time analytics built specifically for event companies. Stop adapting to generic platforms — use software designed exactly for how your events run.
-            </p>
-          </FadeIn>
-          <FadeIn delay={0.2}>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                href="/qualify?type=professional-services"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium hover:bg-primary/90 transition-colors"
-              >
-                Start Qualification <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link href="#problems" className="text-primary hover:underline font-medium">
-                Learn more
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHero
+        title="Software Development for Events and Operations Businesses"
+        description="Ticketing platforms, attendee management systems, venue operations dashboards, and real-time analytics built specifically for event companies. Stop adapting to generic platforms — use software designed exactly for how your events run."
+        cta={{ label: 'Start Qualification', href: '/qualify?type=professional-services' }}
+        secondary={{ label: 'Learn more', href: '#problems' }}
+      />
 
-      {/* Problems Section */}
-      <section id="problems" className="py-20 lg:py-28 border-t border-border">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mb-16">
-              <h2 className="text-3xl font-bold text-foreground mb-4 text-balance">
-                Real Problems Event Companies Face
-              </h2>
-              <p className="text-lg text-foreground/70 max-w-3xl">
-                Standard event platforms handle average use cases. Your events are unique — custom software solves the problems that generic platforms leave unresolved.
-              </p>
-            </div>
-          </FadeIn>
+      <Section
+        id="problems"
+        tone="white"
+        kicker="The challenge"
+        title="Real Problems Event Companies Face"
+        lead="Standard event platforms handle average use cases. Your events are unique — custom software solves the problems that generic platforms leave unresolved."
+      >
+        <FeatureGrid items={problems.map((p) => ({ title: p.title, description: p.description }))} />
+      </Section>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {problems.map((problem, index) => (
-              <FadeIn key={index} delay={index * 0.05}>
-                <div className="rounded-lg border border-border p-6 bg-background/50 backdrop-blur hover:border-primary/50 transition-colors">
-                  <problem.icon className="w-8 h-8 text-primary mb-3" />
-                  <h3 className="font-semibold text-foreground mb-2">{problem.title}</h3>
-                  <p className="text-foreground/70 text-sm leading-relaxed">{problem.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section
+        tone="paper"
+        kicker="What we build"
+        title="What We Build for Event Companies"
+        lead="From custom ticketing platforms to real-time venue dashboards — we build software that fits exactly how your events operate, with the features you actually need."
+      >
+        <FeatureGrid cols={2} items={solutions.map((sv) => ({ title: sv.title, description: sv.description }))} />
+      </Section>
 
-      {/* Solutions Section */}
-      <section className="py-20 lg:py-28 border-t border-border bg-muted/40">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="mb-16">
-              <h2 className="text-3xl font-bold text-foreground mb-4 text-balance">
-                What We Build for Event Companies
-              </h2>
-              <p className="text-lg text-foreground/70 max-w-3xl">
-                From custom ticketing platforms to real-time venue dashboards — we build software that fits exactly how your events operate, with the features you actually need.
-              </p>
-            </div>
-          </FadeIn>
+      <Section tone="dark" kicker="Why Syntecho" title="Why Event Companies Choose Syntecho">
+        <FeatureGrid
+          dark
+          items={[
+            {
+              title: 'Purpose-Built for Your Industry',
+              description:
+                'We understand ticketing complexity, attendee workflows, multi-day scheduling, sponsor ROI tracking, and real-time venue operations. We have built event platforms before — we know what matters.',
+            },
+            {
+              title: 'Integrates with Your Entire Stack',
+              description:
+                'We connect your event system with CRM platforms, email marketing tools, accounting software, payment processors, and analytics — so data flows between systems without manual entry.',
+            },
+            {
+              title: 'You Control the Experience',
+              description:
+                'Your attendees see exactly what you want them to see. Sponsorships are displayed where you decide. Upsell opportunities are built into the workflow. You own the attendee experience.',
+            },
+            {
+              title: 'Real-Time Visibility',
+              description:
+                'Live dashboards show attendance, capacity, revenue, sponsor engagement, and session popularity as events happen. You see problems in real time when you can still fix them.',
+            },
+            {
+              title: 'Scales from Single Events to Series',
+              description:
+                'Whether you run one large annual conference or dozens of smaller events per year, your system manages them all with consistent branding, data collection, and reporting.',
+            },
+          ]}
+        />
+      </Section>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            {solutions.map((solution, index) => (
-              <FadeIn key={index} delay={index * 0.05}>
-                <div className="rounded-lg border border-border p-6 bg-background">
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0">
-                      <solution.icon className="w-6 h-6 text-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-foreground mb-2">{solution.title}</h3>
-                      <p className="text-foreground/70 text-sm leading-relaxed">{solution.description}</p>
-                    </div>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
+      <Section tone="paper" kicker="Related" title="Related Services">
+        <FeatureGrid items={relatedServices.map((service) => ({ title: service.title, href: service.href }))} />
+      </Section>
+
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((f) => ({ q: f.question, a: f.answer }))} />
         </div>
       </section>
 
-      {/* Why Syntecho */}
-      <section className="py-20 lg:py-28 border-t border-border">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <div className="max-w-3xl">
-              <h2 className="text-3xl font-bold text-foreground mb-8 text-balance">
-                Why Event Companies Choose Syntecho
-              </h2>
-
-              <div className="space-y-6">
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-1">Purpose-Built for Your Industry</h3>
-                    <p className="text-foreground/70">
-                      We understand ticketing complexity, attendee workflows, multi-day scheduling, sponsor ROI tracking, and real-time venue operations. We have built event platforms before — we know what matters.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-1">Integrates with Your Entire Stack</h3>
-                    <p className="text-foreground/70">
-                      We connect your event system with CRM platforms, email marketing tools, accounting software, payment processors, and analytics — so data flows between systems without manual entry.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-1">You Control the Experience</h3>
-                    <p className="text-foreground/70">
-                      Your attendees see exactly what you want them to see. Sponsorships are displayed where you decide. Upsell opportunities are built into the workflow. You own the attendee experience.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-1">Real-Time Visibility</h3>
-                    <p className="text-foreground/70">
-                      Live dashboards show attendance, capacity, revenue, sponsor engagement, and session popularity as events happen. You see problems in real time when you can still fix them.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-1">Scales from Single Events to Series</h3>
-                    <p className="text-foreground/70">
-                      Whether you run one large annual conference or dozens of smaller events per year, your system manages them all with consistent branding, data collection, and reporting.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Related Services */}
-      <section className="py-20 lg:py-28 border-t border-border bg-muted/40">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-12">Related Services</h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {relatedServices.map((service, index) => (
-              <FadeIn key={index} delay={index * 0.05}>
-                {service.href ? (
-                  <Link
-                    href={service.href}
-                    className="group p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all"
-                  >
-                    <span className="text-foreground font-medium group-hover:text-primary transition-colors inline-flex items-center gap-2">
-                      {service.title}
-                      <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </span>
-                  </Link>
-                ) : (
-                  <div className="p-4 rounded-lg border border-border">
-                    <span className="text-foreground font-medium inline-flex items-center gap-2">
-                      {service.title}
-                    </span>
-                  </div>
-                )}
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ Section */}
-      <section className="py-20 lg:py-28 border-t border-border">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Frequently Asked Questions
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {faqs.map((faq, index) => (
-              <FadeIn key={index} delay={index * 0.05}>
-                <details className="group rounded-lg border border-border p-6 hover:border-primary/50 transition-colors cursor-pointer">
-                  <summary className="flex items-center justify-between font-semibold text-foreground">
-                    {faq.question}
-                    <span className="transition-transform group-open:rotate-180">▼</span>
-                  </summary>
-                  <p className="mt-4 text-foreground/70 leading-relaxed">{faq.answer}</p>
-                </details>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-20 lg:py-28 border-t border-border bg-primary/5">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-4 text-balance">
-              Ready to Build Event Software That Fits Your Business?
-            </h2>
-            <p className="text-lg text-foreground/70 mb-8">
-              Let us understand how your events work. We will design a system that matches your operations exactly.
-            </p>
-            <Link
-              href="/qualify?type=professional-services"
-              className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors text-lg"
-            >
-              Start Your Strategy Session <ArrowRight className="w-5 h-5" />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to Build Event Software That Fits Your Business?"
+        text="Let us understand how your events work. We will design a system that matches your operations exactly."
+        action={<CtaLink href="/qualify?type=professional-services">Start Your Strategy Session</CtaLink>}
+      />
     </>
   )
 }

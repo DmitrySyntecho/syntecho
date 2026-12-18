@@ -1,9 +1,10 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
-import { ServiceFAQ } from '@/components/service-faq'
+import { ArrowRight, Brain, Plug, GitBranch, Bot, BarChart3, ShieldCheck } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 type AIServiceData = {
   icon: typeof Brain
@@ -237,165 +238,85 @@ export default async function AIServiceDetailPage({ params }: { params: Promise<
   const service = aiServicesData[slug]
   if (!service) notFound()
 
-  const Icon = service.icon
-
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-accent/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <Link href="/services/ai-automation-services" className="mb-6 inline-flex items-center gap-1.5 text-sm text-foreground/50 transition-colors hover:text-accent">
-              <ArrowRight className="h-3.5 w-3.5 rotate-180" /> Back to AI Automation
-            </Link>
-            <div className="flex items-start gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-accent/10 ring-1 ring-accent/20">
-                <Icon className="h-8 w-8 text-accent" />
-              </div>
-              <div>
-                <h1 className="text-3xl font-bold leading-tight tracking-tight text-foreground md:text-4xl lg:text-5xl text-balance">
-                  {service.title}
-                </h1>
-                <p className="mt-2 text-lg text-accent">{service.subtitle}</p>
-                <p className="mt-4 max-w-2xl leading-relaxed text-foreground/60">{service.description}</p>
-              </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHero
+        title={service.title}
+        description={
+          <>
+            <span className="block" style={{ color: 'var(--rd-accent-soft)' }}>
+              {service.subtitle}
+            </span>
+            <span className="mt-4 block">{service.description}</span>
+          </>
+        }
+        secondary={{
+          label: 'Back to AI Automation',
+          href: '/services/ai-automation-services',
+          icon: <ArrowRight className="h-4 w-4 rotate-180" />,
+        }}
+      />
 
       {/* Benefits */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
-            <FadeIn>
-              <div>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">Benefits</span>
-                <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">What you get</h2>
-              </div>
-            </FadeIn>
-            <FadeIn delay={100}>
-              <ul className="space-y-4">
-                {service.benefits.map((b) => (
-                  <li key={b} className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
-                    <span className="text-foreground/90">{b}</span>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-          </div>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-2 lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              Benefits
+            </span>
+            <h2 className="rd-h2">What you get</h2>
+          </Reveal>
+          <CheckList cols={1} items={service.benefits} />
         </div>
       </section>
 
       {/* Use Cases */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">Use Cases</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Common applications</h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2">
-            {service.useCases.map((uc, i) => (
-              <FadeIn key={uc.title} delay={i * 80}>
-                <div className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{uc.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground/60">{uc.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Use Cases" title="Common applications">
+        <FeatureGrid cols={2} items={service.useCases.map((uc) => ({ title: uc.title, description: uc.description }))} />
+      </Section>
 
       {/* Technologies */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">Technologies</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Tools we work with</h2>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <div className="mt-8 flex flex-wrap gap-3">
-              {service.technologies.map((t) => (
-                <span key={t} className="rounded-xl border border-border/50 bg-card px-4 py-2 text-sm font-medium text-foreground/80 transition-colors hover:border-accent/30 hover:text-accent">
-                  {t}
-                </span>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <Section tone="white" kicker="Technologies" title="Tools we work with">
+        <Reveal from="up" className="flex flex-wrap gap-2.5 rounded-[18px] p-6 md:p-8" >
+          {service.technologies.map((t) => (
+            <span
+              key={t}
+              className="rounded-[10px] px-4 py-2.5 text-[14px] font-medium"
+              style={{ background: 'var(--rd-paper)', boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-text)' }}
+            >
+              {t}
+            </span>
+          ))}
+        </Reveal>
+      </Section>
 
       {/* Process */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">Our Process</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">How we deliver</h2>
-          </FadeIn>
-          <div className="mt-12 space-y-6">
-            {service.process.map((s, i) => (
-              <FadeIn key={s.step} delay={i * 80}>
-                <div className="card-glow flex items-start gap-6 rounded-2xl border border-border/50 bg-card p-6">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-accent/30 bg-accent/10 text-sm font-bold text-accent">
-                    {String(i + 1).padStart(2, '0')}
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-foreground">{s.step}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-foreground/60">{s.description}</p>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="dark" kicker="Our Process" title="How we deliver">
+        <Steps items={service.process.map((s) => ({ title: s.step, description: s.description }))} />
+      </Section>
 
       {/* FAQs */}
-      <section className="py-20">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn>
-            <div className="text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-accent">FAQs</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Frequently asked questions</h2>
-            </div>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <ServiceFAQ faqs={service.faqs} />
-          </FadeIn>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQs
+            </span>
+            <h2 className="rd-h2">Frequently asked questions</h2>
+          </Reveal>
+          <FaqList items={service.faqs.map((f) => ({ q: f.question, a: f.answer }))} />
         </div>
       </section>
 
       {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-accent/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to explore {service.title.toLowerCase()}?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-foreground/60">
-              Let&apos;s discuss how AI can improve your operations. We&apos;ll start with a free assessment.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link href="/contact" className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90">
-                Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link href="/tools/ai-readiness-assessment" className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10">
-                Get a Free Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title={<>Ready to explore {service.title.toLowerCase()}?</>}
+        text={<>Let&apos;s discuss how AI can improve your operations. We&apos;ll start with a free assessment.</>}
+        action={<CtaLink href="/contact">Book a Call</CtaLink>}
+        secondary={{ label: 'Get a Free Assessment', href: '/tools/ai-readiness-assessment' }}
+      />
     </>
   )
 }

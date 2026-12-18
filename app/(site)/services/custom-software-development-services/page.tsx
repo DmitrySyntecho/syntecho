@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Code, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -21,32 +23,26 @@ export const metadata: Metadata = {
 
 const problemsSolved = [
   {
-    icon: AlertCircle,
     title: 'Off-the-Shelf Tools Don\'t Fit Your Operations',
     description: 'Generic platforms force compromises. You either bend your business to fit the software or accept manual workarounds.',
   },
   {
-    icon: Users,
     title: 'Fragmented System Architecture',
     description: 'Your tech stack is a collection of disconnected tools. Data silos, manual handoffs, and no unified operational visibility.',
   },
   {
-    icon: Database,
     title: 'Data and Workflow Chaos',
     description: 'Information lives in multiple systems with inconsistent versions. Teams work around disconnects with spreadsheets and email.',
   },
   {
-    icon: Clock,
     title: 'Scaling Hits a Ceiling',
     description: 'Manual processes break as you grow. Generic platforms become liabilities rather than assets.',
   },
   {
-    icon: TrendingUp,
     title: 'Competitive Disadvantage',
     description: 'Competitors running on optimized custom systems move faster than you on generic platforms.',
   },
   {
-    icon: BarChart3,
     title: 'Limited Visibility and Control',
     description: 'You lack unified dashboards, operational control, and real-time visibility into what\'s happening across your business.',
   },
@@ -54,42 +50,34 @@ const problemsSolved = [
 
 const softwareTypes = [
   {
-    icon: Workflow,
     title: 'Operational Platform Architecture',
     description: 'Strategic custom software systems that serve as your operational hub. Multiple teams, connected workflows, unified data model.',
   },
   {
-    icon: CheckCircle2,
     title: 'Enterprise Workflow Systems',
     description: 'Complex software managing multiple departments, workflows, approvals, and integrations across your entire organization.',
   },
   {
-    icon: Users,
     title: 'Multi-Tenant Business Applications',
     description: 'Scalable platforms serving your internal teams, customers, vendors, and partners. Security, role management, and customization built in.',
   },
   {
-    icon: Database,
     title: 'Data Management Platforms',
     description: 'Systems for data ingestion, transformation, storage, and reporting. Real-time synchronization and unified data access.',
   },
   {
-    icon: BarChart3,
     title: 'Executive and Operational Dashboards',
     description: 'Strategic reporting and analytics platforms pulling from multiple systems. KPI tracking, forecasting, and real-time business intelligence.',
   },
   {
-    icon: Code,
     title: 'API and Integration Platforms',
     description: 'Middleware solutions connecting your entire technology stack. APIs, webhooks, and real-time data synchronization.',
   },
   {
-    icon: Zap,
     title: 'Automation and Workflow Engines',
     description: 'Systems that automate complex business processes. Rules engines, AI-driven workflows, and event-driven architecture.',
   },
   {
-    icon: TrendingUp,
     title: 'Industry-Specific Solutions',
     description: 'Custom software engineered for your specific industry, compliance requirements, and operational model.',
   },
@@ -115,7 +103,7 @@ const faqs = [
   },
   {
     question: 'When should we invest in custom software instead of using off-the-shelf?',
-    answer: 'Consider custom software when: (1) your operations are unique or specialized, (2) generic platforms force expensive compromises, (3) you\'re experiencing growth that outpaces platform capabilities, (4) competitive advantage depends on operational technology, (5) you have complex integration and data needs. See our <Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS comparison</Link> for detailed analysis.',
+    answer: 'Consider custom software when: (1) your operations are unique or specialized, (2) generic platforms force expensive compromises, (3) you\'re experiencing growth that outpaces platform capabilities, (4) competitive advantage depends on operational technology, (5) you have complex integration and data needs. See our Custom Software vs. SaaS comparison for detailed analysis.',
   },
   {
     question: 'How long does custom software development take?',
@@ -123,7 +111,7 @@ const faqs = [
   },
   {
     question: 'What about the cost of custom software?',
-    answer: 'Custom software is an investment, not an expense. Initial build costs are higher than licensing generic tools, but you avoid ongoing per-seat fees, licensing costs, and the hidden costs of workarounds and manual processes. Most clients see ROI within 12–24 months through operational efficiency, reduced manual work, and improved visibility. Check our <Link href="/resources/custom-software-development-cost" className="text-primary hover:underline">detailed cost breakdown</Link> for more information.',
+    answer: 'Custom software is an investment, not an expense. Initial build costs are higher than licensing generic tools, but you avoid ongoing per-seat fees, licensing costs, and the hidden costs of workarounds and manual processes. Most clients see ROI within 12–24 months through operational efficiency, reduced manual work, and improved visibility. Check our detailed cost breakdown for more information.',
   },
   {
     question: 'Can custom software integrate with our existing platforms?',
@@ -158,7 +146,7 @@ export default function CustomSoftwareDevelopment() {
         })}
       </script>
 
-      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <main>
         <HeroWithAnimation
           title="Custom Software Development Services for Enterprise Growth"
           description="Strategic custom software systems engineered around your business model, operations, and competitive needs. Build the technology foundation that powers your growth."
@@ -172,166 +160,80 @@ export default function CustomSoftwareDevelopment() {
           animationType="code"
         />
 
-        {/* Problems Solved Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Problems We Solve with Custom Software</h2>
-            </FadeIn>
+        <Section tone="white" title="Problems We Solve with Custom Software">
+          <FeatureGrid items={problemsSolved.map((problem) => ({ title: problem.title, description: problem.description }))} />
+        </Section>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {problemsSolved.map((problem, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors">
-                    <problem.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{problem.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{problem.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
+        <Section
+          tone="paper"
+          title="Types of Custom Software We Build"
+          lead="From operational platforms to specialized business systems, we engineer software for every layer of your technology stack."
+        >
+          <FeatureGrid cols={2} items={softwareTypes.map((type) => ({ title: type.title, description: type.description }))} />
+        </Section>
+
+        <Section tone="white" title="Benefits of Strategic Custom Software">
+          <CheckList items={benefits} />
+        </Section>
+
+        <Section tone="dark" title="Our Custom Software Development Approach">
+          <Reveal from="up" stagger={0.1} as="ol" className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { step: 'Strategy & Discovery', desc: 'Deep dive into your business model, growth plans, competitive landscape, and technology needs.' },
+              { step: 'Architecture Design', desc: 'Design systems architecture, data models, integration patterns, and scalability strategy.' },
+              { step: 'MVP & Phasing', desc: 'Build focused MVP to deliver value quickly, then expand features based on real usage.' },
+              { step: 'Development & Testing', desc: 'Engineer production-grade software with rigorous testing, security, and quality assurance.' },
+              { step: 'Integration & Deployment', desc: 'Connect your new software into existing systems and deploy to production with support.' },
+              { step: 'Evolution & Optimization', desc: 'Monitor performance, gather feedback, and iterate based on business impact and user needs.' },
+            ].map((item, i) => (
+              <li key={i} data-reveal-item className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="rd-h3 text-white">{item.step}</h3>
+                <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
+                  {item.desc}
+                </p>
+              </li>
+            ))}
+          </Reveal>
+        </Section>
+
+        <section className="rd rd-white py-24 md:py-28">
+          <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                FAQ
+              </span>
+              <h2 className="rd-h2">Custom Software Development FAQs</h2>
+            </Reveal>
+            <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
           </div>
         </section>
 
-        {/* Software Types Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-4 text-balance">Types of Custom Software We Build</h2>
-              <p className="text-lg text-foreground/60 mb-12 max-w-3xl">From operational platforms to specialized business systems, we engineer software for every layer of your technology stack.</p>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {softwareTypes.map((type, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors h-full">
-                    <type.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{type.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{type.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Benefits Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Benefits of Strategic Custom Software</h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {benefits.map((benefit, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="flex gap-4 p-4 rounded-lg border border-primary/20 bg-primary/5">
-                    <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-foreground/80 text-lg">{benefit}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Our Approach Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Our Custom Software Development Approach</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { step: 'Strategy & Discovery', desc: 'Deep dive into your business model, growth plans, competitive landscape, and technology needs.' },
-                { step: 'Architecture Design', desc: 'Design systems architecture, data models, integration patterns, and scalability strategy.' },
-                { step: 'MVP & Phasing', desc: 'Build focused MVP to deliver value quickly, then expand features based on real usage.' },
-                { step: 'Development & Testing', desc: 'Engineer production-grade software with rigorous testing, security, and quality assurance.' },
-                { step: 'Integration & Deployment', desc: 'Connect your new software into existing systems and deploy to production with support.' },
-                { step: 'Evolution & Optimization', desc: 'Monitor performance, gather feedback, and iterate based on business impact and user needs.' },
-              ].map((item, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <div className="inline-flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 border border-primary/30 mb-4">
-                      <span className="text-primary font-bold">{i + 1}</span>
-                    </div>
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{item.step}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{item.desc}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Custom Software Development FAQs</h2>
-            </FadeIn>
-
-            <div className="space-y-6">
-              {faqs.map((faq, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{faq.question}</h3>
-                    <p className="text-foreground/70 leading-relaxed">{faq.answer}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Related Services Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Related Services</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-              {relatedServices.map((service, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <Link href={service.href} className="p-4 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/50 hover:bg-primary/5 transition-all group">
-                    <span className="text-foreground/80 group-hover:text-primary transition-colors">{service.title}</span>
-                    <ArrowRight className="h-4 w-4 inline ml-2 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Estimator Teaser */}
-        <section className="py-12 px-4 md:px-6 lg:px-8 bg-muted/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <EstimatorTeaser 
-                variant="compact"
-                headline="Get Your Project Estimate"
-              />
-            </FadeIn>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">Ready to Build Your Custom Software?</h2>
-              <p className="text-xl text-foreground/70 mb-8 text-balance max-w-2xl mx-auto">
-                Let's discuss your vision, growth plans, and how custom software can power your competitive advantage.
-              </p>
-              <Link href="/qualify?type=software-consulting" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book Your Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
+        <Section tone="paper" title="Related Services">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {relatedServices.map((service, i) => (
+              <Link key={i} href={service.href} className="rd-card rd-card-light group flex items-center justify-between gap-4 p-5">
+                <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{service.title}</span>
+                <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
               </Link>
-            </FadeIn>
+            ))}
           </div>
-        </section>
+          <div className="max-w-[896px]">
+            <EstimatorTeaser
+              variant="compact"
+              headline="Get Your Project Estimate"
+            />
+          </div>
+        </Section>
+
+        <CtaBand
+          title="Ready to Build Your Custom Software?"
+          text="Let's discuss your vision, growth plans, and how custom software can power your competitive advantage."
+          action={<CtaLink href="/qualify?type=software-consulting">Book Your Strategy Call</CtaLink>}
+        />
       </main>
     </>
   )

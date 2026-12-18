@@ -1,8 +1,8 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Bot, Brain, Zap, TrendingUp, CheckCircle2, MessageSquare, Calendar, Settings, AlertCircle, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +20,26 @@ export const metadata: Metadata = {
 
 const agentTypes = [
   {
-    icon: MessageSquare,
     title: 'Customer Service Agents',
     description: 'Deploy AI agents that handle customer inquiries, support tickets, and FAQs. Provide instant responses and escalate complex issues to humans.',
   },
   {
-    icon: Calendar,
     title: 'Scheduling & Calendar Agents',
     description: 'Automate appointment booking, meeting scheduling, and calendar coordination. Handle timezone conflicts and availability checks automatically.',
   },
   {
-    icon: AlertCircle,
     title: 'Triage & Routing Agents',
     description: 'Intelligently classify and route incoming requests, leads, or support tickets to the right team or department. Ensure nothing gets missed.',
   },
   {
-    icon: Settings,
     title: 'Operational Workflow Agents',
     description: 'Deploy agents that execute multi-step workflows: process orders, generate reports, update records, and trigger actions across your systems.',
   },
   {
-    icon: Brain,
     title: 'Research & Analysis Agents',
     description: 'Build agents that gather information, analyze data, and provide insights. Perfect for competitive intelligence, market research, and data collection.',
   },
   {
-    icon: Zap,
     title: 'Integration & Sync Agents',
     description: 'Deploy agents that sync data between systems, maintain records, and ensure consistency. Run on schedule or trigger-based workflows.',
   },
@@ -71,7 +65,7 @@ const faqData = [
   },
   {
     question: 'Can AI agents connect to our existing systems?',
-    answer: 'Yes. Agents integrate with APIs, databases, CRMs, ERPs, and other business systems. They can read data, write updates, trigger actions, and coordinate workflows across your entire tech stack. See our <Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link> for more details.',
+    answer: 'Yes. Agents integrate with APIs, databases, CRMs, ERPs, and other business systems. They can read data, write updates, trigger actions, and coordinate workflows across your entire tech stack. See our API Integration Services for more details.',
   },
   {
     question: 'What happens when an AI agent encounters something it can\'t handle?',
@@ -106,78 +100,33 @@ export default function AIAgentDevelopment() {
         primaryCTA={{ text: 'Discuss Your Agent Project', href: '/contact' }}
         animationType="ai"
       />
-      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <main>
+        <Section tone="white" title="Types of AI Agents We Build">
+          <FeatureGrid items={agentTypes.map((type) => ({ title: type.title, description: type.description }))} />
+        </Section>
 
-        {/* Agent Types */}
-        <section className="py-16 px-6">
-          <div className="mx-auto max-w-5xl">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12">Types of AI Agents We Build</h2>
-            </FadeIn>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {agentTypes.map((type, i) => (
-                <FadeIn key={i} delay={i * 50}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 hover:border-primary/30 transition-colors">
-                    <type.icon size={32} className="text-primary mb-3" />
-                    <h3 className="font-bold text-foreground mb-2">{type.title}</h3>
-                    <p className="text-sm text-foreground/70">{type.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
+        <Section tone="paper" title="Expected Outcomes">
+          <CheckList items={benefits} />
+        </Section>
+
+        <section className="rd rd-white py-24 md:py-28">
+          <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                FAQ
+              </span>
+              <h2 className="rd-h2">Frequently Asked Questions</h2>
+            </Reveal>
+            <FaqList schema={false} items={faqData.map((faq) => ({ q: faq.question, a: faq.answer }))} />
           </div>
         </section>
 
-        {/* Benefits */}
-        <section className="py-16 px-6 bg-card/30">
-          <div className="mx-auto max-w-5xl">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12">Expected Outcomes</h2>
-            </FadeIn>
-            <div className="grid md:grid-cols-2 gap-4">
-              {benefits.map((benefit, i) => (
-                <FadeIn key={i} delay={i * 40}>
-                  <div className="flex gap-3">
-                    <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-foreground/70">{benefit}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ */}
-        <section className="py-16 px-6">
-          <div className="mx-auto max-w-5xl">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-12">Frequently Asked Questions</h2>
-            </FadeIn>
-            <div className="space-y-6">
-              {faqData.map((faq, i) => (
-                <FadeIn key={i} delay={i * 50}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                    <h3 className="font-bold text-foreground mb-3">{faq.question}</h3>
-                    <p className="text-foreground/70">{faq.answer}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA */}
-        <section className="py-16 px-6 text-center border-t border-border/50">
-          <div className="mx-auto max-w-4xl">
-            <FadeIn>
-              <h2 className="text-3xl font-bold text-foreground mb-4">Ready to Deploy Autonomous Agents?</h2>
-              <p className="text-foreground/70 mb-8">Let's discuss your agent use cases and build a roadmap for autonomous workflow automation.</p>
-              <Link href="/qualify" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-                Schedule Discovery Call <ArrowRight size={18} />
-              </Link>
-            </FadeIn>
-          </div>
-        </section>
+        <CtaBand
+          title="Ready to Deploy Autonomous Agents?"
+          text="Let's discuss your agent use cases and build a roadmap for autonomous workflow automation."
+          action={<CtaLink href="/qualify">Schedule Discovery Call</CtaLink>}
+        />
       </main>
     </>
   )

@@ -2,7 +2,6 @@
 
 import { useState, useCallback } from 'react'
 import { ChevronRight, DollarSign, Zap, Clock, BarChart3 } from 'lucide-react'
-import { StepProgress } from '@/components/forms/step-progress'
 import { ContactStep } from './contact-step'
 import { calculateEstimatorScore, getComplexityLabel, getBudgetEstimate, getTimelineEstimate, getPricingFactorsBreakdown } from '@/lib/estimator-scoring'
 import { getCtmEmbedUrl, prepareCtmAttribution, type CtmSubmission } from '@/lib/ctm-client'
@@ -252,105 +251,115 @@ export function SoftwareProjectEstimator({
 
   if (completed) {
     return (
-      <div className={`w-full ${mode === 'modal' ? 'px-4 py-8' : 'max-w-2xl mx-auto px-4 py-16'} flex flex-col items-center justify-center ${className}`}>
-        <div className="rounded-full bg-primary/10 p-4 mb-6">
-          <Zap size={32} className="text-primary" />
-        </div>
-        <h2 className="text-2xl font-bold text-foreground mb-2">Thank you!</h2>
-        <p className="text-foreground/70 text-center">Redirecting you to schedule your consultation...</p>
+      <div className={`w-full ${mode === 'modal' ? 'px-4 py-8' : 'max-w-2xl mx-auto px-4 py-16'} flex flex-col items-center justify-center gap-4 text-center ${className}`}>
+        <span className="rd-icon h-16 w-16">
+          <Zap size={28} style={{ color: 'var(--rd-signal)' }} />
+        </span>
+        <h2 className="text-[26px] font-medium tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>Thank you!</h2>
+        <p className="text-[16px]" style={{ color: 'var(--rd-text-2)' }}>Redirecting you to schedule your consultation...</p>
       </div>
     )
   }
 
+  const progress = ((currentStep + 1) / steps.length) * 100
+
   return (
     <div className={`w-full ${mode === 'modal' ? 'px-4 py-6' : 'max-w-2xl mx-auto px-4 py-8'} ${className}`}>
       {/* Header */}
-      <div className="mb-10">
-        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-balance">
+      <div className="mb-10 flex flex-col gap-3">
+        <h2 className="rd-h2 text-[30px] md:text-[36px]" style={{ color: 'var(--rd-text)' }}>
           Software Project Cost Estimator
         </h2>
-        <p className="text-lg text-foreground/60">
+        <p className="rd-lead" style={{ color: 'var(--rd-text-2)' }}>
           Get an instant project estimate in under 2 minutes
         </p>
       </div>
 
       {/* Progress */}
-      <div className="mb-12">
-        <StepProgress current={currentStep + 1} total={steps.length} />
+      <div className="mb-10 flex flex-col gap-3">
+        <div className="flex gap-1.5" aria-hidden="true">
+          {steps.map((_, i) => (
+            <span
+              key={i}
+              className="h-1 flex-1 rounded-full transition-colors duration-500"
+              style={{ background: i <= currentStep ? 'var(--rd-accent)' : 'var(--rd-line)' }}
+            />
+          ))}
+        </div>
+        <div className="flex items-center justify-between">
+          <span className="rd-kicker">
+            <span className="rd-shard" aria-hidden="true" />
+            Step {currentStep + 1} of {steps.length}
+          </span>
+          <span className="font-mono text-[13px]" style={{ color: 'var(--rd-text-3)' }}>{Math.round(progress)}% complete</span>
+        </div>
       </div>
 
       {/* Step Content */}
-      <div className="bg-gradient-to-br from-background via-background/98 to-background border border-border/30 rounded-2xl p-8 md:p-10 mb-8 backdrop-blur-sm">
+      <div className="mb-8 rounded-[20px] bg-white p-6 md:p-8" style={{ boxShadow: '0 0 0 1px var(--rd-line) inset' }}>
         {/* Step Title and Description */}
-        <div className="mb-8">
-          <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-2 text-balance">
+        <div className="mb-6 flex flex-col gap-2">
+          <h2 className="text-[24px] font-medium leading-tight tracking-[-0.02em] md:text-[26px]" style={{ color: 'var(--rd-text)' }}>
             {step.title}
           </h2>
-          <p className="text-foreground/60">{step.description}</p>
+          <p className="text-[15px]" style={{ color: 'var(--rd-text-2)' }}>{step.description}</p>
         </div>
 
         {/* Step Options */}
         {step.type === 'choice' && (
-          <div className="space-y-3">
+          <div className="grid gap-2.5 sm:grid-cols-2">
             {step.options?.map(option => (
               <button
                 key={option}
+                type="button"
                 onClick={() => {
                   handleAnswer(option)
                   setTimeout(handleNext, 300)
                 }}
-                className={`w-full p-4 text-left border-2 rounded-lg transition-all duration-200 hover:scale-105 active:scale-95 ${
-                  currentAnswer === option
-                    ? 'border-primary bg-primary/10 shadow-md'
-                    : 'border-border hover:border-primary/50 hover:bg-background/50'
-                }`}
+                className="rd-option justify-between"
+                data-selected={currentAnswer === option || undefined}
               >
-                <div className="flex items-center justify-between">
-                  <span className="font-semibold text-foreground text-lg">{option}</span>
-                  <div className={`w-5 h-5 rounded border-2 transition-all ${
-                    currentAnswer === option
-                      ? 'bg-primary border-primary'
-                      : 'border-border'
-                  }`} />
-                </div>
+                {option}
+                <span
+                  className="h-4 w-4 flex-none rounded-full transition-all"
+                  style={currentAnswer === option
+                    ? { background: 'var(--rd-accent)', boxShadow: '0 0 0 3px #fff inset, 0 0 0 1.5px var(--rd-accent)' }
+                    : { boxShadow: '0 0 0 1.5px var(--rd-line) inset' }}
+                />
               </button>
             ))}
           </div>
         )}
 
         {step.type === 'checkbox' && (
-          <div className="space-y-3">
+          <div className="grid gap-2.5 sm:grid-cols-2">
             {step.options?.map(option => {
               const selected = Array.isArray(currentAnswer) ? currentAnswer : []
+              const on = selected.includes(option)
               return (
                 <button
                   key={option}
+                  type="button"
                   onClick={() => {
                     const newSelected = selected.includes(option)
                       ? selected.filter(s => s !== option)
                       : [...selected, option]
                     handleAnswer(newSelected)
                   }}
-                  className={`w-full p-4 text-left border-2 rounded-lg transition-all duration-200 ${
-                    selected.includes(option)
-                      ? 'border-primary bg-primary/10 shadow-md'
-                      : 'border-border hover:border-primary/50 hover:bg-background/50'
-                  }`}
+                  className="rd-option"
+                  data-selected={on || undefined}
                 >
-                  <div className="flex items-center gap-3">
-                    <div className={`w-5 h-5 rounded border-2 flex items-center justify-center transition-all ${
-                      selected.includes(option)
-                        ? 'bg-primary border-primary'
-                        : 'border-border'
-                    }`}>
-                      {selected.includes(option) && (
-                        <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                        </svg>
-                      )}
-                    </div>
-                    <span className="font-semibold text-foreground text-lg">{option}</span>
-                  </div>
+                  <span
+                    className="grid h-5 w-5 flex-none place-items-center rounded-[6px] transition-all"
+                    style={on ? { background: 'var(--rd-accent)' } : { boxShadow: '0 0 0 1.5px var(--rd-line) inset' }}
+                  >
+                    {on && (
+                      <svg className="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                      </svg>
+                    )}
+                  </span>
+                  {option}
                 </button>
               )
             })}
@@ -369,7 +378,7 @@ export function SoftwareProjectEstimator({
 
       {/* Results Preview - Show on final step */}
       {isLastStep && currentAnswer && (
-        <div className="mt-10 bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 border border-primary/20 rounded-xl p-6 md:p-8">
+        <div className="rd rd-dark mt-10 rounded-[20px] p-6 md:p-8">
           {(() => {
             const score = calculateEstimatorScore(formData)
             const budgetEstimate = getBudgetEstimate(score.complexity)
@@ -377,52 +386,55 @@ export function SoftwareProjectEstimator({
             
             return (
               <div className="space-y-6">
-                <div className="text-center pb-6 border-b border-primary/20">
-                  <h3 className="text-sm font-semibold uppercase tracking-widest text-primary/70 mb-2">Your Project Estimate</h3>
-                  <p className="text-lg text-foreground/60">Based on your responses</p>
+                <div className="flex flex-col items-center gap-2 border-b pb-6 text-center" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                  <h3 className="rd-kicker">
+                    <span className="rd-shard" aria-hidden="true" />
+                    Your Project Estimate
+                  </h3>
+                  <p className="text-[16px]" style={{ color: 'var(--rd-on-dark-2)' }}>Based on your responses</p>
                 </div>
                 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
                   {/* Complexity */}
                   <div className="text-center">
-                    <div className="flex items-center justify-center gap-2 mb-2">
-                      <BarChart3 size={16} className="text-primary/70" />
-                      <span className="text-xs font-semibold uppercase text-foreground/60">Complexity</span>
+                    <div className="mb-2 flex items-center justify-center gap-2">
+                      <BarChart3 size={16} style={{ color: 'var(--rd-accent-soft)' }} />
+                      <span className="font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>Complexity</span>
                     </div>
-                    <div className="text-2xl font-bold text-foreground">{getComplexityLabel(score.complexity)}</div>
+                    <div className="text-[24px] font-medium tracking-[-0.02em] text-white">{getComplexityLabel(score.complexity)}</div>
                   </div>
                   
                   {/* Budget */}
                   <div className="text-center">
-                    <div className="flex items-center justify-center gap-2 mb-2">
-                      <DollarSign size={16} className="text-primary/70" />
-                      <span className="text-xs font-semibold uppercase text-foreground/60">Investment</span>
+                    <div className="mb-2 flex items-center justify-center gap-2">
+                      <DollarSign size={16} style={{ color: 'var(--rd-accent-soft)' }} />
+                      <span className="font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>Investment</span>
                     </div>
-                    <div className="text-2xl font-bold text-foreground">{budgetEstimate.label}</div>
+                    <div className="text-[24px] font-medium tracking-[-0.02em] text-white">{budgetEstimate.label}</div>
                   </div>
                   
                   {/* Timeline */}
                   <div className="text-center">
-                    <div className="flex items-center justify-center gap-2 mb-2">
-                      <Clock size={16} className="text-primary/70" />
-                      <span className="text-xs font-semibold uppercase text-foreground/60">Timeline</span>
+                    <div className="mb-2 flex items-center justify-center gap-2">
+                      <Clock size={16} style={{ color: 'var(--rd-accent-soft)' }} />
+                      <span className="font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>Timeline</span>
                     </div>
-                    <div className="text-2xl font-bold text-foreground">{timelineEstimate.label}</div>
+                    <div className="text-[24px] font-medium tracking-[-0.02em] text-white">{timelineEstimate.label}</div>
                   </div>
                 </div>
                 
-                <div className="text-xs text-foreground/50 text-center pt-2">
+                <div className="pt-2 text-center text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>
                   This estimate is based on common project ranges for software systems with similar complexity.
                 </div>
                 
                 {/* Pricing Factors Breakdown */}
-                <div className="pt-6 border-t border-primary/20">
-                  <h4 className="text-xs font-semibold uppercase tracking-widest text-foreground/70 mb-4">What affects pricing</h4>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div className="border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                  <h4 className="mb-4 font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-2)' }}>What affects pricing</h4>
+                  <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
                     {getPricingFactorsBreakdown().map((factor, idx) => (
-                      <div key={idx} className="bg-background/40 rounded-lg p-3 border border-primary/10">
-                        <div className="text-sm font-semibold text-foreground mb-1">{factor.factor}</div>
-                        <div className="text-xs text-foreground/60">{factor.description}</div>
+                      <div key={idx} className="rd-card rd-card-dark rounded-[12px] p-3">
+                        <div className="mb-1 text-[14px] font-medium text-white">{factor.factor}</div>
+                        <div className="text-[12px]" style={{ color: 'var(--rd-on-dark-2)' }}>{factor.description}</div>
                       </div>
                     ))}
                   </div>
@@ -434,27 +446,30 @@ export function SoftwareProjectEstimator({
       )}
 
       {/* Footer with CTA */}
-      <div className="flex items-center justify-between mt-8">
+      <div className="mt-8 flex items-center justify-between">
         {currentStep > 0 && (
           <button
+            type="button"
             onClick={() => setCurrentStep(currentStep - 1)}
-            className="text-foreground/60 hover:text-foreground transition-colors"
+            className="text-[14px] font-medium transition-colors hover:text-[color:var(--rd-text)]"
+            style={{ color: 'var(--rd-text-3)' }}
           >
             Back
           </button>
         )}
         <div className="flex-1" />
         <button
+          type="button"
           onClick={handleNext}
           disabled={!hasAnswer || submitting}
-          className="flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-all active:scale-95"
+          className="rd-btn rd-btn-primary disabled:cursor-not-allowed disabled:opacity-50"
         >
           {isLastStep ? (submitting ? 'Processing...' : 'Get Estimate') : 'Next'} <ChevronRight size={18} />
         </button>
       </div>
 
       {/* Trust Footer */}
-      <div className="mt-8 pt-6 border-t border-border/20 flex justify-center gap-4 text-xs text-foreground/40">
+      <div className="mt-8 flex justify-center gap-4 border-t pt-6 text-[12px]" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-text-3)' }}>
         <span>Takes ~2 min</span>
         <span>•</span>
         <span>Your data is secure</span>

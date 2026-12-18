@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Zap, Bot, TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, FileText, Send, Database, Brain, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowRight } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, Split, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +22,26 @@ export const metadata: Metadata = {
 
 const automationTypes = [
   {
-    icon: Send,
     title: 'Lead Intake & Qualification Automation',
     description: 'Automate lead capture, qualification scoring, and routing to the right team member. Reduce manual qualification time and ensure leads are handled consistently and fast.',
   },
   {
-    icon: Clock,
     title: 'Sales & Follow-Up Automation',
     description: 'Automate follow-up scheduling, email and SMS sequences, and customer outreach workflows. Improve response times and ensure nothing falls through the cracks.',
   },
   {
-    icon: Workflow,
     title: 'Communication & Client Workflows',
     description: 'Automate email, SMS, and notification workflows triggered by business events. Connect communication to systems so clients, vendors, and staff get timely, relevant updates.',
   },
   {
-    icon: FileText,
     title: 'Document & Form Processing Automation',
     description: 'Automate document intake, extraction, routing, and processing. Replace manual data entry and improve consistency in handling forms and documents.',
   },
   {
-    icon: Database,
     title: 'ERP, CRM & Portal Automation',
     description: 'Automate workflows that span your ERP, CRM, portal, or accounting system. Reduce manual data entry and system hopping. Keep data consistent across platforms.',
   },
   {
-    icon: Brain,
     title: 'AI-Assisted Reporting & Decision Support',
     description: 'Build AI-powered dashboards, reports, and alerts that surface insights, flag issues, and support faster decision-making. Turn data into actionable intelligence.',
   },
@@ -135,7 +131,7 @@ const faqItems = [
   },
   {
     question: 'Can AI automation connect with our existing systems?',
-    answer: 'Yes. We design automation that integrates with your ERP, CRM, portal, accounting software, and operational tools. Data flows between systems so automation isn\'t limited to one platform. Integration requires APIs or middleware, which we help design and implement. See our <Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link> for more details on connecting your systems.',
+    answer: 'Yes. We design automation that integrates with your ERP, CRM, portal, accounting software, and operational tools. Data flows between systems so automation isn\'t limited to one platform. Integration requires APIs or middleware, which we help design and implement. See our API Integration Services for more details on connecting your systems.',
   },
   {
     question: 'Can AI automation help with lead qualification and follow-up?',
@@ -158,7 +154,7 @@ const goodFitExamples = [
 
 export default function AIAutomationServices() {
   return (
-    <main className="bg-background">
+    <main>
       <HeroWithAnimation
         title="AI Automation That Actually Replaces Manual Work"
         description="We design AI-powered systems that automate workflows, process data, and support decisions — so your team can focus on what matters most."
@@ -173,393 +169,178 @@ export default function AIAutomationServices() {
       />
 
       {/* Section: What AI Automation Actually Does */}
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8 text-balance">
-              What AI Automation Actually Does
-            </h2>
-            <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
-              AI is not just chatbots. It can:
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <ul className="space-y-4 mb-8">
-              {[
-                'process incoming data',
-                'automate workflows',
-                'qualify leads',
-                'generate reports',
-                'support decision-making',
-              ].map((item, i) => (
-                <li key={i} className="flex gap-3 text-lg text-foreground/70">
-                  <CheckCircle2 size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <p className="text-lg text-foreground/70 italic border-l-4 border-primary/30 pl-4">
-              The real value is not AI — it's automation.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <Split tone="white" title="What AI Automation Actually Does" scene="ai-automation">
+        <p>
+          AI is not just chatbots. It can:
+        </p>
+        <CheckList
+          cols={1}
+          items={[
+            'process incoming data',
+            'automate workflows',
+            'qualify leads',
+            'generate reports',
+            'support decision-making',
+          ]}
+        />
+        <p className="border-l-2 pl-4 italic" style={{ borderColor: 'var(--rd-accent)', color: 'var(--rd-text)' }}>
+          The real value is not AI — it's automation.
+        </p>
+      </Split>
 
       {/* Section: What We Can Include */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              What Our AI Automation Services Can Include
-            </h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            {automationTypes.map((type, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/50 backdrop-blur-sm hover:border-primary/30 transition-colors duration-200">
-                  <div className="flex gap-4 mb-4">
-                    <div className="flex-shrink-0">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
-                        <type.icon className="h-6 w-6 text-primary" />
-                      </div>
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="font-semibold text-foreground mb-2">{type.title}</h3>
-                      <p className="text-sm text-foreground/70">{type.description}</p>
-                    </div>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" title="What Our AI Automation Services Can Include">
+        <FeatureGrid cols={2} items={automationTypes.map((type) => ({ title: type.title, description: type.description }))} />
+      </Section>
 
       {/* Section: Where AI Automation Creates Impact */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Where AI Automation Creates Impact
-            </h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            {[
-              'Lead qualification and routing',
-              'Customer support automation',
-              'Workflow automation across departments',
-              'Data processing and reporting',
-              'Internal operations optimization',
-            ].map((item, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/50 hover:border-primary/30 transition-colors duration-200">
-                  <div className="flex gap-3">
-                    <Zap className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-lg font-medium text-foreground">{item}</span>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" title="Where AI Automation Creates Impact">
+        <CheckList
+          items={[
+            'Lead qualification and routing',
+            'Customer support automation',
+            'Workflow automation across departments',
+            'Data processing and reporting',
+            'Internal operations optimization',
+          ]}
+        />
+      </Section>
 
       {/* Section: AI Automation Cost */}
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8 text-balance">
-              AI Automation Cost
-            </h2>
-            <p className="text-lg text-foreground/70 mb-8">
-              Typical range:
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <div className="space-y-4 mb-8">
-              {[
-                { label: 'Basic automation', range: '$10,000 – $30,000' },
-                { label: 'Integrated systems', range: '$30,000 – $100,000+' },
-              ].map((tier, i) => (
-                <div key={i} className="p-6 rounded-lg border border-border/50 bg-background/50 flex justify-between items-center">
-                  <span className="text-lg font-medium text-foreground">{tier.label}</span>
-                  <span className="text-lg font-bold text-primary">{tier.range}</span>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <Link
-              href="/resources/ai-automation-cost"
-              className="inline-flex items-center gap-2 text-primary hover:underline text-lg font-medium"
-            >
+      <Section tone="dark" title="AI Automation Cost" lead="Typical range:">
+        <div className="flex flex-col gap-8">
+          <div className="grid gap-4 md:grid-cols-2">
+            {[
+              { label: 'Basic automation', range: '$10,000 – $30,000' },
+              { label: 'Integrated systems', range: '$30,000 – $100,000+' },
+            ].map((tier, i) => (
+              <div key={i} className="rd-card rd-card-dark flex flex-col gap-3 p-8">
+                <span className="text-[15px]" style={{ color: 'var(--rd-on-dark-2)' }}>
+                  {tier.label}
+                </span>
+                <span className="text-[32px] font-medium leading-none tracking-[-0.03em] text-white md:text-[40px]">{tier.range}</span>
+              </div>
+            ))}
+          </div>
+          <div>
+            <Link href="/resources/ai-automation-cost" className="rd-btn rd-btn-ghost">
               View detailed cost breakdown
-              <ArrowRight size={20} />
+              <ArrowRight className="h-4 w-4" />
             </Link>
-          </FadeIn>
+          </div>
         </div>
-      </section>
+      </Section>
 
       {/* Section: Why Most AI Projects Don't Work */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Why Most AI Projects Don't Work
-            </h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-3 gap-6 mb-12">
+      <Section tone="white" title="Why Most AI Projects Don't Work">
+        <div className="flex flex-col gap-10">
+          <div className="grid gap-4 md:grid-cols-3">
             {[
               'no integration with systems',
               'no clear workflows',
               'no business logic',
             ].map((reason, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="p-6 rounded-lg border-2 border-destructive/30 bg-destructive/5">
-                  <AlertCircle className="h-8 w-8 text-destructive mb-3" />
-                  <p className="text-lg font-medium text-foreground">{reason}</p>
-                </div>
-              </FadeIn>
+              <div key={i} className="rd-card rd-card-light flex flex-col gap-4 p-6">
+                <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent)' }}>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <p className="rd-h3">{reason}</p>
+              </div>
             ))}
           </div>
-
-          <FadeIn delay={0.3}>
-            <p className="text-xl font-semibold text-foreground italic border-l-4 border-destructive pl-4">
-              AI without systems = wasted investment.
-            </p>
-          </FadeIn>
+          <p className="rd-lead border-l-2 pl-5 italic" style={{ borderColor: 'var(--rd-accent)', color: 'var(--rd-text)' }}>
+            AI without systems = wasted investment.
+          </p>
         </div>
-      </section>
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Common Business Problems AI Automation Can Solve
-            </h2>
-          </FadeIn>
+      </Section>
 
-          <div className="space-y-6">
-            {problems.map((problem, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="flex gap-4">
-                  <AlertCircle className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">{problem.issue}</h3>
-                    <p className="text-foreground/70">{problem.description}</p>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" title="Common Business Problems AI Automation Can Solve">
+        <FeatureGrid items={problems.map((problem) => ({ title: problem.issue, description: problem.description }))} />
+      </Section>
 
       {/* Section: Benefits */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Benefits of AI Automation Services
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-4">
-            {benefits.map((benefit, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="flex gap-4 p-4 rounded-lg border border-border/50 bg-background hover:border-primary/30 transition-colors duration-200">
-                  <TrendingUp className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80 font-medium">{benefit}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" title="Benefits of AI Automation Services">
+        <CheckList items={benefits} />
+      </Section>
 
       {/* Section: Automation Project Types */}
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Types of AI Automation Projects We Support
-            </h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            {[
-              'Lead Intake & Qualification Automation',
-              'Sales & Follow-Up Automation',
-              'Client & Vendor Communication Workflows',
-              'ERP & CRM Automation',
-              'Document & Form Processing Workflows',
-              'Internal Approvals & Task Routing',
-              'Notification & Alert Systems',
-              'AI-Assisted Operational Tools',
-            ].map((project, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="flex items-center gap-3 p-4 rounded-lg border border-border/50 bg-background hover:border-primary/30 transition-colors duration-200">
-                  <Workflow className="h-5 w-5 text-primary flex-shrink-0" />
-                  <span className="font-medium text-foreground">{project}</span>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" title="Types of AI Automation Projects We Support">
+        <CheckList
+          items={[
+            'Lead Intake & Qualification Automation',
+            'Sales & Follow-Up Automation',
+            'Client & Vendor Communication Workflows',
+            'ERP & CRM Automation',
+            'Document & Form Processing Workflows',
+            'Internal Approvals & Task Routing',
+            'Notification & Alert Systems',
+            'AI-Assisted Operational Tools',
+          ]}
+        />
+      </Section>
 
       {/* Section: Our Approach */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Our Approach to AI Automation Services
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {approach.map((item, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <div className="relative pl-8">
-                  <div className="absolute left-0 top-2 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-semibold">
-                    {i + 1}
-                  </div>
-                  <h3 className="font-semibold text-foreground mb-2 text-lg">{item.step}</h3>
-                  <p className="text-foreground/70">{item.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" title="Our Approach to AI Automation Services">
+        <Steps dark={false} items={approach.map((item) => ({ title: item.step, description: item.description }))} />
+      </Section>
 
       {/* Section: Related Services */}
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Related Services
-            </h2>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            {relatedServices.map((service, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                {service.href ? (
-                  <Link
-                    href={service.href}
-                    className="flex items-center justify-between p-4 rounded-lg border border-border/50 bg-background hover:border-primary/50 hover:bg-primary/5 transition-all duration-200 group"
-                  >
-                    <span className="font-medium text-foreground group-hover:text-primary transition-colors">{service.title}</span>
-                    <ArrowRight className="h-5 w-5 text-foreground/40 group-hover:text-primary group-hover:translate-x-1 transition-all" />
-                  </Link>
-                ) : (
-                  <div className="flex items-center justify-between p-4 rounded-lg border border-border/50 bg-background">
-                    <span className="font-medium text-foreground">{service.title}</span>
-                  </div>
-                )}
-              </FadeIn>
-            ))}
-          </div>
+      <Section tone="paper" title="Related Services">
+        <div className="grid gap-3 md:grid-cols-2">
+          {relatedServices.map((service, i) =>
+            service.href ? (
+              <Link
+                key={i}
+                href={service.href}
+                className="rd-card rd-card-light group flex items-center justify-between gap-4 px-6 py-5"
+              >
+                <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{service.title}</span>
+                <ArrowRight className="h-4 w-4 flex-none" style={{ color: 'var(--rd-text-3)' }} />
+              </Link>
+            ) : (
+              <div key={i} className="rd-card rd-card-light flex items-center justify-between gap-4 px-6 py-5">
+                <span className="text-[16px] font-medium">{service.title}</span>
+              </div>
+            ),
+          )}
         </div>
-      </section>
+      </Section>
 
       {/* Section: Who It's For */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance">
-              Who This Service Is For
-            </h2>
-            <p className="text-lg text-foreground/70 mb-8 leading-relaxed">
-              AI automation services are a strong fit for businesses that want to reduce manual workload, improve process speed, and apply AI in ways that support actual operations. If your team is overloaded with repetitive tasks, if lead handling is slow, if information doesn\'t flow between systems, or if you need practical automation that ties to real business outcomes, this is the right fit.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <div className="grid md:grid-cols-2 gap-4">
-              {goodFitExamples.map((example, i) => (
-                <div key={i} className="flex gap-3 p-4 rounded-lg border border-border/50 bg-card/50">
-                  <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-foreground/80">{example}</span>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <Section
+        tone="white"
+        title="Who This Service Is For"
+        lead="AI automation services are a strong fit for businesses that want to reduce manual workload, improve process speed, and apply AI in ways that support actual operations. If your team is overloaded with repetitive tasks, if lead handling is slow, if information doesn't flow between systems, or if you need practical automation that ties to real business outcomes, this is the right fit."
+      >
+        <CheckList items={goodFitExamples} />
+      </Section>
 
       {/* Section: FAQ */}
-      <section className="py-16 md:py-24 px-4 bg-card/30 border-y border-border/50">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-balance">
-              Frequently Asked Questions
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {faqItems.map((item, i) => (
-              <FadeIn key={i} delay={i * 0.05}>
-                <details className="group rounded-lg border border-border/50 bg-background p-6 hover:border-primary/30 transition-colors duration-200">
-                  <summary className="flex cursor-pointer items-center justify-between font-semibold text-foreground">
-                    {item.question}
-                    <span className="transition-transform group-open:rotate-180">
-                      <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-                      </svg>
-                    </span>
-                  </summary>
-                  <p className="mt-4 text-foreground/70">{item.answer}</p>
-                </details>
-              </FadeIn>
-            ))}
-          </div>
+      <section className="rd rd-paper py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqItems.map((item) => ({ q: item.question, a: item.answer }))} />
         </div>
       </section>
 
       {/* Final CTA */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance">
-              Want to Use AI to Improve Real Business Workflows, Not Just Experiment With It?
-            </h2>
-            <p className="text-lg text-foreground/70 mb-8 text-balance leading-relaxed">
-              A good automation strategy starts with understanding your repetitive work, slow execution, and disconnected systems. Practical AI automation improves speed, consistency, and leverage. Let\'s discuss where automation creates the most impact for your business.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href={`/qualify?type=ai-automation`}
-                className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-colors duration-200"
-              >
-                Book a Strategy Call
-              </Link>
-              <Link
-                href={`/qualify?type=ai-automation`}
-                className="inline-flex items-center justify-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-colors duration-200"
-              >
-                Discuss Your Automation Goals
-              </Link>
-            </div>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <p className="mt-8 text-sm text-foreground/60">
-              Syntecho is a <Link href="/" className="text-primary hover:underline">custom software development company</Link> specializing in AI automation systems that streamline operations and reduce manual work across your business.
-            </p>
-          </FadeIn>
+      <CtaBand
+        title="Want to Use AI to Improve Real Business Workflows, Not Just Experiment With It?"
+        text="A good automation strategy starts with understanding your repetitive work, slow execution, and disconnected systems. Practical AI automation improves speed, consistency, and leverage. Let's discuss where automation creates the most impact for your business."
+        action={<CtaLink href={`/qualify?type=ai-automation`}>Book a Strategy Call</CtaLink>}
+        secondary={{ label: 'Discuss Your Automation Goals', href: `/qualify?type=ai-automation` }}
+      />
+      <section className="rd rd-white py-10">
+        <div className="rd-container">
+          <p className="text-[14px]" style={{ color: 'var(--rd-text-3)' }}>
+            Syntecho is a <Link href="/" className="underline underline-offset-[3px]" style={{ color: 'var(--rd-accent)' }}>custom software development company</Link> specializing in AI automation systems that streamline operations and reduce manual work across your business.
+          </p>
         </div>
       </section>
     </main>

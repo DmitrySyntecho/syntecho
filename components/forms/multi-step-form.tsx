@@ -1,9 +1,8 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import { ChevronRight, Shield, Lock, Clock } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Shield, Lock, Clock } from 'lucide-react'
 import { FormStep } from './form-step'
-import { StepProgress } from './step-progress'
 import { FormConfig, FormData } from '@/lib/form-configs/types'
 
 interface MultiStepFormProps {
@@ -64,29 +63,43 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
   const isSensitiveStep = currentQuestion.type === 'email' || currentQuestion.type === 'phone'
 
   return (
-    <div className="w-full max-w-2xl mx-auto px-4 py-8">
+    <div className="mx-auto w-full max-w-2xl">
       {/* Step Progress */}
-      <StepProgress current={currentStep + 1} total={config.questions.length} />
+      <div className="flex flex-col gap-3">
+        <div className="flex gap-1.5" aria-hidden="true">
+          {config.questions.map((q, i) => (
+            <span
+              key={q.id}
+              className="h-1 flex-1 rounded-full transition-colors duration-500"
+              style={{ background: i <= currentStep ? 'var(--rd-accent)' : 'var(--rd-line)' }}
+            />
+          ))}
+        </div>
+        <div className="flex items-center justify-between font-mono text-[12px]">
+          <span style={{ color: 'var(--rd-text-3)' }}>Step {currentStep + 1} of {config.questions.length}</span>
+          <span style={{ color: 'var(--rd-accent)' }}>{Math.round(progress)}% complete</span>
+        </div>
+      </div>
       
       {/* Trust Badge - shows on sensitive fields */}
       {isSensitiveStep && (
-        <div className="mt-6 flex items-center justify-center gap-6 text-xs text-foreground/50">
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
           <div className="flex items-center gap-1.5">
-            <Shield size={14} className="text-primary/60" />
+            <Shield size={14} style={{ color: 'var(--rd-accent)' }} />
             <span>256-bit SSL Encrypted</span>
           </div>
           <div className="flex items-center gap-1.5">
-            <Lock size={14} className="text-primary/60" />
+            <Lock size={14} style={{ color: 'var(--rd-accent)' }} />
             <span>Never shared or sold</span>
           </div>
         </div>
       )}
 
       {/* Form Container */}
-      <div className="mt-8 min-h-96 flex flex-col justify-between">
+      <div className="mt-8 flex min-h-96 flex-col justify-between">
         {/* Question */}
         <div>
-          <h2 className="text-3xl font-semibold text-foreground mb-8 text-balance leading-tight">
+          <h2 className="mb-6 text-[24px] font-medium leading-tight tracking-[-0.02em] md:text-[28px]" style={{ color: 'var(--rd-text)' }}>
             {currentQuestion.question}
           </h2>
 
@@ -101,24 +114,28 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
         </div>
 
         {/* Navigation */}
-        <div className="flex items-center justify-between mt-12 pt-6 border-t border-border/30">
+        <div className="mt-10 flex items-center justify-between gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line)' }}>
           <button
+            type="button"
             onClick={handleBack}
             disabled={currentStep === 0 || submitting || isLoading}
-            className="px-4 py-2 text-sm font-medium text-foreground/60 hover:text-foreground disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+            className="inline-flex items-center gap-1.5 text-[14px] font-medium transition-colors hover:text-[color:var(--rd-text)] disabled:cursor-not-allowed disabled:opacity-40"
+            style={{ color: 'var(--rd-text-3)' }}
           >
+            <ChevronLeft size={16} />
             Back
           </button>
 
-          <div className="text-xs text-foreground/50 font-medium">
+          <div className="font-mono text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
             {currentStep + 1} of {config.questions.length}
           </div>
 
           {!isLastStep && (
             <button
+              type="button"
               onClick={handleManualNext}
               disabled={!hasAnswer || submitting || isLoading}
-              className="flex items-center gap-2 px-6 py-2 text-sm font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-200 active:scale-95"
+              className="rd-btn rd-btn-primary rd-btn-sm disabled:cursor-not-allowed disabled:opacity-50"
             >
               Next <ChevronRight size={16} />
             </button>
@@ -126,9 +143,10 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
 
           {isLastStep && (
             <button
+              type="button"
               onClick={handleAutoAdvance}
               disabled={!hasAnswer || submitting || isLoading}
-              className="flex items-center gap-2 px-6 py-2 text-sm font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-200 active:scale-95"
+              className="rd-btn rd-btn-primary rd-btn-sm disabled:cursor-not-allowed disabled:opacity-50"
             >
               {submitting ? 'Processing...' : 'Schedule Call'} <ChevronRight size={16} />
             </button>
@@ -136,8 +154,8 @@ export function MultiStepForm({ config, onComplete, isLoading = false }: MultiSt
         </div>
         
         {/* Footer Trust Section */}
-        <div className="mt-8 pt-6 border-t border-border/20">
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 text-xs text-foreground/40">
+        <div className="mt-6 border-t pt-6" style={{ borderColor: 'var(--rd-line)' }}>
+          <div className="flex flex-col items-center justify-center gap-3 text-[12px] md:flex-row md:gap-8" style={{ color: 'var(--rd-text-3)' }}>
             <div className="flex items-center gap-1.5">
               <Clock size={12} />
               <span>Takes about 2 minutes</span>

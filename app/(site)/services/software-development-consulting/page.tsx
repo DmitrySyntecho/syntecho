@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { ArrowRight, CheckCircle2, AlertCircle, Lightbulb, TrendingUp, Shield, Users, Zap, Clock, BarChart3, Code, Database } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, Split, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -22,32 +24,26 @@ const commonSituations = [
   {
     title: 'You Know You Need a Better System—But Not the Right Solution',
     description: 'Many businesses recognize they need custom software, integrations, or automation, but aren\'t sure what the best path is. We help you evaluate options and choose the approach that fits your situation.',
-    icon: Lightbulb,
   },
   {
     title: 'You\'re About to Start a Project and Want to Reduce Risk',
     description: 'Before committing budget and timeline to a software project, you want an expert to review scope, architecture, vendor choice, or implementation strategy.',
-    icon: Shield,
   },
   {
     title: 'A Vendor Gave You a Proposal—But You Need an Expert Review',
     description: 'You\'ve received quotes or proposals from vendors or consultants. You want an objective review to ensure scope is right, pricing is fair, and approach is sound.',
-    icon: AlertCircle,
   },
   {
     title: 'Your Software Project Is Too Vague or Too Complex',
     description: 'Your project definition is unclear or the scope keeps changing. You need help translating business needs into a clear, actionable development plan.',
-    icon: Code,
   },
   {
     title: 'You\'re Deciding Between ERP, Integrations, and Custom Software',
     description: 'You\'re evaluating whether to implement an ERP like Odoo, build integrations between systems, or develop custom software. You need guidance on trade-offs.',
-    icon: Database,
   },
   {
     title: 'Internal Teams Need Outside Technical and Operational Perspective',
     description: 'Your team knows your business well but needs outside expertise on system architecture, platform selection, or implementation strategy.',
-    icon: Users,
   },
 ]
 
@@ -55,42 +51,34 @@ const consultingTypes = [
   {
     title: 'Software Project Planning & Scoping',
     description: 'Help businesses define clear project scope, requirements, timeline, and investment before development begins. We translate vague business needs into concrete technical specifications.',
-    icon: Zap,
   },
   {
     title: 'ERP Evaluation & Roadmap Planning',
     description: 'Businesses considering ERP systems (Odoo, NetSuite, SAP) get guidance on fit, implementation strategy, customization needs, and multi-phase rollout planning.',
-    icon: TrendingUp,
   },
   {
     title: 'Odoo Consulting & Implementation Strategy',
     description: 'Strategic consulting on Odoo fit, configuration vs. customization, module selection, integration approach, and phased implementation planning.',
-    icon: Database,
   },
   {
     title: 'Integration & Workflow Consulting',
     description: 'Help businesses plan how systems should connect: data flows, real-time syncing, workflow automation, and the best integration approach (APIs, middleware, custom).',
-    icon: Zap,
   },
   {
     title: 'Custom Portal & Dashboard Consulting',
     description: 'Planning customer-facing, vendor, or internal portals: user experience, data requirements, system integrations, and implementation approach.',
-    icon: BarChart3,
   },
   {
     title: 'AI Automation Strategy & Opportunity Assessment',
     description: 'Identify high-impact processes for AI automation, assess realistic benefits, evaluate implementation complexity, and plan automation roadmap.',
-    icon: Lightbulb,
   },
   {
     title: 'Vendor & Development Partner Review',
     description: 'Get an expert review of vendor proposals, RFPs, or development partner recommendations. Assess scope, pricing, approach, and risk.',
-    icon: CheckCircle2,
   },
   {
     title: 'Technical Direction for Growing Businesses',
     description: 'Growing companies get guidance on system architecture, technology choices, and technical decisions that set the foundation for scalability.',
-    icon: Users,
   },
 ]
 
@@ -164,7 +152,7 @@ const faqs = [
 
 export default function SoftwareDevelopmentConsultingPage() {
   return (
-    <main className="bg-gradient-to-b from-background via-background/95 to-background">
+    <main>
       <HeroWithAnimation
         title="Software Development Consulting Services for Better Technical Decisions"
         description="We help businesses plan, evaluate, and structure software initiatives with clearer scope, stronger system thinking, and practical execution guidance."
@@ -178,237 +166,83 @@ export default function SoftwareDevelopmentConsultingPage() {
         animationType="code"
       />
 
-      {/* Why Consulting Matters */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">
-              Software Development Consulting That Helps You Make Smarter Decisions
-            </h2>
-            <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-              Many businesses know they need better systems, automation, reporting, integrations, or custom software, but aren't always sure what the right next step is. They understand there's a problem, but the solution path is unclear.
-            </p>
-            <p className="text-lg text-foreground/70 mb-6 leading-relaxed">
-              The biggest risk is often starting with the wrong scope, wrong platform, wrong vendor, or wrong assumptions. Once you're committed to a path—budget spent, team assigned, timelines set—it's expensive and demoralizing to pivot.
-            </p>
-            <p className="text-lg text-foreground/70 leading-relaxed">
-              That's where consulting changes the equation. Expert guidance upfront clarifies decisions, reduces risk, and puts you on the right path before major investment.
-            </p>
-          </FadeIn>
+      <Split tone="white" title="Software Development Consulting That Helps You Make Smarter Decisions" scene="software-consulting">
+        <p>
+          Many businesses know they need better systems, automation, reporting, integrations, or custom software, but aren't always sure what the right next step is. They understand there's a problem, but the solution path is unclear.
+        </p>
+        <p>
+          The biggest risk is often starting with the wrong scope, wrong platform, wrong vendor, or wrong assumptions. Once you're committed to a path—budget spent, team assigned, timelines set—it's expensive and demoralizing to pivot.
+        </p>
+        <p>
+          That's where consulting changes the equation. Expert guidance upfront clarifies decisions, reduces risk, and puts you on the right path before major investment.
+        </p>
+      </Split>
+
+      <Section tone="paper" title="What Our Software Development Consulting Services Can Help With">
+        <CheckList items={['Project discovery and scope definition', 'Build vs. buy vs. customize decisions', 'ERP and systems strategy', 'Architecture and technical planning', 'Vendor and development partner evaluation', 'Recovery for stalled or unclear software projects']} />
+      </Section>
+
+      <Section tone="white" title="Common Situations Where Software Development Consulting Helps">
+        <FeatureGrid items={commonSituations.map((situation) => ({ title: situation.title, description: situation.description }))} />
+      </Section>
+
+      <Section tone="paper" title="Benefits of Software Development Consulting">
+        <CheckList items={benefits} />
+      </Section>
+
+      <Section tone="white" title="Types of Consulting Engagements We Support">
+        <FeatureGrid cols={4} items={consultingTypes.map((type) => ({ title: type.title, description: type.description }))} />
+      </Section>
+
+      <Section id="approach" tone="dark" title="Our Approach to Software Development Consulting">
+        <Steps items={consultingApproach.map((item) => ({ title: item.step, description: item.description }))} />
+      </Section>
+
+      <Section
+        tone="white"
+        title="Who This Service Is For"
+        lead="This service is best for businesses that need experienced guidance before making a major software, systems, automation, or ERP decision. It's for leadership teams, operators, and technical decision-makers."
+      >
+        <CheckList items={whoItFor} />
+      </Section>
+
+      <section className="rd rd-paper py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
         </div>
       </section>
 
-      {/* What We Help With */}
-      <section className="py-20 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              What Our Software Development Consulting Services Can Help With
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {['Project discovery and scope definition', 'Build vs. buy vs. customize decisions', 'ERP and systems strategy', 'Architecture and technical planning', 'Vendor and development partner evaluation', 'Recovery for stalled or unclear software projects'].map((service) => (
-                <div key={service} className="flex items-start gap-3 p-4 rounded-lg border border-border/50 bg-background/50">
-                  <Zap size={20} className="text-primary flex-shrink-0 mt-1" />
-                  <p className="font-medium text-foreground">{service}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
+      <Section tone="white" title="Related Services">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {[
+            { title: 'Custom Software Development Services', href: '/services/custom-software-development-services' },
+            { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
+            { title: 'API Integration Services', href: '/services/api-integration-services' },
+            { title: 'AI Automation Services', href: '/services/ai-automation-services' },
+            { title: 'Portal Development Services', href: '/services/portal-development-services' },
+            { title: 'Custom Application Development', href: '/services/custom-application-development' },
+          ].map((service) => (
+            <Link key={service.href} href={service.href} className="rd-card rd-card-light group flex items-center justify-between gap-4 p-5">
+              <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{service.title}</span>
+              <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
+            </Link>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* Common Situations */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              Common Situations Where Software Development Consulting Helps
-            </h2>
-            <div className="space-y-4">
-              {commonSituations.map((situation) => {
-                const Icon = situation.icon
-                return (
-                  <div key={situation.title} className="p-6 rounded-xl border border-border/50 bg-card/50 hover:border-primary/30 transition-colors">
-                    <div className="flex gap-4 items-start">
-                      <Icon size={24} className="text-primary flex-shrink-0 mt-1" />
-                      <div>
-                        <h3 className="font-bold text-foreground mb-2">{situation.title}</h3>
-                        <p className="text-foreground/70">{situation.description}</p>
-                      </div>
-                    </div>
-                  </div>
-                )
-              })}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Benefits */}
-      <section className="py-20 px-4 bg-primary/5">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              Benefits of Software Development Consulting
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {benefits.map((benefit) => (
-                <div key={benefit} className="flex gap-3 items-start">
-                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-1" />
-                  <p className="text-foreground/80">{benefit}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Consulting Types */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              Types of Consulting Engagements We Support
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {consultingTypes.map((type) => {
-                const Icon = type.icon
-                return (
-                  <div key={type.title} className="p-6 rounded-xl border border-border/50 bg-card/50">
-                    <Icon size={24} className="text-primary mb-3" />
-                    <h3 className="font-bold text-foreground mb-2">{type.title}</h3>
-                    <p className="text-foreground/70 text-sm">{type.description}</p>
-                  </div>
-                )
-              })}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Approach */}
-      <section id="approach" className="py-20 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              Our Approach to Software Development Consulting
-            </h2>
-            <div className="space-y-4">
-              {consultingApproach.map((item, index) => (
-                <div key={item.step} className="flex gap-6 items-start">
-                  <div className="flex-shrink-0">
-                    <div className="flex items-center justify-center h-10 w-10 rounded-full bg-primary text-primary-foreground font-bold">
-                      {index + 1}
-                    </div>
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="text-xl font-bold text-foreground mb-2">{item.step}</h3>
-                    <p className="text-foreground/70">{item.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Who It's For */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-6 text-center">
-              Who This Service Is For
-            </h2>
-            <p className="text-lg text-foreground/70 mb-12 text-center text-balance">
-              This service is best for businesses that need experienced guidance before making a major software, systems, automation, or ERP decision. It's for leadership teams, operators, and technical decision-makers.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {whoItFor.map((item) => (
-                <div key={item} className="flex gap-3 items-start p-4 rounded-lg bg-background/50 border border-border/50">
-                  <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{item}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="py-20 px-4 bg-card/30">
-        <div className="max-w-3xl mx-auto">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-12 text-center">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-6">
-              {faqs.map((faq) => (
-                <div key={faq.question} className="p-6 rounded-xl border border-border/50 bg-background/50">
-                  <h3 className="font-bold text-foreground mb-3 text-lg">{faq.question}</h3>
-                  <p className="text-foreground/70 leading-relaxed">{faq.answer}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Related Services */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-center">
-              Related Services
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {[
-                { title: 'Custom Software Development Services', href: '/services/custom-software-development-services' },
-                { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
-                { title: 'API Integration Services', href: '/services/api-integration-services' },
-                { title: 'AI Automation Services', href: '/services/ai-automation-services' },
-                { title: 'Portal Development Services', href: '/services/portal-development-services' },
-                { title: 'Custom Application Development', href: '/services/custom-application-development' },
-              ].map((service) => (
-                <Link
-                  key={service.href}
-                  href={service.href}
-                  className="p-4 rounded-lg border border-border/50 hover:border-primary/30 text-foreground hover:text-primary transition-colors font-medium"
-                >
-                  {service.title} <ArrowRight size={16} className="inline ml-2" />
-                </Link>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Final CTA */}
-      <section className="py-20 px-4 bg-primary/5">
-        <div className="max-w-3xl mx-auto text-center">
-          <FadeIn>
-            <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">
-              Need Clearer Direction Before You Commit to a Software Project?
-            </h2>
-            <p className="text-lg text-foreground/70 mb-10 text-balance">
-              Schedule a strategy call to evaluate your systems, plan your software initiative, and define the right technical path before execution begins.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/qualify?type=software-consulting"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all active:scale-95"
-              >
-                Book a Strategy Call <ArrowRight size={20} />
-              </Link>
-              <Link
-                href="mailto:hello@syntecho.io"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-all"
-              >
-                Get Expert Project Guidance
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Need Clearer Direction Before You Commit to a Software Project?"
+        text="Schedule a strategy call to evaluate your systems, plan your software initiative, and define the right technical path before execution begins."
+        action={<CtaLink href="/qualify?type=software-consulting">Book a Strategy Call</CtaLink>}
+        secondary={{ label: 'Get Expert Project Guidance', href: 'mailto:hello@syntecho.io' }}
+      />
     </main>
   )
 }

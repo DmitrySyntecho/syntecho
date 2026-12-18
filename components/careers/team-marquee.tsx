@@ -93,9 +93,9 @@ function MemberCard({
       style={{ width: 'calc(100cqw / var(--team-cards, 6))' }}
       aria-hidden={ariaHidden}
     >
-      <figure className="group relative overflow-hidden rounded-2xl border border-border/60 bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-[0_24px_60px_-40px_rgba(124,58,237,0.6)]">
+      <figure className="group relative overflow-hidden rounded-[16px] border bg-white transition-colors duration-500 hover:border-[color:var(--rd-accent)]" style={{ borderColor: 'var(--rd-line)' }}>
         {/* 5:6 matches the source exactly, so object-cover crops nothing. */}
-        <div className="relative aspect-[5/6] overflow-hidden bg-secondary/40">
+        <div className="relative aspect-[5/6] overflow-hidden" style={{ background: 'var(--rd-paper)' }}>
           <Image
             src={member.photo}
             alt={member.name}
@@ -107,15 +107,15 @@ function MemberCard({
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
             style={{
               background:
-                'linear-gradient(to top, oklch(0.09 0.02 285 / 0.45), transparent 55%)',
+                'linear-gradient(to top, rgba(13,11,26,0.45), transparent 55%)',
             }}
           />
         </div>
         <figcaption className="px-3 py-3 md:px-4">
-          <p className="mb-0 truncate text-xs font-semibold text-foreground md:text-sm">
+          <p className="mb-0 truncate text-[13px] font-medium md:text-[14px]" style={{ color: 'var(--rd-text)' }}>
             {member.name}
           </p>
-          <p className="mb-0 mt-0.5 truncate text-[10px] uppercase tracking-[0.14em] text-primary md:text-[11px]">
+          <p className="mb-0 mt-0.5 truncate font-mono text-[11px] md:text-[12px]" style={{ color: 'var(--rd-accent)' }}>
             {member.department}
           </p>
         </figcaption>

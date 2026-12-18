@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Plug, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database, Code } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +22,26 @@ export const metadata: Metadata = {
 
 const problemsSolved = [
   {
-    icon: AlertCircle,
     title: 'Odoo Exists in a Data Silo',
     description: 'Odoo doesn\'t connect to CRM, eCommerce, accounting, or other systems. Data exists in multiple places with inconsistent versions.',
   },
   {
-    icon: Users,
     title: 'Manual Data Entry and Exports',
     description: 'Teams export data from one system and re-enter into another. This is slow, error-prone, and creates operational friction.',
   },
   {
-    icon: Database,
     title: 'Disconnected Workflows',
     description: 'Processes span multiple systems but don\'t talk to each other. Approvals, notifications, and status updates happen manually.',
   },
   {
-    icon: Clock,
     title: 'Limited Reporting Visibility',
     description: 'Reporting requires pulling data from multiple systems. Dashboards are fragmented and information is often stale.',
   },
   {
-    icon: TrendingUp,
     title: 'Scaling Complexity',
     description: 'As you grow, disconnected systems create exponential complexity. Integration debt becomes a major operational problem.',
   },
   {
-    icon: BarChart3,
     title: 'Missed Automation Opportunities',
     description: 'Workflows could be automated across systems but aren\'t. Manual workarounds persist despite having the capability.',
   },
@@ -53,42 +49,34 @@ const problemsSolved = [
 
 const integrationTypes = [
   {
-    icon: Workflow,
     title: 'Odoo and CRM Integration',
     description: 'Connect Odoo with Salesforce, HubSpot, or Pipedrive. Leads flow into orders, customer data stays consistent, sales and ops align.',
   },
   {
-    icon: CheckCircle2,
     title: 'Odoo and Finance Integration',
     description: 'Sync Odoo with QuickBooks, Xero, or accounting systems. Invoices, expenses, and reconciliation flow automatically.',
   },
   {
-    icon: Users,
     title: 'Odoo and eCommerce Integration',
     description: 'Connect Odoo to Shopify, WooCommerce, or custom websites. Inventory, orders, and fulfillment synchronize in real-time.',
   },
   {
-    icon: Database,
     title: 'Odoo and Portal Integration',
     description: 'Build customer or vendor portals connected to Odoo. Order tracking, invoices, and reporting without logging into Odoo directly.',
   },
   {
-    icon: BarChart3,
     title: 'Odoo Reporting and Analytics',
     description: 'Synchronize data from Odoo to data warehouses, analytics platforms, or custom reporting systems.',
   },
   {
-    icon: Code,
     title: 'Odoo and Custom System Integration',
     description: 'Build custom integrations connecting Odoo with proprietary systems, legacy platforms, or specialized business tools.',
   },
   {
-    icon: Zap,
     title: 'Odoo Workflow Automation',
     description: 'Automate workflows triggered by Odoo data. Approvals, notifications, task creation, and status updates across systems.',
   },
   {
-    icon: TrendingUp,
     title: 'Odoo as Operational Hub',
     description: 'Use Odoo as the system of record for operations, connected to CRM, finance, eCommerce, portals, and reporting dashboards.',
   },
@@ -155,7 +143,7 @@ export default function OdooIntegrationServices() {
         })}
       </script>
 
-      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <main>
         <HeroWithAnimation
           title="Odoo Integration Services for Connected Business Operations"
           description="We help businesses connect Odoo with CRM, finance, eCommerce, portals, reporting, and custom operational workflows. Transform Odoo into your operational hub with data and workflows that move cleanly across your entire system."
@@ -169,154 +157,74 @@ export default function OdooIntegrationServices() {
           animationType="erp"
         />
 
-        {/* Problems Solved Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Problems Odoo Integration Solves</h2>
-            </FadeIn>
+        <Section tone="white" title="Problems Odoo Integration Solves">
+          <FeatureGrid items={problemsSolved.map((problem) => ({ title: problem.title, description: problem.description }))} />
+        </Section>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {problemsSolved.map((problem, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors">
-                    <problem.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{problem.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{problem.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
+        <Section
+          tone="paper"
+          title="Types of Odoo Integrations We Build"
+          lead="From CRM and finance connections to eCommerce synchronization and portal integration."
+        >
+          <FeatureGrid cols={2} items={integrationTypes.map((type) => ({ title: type.title, description: type.description }))} />
+        </Section>
+
+        <Section tone="white" title="Benefits of Odoo Integration">
+          <CheckList items={benefits} />
+        </Section>
+
+        <Section tone="dark" title="Our Odoo Integration Approach">
+          <Reveal from="up" stagger={0.1} as="ol" className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { step: 'Workflow and Data Assessment', desc: 'Map how data currently flows between systems. Identify manual work, disconnects, and integration opportunities.' },
+              { step: 'Integration Architecture Design', desc: 'Design clean integration points between Odoo and your tech stack. Plan APIs, data sync, and automation workflows.' },
+              { step: 'Integration Development', desc: 'Build and test integrations. We use Odoo native integration tools, middleware, or custom APIs.' },
+              { step: 'Data Synchronization', desc: 'Ensure data stays clean across systems with conflict resolution and error handling built in.' },
+              { step: 'Testing and Validation', desc: 'Thoroughly test all integration workflows with real data before production.' },
+              { step: 'Production Launch and Support', desc: 'Deploy integrations with monitoring, runbooks, and on-call support.' },
+            ].map((item, i) => (
+              <li key={i} data-reveal-item className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="rd-h3 text-white">{item.step}</h3>
+                <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
+                  {item.desc}
+                </p>
+              </li>
+            ))}
+          </Reveal>
+        </Section>
+
+        <section className="rd rd-white py-24 md:py-28">
+          <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                FAQ
+              </span>
+              <h2 className="rd-h2">Odoo Integration FAQs</h2>
+            </Reveal>
+            <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
           </div>
         </section>
 
-        {/* Integration Types Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-4 text-balance">Types of Odoo Integrations We Build</h2>
-              <p className="text-lg text-foreground/60 mb-12 max-w-3xl">From CRM and finance connections to eCommerce synchronization and portal integration.</p>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {integrationTypes.map((type, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors h-full">
-                    <type.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{type.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{type.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Benefits Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Benefits of Odoo Integration</h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {benefits.map((benefit, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="flex gap-4 p-4 rounded-lg border border-primary/20 bg-primary/5">
-                    <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-foreground/80 text-lg">{benefit}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Our Approach Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Our Odoo Integration Approach</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { step: 'Workflow and Data Assessment', desc: 'Map how data currently flows between systems. Identify manual work, disconnects, and integration opportunities.' },
-                { step: 'Integration Architecture Design', desc: 'Design clean integration points between Odoo and your tech stack. Plan APIs, data sync, and automation workflows.' },
-                { step: 'Integration Development', desc: 'Build and test integrations. We use Odoo native integration tools, middleware, or custom APIs.' },
-                { step: 'Data Synchronization', desc: 'Ensure data stays clean across systems with conflict resolution and error handling built in.' },
-                { step: 'Testing and Validation', desc: 'Thoroughly test all integration workflows with real data before production.' },
-                { step: 'Production Launch and Support', desc: 'Deploy integrations with monitoring, runbooks, and on-call support.' },
-              ].map((item, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <div className="inline-flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 border border-primary/30 mb-4">
-                      <span className="text-primary font-bold">{i + 1}</span>
-                    </div>
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{item.step}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{item.desc}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Odoo Integration FAQs</h2>
-            </FadeIn>
-
-            <div className="space-y-6">
-              {faqs.map((faq, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{faq.question}</h3>
-                    <p className="text-foreground/70 leading-relaxed">{faq.answer}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Related Services Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Related Services</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {relatedServices.map((service, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <Link href={service.href} className="p-4 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/50 hover:bg-primary/5 transition-all group">
-                    <span className="text-foreground/80 group-hover:text-primary transition-colors">{service.title}</span>
-                    <ArrowRight className="h-4 w-4 inline ml-2 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">Ready for Odoo Integration?</h2>
-              <p className="text-xl text-foreground/70 mb-8 text-balance max-w-2xl mx-auto">
-                Let's discuss how to connect Odoo with your CRM, finance, eCommerce, and operational systems.
-              </p>
-              <Link href="/qualify?type=api-integration-qualification" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book Your Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
+        <Section tone="paper" title="Related Services">
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {relatedServices.map((service, i) => (
+              <Link key={i} href={service.href} className="rd-card rd-card-light group flex items-center justify-between gap-4 p-5">
+                <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{service.title}</span>
+                <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
               </Link>
-            </FadeIn>
+            ))}
           </div>
-        </section>
+        </Section>
+
+        <CtaBand
+          title="Ready for Odoo Integration?"
+          text="Let's discuss how to connect Odoo with your CRM, finance, eCommerce, and operational systems."
+          action={<CtaLink href="/qualify?type=api-integration-qualification">Book Your Strategy Call</CtaLink>}
+        />
       </main>
     </>
   )

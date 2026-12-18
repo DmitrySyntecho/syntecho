@@ -1,7 +1,6 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Home, TrendingUp, Zap, BarChart3, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -14,68 +13,31 @@ export const metadata: Metadata = {
 
 export default function RealEstatePage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      <section className="py-20 md:py-32 px-6">
-        <div className="mx-auto max-w-5xl">
-          <FadeIn>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
-              <div className="h-1.5 w-1.5 bg-green-500 rounded-full" />
-              <span className="text-xs font-medium uppercase tracking-wider text-primary">Industry Solution</span>
-            </div>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
-              Real Estate Management Software
-            </h1>
-          </FadeIn>
-          <FadeIn delay={200}>
-            <p className="text-lg text-foreground/70 max-w-2xl mb-8">
-              Custom property management software for real estate companies. Tenant portals, lease tracking, maintenance coordination, and unified financial reporting.
-            </p>
-          </FadeIn>
-          <FadeIn delay={300}>
-            <Link href="/qualify" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-              Discuss Your Solution <ArrowRight size={18} />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+    <main>
+      <PageHero
+        kicker="Industry Solution"
+        title="Real Estate Management Software"
+        description="Custom property management software for real estate companies. Tenant portals, lease tracking, maintenance coordination, and unified financial reporting."
+        cta={{ label: 'Discuss Your Solution', href: '/qualify' }}
+      />
 
-      <section className="py-16 px-6 bg-card/30">
-        <div className="mx-auto max-w-5xl">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12">Core Features for Real Estate Software</h2>
-          </FadeIn>
-          <div className="grid md:grid-cols-2 gap-6">
-            {[
-              { icon: Home, title: 'Property Management', desc: 'Multi-property portfolios with lease tracking and occupancy status.' },
-              { icon: TrendingUp, title: 'Tenant Portal', desc: 'Online portal for payments, maintenance requests, and communication.' },
-              { icon: Zap, title: 'Maintenance Coordination', desc: 'Request tracking, vendor management, and maintenance scheduling.' },
-              { icon: BarChart3, title: 'Financial Reporting', desc: 'Rent tracking, expense management, and profit/loss analysis.' },
-            ].map((item, i) => (
-              <FadeIn key={i} delay={i * 50}>
-                <div className="p-6 rounded-lg border border-border/50">
-                  <item.icon size={32} className="text-primary mb-3" />
-                  <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-sm text-foreground/70">{item.desc}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" kicker="Features" title="Core Features for Real Estate Software">
+        <FeatureGrid
+          cols={2}
+          items={[
+            { title: "Property Management", description: "Multi-property portfolios with lease tracking and occupancy status." },
+            { title: "Tenant Portal", description: "Online portal for payments, maintenance requests, and communication." },
+            { title: "Maintenance Coordination", description: "Request tracking, vendor management, and maintenance scheduling." },
+            { title: "Financial Reporting", description: "Rent tracking, expense management, and profit/loss analysis." },
+          ]}
+        />
+      </Section>
 
-      <section className="py-16 px-6 text-center">
-        <div className="mx-auto max-w-4xl">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-4">Ready to transform your property management?</h2>
-            <p className="text-foreground/70 mb-8">Let's build a custom solution for your real estate operations.</p>
-            <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-              Start a Conversation <ArrowRight size={18} />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to transform your property management?"
+        text="Let's build a custom solution for your real estate operations."
+        action={<CtaLink href="/contact">Start a Conversation</CtaLink>}
+      />
     </main>
   )
 }

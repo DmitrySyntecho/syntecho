@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { Lock, Phone } from 'lucide-react'
+import { Lock } from 'lucide-react'
 import { Question } from '@/lib/form-configs/types'
 import { formatUsPhone } from '@/lib/format'
 
@@ -32,10 +32,11 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
 
   if (question.type === 'multiple-choice') {
     return (
-      <div className="space-y-3">
+      <div className="grid gap-2.5">
         {question.options?.map(option => (
           <button
             key={option}
+            type="button"
             onClick={() => {
               onAnswer(option)
               // Auto-advance after selection with visual feedback delay
@@ -44,13 +45,17 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
               }
             }}
             disabled={isLoading}
-            className={`w-full p-4 text-left border-2 rounded-lg transition-all duration-200 active:scale-98 ${
-              selectedAnswer === option
-                ? 'border-primary bg-primary/5 shadow-sm'
-                : 'border-border hover:border-primary/50 hover:bg-background/50'
-            } disabled:opacity-50 disabled:cursor-not-allowed`}
+            data-selected={selectedAnswer === option ? '' : undefined}
+            className="rd-option w-full disabled:cursor-not-allowed disabled:opacity-50"
           >
-            <span className="font-medium text-foreground text-lg">{option}</span>
+            <span
+              className="grid h-5 w-5 flex-none place-items-center rounded-full transition-colors duration-300"
+              style={{ boxShadow: `0 0 0 1.5px ${selectedAnswer === option ? 'var(--rd-accent)' : 'var(--rd-line)'} inset` }}
+              aria-hidden="true"
+            >
+              {selectedAnswer === option && <span className="h-2.5 w-2.5 rounded-full" style={{ background: 'var(--rd-accent)' }} />}
+            </span>
+            <span className="text-[16px]">{option}</span>
           </button>
         ))}
       </div>
@@ -60,10 +65,11 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
   if (question.type === 'checkbox') {
     const selected = Array.isArray(selectedAnswer) ? selectedAnswer : []
     return (
-      <div className="space-y-3">
+      <div className="grid gap-2.5">
         {question.options?.map(option => (
           <button
             key={option}
+            type="button"
             onClick={() => {
               const newSelected = selected.includes(option)
                 ? selected.filter(s => s !== option)
@@ -71,20 +77,18 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
               onAnswer(newSelected)
             }}
             disabled={isLoading}
-            className={`w-full p-4 text-left border-2 rounded-lg transition-all flex items-center gap-4 ${
-              selected.includes(option)
-                ? 'border-primary bg-primary/5 shadow-sm'
-                : 'border-border hover:border-primary/50 hover:bg-background/50'
-            } disabled:opacity-50 disabled:cursor-not-allowed`}
+            data-selected={selected.includes(option) ? '' : undefined}
+            className="rd-option w-full disabled:cursor-not-allowed disabled:opacity-50"
           >
             <input
               type="checkbox"
               checked={selected.includes(option)}
               onChange={() => {}}
               disabled={isLoading}
-              className="w-6 h-6 cursor-pointer flex-shrink-0 accent-primary"
+              tabIndex={-1}
+              className="h-5 w-5 flex-shrink-0 cursor-pointer accent-[#7c3aed]"
             />
-            <span className="font-medium text-foreground text-lg">{option}</span>
+            <span className="text-[16px]">{option}</span>
           </button>
         ))}
       </div>
@@ -93,19 +97,21 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
 
   if (question.type === 'text') {
     return (
-      <div className="space-y-1">
-        <input
-          ref={inputRef}
-          type="text"
-          placeholder={question.placeholder}
-          value={selectedAnswer || ''}
-          onChange={e => onAnswer(e.target.value)}
-          onKeyDown={handleKeyDown}
-          disabled={isLoading}
-          className="w-full px-4 py-3 text-lg border-2 border-border rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 bg-background text-foreground placeholder:text-foreground/40 disabled:opacity-50 disabled:cursor-not-allowed transition-all"
-          autoComplete="off"
-        />
-        <p className="text-xs text-foreground/50 mt-2">Press Enter or click Next to continue</p>
+      <div className="flex flex-col gap-2">
+        <label className="rd-field">
+          <input
+            ref={inputRef}
+            type="text"
+            placeholder={question.placeholder}
+            value={selectedAnswer || ''}
+            onChange={e => onAnswer(e.target.value)}
+            onKeyDown={handleKeyDown}
+            disabled={isLoading}
+            className="disabled:cursor-not-allowed disabled:opacity-50"
+            autoComplete="off"
+          />
+        </label>
+        <p className="text-[13px]" style={{ color: 'var(--rd-text-3)' }}>Press Enter or click Next to continue</p>
       </div>
     )
   }
@@ -114,12 +120,12 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
     const isValidEmail = selectedAnswer && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(selectedAnswer as string)
     
     return (
-      <div className="space-y-3">
-        <div className="relative">
-          <div className="flex items-center gap-2 px-4 py-3 bg-background/50 rounded-t-lg border-b border-border/50">
-            <Lock size={16} className="text-primary/60 flex-shrink-0" />
-            <span className="text-xs font-medium text-primary/80">Secure & Private</span>
-          </div>
+      <div className="flex flex-col gap-3">
+        <label className="rd-field">
+          <span className="flex items-center gap-1.5">
+            <Lock size={14} className="flex-shrink-0" style={{ color: 'var(--rd-accent)' }} />
+            Secure & Private
+          </span>
           <input
             ref={inputRef}
             type="email"
@@ -128,21 +134,17 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
             onChange={e => onAnswer(e.target.value)}
             onKeyDown={handleKeyDown}
             disabled={isLoading}
-            className={`w-full px-4 py-3 text-lg border-2 rounded-b-lg focus:outline-none focus:ring-1 bg-background text-foreground placeholder:text-foreground/40 disabled:opacity-50 disabled:cursor-not-allowed transition-all ${
-              isValidEmail
-                ? 'border-primary focus:border-primary focus:ring-primary/20'
-                : selectedAnswer
-                ? 'border-red-300 focus:border-red-400 focus:ring-red-400/20'
-                : 'border-border focus:border-primary focus:ring-primary/20'
-            }`}
+            aria-invalid={selectedAnswer && !isValidEmail ? true : undefined}
+            className="disabled:cursor-not-allowed disabled:opacity-50"
+            style={selectedAnswer && !isValidEmail ? { boxShadow: '0 0 0 1.5px #d92d20 inset' } : undefined}
             autoComplete="email"
           />
-        </div>
-        <p className="text-xs text-foreground/50">
+        </label>
+        <p className="text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
           We only use this to contact you about your request. No spam, no data selling.
         </p>
         {selectedAnswer && !isValidEmail && (
-          <p className="text-xs text-red-600">Please enter a valid email address</p>
+          <p className="text-[13px]" style={{ color: '#b42318' }} role="alert">Please enter a valid email address</p>
         )}
       </div>
     )
@@ -153,12 +155,12 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
     const isValidPhone = !selectedAnswer || phoneRegex.test(selectedAnswer as string)
     
     return (
-      <div className="space-y-3">
-        <div className="relative">
-          <div className="flex items-center gap-2 px-4 py-3 bg-background/50 rounded-t-lg border-b border-border/50">
-            <Lock size={16} className="text-primary/60 flex-shrink-0" />
-            <span className="text-xs font-medium text-primary/80">Secure & Private</span>
-          </div>
+      <div className="flex flex-col gap-3">
+        <label className="rd-field">
+          <span className="flex items-center gap-1.5">
+            <Lock size={14} className="flex-shrink-0" style={{ color: 'var(--rd-accent)' }} />
+            Secure & Private
+          </span>
           <input
             ref={inputRef}
             type="tel"
@@ -168,19 +170,17 @@ export function FormStep({ question, selectedAnswer, onAnswer, isLoading, onAuto
             onChange={e => onAnswer(formatUsPhone(e.target.value))}
             onKeyDown={handleKeyDown}
             disabled={isLoading}
-            className={`w-full px-4 py-3 text-lg border-2 rounded-b-lg focus:outline-none focus:ring-1 bg-background text-foreground placeholder:text-foreground/40 disabled:opacity-50 disabled:cursor-not-allowed transition-all ${
-              isValidPhone
-                ? 'border-border focus:border-primary focus:ring-primary/20'
-                : 'border-red-300 focus:border-red-400 focus:ring-red-400/20'
-            }`}
+            aria-invalid={!isValidPhone ? true : undefined}
+            className="disabled:cursor-not-allowed disabled:opacity-50"
+            style={!isValidPhone ? { boxShadow: '0 0 0 1.5px #d92d20 inset' } : undefined}
             autoComplete="tel"
           />
-        </div>
-        <p className="text-xs text-foreground/50">
+        </label>
+        <p className="text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
           Your information is secure and will only be used for project communication.
         </p>
         {selectedAnswer && !isValidPhone && (
-          <p className="text-xs text-red-600">Please enter a valid phone number</p>
+          <p className="text-[13px]" style={{ color: '#b42318' }} role="alert">Please enter a valid phone number</p>
         )}
       </div>
     )

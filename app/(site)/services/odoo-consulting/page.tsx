@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Cog, ArrowRight, Layers, Zap, TrendingUp, Shield, CheckCircle2, AlertCircle, BarChart3, Clock, Users, Workflow, Database, Code } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +22,26 @@ export const metadata: Metadata = {
 
 const problemsSolved = [
   {
-    icon: AlertCircle,
     title: 'Odoo Implementation Complexity',
     description: 'Odoo has hundreds of modules and configuration options. Without a clear strategy, implementation becomes bloated, slow, and expensive.',
   },
   {
-    icon: Users,
     title: 'Poor Module and Workflow Fit',
     description: 'Default Odoo modules don\'t always match your operations. Poor configuration creates friction and low adoption.',
   },
   {
-    icon: Database,
     title: 'Incomplete System Design',
     description: 'Odoo is powerful but needs thoughtful architecture. Data models, workflows, and integrations require strategic planning.',
   },
   {
-    icon: Clock,
     title: 'Integration Challenges',
     description: 'Your existing systems (CRM, eCommerce, portals) aren\'t connected to Odoo. Data silos and manual workarounds continue.',
   },
   {
-    icon: TrendingUp,
     title: 'Limited Adoption and ROI',
     description: 'Teams resist change or work around Odoo. The system doesn\'t deliver expected efficiency gains.',
   },
   {
-    icon: BarChart3,
     title: 'Optimization Missed',
     description: 'Odoo isn\'t being used to its full potential. You\'re missing visibility, automation, and operational efficiency opportunities.',
   },
@@ -53,42 +49,34 @@ const problemsSolved = [
 
 const consultingServices = [
   {
-    icon: Workflow,
     title: 'Odoo Implementation Strategy',
     description: 'Strategic planning for Odoo deployments. Phasing, module selection, data migration, and integration roadmap.',
   },
   {
-    icon: CheckCircle2,
     title: 'Odoo Module Configuration',
     description: 'Proper setup and configuration of Odoo modules to match your business processes. CRM, sales, inventory, accounting, and operations.',
   },
   {
-    icon: Users,
     title: 'Business Process Optimization',
     description: 'Streamline your workflows to align with Odoo. Reduce manual steps, improve efficiency, and increase adoption.',
   },
   {
-    icon: Database,
     title: 'Odoo Data Migration',
     description: 'Strategic planning and execution of data migration from legacy systems. Data cleaning, validation, and verification.',
   },
   {
-    icon: BarChart3,
     title: 'Odoo Reporting and Analytics',
     description: 'Configure Odoo reports, dashboards, and analytics. Real-time visibility into operations, sales, inventory, and finance.',
   },
   {
-    icon: Code,
     title: 'Odoo Customization and Modules',
     description: 'Custom Odoo modules and configurations for unique business requirements. Building on Odoo\'s framework without excessive custom code.',
   },
   {
-    icon: Zap,
     title: 'Workflow Automation in Odoo',
     description: 'Configure automated workflows, approvals, and notifications. Reduce manual work and enforce business processes.',
   },
   {
-    icon: TrendingUp,
     title: 'System Performance Optimization',
     description: 'Optimize Odoo performance, database design, and infrastructure. Ensure fast response times and scalability.',
   },
@@ -154,7 +142,7 @@ export default function OdooConsulting() {
           },
         })}
       </script>
-      <main className="bg-gradient-to-b from-background via-background/95 to-background">
+      <main>
         <HeroWithAnimation
           title="Odoo Consulting Services for Successful ERP Implementation"
           description="Strategic Odoo consulting that helps you implement, optimize, and integrate Odoo as your operational hub. From module configuration to system integration, we help you get the ROI you expect from Odoo."
@@ -168,154 +156,74 @@ export default function OdooConsulting() {
           animationType="erp"
         />
 
-        {/* Problems Solved Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Problems Odoo Consulting Solves</h2>
-            </FadeIn>
+        <Section tone="white" title="Problems Odoo Consulting Solves">
+          <FeatureGrid items={problemsSolved.map((problem) => ({ title: problem.title, description: problem.description }))} />
+        </Section>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {problemsSolved.map((problem, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors">
-                    <problem.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{problem.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{problem.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
+        <Section
+          tone="paper"
+          title="Our Odoo Consulting Services"
+          lead="Comprehensive Odoo consulting to implement, optimize, and integrate your ERP system."
+        >
+          <FeatureGrid cols={2} items={consultingServices.map((service) => ({ title: service.title, description: service.description }))} />
+        </Section>
+
+        <Section tone="white" title="Benefits of Strategic Odoo Consulting">
+          <CheckList items={benefits} />
+        </Section>
+
+        <Section tone="dark" title="Our Odoo Consulting Approach">
+          <Reveal from="up" stagger={0.1} as="ol" className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { step: 'Business Discovery', desc: 'Deep dive into your operations, current systems, goals, and pain points.' },
+              { step: 'Odoo Strategy & Planning', desc: 'Design Odoo implementation roadmap, module selection, and phasing.' },
+              { step: 'System Configuration', desc: 'Configure Odoo modules, workflows, and data models to match your business.' },
+              { step: 'Data Migration', desc: 'Plan and execute data migration from legacy systems with validation.' },
+              { step: 'Integration Design', desc: 'Connect Odoo with CRM, eCommerce, accounting, and custom systems.' },
+              { step: 'Training & Support', desc: 'Train teams, manage change, and support adoption and optimization.' },
+            ].map((item, i) => (
+              <li key={i} data-reveal-item className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="rd-h3 text-white">{item.step}</h3>
+                <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
+                  {item.desc}
+                </p>
+              </li>
+            ))}
+          </Reveal>
+        </Section>
+
+        <section className="rd rd-white py-24 md:py-28">
+          <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+              <span className="rd-kicker">
+                <span className="rd-shard" aria-hidden="true" />
+                FAQ
+              </span>
+              <h2 className="rd-h2">Odoo Consulting FAQs</h2>
+            </Reveal>
+            <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
           </div>
         </section>
 
-        {/* Consulting Services Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-4 text-balance">Our Odoo Consulting Services</h2>
-              <p className="text-lg text-foreground/60 mb-12 max-w-3xl">Comprehensive Odoo consulting to implement, optimize, and integrate your ERP system.</p>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {consultingServices.map((service, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/30 transition-colors h-full">
-                    <service.icon className="h-8 w-8 text-primary mb-4" />
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{service.title}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{service.description}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Benefits Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Benefits of Strategic Odoo Consulting</h2>
-            </FadeIn>
-
-            <div className="space-y-4">
-              {benefits.map((benefit, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="flex gap-4 p-4 rounded-lg border border-primary/20 bg-primary/5">
-                    <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
-                    <p className="text-foreground/80 text-lg">{benefit}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Our Approach Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Our Odoo Consulting Approach</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {[
-                { step: 'Business Discovery', desc: 'Deep dive into your operations, current systems, goals, and pain points.' },
-                { step: 'Odoo Strategy & Planning', desc: 'Design Odoo implementation roadmap, module selection, and phasing.' },
-                { step: 'System Configuration', desc: 'Configure Odoo modules, workflows, and data models to match your business.' },
-                { step: 'Data Migration', desc: 'Plan and execute data migration from legacy systems with validation.' },
-                { step: 'Integration Design', desc: 'Connect Odoo with CRM, eCommerce, accounting, and custom systems.' },
-                { step: 'Training & Support', desc: 'Train teams, manage change, and support adoption and optimization.' },
-              ].map((item, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <div className="inline-flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 border border-primary/30 mb-4">
-                      <span className="text-primary font-bold">{i + 1}</span>
-                    </div>
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{item.step}</h3>
-                    <p className="text-foreground/70 text-sm leading-relaxed">{item.desc}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FAQ Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-4xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Odoo Consulting FAQs</h2>
-            </FadeIn>
-
-            <div className="space-y-6">
-              {faqs.map((faq, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <div className="p-6 rounded-lg border border-border/50 bg-card/30 backdrop-blur">
-                    <h3 className="text-lg font-semibold text-foreground mb-3">{faq.question}</h3>
-                    <p className="text-foreground/70 leading-relaxed">{faq.answer}</p>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Related Services Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8 border-t border-border/30">
-          <div className="max-w-6xl mx-auto">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-12 text-balance">Related Services</h2>
-            </FadeIn>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {relatedServices.map((service, i) => (
-                <FadeIn key={i} delay={i * 0.05}>
-                  <Link href={service.href} className="p-4 rounded-lg border border-border/50 bg-card/30 backdrop-blur hover:border-primary/50 hover:bg-primary/5 transition-all group">
-                    <span className="text-foreground/80 group-hover:text-primary transition-colors">{service.title}</span>
-                    <ArrowRight className="h-4 w-4 inline ml-2 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="py-24 px-4 md:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <FadeIn>
-              <h2 className="text-4xl font-bold text-foreground mb-6 text-balance">Ready for Strategic Odoo Consulting?</h2>
-              <p className="text-xl text-foreground/70 mb-8 text-balance max-w-2xl mx-auto">
-                Let's discuss your Odoo implementation, optimization, or integration strategy.
-              </p>
-              <Link href="/qualify?type=software-consulting" className="inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all duration-200">
-                Book Your Strategy Call
-                <ArrowRight className="ml-2 h-5 w-5" />
+        <Section tone="paper" title="Related Services">
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {relatedServices.map((service, i) => (
+              <Link key={i} href={service.href} className="rd-card rd-card-light group flex items-center justify-between gap-4 p-5">
+                <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{service.title}</span>
+                <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
               </Link>
-            </FadeIn>
+            ))}
           </div>
-        </section>
+        </Section>
+
+        <CtaBand
+          title="Ready for Strategic Odoo Consulting?"
+          text="Let's discuss your Odoo implementation, optimization, or integration strategy."
+          action={<CtaLink href="/qualify?type=software-consulting">Book Your Strategy Call</CtaLink>}
+        />
       </main>
     </>
   )

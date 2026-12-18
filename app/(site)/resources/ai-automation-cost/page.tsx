@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
-import { TrendingUp, BarChart3, DollarSign, Zap, Brain, ArrowRight, CheckCircle2, AlertCircle } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Minus } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -11,6 +12,28 @@ export const metadata: Metadata = {
   description: 'AI automation cost breakdown and pricing guide for businesses looking to streamline operations with practical AI-driven automation.',
   keywords: 'ai automation cost, automation cost, ai automation pricing, automation implementation cost, workflow automation pricing',
 }
+
+const tiers = [
+  { title: 'Basic Automation', range: '$10,000 – $30,000', details: ['simple workflows', 'limited integrations', 'basic AI usage'] },
+  { title: 'Mid-Level Systems', range: '$30,000 – $80,000', details: ['multiple workflows', 'CRM/ERP integrations', 'data processing'] },
+  { title: 'Advanced AI Systems', range: '$80,000+', details: ['multi-system automation', 'advanced logic', 'predictive workflows'] },
+]
+
+const examples = [
+  { title: 'Lead Qualification System', range: '$20k – $50k' },
+  { title: 'Customer Support Automation', range: '$25k – $60k' },
+  { title: 'Operations Workflow Automation', range: '$40k – $90k' },
+  { title: 'AI Reporting + Insights', range: '$30k – $70k' },
+]
+
+const related = [
+  { title: 'AI Automation Services', href: '/services/ai-automation-services', description: 'Design and implement practical AI automation systems that reduce manual work and improve operations.' },
+  { title: 'API Integration Services', href: '/services/api-integration-services', description: 'Connect your systems so automation can flow data between platforms seamlessly.' },
+  { title: 'Custom Software Development', href: '/services/custom-software-development-services', description: 'Build complete platforms that integrate AI automation as a core capability.' },
+  { title: 'Sales Automation System', href: '/solutions/sales-automation-system', description: 'AI-powered sales pipeline management, lead qualification, and deal acceleration.' },
+  { title: 'Operations Management System', href: '/solutions/operations-management-system', description: 'Automate order fulfillment, scheduling, and operational workflows end-to-end.' },
+  { title: 'Custom Software vs. SaaS', href: '/comparisons/custom-software-vs-saas', description: 'Compare building custom automation to using off-the-shelf SaaS tools.' },
+]
 
 export default function AIAutomationCost() {
   return (
@@ -23,180 +46,88 @@ export default function AIAutomationCost() {
           description: 'AI automation cost breakdown for businesses looking to streamline operations with practical AI automation.',
         })}
       </script>
-      <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-        <section className="relative py-20 md:py-32 overflow-hidden">
-          <div className="mx-auto max-w-5xl px-6">
-            <FadeIn>
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1">
-                <div className="h-1.5 w-1.5 bg-green-500 rounded-full" />
-                <span className="text-xs font-medium uppercase tracking-wider text-primary">Resources</span>
-              </div>
-            </FadeIn>
-            <FadeIn delay={100}>
-              <h1 className="text-4xl md:text-5xl font-bold leading-tight text-foreground mb-6">
-                How Much Does AI Automation Cost?
-              </h1>
-            </FadeIn>
-            <FadeIn delay={200}>
-              <p className="text-lg text-foreground/70 max-w-2xl mb-4">
-                AI automation can cost anywhere from $10,000 to $100,000+, depending on the complexity of workflows, integrations, and business logic.
-              </p>
-              <p className="text-lg text-foreground/70 max-w-2xl">
-                This guide breaks down real pricing, examples, and what actually drives cost.
-              </p>
-            </FadeIn>
-            <FadeIn delay={300}>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/tools/software-cost-calculator" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90">
-                  Calculate Your Cost <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5">
-                  Talk to Our Team
-                </Link>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+      <main>
+        <PageHero
+          kicker="Resources"
+          title="How Much Does AI Automation Cost?"
+          description={
+            <div className="flex flex-col gap-4">
+              <p>AI automation can cost anywhere from $10,000 to $100,000+, depending on the complexity of workflows, integrations, and business logic.</p>
+              <p>This guide breaks down real pricing, examples, and what actually drives cost.</p>
+            </div>
+          }
+          cta={{ label: 'Calculate Your Cost', href: '/tools/software-cost-calculator' }}
+          secondary={{ label: 'Talk to Our Team', href: '/contact' }}
+        />
 
-        <section className="py-16">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">AI Automation Cost Breakdown</h2>
-              <div className="grid md:grid-cols-3 gap-6">
-                {[
-                  { title: 'Basic Automation', range: '$10,000 – $30,000', details: ['simple workflows', 'limited integrations', 'basic AI usage'] },
-                  { title: 'Mid-Level Systems', range: '$30,000 – $80,000', details: ['multiple workflows', 'CRM/ERP integrations', 'data processing'] },
-                  { title: 'Advanced AI Systems', range: '$80,000+', details: ['multi-system automation', 'advanced logic', 'predictive workflows'] },
-                ].map((item, i) => (
-                  <div key={i} className="p-6 rounded-lg bg-card border border-border/50 hover:border-primary/30 transition-colors">
-                    <Zap size={32} className="text-primary mb-3" />
-                    <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                    <p className="text-lg font-semibold text-primary mb-4">{item.range}</p>
-                    <ul className="space-y-2">
-                      {item.details.map((detail, j) => (
-                        <li key={j} className="text-sm text-foreground/70 flex gap-2">
-                          <span className="text-primary">•</span> {detail}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
+        <Section tone="white" kicker="Pricing" title="AI Automation Cost Breakdown">
+          <div className="grid gap-4 md:grid-cols-3">
+            {tiers.map((item, i) => (
+              <Reveal key={item.title} from="up" delay={i * 0.08}>
+                <div className="rd-card rd-card-light flex h-full flex-col gap-4 p-6">
+                  <h3 className="rd-h3">{item.title}</h3>
+                  <p className="text-[26px] font-medium leading-none tracking-[-0.02em]" style={{ color: 'var(--rd-accent)' }}>
+                    {item.range}
+                  </p>
+                  <ul className="flex flex-col gap-2 border-t pt-4" style={{ borderColor: 'var(--rd-line)' }}>
+                    {item.details.map((detail) => (
+                      <li key={detail} className="rd-body flex gap-2" style={{ color: 'var(--rd-text-2)' }}>
+                        <span style={{ color: 'var(--rd-accent)' }}>•</span> {detail}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
           </div>
-        </section>
+        </Section>
 
-        <section className="py-16">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">Real AI Automation Examples</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { title: 'Lead Qualification System', range: '$20k – $50k' },
-                  { title: 'Customer Support Automation', range: '$25k – $60k' },
-                  { title: 'Operations Workflow Automation', range: '$40k – $90k' },
-                  { title: 'AI Reporting + Insights', range: '$30k – $70k' },
-                ].map((item, i) => (
-                  <div key={i} className="p-6 rounded-lg bg-card border border-border/50 hover:border-primary/30 transition-colors">
-                    <h3 className="font-bold text-foreground mb-3">{item.title}</h3>
-                    <p className="text-lg font-semibold text-primary">{item.range}</p>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
+        <Section tone="paper" kicker="Examples" title="Real AI Automation Examples">
+          <div className="grid gap-4 md:grid-cols-2">
+            {examples.map((item, i) => (
+              <Reveal key={item.title} from={i % 2 === 0 ? 'left' : 'right'} delay={Math.floor(i / 2) * 0.08}>
+                <div className="rd-card rd-card-light flex h-full flex-col gap-3 p-6">
+                  <h3 className="rd-h3">{item.title}</h3>
+                  <p className="text-[22px] font-medium tracking-[-0.02em]" style={{ color: 'var(--rd-accent)' }}>
+                    {item.range}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
           </div>
-        </section>
+        </Section>
 
-        <section className="py-16 bg-card/30">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">What Impacts AI Automation Cost</h2>
-              <ul className="space-y-3">
-                {[
-                  'number of systems integrated',
-                  'workflow complexity',
-                  'data volume',
-                  'AI model usage',
-                  'level of automation',
-                ].map((item, i) => (
-                  <li key={i} className="flex gap-3 text-foreground/70">
-                    <CheckCircle2 size={20} className="text-primary flex-shrink-0 mt-0.5" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-          </div>
-        </section>
+        <Section tone="white" kicker="Cost drivers" title="What Impacts AI Automation Cost">
+          <CheckList
+            items={['number of systems integrated', 'workflow complexity', 'data volume', 'AI model usage', 'level of automation']}
+          />
+        </Section>
 
-        <section className="py-16 bg-destructive/5 border-y border-destructive/20">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">When You Don't Need AI Automation</h2>
-              <div className="space-y-4 mb-8">
-                {[
-                  'if your processes are simple',
-                  'if automation can be done without AI',
-                  'if data is not structured',
-                ].map((item, i) => (
-                  <div key={i} className="flex gap-3">
-                    <AlertCircle size={20} className="text-destructive flex-shrink-0 mt-0.5" />
-                    <span className="text-foreground/70">{item}</span>
-                  </div>
-                ))}
-              </div>
-              <p className="text-lg font-semibold text-foreground italic border-l-4 border-destructive pl-4">
-                AI should be used only where it adds leverage.
-              </p>
-            </FadeIn>
+        <Section tone="paper" kicker="Honest advice" title="When You Don't Need AI Automation">
+          <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
+            <ul className="flex flex-col border-t" style={{ borderColor: 'var(--rd-line)' }}>
+              {['if your processes are simple', 'if automation can be done without AI', 'if data is not structured'].map((item) => (
+                <li key={item} className="flex items-start gap-4 border-b py-4 text-[16px]" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-text)' }}>
+                  <Minus className="mt-0.5 h-4 w-4 flex-none" style={{ color: 'var(--rd-text-3)' }} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="border-l-2 pl-6 text-[22px] font-medium leading-snug tracking-[-0.015em]" style={{ borderColor: 'var(--rd-accent)', color: 'var(--rd-text)' }}>
+              AI should be used only where it adds leverage.
+            </p>
           </div>
-        </section>
+        </Section>
 
-        <section className="py-16">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-8">Related Services, Solutions & Tools</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/ai-automation-services" className="text-primary hover:underline">AI Automation Services</Link></h3>
-                  <p className="text-sm text-foreground/70">Design and implement practical AI automation systems that reduce manual work and improve operations.</p>
-                </div>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/api-integration-services" className="text-primary hover:underline">API Integration Services</Link></h3>
-                  <p className="text-sm text-foreground/70">Connect your systems so automation can flow data between platforms seamlessly.</p>
-                </div>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/services/custom-software-development-services" className="text-primary hover:underline">Custom Software Development</Link></h3>
-                  <p className="text-sm text-foreground/70">Build complete platforms that integrate AI automation as a core capability.</p>
-                </div>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/sales-automation-system" className="text-primary hover:underline">Sales Automation System</Link></h3>
-                  <p className="text-sm text-foreground/70">AI-powered sales pipeline management, lead qualification, and deal acceleration.</p>
-                </div>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/solutions/operations-management-system" className="text-primary hover:underline">Operations Management System</Link></h3>
-                  <p className="text-sm text-foreground/70">Automate order fulfillment, scheduling, and operational workflows end-to-end.</p>
-                </div>
-                <div className="p-6 rounded-lg border border-border/50 bg-card/30">
-                  <h3 className="font-semibold text-foreground mb-2"><Link href="/comparisons/custom-software-vs-saas" className="text-primary hover:underline">Custom Software vs. SaaS</Link></h3>
-                  <p className="text-sm text-foreground/70">Compare building custom automation to using off-the-shelf SaaS tools.</p>
-                </div>
-              </div>
-            </FadeIn>
-          </div>
-        </section>
+        <Section tone="white" kicker="Related" title="Related Services, Solutions & Tools">
+          <FeatureGrid items={related} />
+        </Section>
 
-        <section className="py-16 text-center border-t border-border/30">
-          <div className="mx-auto max-w-4xl px-6">
-            <FadeIn>
-              <h2 className="text-2xl font-bold text-foreground mb-4">Ready to Discuss Your Automation Project?</h2>
-              <p className="text-foreground/70 mb-8">Let's talk about your specific automation needs and create a customized proposal.</p>
-              <Link href="/contact" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:bg-primary/90 transition-colors">
-                Schedule Discovery Call <ArrowRight size={16} />
-              </Link>
-            </FadeIn>
-          </div>
-        </section>
+        <CtaBand
+          title="Ready to Discuss Your Automation Project?"
+          text="Let's talk about your specific automation needs and create a customized proposal."
+          action={<CtaLink href="/contact">Schedule Discovery Call</CtaLink>}
+        />
       </main>
     </>
   )

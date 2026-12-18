@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { Calculator, ChevronRight, DollarSign, Clock } from 'lucide-react'
 import { EstimatorModal } from './estimator-modal'
+import { IconTile } from '@/components/redesign/kit/blocks'
 
 interface EstimatorTeaserProps {
   variant?: 'default' | 'compact' | 'inline'
@@ -24,20 +25,19 @@ export function EstimatorTeaser({
   if (variant === 'compact') {
     return (
       <>
-        <div className={`bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 border border-primary/20 rounded-xl p-4 ${className}`}>
+        <div className={`rounded-[18px] bg-white p-4 ${className}`} style={{ boxShadow: '0 0 0 1px var(--rd-line) inset' }}>
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-primary/10">
-                <Calculator size={20} className="text-primary" />
-              </div>
+              <IconTile icon="tools" size={44} />
               <div>
-                <p className="font-semibold text-foreground text-sm">{headline}</p>
-                <p className="text-xs text-foreground/60">Free instant estimate</p>
+                <p className="text-[15px] font-medium" style={{ color: 'var(--rd-text)' }}>{headline}</p>
+                <p className="text-[13px]" style={{ color: 'var(--rd-text-3)' }}>Free instant estimate</p>
               </div>
             </div>
             <button
+              type="button"
               onClick={() => setIsModalOpen(true)}
-              className="flex items-center gap-1 px-4 py-2 text-sm font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-all active:scale-95"
+              className="rd-btn rd-btn-primary rd-btn-sm"
             >
               Start <ChevronRight size={14} />
             </button>
@@ -52,8 +52,10 @@ export function EstimatorTeaser({
     return (
       <>
         <button
+          type="button"
           onClick={() => setIsModalOpen(true)}
-          className={`inline-flex items-center gap-2 text-primary hover:text-primary/80 font-medium transition-colors ${className}`}
+          className={`inline-flex items-center gap-2 font-medium transition-opacity hover:opacity-80 ${className}`}
+          style={{ color: 'var(--rd-accent)' }}
         >
           <Calculator size={16} />
           {ctaText}
@@ -67,32 +69,30 @@ export function EstimatorTeaser({
   // Default variant - full block
   return (
     <>
-      <div className={`bg-gradient-to-br from-background via-primary/5 to-background border border-primary/20 rounded-2xl p-6 md:p-8 ${className}`}>
-        <div className="flex flex-col md:flex-row md:items-center gap-6">
+      <div className={`rd-card rd-card-light p-6 md:p-8 ${className}`}>
+        <div className="flex flex-col gap-6 md:flex-row md:items-center">
           {/* Icon */}
           <div className="flex-shrink-0">
-            <div className="p-4 rounded-xl bg-primary/10 border border-primary/20">
-              <Calculator size={32} className="text-primary" />
-            </div>
+            <IconTile icon="tools" size={64} />
           </div>
 
           {/* Content */}
-          <div className="flex-1">
-            <h3 className="text-xl md:text-2xl font-bold text-foreground mb-2 text-balance">
+          <div className="flex flex-1 flex-col gap-2">
+            <h3 className="rd-h3 text-[22px]">
               {headline}
             </h3>
-            <p className="text-foreground/70 mb-4 text-balance">
+            <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
               {description}
             </p>
             
             {/* Value Props */}
-            <div className="flex flex-wrap gap-4 text-sm text-foreground/60 mb-6">
+            <div className="mt-2 flex flex-wrap gap-4 text-[14px]" style={{ color: 'var(--rd-text-3)' }}>
               <div className="flex items-center gap-1.5">
-                <Clock size={14} className="text-primary/70" />
+                <Clock size={14} style={{ color: 'var(--rd-accent)' }} />
                 <span>2 minutes</span>
               </div>
               <div className="flex items-center gap-1.5">
-                <DollarSign size={14} className="text-primary/70" />
+                <DollarSign size={14} style={{ color: 'var(--rd-accent)' }} />
                 <span>Free estimate</span>
               </div>
             </div>
@@ -101,8 +101,9 @@ export function EstimatorTeaser({
           {/* CTA */}
           <div className="flex-shrink-0">
             <button
+              type="button"
               onClick={() => setIsModalOpen(true)}
-              className="flex items-center justify-center gap-2 w-full md:w-auto px-6 py-3 text-base font-semibold bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-all active:scale-95 shadow-lg shadow-primary/20"
+              className="rd-btn rd-btn-primary w-full md:w-auto"
             >
               {ctaText} <ChevronRight size={18} />
             </button>

@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
+import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function Nashville() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+    <main>
       <CityServiceHero
         service="Custom Software Development"
         serviceSlug="custom-software-development"
@@ -36,90 +37,81 @@ export default function Nashville() {
           'Experienced team with enterprise delivery track record',
         ]}
       />
-      <section className="py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="prose prose-invert max-w-none mb-12 space-y-8">
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Custom Software Development Services in Nashville</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">Nashville is one of the Southeast's fastest-growing business cities, with a thriving ecosystem of healthcare, music & entertainment, logistics, financial services, and professional services companies. Syntecho builds custom software for Nashville businesses that are ready to move beyond off-the-shelf tools and invest in technology that drives real operational advantage.</p>
-            </section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Why Nashville Companies Choose Syntecho</h2>
-              <ul className="list-disc pl-6 space-y-2 text-foreground/70">
-                <li><strong>Business-First Approach:</strong> We learn your operations before writing a line of code.</li>
-                <li><strong>Enterprise & Startup Ready:</strong> We serve established enterprises and high-growth startups alike.</li>
-                <li><strong>AI-Powered Solutions:</strong> Intelligent automation integrated into your core systems.</li>
-                <li><strong>Full Ownership:</strong> You own all code and intellectual property. No vendor lock-in.</li>
-                <li><strong>Proven Delivery:</strong> Structured process from discovery through deployment and support.</li>
-              </ul>
-            </section>
+      <Section
+        tone="white"
+        title={<>Custom Software Development Services in Nashville</>}
+        lead={<>Nashville is one of the Southeast's fastest-growing business cities, with a thriving ecosystem of healthcare, music & entertainment, logistics, financial services, and professional services companies. Syntecho builds custom software for Nashville businesses that are ready to move beyond off-the-shelf tools and invest in technology that drives real operational advantage.</>}
+      />
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Industries We Serve in Nashville</h2>
-              <ul className="list-disc pl-6 space-y-3 text-foreground/70">
-                <li><strong>Healthcare:</strong> Nashville is a national healthcare hub — we build HIPAA-compliant systems, EHR integrations, and patient management platforms for providers and health tech companies.</li>
-                <li><strong>Logistics & Transportation:</strong> Fleet management, route optimization, and supply chain platforms for logistics operators.</li>
-                <li><strong>Financial Services:</strong> Custom fintech applications, compliance tools, and reporting systems.</li>
-                <li><strong>Professional Services:</strong> Client portals, engagement management systems, and billing automation.</li>
-                <li><strong>Hospitality & Entertainment:</strong> Booking systems, event management platforms, and operations software.</li>
-              </ul>
-            </section>
+      <Section
+        tone="paper"
+        title={<>Why Nashville Companies Choose Syntecho</>}
+      >
+        <FeatureGrid
+          items={[
+            { title: "Business-First Approach", description: <>We learn your operations before writing a line of code.</> },
+            { title: "Enterprise & Startup Ready", description: <>We serve established enterprises and high-growth startups alike.</> },
+            { title: "AI-Powered Solutions", description: <>Intelligent automation integrated into your core systems.</> },
+            { title: "Full Ownership", description: <>You own all code and intellectual property. No vendor lock-in.</> },
+            { title: "Proven Delivery", description: <>Structured process from discovery through deployment and support.</> },
+          ]}
+        />
+      </Section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Other Services in Nashville</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <Link href="/mobile-app-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Mobile App Development</h3>
-                  <p className="text-sm text-foreground/60">iOS & Android apps for Nashville businesses</p>
-                </Link>
-                <Link href="/ai-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">AI Software Development</h3>
-                  <p className="text-sm text-foreground/60">AI-powered automation and intelligent systems</p>
-                </Link>
-                <Link href="/web-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Web Development</h3>
-                  <p className="text-sm text-foreground/60">Scalable web platforms and digital products</p>
-                </Link>
-                <Link href="/it-consulting" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">IT Consulting</h3>
-                  <p className="text-sm text-foreground/60">Strategic IT guidance for growing businesses</p>
-                </Link>
-                <Link href="/healthcare-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Healthcare Software</h3>
-                  <p className="text-sm text-foreground/60">HIPAA-compliant healthcare systems</p>
-                </Link>
-                <Link href="/data-analytics" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Data Analytics</h3>
-                  <p className="text-sm text-foreground/60">Business intelligence and reporting systems</p>
-                </Link>
-              </div>
-            </section>
-          </div>
+      <Section
+        tone="white"
+        title={<>Industries We Serve in Nashville</>}
+      >
+        <CheckList
+          cols={1}
+          items={[
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Healthcare:</strong> Nashville is a national healthcare hub — we build HIPAA-compliant systems, EHR integrations, and patient management platforms for providers and health tech companies.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Logistics & Transportation:</strong> Fleet management, route optimization, and supply chain platforms for logistics operators.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Financial Services:</strong> Custom fintech applications, compliance tools, and reporting systems.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Professional Services:</strong> Client portals, engagement management systems, and billing automation.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Hospitality & Entertainment:</strong> Booking systems, event management platforms, and operations software.</>,
+          ]}
+        />
+      </Section>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-            <div className="p-6 rounded-lg border border-border">
-              <MapPin className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Serving Nashville</h3>
-              <p className="text-foreground/60 text-sm">Nashville, TN and surrounding areas</p>
-            </div>
-            <div className="p-6 rounded-lg border border-border">
-              <Phone className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Direct Support</h3>
-              <p className="text-foreground/60 text-sm">Dedicated project teams and account managers</p>
-            </div>
-            <div className="p-6 rounded-lg border border-border">
-              <Mail className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Quick Response</h3>
-              <p className="text-foreground/60 text-sm">Fast communication and flexible engagement</p>
-            </div>
-          </div>
+      <Section
+        tone="paper"
+        title={<>Other Services in Nashville</>}
+      >
+        <FeatureGrid
+          cols={3}
+          items={[
+            { title: "Mobile App Development", description: "iOS & Android apps for Nashville businesses", href: '/mobile-app-development' },
+            { title: "AI Software Development", description: "AI-powered automation and intelligent systems", href: '/ai-software-development' },
+            { title: "Web Development", description: "Scalable web platforms and digital products", href: '/web-development' },
+            { title: "IT Consulting", description: "Strategic IT guidance for growing businesses", href: '/it-consulting' },
+            { title: "Healthcare Software", description: "HIPAA-compliant healthcare systems", href: '/healthcare-software-development' },
+            { title: "Data Analytics", description: "Business intelligence and reporting systems", href: '/data-analytics' },
+          ]}
+        />
+      </Section>
 
-          <div className="flex gap-4 mt-12">
-            <Link href="/contact" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              Get a Free Consultation <ArrowRight size={18} />
+      <section className="rd rd-dark py-24 md:py-28">
+        <div className="rd-container flex flex-col gap-12">
+          <span className="rd-kicker">
+            <span className="rd-shard" aria-hidden="true" />
+            Next step
+          </span>
+          <FeatureGrid
+            dark
+            items={[
+            { title: "Serving Nashville", description: <>Nashville, TN and surrounding areas</>, icon: 'travel' },
+            { title: "Direct Support", description: <>Dedicated project teams and account managers</>, icon: 'support' },
+            { title: "Quick Response", description: <>Fast communication and flexible engagement</>, icon: 'contact' },
+            ]}
+          />
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Link href="/contact" className="rd-btn rd-btn-primary">
+              Get a Free Consultation
+              <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/custom-software-development" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
+            <Link href="/custom-software-development" className="rd-btn rd-btn-ghost">
               View All Services
             </Link>
           </div>

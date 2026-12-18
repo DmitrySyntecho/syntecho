@@ -80,13 +80,20 @@ export function ContactStep({ value, onChange, onSubmit, submitting }: ContactSt
     }
   }, [canSubmit, onSubmit])
 
+  const ring = (error: string | null, ok: boolean) =>
+    error
+      ? { boxShadow: '0 0 0 1.5px #f87171 inset' }
+      : ok
+      ? { boxShadow: '0 0 0 1.5px var(--rd-signal) inset' }
+      : undefined
+
   return (
-    <div className="space-y-6">
+    <div className="flex flex-col gap-6">
 
       {/* Email Field */}
-      <div className="space-y-2">
-        <label htmlFor="estimator-email" className="flex items-center gap-2 text-sm font-semibold text-foreground">
-          <Mail size={14} className="text-foreground/50" />
+      <div className="rd-field">
+        <label htmlFor="estimator-email" className="flex items-center gap-2 text-[13px] font-medium" style={{ color: 'var(--rd-text-2)' }}>
+          <Mail size={14} style={{ color: 'var(--rd-text-3)' }} />
           Work Email
         </label>
         <div className="relative">
@@ -103,30 +110,25 @@ export function ContactStep({ value, onChange, onSubmit, submitting }: ContactSt
             onKeyDown={handleEmailKeyDown}
             aria-invalid={emailError ? 'true' : 'false'}
             aria-describedby={emailError ? 'email-error' : 'email-hint'}
-            className={`w-full px-4 py-3.5 pr-11 text-base border-2 rounded-xl bg-background text-foreground placeholder:text-foreground/30 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-0 ${
-              emailError
-                ? 'border-red-400/70 focus:border-red-400 focus:ring-red-400/20'
-                : emailValid && emailTouched
-                ? 'border-green-400/70 focus:border-green-400 focus:ring-green-400/20'
-                : 'border-border focus:border-primary focus:ring-primary/15'
-            }`}
+            className="pr-11"
+            style={ring(emailError, emailValid && emailTouched)}
           />
           {/* Status icon */}
-          <div className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
+          <div className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2">
             {emailError ? (
               <AlertCircle size={18} className="text-red-400" />
             ) : emailValid && emailTouched ? (
-              <CheckCircle size={18} className="text-green-400" />
+              <CheckCircle size={18} style={{ color: 'var(--rd-signal)' }} />
             ) : null}
           </div>
         </div>
         {emailError ? (
-          <p id="email-error" role="alert" className="flex items-center gap-1.5 text-xs text-red-400 font-medium">
+          <p id="email-error" role="alert" className="flex items-center gap-1.5 text-[12px] font-medium text-red-500">
             <AlertCircle size={12} />
             {emailError}
           </p>
         ) : (
-          <p id="email-hint" className="flex items-center gap-1.5 text-xs text-foreground/40">
+          <p id="email-hint" className="flex items-center gap-1.5 text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
             <Lock size={11} />
             Your information is secure and only used to discuss your project.
           </p>
@@ -134,9 +136,9 @@ export function ContactStep({ value, onChange, onSubmit, submitting }: ContactSt
       </div>
 
       {/* Phone Field */}
-      <div className="space-y-2">
-        <label htmlFor="estimator-phone" className="flex items-center gap-2 text-sm font-semibold text-foreground">
-          <Phone size={14} className="text-foreground/50" />
+      <div className="rd-field">
+        <label htmlFor="estimator-phone" className="flex items-center gap-2 text-[13px] font-medium" style={{ color: 'var(--rd-text-2)' }}>
+          <Phone size={14} style={{ color: 'var(--rd-text-3)' }} />
           Phone Number
         </label>
         <div className="relative">
@@ -153,30 +155,25 @@ export function ContactStep({ value, onChange, onSubmit, submitting }: ContactSt
             onKeyDown={handlePhoneKeyDown}
             aria-invalid={phoneError ? 'true' : 'false'}
             aria-describedby={phoneError ? 'phone-error' : 'phone-hint'}
-            className={`w-full px-4 py-3.5 pr-11 text-base border-2 rounded-xl bg-background text-foreground placeholder:text-foreground/30 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-0 ${
-              phoneError
-                ? 'border-red-400/70 focus:border-red-400 focus:ring-red-400/20'
-                : phoneValid && phoneTouched
-                ? 'border-green-400/70 focus:border-green-400 focus:ring-green-400/20'
-                : 'border-border focus:border-primary focus:ring-primary/15'
-            }`}
+            className="pr-11"
+            style={ring(phoneError, phoneValid && phoneTouched)}
           />
           {/* Status icon */}
-          <div className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
+          <div className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2">
             {phoneError ? (
               <AlertCircle size={18} className="text-red-400" />
             ) : phoneValid && phoneTouched ? (
-              <CheckCircle size={18} className="text-green-400" />
+              <CheckCircle size={18} style={{ color: 'var(--rd-signal)' }} />
             ) : null}
           </div>
         </div>
         {phoneError ? (
-          <p id="phone-error" role="alert" className="flex items-center gap-1.5 text-xs text-red-400 font-medium">
+          <p id="phone-error" role="alert" className="flex items-center gap-1.5 text-[12px] font-medium text-red-500">
             <AlertCircle size={12} />
             {phoneError}
           </p>
         ) : (
-          <p id="phone-hint" className="flex items-center gap-1.5 text-xs text-foreground/40">
+          <p id="phone-hint" className="flex items-center gap-1.5 text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
             <Lock size={11} />
             No spam. No selling your data. We will only call to discuss your project.
           </p>
@@ -184,19 +181,19 @@ export function ContactStep({ value, onChange, onSubmit, submitting }: ContactSt
       </div>
 
       {/* Security Trust Bar */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2 pb-1">
-        <div className="flex items-center gap-2 text-xs text-foreground/40">
-          <Shield size={13} className="text-primary/50 shrink-0" />
+      <div className="flex flex-col items-center justify-center gap-4 pb-1 pt-2 text-[12px] sm:flex-row" style={{ color: 'var(--rd-text-3)' }}>
+        <div className="flex items-center gap-2">
+          <Shield size={13} className="shrink-0" style={{ color: 'var(--rd-accent)' }} />
           <span>256-bit SSL Encrypted</span>
         </div>
-        <div className="hidden sm:block w-px h-3 bg-border/50" />
-        <div className="flex items-center gap-2 text-xs text-foreground/40">
-          <Lock size={13} className="text-primary/50 shrink-0" />
+        <div className="hidden h-3 w-px sm:block" style={{ background: 'var(--rd-line)' }} />
+        <div className="flex items-center gap-2">
+          <Lock size={13} className="shrink-0" style={{ color: 'var(--rd-accent)' }} />
           <span>Never shared or sold</span>
         </div>
-        <div className="hidden sm:block w-px h-3 bg-border/50" />
-        <div className="flex items-center gap-2 text-xs text-foreground/40">
-          <CheckCircle size={13} className="text-primary/50 shrink-0" />
+        <div className="hidden h-3 w-px sm:block" style={{ background: 'var(--rd-line)' }} />
+        <div className="flex items-center gap-2">
+          <CheckCircle size={13} className="shrink-0" style={{ color: 'var(--rd-accent)' }} />
           <span>No obligation consultation</span>
         </div>
       </div>

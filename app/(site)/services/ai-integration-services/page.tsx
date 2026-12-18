@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CheckCircle2, Bot, Zap, Brain, BarChart3, Workflow, Database, Settings, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +22,26 @@ export const metadata: Metadata = {
 
 const integrationTypes = [
   {
-    icon: Bot,
     title: 'AI into CRM & Sales Tools',
     description: 'Embed AI into Salesforce, HubSpot, or custom CRMs to automate lead scoring, follow-up drafting, and deal forecasting.',
   },
   {
-    icon: Database,
     title: 'AI into ERP Systems',
     description: 'Connect AI models to Odoo, NetSuite, or SAP to automate data entry, anomaly detection, and operational predictions.',
   },
   {
-    icon: Workflow,
     title: 'AI-Powered Workflow Automation',
     description: 'Integrate AI into existing workflows so documents, approvals, and tasks are processed intelligently and automatically.',
   },
   {
-    icon: Brain,
     title: 'LLM & Model API Integrations',
     description: 'Connect OpenAI, Anthropic, Google, or custom fine-tuned models to your products and internal tools via API.',
   },
   {
-    icon: BarChart3,
     title: 'AI into Analytics & Reporting',
     description: 'Add AI-generated insights, natural language querying, and predictive analytics to your BI dashboards and data tools.',
   },
   {
-    icon: Settings,
     title: 'Custom AI Middleware & Pipelines',
     description: 'Build custom data pipelines and middleware layers that connect AI models to legacy systems and proprietary platforms.',
   },
@@ -128,168 +124,60 @@ export default function AIIntegrationServices() {
         animationType="ai"
       />
 
-      {/* What We Integrate */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Integration Types</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Types of AI Integrations We Build
-            </h2>
-            <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-              We embed AI into the systems your business already runs on — connecting models and automation to where decisions actually happen.
-            </p>
-          </FadeIn>
+      <Section
+        tone="white"
+        kicker="Integration Types"
+        title="Types of AI Integrations We Build"
+        lead="We embed AI into the systems your business already runs on — connecting models and automation to where decisions actually happen."
+      >
+        <FeatureGrid items={integrationTypes.map((item) => ({ title: item.title, description: item.description }))} />
+      </Section>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {integrationTypes.map((item, idx) => {
-              const Icon = item.icon
-              return (
-                <FadeIn key={item.title} delay={idx * 50}>
-                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 hover:border-primary/50 hover:bg-primary/5 transition-all h-full">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 mb-4">
-                      <Icon className="h-5 w-5 text-primary" />
-                    </div>
-                    <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
-                  </div>
-                </FadeIn>
-              )
-            })}
-          </div>
+      <Section tone="paper" kicker="Use Cases" title="Common AI Integration Use Cases">
+        <FeatureGrid cols={2} items={useCases} />
+      </Section>
+
+      <Section tone="white" kicker="Impact" title="What AI Integration Delivers">
+        <CheckList items={benefits} />
+      </Section>
+
+      <section className="rd rd-paper py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
         </div>
       </section>
 
-      {/* Use Cases */}
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Use Cases</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Common AI Integration Use Cases
-            </h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {useCases.map((item, idx) => (
-              <FadeIn key={item.title} delay={idx * 60}>
-                <div className="rounded-xl border border-border/50 bg-background/50 p-6">
-                  <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground">{item.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
+      <Section tone="white" kicker="Related" title="Related Services">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {[
+            { title: 'AI Agent Development Services', href: '/services/ai-agent-development-services' },
+            { title: 'AI Automation Services', href: '/services/ai-automation-services' },
+            { title: 'API Integration Services', href: '/services/api-integration-services' },
+            { title: 'Custom Software Development', href: '/services/custom-software-development-services' },
+            { title: 'AI Software Development', href: '/ai-software-development' },
+            { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
+          ].map((s) => (
+            <Link key={s.title} href={s.href} className="rd-card rd-card-light group flex items-center justify-between gap-4 p-5">
+              <span className="text-[16px] font-medium transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{s.title}</span>
+              <ArrowUpRight className="h-5 w-5 flex-none" style={{ color: 'var(--rd-text-3)' }} />
+            </Link>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* Benefits */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Impact</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              What AI Integration Delivers
-            </h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-4 md:grid-cols-2">
-            {benefits.map((benefit, idx) => (
-              <FadeIn key={benefit} delay={idx * 50}>
-                <div className="flex gap-3">
-                  <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{benefit}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQ</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Frequently Asked Questions
-            </h2>
-          </FadeIn>
-          <div className="mt-12 space-y-4">
-            {faqs.map((faq, idx) => (
-              <FadeIn key={faq.question} delay={idx * 50}>
-                <details className="group rounded-xl border border-border/50 bg-background/50 p-6 cursor-pointer hover:border-primary/30 transition-colors">
-                  <summary className="flex items-center justify-between font-semibold text-foreground">
-                    {faq.question}
-                    <span className="ml-4 shrink-0 transition-transform group-open:rotate-180">
-                      <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                      </svg>
-                    </span>
-                  </summary>
-                  <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{faq.answer}</p>
-                </details>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Related Services */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Related</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Related Services</h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {[
-              { title: 'AI Agent Development Services', href: '/services/ai-agent-development-services' },
-              { title: 'AI Automation Services', href: '/services/ai-automation-services' },
-              { title: 'API Integration Services', href: '/services/api-integration-services' },
-              { title: 'Custom Software Development', href: '/services/custom-software-development-services' },
-              { title: 'AI Software Development', href: '/ai-software-development' },
-              { title: 'Software Development Consulting', href: '/services/software-development-consulting' },
-            ].map((s, idx) => (
-              <FadeIn key={s.title} delay={idx * 40}>
-                <Link href={s.href} className="group flex items-center justify-between rounded-xl border border-border/50 bg-background/50 p-5 hover:border-primary/50 hover:bg-primary/5 transition-all">
-                  <span className="font-medium text-foreground group-hover:text-primary transition-colors">{s.title}</span>
-                  <ArrowRight className="h-4 w-4 text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
-                </Link>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to Integrate AI into Your Business?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted-foreground">
-              Let&apos;s map your current systems and identify where AI integration delivers the clearest ROI for your operations.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Start the Conversation <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Take the AI Readiness Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to Integrate AI into Your Business?"
+        text="Let's map your current systems and identify where AI integration delivers the clearest ROI for your operations."
+        action={<CtaLink href="/contact">Start the Conversation</CtaLink>}
+        secondary={{ label: 'Take the AI Readiness Assessment', href: '/tools/ai-readiness-assessment' }}
+      />
     </>
   )
 }

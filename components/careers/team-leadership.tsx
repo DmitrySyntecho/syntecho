@@ -14,10 +14,10 @@ export function TeamLeadership() {
       {FEATURED_TEAM.map((member) => (
         <article
           key={member.name}
-          className="card-light-glow flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card"
+          className="rd-card rd-card-light flex h-full flex-col overflow-hidden"
         >
           {/* 5:6 matches the source exactly, so object-cover crops nothing. */}
-          <div className="relative aspect-[5/6] bg-secondary/40">
+          <div className="relative aspect-[5/6]" style={{ background: 'var(--rd-paper)' }}>
             <Image
               src={member.photo}
               alt={member.name}
@@ -27,13 +27,13 @@ export function TeamLeadership() {
             />
           </div>
           <div className="flex flex-1 flex-col p-6 md:p-7">
-            <h3 className="mb-0 text-xl font-semibold tracking-tight text-foreground">
+            <h3 className="rd-h3 mb-0">
               {member.name}
             </h3>
-            <p className="mb-0 mt-1.5 max-w-none text-xs font-semibold uppercase tracking-[0.16em] text-primary">
+            <p className="mb-0 mt-2 max-w-none font-mono text-[12px]" style={{ color: 'var(--rd-accent)' }}>
               {member.featured!.title}
             </p>
-            <p className="mb-0 mt-4 max-w-none text-sm leading-relaxed text-muted-foreground">
+            <p className="rd-body mb-0 mt-4 max-w-none" style={{ color: 'var(--rd-text-2)' }}>
               {member.featured!.bio}
             </p>
           </div>

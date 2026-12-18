@@ -1,8 +1,6 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, FileText, ArrowRight, Database, Layers } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -34,41 +32,24 @@ export default function ERPConsulting() {
         animationType="erp"
       />
       <main>
+        <Section tone="white" title="Our ERP Consulting Services">
+          <FeatureGrid
+            cols={2}
+            items={[
+              { title: 'ERP Selection & Strategy', description: 'Evaluate platforms and design implementation roadmaps aligned with business goals' },
+              { title: 'System Implementation', description: 'End-to-end ERP deployment with data migration, configuration, and team training' },
+              { title: 'Integration & Customization', description: 'Connect ERP to other business systems and build custom modules for unique workflows' },
+              { title: 'Optimization & Support', description: 'Ongoing system optimization, performance tuning, and post-implementation support' },
+            ]}
+          />
+        </Section>
 
-      <section className="py-16 border-t border-border/30">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-8">Our ERP Consulting Services</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              {[
-                { icon: Workflow, title: 'ERP Selection & Strategy', desc: 'Evaluate platforms and design implementation roadmaps aligned with business goals' },
-                { icon: Database, title: 'System Implementation', desc: 'End-to-end ERP deployment with data migration, configuration, and team training' },
-                { icon: Layers, title: 'Integration & Customization', desc: 'Connect ERP to other business systems and build custom modules for unique workflows' },
-                { icon: TrendingUp, title: 'Optimization & Support', desc: 'Ongoing system optimization, performance tuning, and post-implementation support' },
-              ].map((item, i) => (
-                <div key={i} className="p-6 rounded-lg bg-card/50 border border-border/50 hover:border-primary/30 transition-colors">
-                  <item.icon size={28} className="text-primary mb-3" />
-                  <h3 className="font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-sm text-foreground/70">{item.desc}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      <section className="py-12 bg-card/30">
-        <div className="mx-auto max-w-4xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-2xl font-bold text-foreground mb-4">Ready to Transform Your Business Systems?</h2>
-            <p className="text-foreground/70 mb-8">Get expert guidance on ERP selection, implementation, and optimization.</p>
-            <Link href="/contact" className="inline-flex items-center gap-2 rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:bg-primary/90 transition-colors">
-              Schedule Consultation <ArrowRight size={16} />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
-    </main>
+        <CtaBand
+          title="Ready to Transform Your Business Systems?"
+          text="Get expert guidance on ERP selection, implementation, and optimization."
+          action={<CtaLink href="/contact">Schedule Consultation</CtaLink>}
+        />
+      </main>
     </>
   )
 }

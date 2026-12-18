@@ -1,14 +1,13 @@
 'use client'
 
-import Link from 'next/link'
 import { useState } from 'react'
 import {
-  ArrowRight, CheckCircle2, Users, TrendingUp, Zap, Shield,
-  Briefcase, Code, Brain, BarChart3, Lock, Handshake, Award,
-  Target, Lightbulb, GitBranch
+  ArrowRight, Check, Users, TrendingUp, Zap, Shield, Award, Handshake,
 } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
-import { DecorativeBgDark } from '@/components/decorative-bg-dark'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 /* ────────────────────────────────────────────
    PARTNER BENEFITS
@@ -128,52 +127,32 @@ function PartnershipModelCard({ model }: { model: typeof partnershipModels[numbe
 
   return (
     <div
-      className="group relative rounded-2xl border border-border/50 bg-card/50 backdrop-blur-sm overflow-hidden transition-all duration-300"
-      style={{
-        borderColor: expanded ? `${model.color}50` : undefined,
-        backgroundColor: expanded ? `${model.color}05` : undefined,
-      }}
+      className="rd-card rd-card-light flex h-full flex-col gap-6 p-7 md:p-8"
+      style={expanded ? { boxShadow: '0 0 0 1px var(--rd-accent) inset' } : undefined}
     >
-      {/* Accent bar */}
-      <div
-        className="absolute top-0 left-0 right-0 h-1"
-        style={{ backgroundColor: model.color }}
-      />
-
-      <div className="p-8">
-        <h3 className="text-2xl font-bold text-foreground">{model.title}</h3>
-        <p className="mt-2 text-sm leading-relaxed text-foreground/70">
+      <div className="flex flex-col gap-3">
+        <h3 className="rd-h3">{model.title}</h3>
+        <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
           {model.description}
         </p>
-
-        {/* Badge */}
-        <div className="mt-4 inline-flex rounded-full border border-border/30 px-3 py-1 text-xs font-medium text-foreground/60">
-          Best for: <span className="ml-1" style={{ color: model.color }}>{model.best}</span>
-        </div>
-
-        {/* Highlights */}
-        <div className="mt-6 space-y-3">
-          {model.highlights.map((highlight, idx) => (
-            <div key={idx} className="flex items-start gap-3">
-              <CheckCircle2 className="h-4 w-4 mt-0.5 shrink-0" style={{ color: model.color }} />
-              <span className="text-sm text-foreground/80">{highlight}</span>
-            </div>
-          ))}
-        </div>
-
-        {/* CTA */}
-        <button
-          onClick={() => setExpanded(!expanded)}
-          className="mt-6 inline-flex items-center gap-2 rounded-lg font-medium text-sm py-2 px-4 transition-all"
-          style={{
-            color: model.color,
-            backgroundColor: `${model.color}15`,
-            border: `1px solid ${model.color}30`
-          }}
-        >
-          {expanded ? 'Show Less' : 'Learn More'} <ArrowRight className="h-4 w-4" />
-        </button>
       </div>
+
+      <div className="self-start rounded-[10px] px-3 py-1.5 text-[13px]" style={{ background: 'var(--rd-paper)', color: 'var(--rd-text-2)' }}>
+        Best for: <span className="ml-1 font-medium" style={{ color: 'var(--rd-accent)' }}>{model.best}</span>
+      </div>
+
+      <ul className="flex flex-col">
+        {model.highlights.map((highlight, idx) => (
+          <li key={idx} className="flex items-start gap-3 border-b py-3 text-[15px] leading-snug" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-text)' }}>
+            <Check className="mt-0.5 h-4 w-4 flex-none" style={{ color: 'var(--rd-accent)' }} />
+            <span>{highlight}</span>
+          </li>
+        ))}
+      </ul>
+
+      <button type="button" onClick={() => setExpanded(!expanded)} className="rd-btn rd-btn-outline rd-btn-sm mt-auto self-start">
+        {expanded ? 'Show Less' : 'Learn More'} <ArrowRight className="h-4 w-4" />
+      </button>
     </div>
   )
 }
@@ -181,271 +160,159 @@ function PartnershipModelCard({ model }: { model: typeof partnershipModels[numbe
 export default function ForConsultingFirmsPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/3 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
+      <PageHero
+        kicker="Partnership"
+        title={
+          <>
+            Add software engineering to your{' '}
+            <span style={{ color: 'var(--rd-accent-soft)' }}>consulting portfolio</span>
+          </>
+        }
+        description="Synthesize is a dedicated technical partner for consulting firms. White-label our capabilities, deepen client relationships, and unlock new revenue streams without building engineering teams."
+        cta={{ label: 'Explore Partnership Models', href: '#partnership-models' }}
+        secondary={{ label: 'Schedule a Conversation', href: '/contact?type=partnership', icon: <ArrowRight className="h-4 w-4" /> }}
+      />
+
+      <Section
+        tone="white"
+        kicker="Benefits"
+        title="Why Partner With Syntecho?"
+        lead="We handle the technical complexity. You manage the relationship and deliver value."
+      >
+        <FeatureGrid items={benefits.map((b) => ({ title: b.title, description: b.description }))} />
+      </Section>
+
+      <Section
+        id="partnership-models"
+        tone="paper"
+        kicker="Models"
+        title="Partnership Models"
+        lead="Choose the model that fits your firm's size, capacity, and growth plans."
+      >
+        <div className="grid gap-4 lg:grid-cols-2">
+          {partnershipModels.map((model, index) => (
+            <Reveal key={model.title} from={index % 2 === 0 ? 'left' : 'right'} delay={Math.floor(index / 2) * 0.08}>
+              <PartnershipModelCard model={model} />
+            </Reveal>
+          ))}
         </div>
+      </Section>
 
-        <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Partnership</span>
-            <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              Add software engineering to your{' '}
-              <span className="gradient-text">consulting portfolio</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-              Synthesize is a dedicated technical partner for consulting firms. White-label our capabilities,
-              deepen client relationships, and unlock new revenue streams without building engineering teams.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={100} className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="#partnership-models"
-              className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-primary to-accent/80 px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30"
-            >
-              Explore Partnership Models <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-            <Link
-              href="/contact?type=partnership"
-              className="inline-flex items-center gap-2 rounded-xl border border-border/50 px-7 py-3.5 text-sm font-semibold text-foreground transition-all hover:bg-card/50"
-            >
-              Schedule a Conversation <ArrowRight className="h-4 w-4" />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Benefits Grid */}
-      <section className="relative py-24">
-        <DecorativeBgDark variant="workflows" opacity={0.2} />
-
-        <div className="relative mx-auto max-w-7xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              Why Partner With Syntecho?
-            </h2>
-            <p className="mx-auto max-w-2xl text-foreground/60 text-lg">
-              We handle the technical complexity. You manage the relationship and deliver value.
-            </p>
-          </FadeIn>
-
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {benefits.map((benefit, index) => (
-              <FadeIn key={benefit.title} delay={index * 80}>
-                <div className="group flex flex-col rounded-xl border border-border/30 bg-card/50 p-6 transition-all hover:border-primary/50 hover:bg-card/80">
-                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/15 ring-1 ring-primary/20">
-                    <benefit.icon className="h-6 w-6 text-primary" />
-                  </div>
-                  <h3 className="font-bold text-foreground text-lg">{benefit.title}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-foreground/70">
-                    {benefit.description}
+      <Section
+        tone="dark"
+        kicker="Results"
+        title="Success Stories"
+        lead="Consulting firms are growing revenue and strengthening client relationships with Syntecho partnerships."
+      >
+        <div className="grid gap-4 md:grid-cols-3">
+          {successStories.map((story, index) => (
+            <Reveal key={index} from={index === 0 ? 'left' : index === 2 ? 'right' : 'up'}>
+              <div className="rd-card rd-card-dark flex h-full flex-col gap-5 p-7">
+                <h3 className="rd-h3 text-white">{story.firm}</h3>
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>
+                    Challenge
+                  </p>
+                  <p className="text-[15px] leading-relaxed" style={{ color: 'var(--rd-on-dark-2)' }}>
+                    {story.challenge}
                   </p>
                 </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Partnership Models */}
-      <section className="relative py-24" id="partnership-models">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              Partnership Models
-            </h2>
-            <p className="mx-auto max-w-2xl text-foreground/60 text-lg">
-              Choose the model that fits your firm's size, capacity, and growth plans.
-            </p>
-          </FadeIn>
-
-          <div className="grid gap-8 lg:grid-cols-2">
-            {partnershipModels.map((model, index) => (
-              <FadeIn key={model.title} delay={index * 80}>
-                <PartnershipModelCard model={model} />
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Success Stories */}
-      <section className="relative py-24 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              Success Stories
-            </h2>
-            <p className="mx-auto max-w-2xl text-foreground/60 text-lg">
-              Consulting firms are growing revenue and strengthening client relationships with Syntecho partnerships.
-            </p>
-          </FadeIn>
-
-          <div className="grid gap-8 md:grid-cols-3">
-            {successStories.map((story, index) => (
-              <FadeIn key={index} delay={index * 80}>
-                <div className="rounded-xl border border-border/30 bg-card/50 p-8 backdrop-blur-sm">
-                  <div className="flex items-center gap-2 mb-4">
-                    <Award className="h-5 w-5 text-primary" />
-                    <h3 className="font-bold text-foreground text-lg">{story.firm}</h3>
-                  </div>
-
-                  <div className="space-y-4">
-                    <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-foreground/50 mb-1">
-                        Challenge
-                      </p>
-                      <p className="text-sm text-foreground/80">{story.challenge}</p>
-                    </div>
-
-                    <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-foreground/50 mb-1">
-                        Solution
-                      </p>
-                      <p className="text-sm text-foreground/80">{story.solution}</p>
-                    </div>
-
-                    <div className="pt-4 border-t border-border/30">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-1">
-                        Result
-                      </p>
-                      <p className="text-sm text-foreground/80">{story.result}</p>
-                    </div>
-                  </div>
+                <div className="flex flex-col gap-1">
+                  <p className="font-mono text-[12px]" style={{ color: 'var(--rd-on-dark-3)' }}>
+                    Solution
+                  </p>
+                  <p className="text-[15px] leading-relaxed" style={{ color: 'var(--rd-on-dark-2)' }}>
+                    {story.solution}
+                  </p>
                 </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* How It Works */}
-      <section className="relative py-24">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              How the Partnership Works
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {[
-              {
-                step: '01',
-                title: 'Initial Discovery',
-                description: 'We learn about your firm, client base, and service gaps. You understand our capabilities and partnership options.',
-              },
-              {
-                step: '02',
-                title: 'Define the Model',
-                description: 'Together we choose the right partnership structure—referral, co-delivery, embedded team, or strategic alliance.',
-              },
-              {
-                step: '03',
-                title: 'Formalize Terms',
-                description: 'We establish SLAs, pricing, commission structures, and operating procedures in a clear partnership agreement.',
-              },
-              {
-                step: '04',
-                title: 'Launch & Grow',
-                description: 'You introduce clients or projects, we deliver excellence, and both firms grow revenue and reputation.',
-              },
-              {
-                step: '05',
-                title: 'Ongoing Support',
-                description: 'Dedicated partnership manager, regular check-ins, performance reviews, and continuous optimization.',
-              },
-            ].map((item, index) => (
-              <FadeIn key={index} delay={index * 80}>
-                <div className="flex gap-6">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/15 ring-1 ring-primary/20">
-                    <span className="text-sm font-bold text-primary">{item.step}</span>
-                  </div>
-                  <div className="flex-1 pt-1">
-                    <h3 className="font-bold text-foreground text-lg">{item.title}</h3>
-                    <p className="mt-1 text-sm text-foreground/70">{item.description}</p>
-                  </div>
+                <div className="mt-auto flex flex-col gap-1 border-t pt-5" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                  <p className="font-mono text-[12px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                    Result
+                  </p>
+                  <p className="text-[15px] leading-relaxed text-white">{story.result}</p>
                 </div>
-              </FadeIn>
-            ))}
-          </div>
+              </div>
+            </Reveal>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* What We'll Ask */}
-      <section className="relative py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              What We Look For in Partners
-            </h2>
-            <p className="mx-auto max-w-2xl text-foreground/60 text-lg">
-              We're selective about partnerships to ensure mutual success and alignment.
-            </p>
-          </FadeIn>
+      <Section tone="white" kicker="Process" title="How the Partnership Works">
+        <Steps
+          dark={false}
+          items={[
+            {
+              title: 'Initial Discovery',
+              description: 'We learn about your firm, client base, and service gaps. You understand our capabilities and partnership options.',
+            },
+            {
+              title: 'Define the Model',
+              description: 'Together we choose the right partnership structure—referral, co-delivery, embedded team, or strategic alliance.',
+            },
+            {
+              title: 'Formalize Terms',
+              description: 'We establish SLAs, pricing, commission structures, and operating procedures in a clear partnership agreement.',
+            },
+            {
+              title: 'Launch & Grow',
+              description: 'You introduce clients or projects, we deliver excellence, and both firms grow revenue and reputation.',
+            },
+            {
+              title: 'Ongoing Support',
+              description: 'Dedicated partnership manager, regular check-ins, performance reviews, and continuous optimization.',
+            },
+          ]}
+        />
+      </Section>
 
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                icon: Users,
-                title: 'Client-Centric Culture',
-                description: 'Firms that prioritize client success and long-term relationships over short-term revenue.',
-              },
-              {
-                icon: Handshake,
-                title: 'Professionalism',
-                description: 'Credible, professional consulting practices with established client bases and track records.',
-              },
-              {
-                icon: TrendingUp,
-                title: 'Growth Mindset',
-                description: 'Partners ready to invest in expanding service offerings and exploring new revenue streams.',
-              },
-              {
-                icon: Lock,
-                title: 'Trust & Transparency',
-                description: 'Open communication, clear expectations, and a commitment to honest partnership discussions.',
-              },
-              {
-                icon: Code,
-                title: 'Technical Compatibility',
-                description: 'Understanding that software projects require proper timelines, budgets, and realistic scoping.',
-              },
-              {
-                icon: Brain,
-                title: 'Strategic Alignment',
-                description: "Partners whose service offerings and client base complement Syntecho's capabilities.",
-              },
-            ].map((item, index) => (
-              <FadeIn key={index} delay={index * 80}>
-                <div className="flex flex-col rounded-xl border border-border/30 bg-card/50 p-6">
-                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/15 ring-1 ring-primary/20">
-                    <item.icon className="h-5 w-5 text-primary" />
-                  </div>
-                  <h3 className="font-bold text-foreground">{item.title}</h3>
-                  <p className="mt-2 flex-1 text-sm text-foreground/70">{item.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section
+        tone="paper"
+        kicker="Fit"
+        title="What We Look For in Partners"
+        lead="We're selective about partnerships to ensure mutual success and alignment."
+      >
+        <FeatureGrid
+          items={[
+            {
+              title: 'Client-Centric Culture',
+              description: 'Firms that prioritize client success and long-term relationships over short-term revenue.',
+            },
+            {
+              title: 'Professionalism',
+              description: 'Credible, professional consulting practices with established client bases and track records.',
+            },
+            {
+              title: 'Growth Mindset',
+              description: 'Partners ready to invest in expanding service offerings and exploring new revenue streams.',
+            },
+            {
+              title: 'Trust & Transparency',
+              description: 'Open communication, clear expectations, and a commitment to honest partnership discussions.',
+            },
+            {
+              title: 'Technical Compatibility',
+              description: 'Understanding that software projects require proper timelines, budgets, and realistic scoping.',
+            },
+            {
+              title: 'Strategic Alignment',
+              description: "Partners whose service offerings and client base complement Syntecho's capabilities.",
+            },
+          ]}
+        />
+      </Section>
 
-      {/* FAQ */}
-      <section className="relative py-24">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-              Partnership FAQ
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-4">
-            {[
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Partnership FAQ</h2>
+          </Reveal>
+          <FaqList
+            schema={false}
+            items={[
               {
                 q: 'How quickly can we start a partnership?',
                 a: 'Once we\'ve discussed the model and signed an agreement, we can begin within 1-2 weeks. For referral models, it\'s immediate.',
@@ -466,56 +333,17 @@ export default function ForConsultingFirmsPage() {
                 q: 'Can we start with one model and switch later?',
                 a: 'Absolutely. As your firm grows, we can evolve the partnership to a model that better fits your scale and capacity.',
               },
-            ].map((faq, index) => (
-              <FadeIn key={index} delay={index * 50}>
-                <details className="group rounded-lg border border-border/30 bg-card/50 p-6 transition-all hover:border-primary/30">
-                  <summary className="flex cursor-pointer items-center justify-between font-semibold text-foreground">
-                    {faq.q}
-                    <ArrowRight className="h-4 w-4 transition-transform group-open:rotate-90" />
-                  </summary>
-                  <p className="mt-4 text-sm text-foreground/70">{faq.a}</p>
-                </details>
-              </FadeIn>
-            ))}
-          </div>
+            ]}
+          />
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <div className="rounded-2xl border border-primary/30 bg-card/50 p-12 backdrop-blur-sm">
-              <Briefcase className="h-8 w-8 mx-auto mb-4 text-primary" />
-              <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance mb-4">
-                Ready to Explore Partnerships?
-              </h2>
-              <p className="mx-auto max-w-xl leading-relaxed text-muted-foreground mb-8">
-                Let's have a conversation about how Syntecho can help your firm expand service offerings,
-                deepen client relationships, and drive revenue growth.
-              </p>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Link
-                  href="/contact?type=partnership"
-                  className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-primary to-accent/80 px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30"
-                >
-                  Start a Conversation <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </Link>
-                <Link
-                  href="/tools/ai-readiness-assessment"
-                  className="inline-flex items-center gap-2 rounded-xl border border-border/50 px-7 py-3.5 text-sm font-semibold text-foreground transition-all hover:bg-card/50"
-                >
-                  Get More Information <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to Explore Partnerships?"
+        text="Let's have a conversation about how Syntecho can help your firm expand service offerings, deepen client relationships, and drive revenue growth."
+        action={<CtaLink href="/contact?type=partnership">Start a Conversation</CtaLink>}
+        secondary={{ label: 'Get More Information', href: '/tools/ai-readiness-assessment' }}
+      />
     </>
   )
 }

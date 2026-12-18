@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
-import { CheckCircle2, Database, Cog, BarChart3, Users, Zap, ArrowRight, Layers, FileText, HeartHandshake } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -21,37 +21,31 @@ export const metadata: Metadata = {
 const phases = [
   {
     step: '01',
-    icon: FileText,
     title: 'Discovery & Planning',
     description: 'We audit your current processes, define requirements, map data flows, and design the implementation roadmap. No surprises — just a clear plan before a single line of code is written.',
   },
   {
     step: '02',
-    icon: Cog,
     title: 'Configuration & Customization',
     description: 'We configure your ERP platform to match your workflows, build custom modules where needed, and set up integrations with existing tools in your stack.',
   },
   {
     step: '03',
-    icon: Database,
     title: 'Data Migration',
     description: 'We extract, clean, transform, and load your historical data from legacy systems. Validation checks ensure data integrity before anything goes live.',
   },
   {
     step: '04',
-    icon: Users,
     title: 'Training & Change Management',
     description: 'We train your team on the new system and provide documentation, so adoption is smooth and your staff feels confident on day one.',
   },
   {
     step: '05',
-    icon: Zap,
     title: 'Go-Live & Stabilization',
     description: 'We manage the cutover with a staged rollout plan, monitor performance in real time, and resolve issues immediately during the critical go-live period.',
   },
   {
     step: '06',
-    icon: HeartHandshake,
     title: 'Post-Launch Support',
     description: 'We provide managed support, performance tuning, and ongoing optimization after launch. SLA-backed response times keep your ERP running smoothly.',
   },
@@ -123,164 +117,72 @@ export default function ERPImplementationServices() {
       />
 
       {/* Implementation Phases */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Process</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              How We Implement Your ERP
-            </h2>
-            <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-              A structured six-phase approach that eliminates guesswork and keeps your project on time, on budget, and on scope.
-            </p>
-          </FadeIn>
-
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {phases.map((phase, idx) => {
-              const Icon = phase.icon
-              return (
-                <FadeIn key={phase.title} delay={idx * 60}>
-                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 h-full hover:border-primary/30 transition-all">
-                    <div className="flex items-center gap-3 mb-4">
-                      <span className="text-xs font-bold text-primary/60">{phase.step}</span>
-                      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10">
-                        <Icon className="h-4 w-4 text-primary" />
-                      </div>
-                    </div>
-                    <h3 className="font-bold text-foreground mb-2">{phase.title}</h3>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{phase.description}</p>
-                  </div>
-                </FadeIn>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <Section
+        tone="dark"
+        kicker="Our Process"
+        title="How We Implement Your ERP"
+        lead="A structured six-phase approach that eliminates guesswork and keeps your project on time, on budget, and on scope."
+      >
+        <Reveal from="up" stagger={0.08} as="ol" className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          {phases.map((phase) => (
+            <li key={phase.title} data-reveal-item className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+              <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                {phase.step}
+              </span>
+              <h3 className="rd-h3 text-white">{phase.title}</h3>
+              <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
+                {phase.description}
+              </p>
+            </li>
+          ))}
+        </Reveal>
+      </Section>
 
       {/* Platforms */}
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Platforms</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">ERP Platforms We Implement</h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {platforms.map((p, idx) => (
-              <FadeIn key={p.name} delay={idx * 60}>
-                <div className="rounded-xl border border-border/50 bg-background/50 p-6 text-center">
-                  <div className="text-xl font-bold text-primary mb-2">{p.name}</div>
-                  <p className="text-sm text-muted-foreground">{p.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" kicker="Platforms" title="ERP Platforms We Implement">
+        <FeatureGrid cols={4} items={platforms.map((p) => ({ title: p.name, description: p.description }))} />
+      </Section>
 
       {/* Benefits */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Outcomes</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">What a Successful ERP Implementation Delivers</h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-4 md:grid-cols-2">
-            {benefits.map((b, idx) => (
-              <FadeIn key={b} delay={idx * 50}>
-                <div className="flex gap-3">
-                  <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{b}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Outcomes" title="What a Successful ERP Implementation Delivers">
+        <CheckList items={benefits} />
+      </Section>
 
       {/* FAQ */}
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQ</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Frequently Asked Questions</h2>
-          </FadeIn>
-          <div className="mt-12 space-y-4">
-            {faqs.map((faq, idx) => (
-              <FadeIn key={faq.question} delay={idx * 50}>
-                <details className="group rounded-xl border border-border/50 bg-background/50 p-6 cursor-pointer hover:border-primary/30 transition-colors">
-                  <summary className="flex items-center justify-between font-semibold text-foreground">
-                    {faq.question}
-                    <span className="ml-4 shrink-0 transition-transform group-open:rotate-180">
-                      <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                      </svg>
-                    </span>
-                  </summary>
-                  <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{faq.answer}</p>
-                </details>
-              </FadeIn>
-            ))}
-          </div>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
         </div>
       </section>
 
       {/* Related */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Related Services</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">More ERP & Integration Services</h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {[
-              { title: 'ERP Consulting Services', href: '/services/erp-consulting-services' },
-              { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
-              { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
-              { title: 'ERP Software Development', href: '/erp-software-development' },
-              { title: 'API Integration Services', href: '/services/api-integration-services' },
-              { title: 'Custom Software Development', href: '/services/custom-software-development-services' },
-            ].map((s, idx) => (
-              <FadeIn key={s.title} delay={idx * 40}>
-                <Link href={s.href} className="group flex items-center justify-between rounded-xl border border-border/50 bg-background/50 p-5 hover:border-primary/50 hover:bg-primary/5 transition-all">
-                  <span className="font-medium text-foreground group-hover:text-primary transition-colors">{s.title}</span>
-                  <ArrowRight className="h-4 w-4 text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
-                </Link>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Related Services" title="More ERP & Integration Services">
+        <FeatureGrid
+          items={[
+            { title: 'ERP Consulting Services', href: '/services/erp-consulting-services' },
+            { title: 'Odoo Consulting', href: '/services/odoo-consulting' },
+            { title: 'Odoo Integration Services', href: '/services/odoo-integration-services' },
+            { title: 'ERP Software Development', href: '/erp-software-development' },
+            { title: 'API Integration Services', href: '/services/api-integration-services' },
+            { title: 'Custom Software Development', href: '/services/custom-software-development-services' },
+          ]}
+        />
+      </Section>
 
       {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to Implement Your ERP?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted-foreground">
-              Every implementation starts with a free discovery session. We&apos;ll scope the project, identify risks, and give you a clear timeline and cost estimate.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Start Your ERP Project <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/services/erp-consulting-services"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Explore ERP Consulting
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to Implement Your ERP?"
+        text={<>Every implementation starts with a free discovery session. We&apos;ll scope the project, identify risks, and give you a clear timeline and cost estimate.</>}
+        action={<CtaLink href="/contact">Start Your ERP Project</CtaLink>}
+        secondary={{ label: 'Explore ERP Consulting', href: '/services/erp-consulting-services' }}
+      />
     </>
   )
 }

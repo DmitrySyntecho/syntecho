@@ -60,7 +60,7 @@ export function HeadingGuard() {
     let t2 = 0
     const start = () => {
       const idle = (cb: () => void) =>
-        'requestIdleCallback' in window ? window.requestIdleCallback(cb, { timeout: 800 }) : window.setTimeout(cb, 300)
+        'requestIdleCallback' in window ? window.requestIdleCallback(cb, { timeout: 800 }) : (window as Window).setTimeout(cb, 300)
       idle(() => {
         run()
         t1 = window.setTimeout(run, 600)

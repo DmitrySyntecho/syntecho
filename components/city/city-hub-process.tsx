@@ -1,7 +1,7 @@
 import { Section, Steps } from '@/components/redesign/kit/blocks'
 
 export interface CityHubProcessStep {
-  number: string
+  number?: string
   title: string
   description: string
 }

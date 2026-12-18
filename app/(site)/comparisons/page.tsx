@@ -1,6 +1,9 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { IconTile, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -30,37 +33,35 @@ const comparisons = [
 
 export default function ComparisonsPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      <section className="py-24 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Product Comparisons</h1>
-          <p className="text-xl text-foreground/70 mb-12">
-            Compare different solutions to understand which is best for your business needs.
-          </p>
+    <main>
+      <PageHero
+        title="Product Comparisons"
+        description="Compare different solutions to understand which is best for your business needs."
+        scene="compare"
+      />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {comparisons.map((comp, i) => (
-              <div key={i} className="p-6 rounded-lg border border-border hover:border-primary transition-all">
-                <h2 className="text-xl font-bold mb-3">{comp.title}</h2>
-                <p className="text-foreground/60 mb-4">{comp.description}</p>
-                <Link href={comp.href} className="inline-flex items-center gap-2 text-primary font-semibold">
-                  Read Comparison <ArrowRight size={16} />
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {comparisons.map((comp, i) => (
+            <Reveal key={i} from={i % 3 === 0 ? 'left' : i % 3 === 2 ? 'right' : 'up'}>
+              <div className="rd-card rd-card-light flex h-full flex-col gap-4 p-6">
+                <IconTile size={56} title={comp.title} text={comp.description} />
+                <h2 className="rd-h3">{comp.title}</h2>
+                <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>{comp.description}</p>
+                <Link href={comp.href} className="mt-auto inline-flex items-center gap-2 text-[15px] font-medium" style={{ color: 'var(--rd-accent)' }}>
+                  Read Comparison <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
-            ))}
-          </div>
-
-          <div className="mt-16 p-8 rounded-lg bg-primary/5 border border-primary/20 text-center">
-            <h2 className="text-2xl font-bold mb-4">Not sure which is right for you?</h2>
-            <p className="text-foreground/70 mb-6 max-w-2xl mx-auto">
-              Our team can help you evaluate different approaches and recommend the best solution for your specific needs and constraints.
-            </p>
-            <Link href="/contact" className="inline-block px-6 py-3 bg-primary text-primary-foreground rounded font-bold hover:bg-primary/90 transition-all">
-              Contact Us for a Consultation
-            </Link>
-          </div>
+            </Reveal>
+          ))}
         </div>
       </section>
+
+      <CtaBand
+        title="Not sure which is right for you?"
+        text="Our team can help you evaluate different approaches and recommend the best solution for your specific needs and constraints."
+        action={<CtaLink href="/contact">Contact Us for a Consultation</CtaLink>}
+      />
     </main>
   )
 }

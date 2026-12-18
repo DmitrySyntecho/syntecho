@@ -12,38 +12,42 @@ export function TeamCertifications({ certificates, memberName }: TeamCertificati
   if (!visibleCertificates.length) return null
 
   return (
-    <details className="group relative mt-4 w-fit">
-      <summary className="flex w-fit cursor-pointer list-none items-center gap-2 rounded-full bg-primary/8 px-3.5 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary/12 focus:bg-primary/12 focus:outline-none">
-        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/12">
-          <Award className="h-4 w-4 text-primary" />
+    <details className="group relative mt-1 w-fit">
+      <summary
+        className="flex w-fit cursor-pointer list-none items-center gap-2 rounded-full py-1.5 pl-1.5 pr-3.5 text-[14px] font-medium transition-colors hover:bg-[#f1ecff] focus:outline-none focus-visible:bg-[#f1ecff]"
+        style={{ background: 'var(--rd-paper)', color: 'var(--rd-text)' }}
+      >
+        <span className="flex h-7 w-7 items-center justify-center rounded-full" style={{ background: 'var(--rd-ink)' }}>
+          <Award className="h-3.5 w-3.5" style={{ color: 'var(--rd-accent-soft)' }} />
         </span>
         <span>
           {visibleCertificates.length} {visibleCertificates.length === 1 ? 'Certification' : 'Certifications'}
         </span>
-        <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
+        <ChevronDown className="h-4 w-4 transition-transform duration-300 group-open:rotate-180" style={{ color: 'var(--rd-text-3)' }} />
       </summary>
 
-      <div className="pointer-events-none absolute left-full top-1/2 z-30 ml-3 w-[min(18rem,calc(100vw-6rem))] -translate-y-1/2 translate-x-2 opacity-0 transition-all duration-150 group-open:pointer-events-auto group-open:translate-x-0 group-open:opacity-100">
-        <div className="max-h-72 space-y-2 overflow-y-auto rounded-[1.1rem] bg-card/94 p-2 shadow-[0_24px_50px_-32px_rgba(15,23,42,0.45)] supports-[backdrop-filter]:backdrop-blur-md">
+      <div className="pointer-events-none absolute left-0 top-full z-30 mt-2 w-[min(18rem,calc(100vw-5rem))] translate-y-1 opacity-0 transition-all duration-200 group-open:pointer-events-auto group-open:translate-y-0 group-open:opacity-100">
+        <div
+          className="max-h-72 space-y-1.5 overflow-y-auto rounded-[16px] bg-white p-2"
+          style={{ boxShadow: '0 0 0 1px var(--rd-line), 0 24px 50px -28px rgba(45,22,110,0.4)' }}
+        >
           {visibleCertificates.map((certificate) => (
             <a
               key={`${memberName}-${certificate.provider}-${certificate.name}`}
               href={certificate.image}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-start justify-between gap-3 rounded-[0.9rem] bg-background/88 px-3 py-2.5 text-left shadow-[0_10px_24px_-20px_rgba(15,23,42,0.35)] transition-colors hover:bg-primary/5"
+              className="group/cert flex items-start justify-between gap-3 rounded-[12px] px-3 py-2.5 text-left transition-colors hover:bg-[#f7f4ff]"
             >
               <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-primary">
-                    {certificate.tag ?? certificate.provider}
-                  </span>
-                </div>
-                <p className="mt-2 text-sm font-medium leading-relaxed text-foreground">
+                <span className="font-mono text-[11px]" style={{ color: 'var(--rd-accent)' }}>
+                  {certificate.tag ?? certificate.provider}
+                </span>
+                <p className="mt-1 text-[14px] leading-relaxed" style={{ color: 'var(--rd-text)' }}>
                   {certificate.name}
                 </p>
               </div>
-              <ExternalLink className="mt-0.5 h-4 w-4 shrink-0 text-foreground/35 transition-colors" />
+              <ExternalLink className="mt-0.5 h-4 w-4 shrink-0 transition-colors group-hover/cert:text-[color:var(--rd-accent)]" style={{ color: 'var(--rd-text-3)' }} />
             </a>
           ))}
         </div>

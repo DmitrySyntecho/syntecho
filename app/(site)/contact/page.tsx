@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
-import { Phone, MapPin, Clock, ChevronDown } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Phone, MapPin, Clock } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 import { ContactForm } from '@/components/contact-form'
 import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 
@@ -34,144 +36,105 @@ const faqs = [
 export default function ContactPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20 lg:pt-44 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div className="absolute top-20 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-primary/10 blur-[160px]" />
-          <div className="vignette absolute inset-0" />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6 text-center">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Get in Touch</span>
-            <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight text-foreground md:text-5xl lg:text-6xl text-balance">
-              Contact Our Software Development Experts
-            </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Tell us about your project and we&apos;ll come back with a clear plan — no sales pitch, just a real conversation.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHero
+        kicker="Get in Touch"
+        title="Contact Our Software Development Experts"
+        description="Tell us about your project and we'll come back with a clear plan — no sales pitch, just a real conversation."
+        scene="contact"
+      />
 
-      {/* Form + Info */}
-      <section className="relative pb-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-3 lg:gap-16">
+      <section className="rd rd-paper py-20 md:py-24">
+        <div className="rd-container grid gap-10 lg:grid-cols-3 lg:gap-12">
+          <Reveal from="left" className="lg:col-span-2">
+            <ContactForm variant="full" />
+          </Reveal>
 
-            {/* Contact Form */}
-            <div className="lg:col-span-2">
-              <FadeIn>
-                <ContactForm variant="full" />
-              </FadeIn>
-            </div>
-
-            {/* Contact Info */}
-            <div className="space-y-6">
-              <FadeIn delay={100}>
-                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-                  <h2 className="mb-5 text-lg font-semibold text-slate-900">Contact details</h2>
-                  <div className="space-y-5">
-                    <div className="flex items-start gap-3">
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                        <Phone className="h-4 w-4" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-medium text-slate-700">Phone</p>
-                        <a
-                          href={PHONE_TEL}
-                          suppressHydrationWarning
-                          className="text-sm text-slate-600 transition-colors hover:text-violet-600"
-                        >
-                          <span suppressHydrationWarning>{PHONE_DISPLAY}</span>
-                        </a>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                        <MapPin className="h-4 w-4" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-medium text-slate-700">Office</p>
-                        <a
-                          href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-sm text-slate-600 transition-colors hover:text-violet-600"
-                        >
-                          700 S. Rosemary Ave, Suite 204<br />
-                          West Palm Beach, FL, US
-                        </a>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
-                        <Clock className="h-4 w-4" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-medium text-slate-700">Response time</p>
-                        <p className="text-sm text-slate-600">Within 24 hours</p>
-                      </div>
-                    </div>
+          <Reveal from="right" className="flex flex-col gap-4">
+            <div className="rounded-[24px] bg-white p-6 md:p-7" style={{ boxShadow: '0 0 0 1px var(--rd-line)' }}>
+              <h2 className="rd-h3 mb-6">Contact details</h2>
+              <dl className="flex flex-col">
+                <div className="flex items-start gap-4 border-b pb-5" style={{ borderColor: 'var(--rd-line)' }}>
+                  <Phone className="mt-1 h-4 w-4 flex-none" style={{ color: 'var(--rd-accent)' }} />
+                  <div className="flex flex-col gap-1">
+                    <dt className="font-mono text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
+                      Phone
+                    </dt>
+                    <dd>
+                      <a
+                        href={PHONE_TEL}
+                        suppressHydrationWarning
+                        className="text-[15px] transition-colors hover:text-[color:var(--rd-accent)]"
+                        style={{ color: 'var(--rd-text)' }}
+                      >
+                        <span suppressHydrationWarning>{PHONE_DISPLAY}</span>
+                      </a>
+                    </dd>
                   </div>
                 </div>
-              </FadeIn>
 
-              {/* Map embed */}
-              <FadeIn delay={150}>
-                <div className="overflow-hidden rounded-2xl border border-slate-200">
-                  <iframe
-                    title="Syntecho office location"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3563.5!2d-80.0534!3d26.7153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s700+S+Rosemary+Ave%2C+West+Palm+Beach%2C+FL+33401!5e0!3m2!1sen!2sus!4v1"
-                    width="100%"
-                    height="220"
-                    style={{ border: 0 }}
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                  />
+                <div className="flex items-start gap-4 border-b py-5" style={{ borderColor: 'var(--rd-line)' }}>
+                  <MapPin className="mt-1 h-4 w-4 flex-none" style={{ color: 'var(--rd-accent)' }} />
+                  <div className="flex flex-col gap-1">
+                    <dt className="font-mono text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
+                      Office
+                    </dt>
+                    <dd>
+                      <a
+                        href="https://maps.google.com/?q=700+S+Rosemary+Ave+Suite+204+West+Palm+Beach+FL+33401"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[15px] leading-snug transition-colors hover:text-[color:var(--rd-accent)]"
+                        style={{ color: 'var(--rd-text)' }}
+                      >
+                        700 S. Rosemary Ave, Suite 204<br />
+                        West Palm Beach, FL, US
+                      </a>
+                    </dd>
+                  </div>
                 </div>
-              </FadeIn>
+
+                <div className="flex items-start gap-4 pt-5">
+                  <Clock className="mt-1 h-4 w-4 flex-none" style={{ color: 'var(--rd-accent)' }} />
+                  <div className="flex flex-col gap-1">
+                    <dt className="font-mono text-[12px]" style={{ color: 'var(--rd-text-3)' }}>
+                      Response time
+                    </dt>
+                    <dd className="text-[15px]" style={{ color: 'var(--rd-text)' }}>
+                      Within 24 hours
+                    </dd>
+                  </div>
+                </div>
+              </dl>
             </div>
-          </div>
+
+            <div className="overflow-hidden rounded-[24px]" style={{ boxShadow: '0 0 0 1px var(--rd-line)' }}>
+              <iframe
+                title="Syntecho office location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3563.5!2d-80.0534!3d26.7153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s700+S+Rosemary+Ave%2C+West+Palm+Beach%2C+FL+33401!5e0!3m2!1sen!2sus!4v1"
+                width="100%"
+                height="220"
+                style={{ border: 0, display: 'block' }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </Reveal>
         </div>
       </section>
 
-      {/* FAQ */}
-      <FAQAccordion faqs={faqs} />
-    </>
-  )
-}
-
-function FAQAccordion({ faqs }: { faqs: Array<{ question: string; answer: string }> }) {
-  return (
-    <section className="py-20 bg-slate-50">
-      <div className="mx-auto max-w-3xl px-6">
-        <div className="text-center mb-10">
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQs</span>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900">Common questions</h2>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQs
+            </span>
+            <h2 className="rd-h2">Common questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((f) => ({ q: f.question, a: f.answer }))} />
         </div>
-        <FAQList faqs={faqs} />
-      </div>
-    </section>
-  )
-}
-
-// Server-compatible FAQ — no useState needed
-function FAQList({ faqs }: { faqs: Array<{ question: string; answer: string }> }) {
-  return (
-    <div className="space-y-3">
-      {faqs.map((faq, i) => (
-        <details key={i} className="group rounded-xl border border-slate-200 bg-white">
-          <summary className="flex cursor-pointer list-none items-center justify-between px-6 py-4">
-            <span className="text-sm font-semibold text-slate-900">{faq.question}</span>
-            <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
-          </summary>
-          <p className="px-6 pb-4 text-sm leading-relaxed text-slate-600">{faq.answer}</p>
-        </details>
-      ))}
-    </div>
+      </section>
+    </>
   )
 }

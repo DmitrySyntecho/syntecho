@@ -29,28 +29,33 @@ export function EstimatorModal({ isOpen, onClose }: EstimatorModalProps) {
   if (!isOpen) return null
 
   return (
-    <div className="fixed inset-0 z-50">
+    <div className="rd fixed inset-0 z-50">
       {/* Backdrop */}
       <div 
-        className="absolute inset-0 bg-background/80 backdrop-blur-sm animate-in fade-in duration-200"
+        className="rd-modal-backdrop absolute inset-0"
         onClick={onClose}
         aria-hidden="true"
       />
 
       {/* Modal Panel - Slide in from right on desktop, bottom on mobile */}
-      <div className="absolute inset-y-0 right-0 w-full md:max-w-2xl bg-background border-l border-border shadow-2xl animate-in slide-in-from-right duration-300 md:duration-300 overflow-hidden flex flex-col">
+      <div
+        className="absolute inset-y-0 right-0 flex w-full flex-col overflow-hidden animate-in slide-in-from-right duration-300 md:max-w-2xl"
+        style={{ background: 'var(--rd-paper)', boxShadow: '0 0 0 1px rgba(13,11,26,0.06), 0 40px 100px -30px rgba(13,11,26,0.6)' }}
+      >
         {/* Header */}
-        <div className="flex items-center justify-between p-4 border-b border-border/50 bg-background/95 backdrop-blur-sm">
+        <div className="flex items-center justify-between gap-4 border-b bg-white px-6 py-5" style={{ borderColor: 'var(--rd-line)' }}>
           <div>
-            <h2 className="text-lg font-semibold text-foreground">Project Cost Estimator</h2>
-            <p className="text-sm text-foreground/60">Get your instant estimate</p>
+            <h2 className="text-[19px] font-medium tracking-[-0.01em]" style={{ color: 'var(--rd-text)' }}>Project Cost Estimator</h2>
+            <p className="text-[14px]" style={{ color: 'var(--rd-text-3)' }}>Get your instant estimate</p>
           </div>
           <button
+            type="button"
             onClick={onClose}
-            className="p-2 rounded-lg text-foreground/60 hover:text-foreground hover:bg-foreground/5 transition-colors"
+            className="grid h-10 w-10 flex-none place-items-center rounded-full transition-colors hover:bg-[color:var(--rd-line)]"
+            style={{ background: 'var(--rd-paper)', color: 'var(--rd-text)' }}
             aria-label="Close estimator"
           >
-            <X size={20} />
+            <X size={18} />
           </button>
         </div>
 

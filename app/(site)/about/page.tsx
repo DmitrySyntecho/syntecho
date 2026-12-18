@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
-import { ArrowRight, Target, Zap, Users, Shield, CheckCircle2 } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Target, Zap, Users, Shield } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, Split, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -48,164 +48,67 @@ const stats = [
 export default function AboutPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div
-            className="absolute inset-0"
-            style={{
-              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
-            }}
-          />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
-            {/* Left */}
-            <div className="flex flex-col gap-5">
-              <FadeIn>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">About Syntecho</span>
-              </FadeIn>
-              <FadeIn delay={100}>
-                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  About Syntecho: Engineering Business Growth
-                </h1>
-              </FadeIn>
-              <FadeIn delay={180}>
-                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                  We engineer the systems that power growing businesses — from initial architecture through production deployment and ongoing support. Custom software, AI automation, and platform integrations built to last.
-                </p>
-              </FadeIn>
-              <FadeIn delay={250}>
-                <ul className="space-y-2.5">
-                  {[
-                    'Custom software built for your exact business processes',
-                    'AI automation that eliminates manual, repetitive work',
-                    'ERP & CRM integrations that unify your operations',
-                    'Full code ownership — no vendor lock-in, ever',
-                  ].map((item) => (
-                    <li key={item} className="flex items-center gap-2.5 text-sm text-foreground/70">
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-              <FadeIn delay={330}>
-                <div className="pt-2 flex flex-wrap gap-4">
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-                  >
-                    Start a Conversation <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <Link
-                    href="/work"
-                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-                  >
-                    View Our Work
-                  </Link>
-                </div>
-              </FadeIn>
-            </div>
+      <PageHero
+        kicker="About Syntecho"
+        title="About Syntecho: Engineering Business Growth"
+        description="We engineer the systems that power growing businesses — from initial architecture through production deployment and ongoing support. Custom software, AI automation, and platform integrations built to last."
+        bullets={[
+          'Custom software built for your exact business processes',
+          'AI automation that eliminates manual, repetitive work',
+          'ERP & CRM integrations that unify your operations',
+          'Full code ownership — no vendor lock-in, ever',
+        ]}
+        cta={{ label: 'Start a Conversation', href: '/contact' }}
+        secondary={{ label: 'View Our Work', href: '/work' }}
+        scene="about"
+      />
 
-            {/* Right: Stats */}
-            <FadeIn delay={200} className="hidden lg:grid grid-cols-2 gap-4">
-              {stats.map((s) => (
-                <div key={s.label} className="rounded-xl border border-border/50 bg-card/60 p-6 backdrop-blur-sm">
-                  <div className="gradient-text-bright text-3xl font-bold">{s.value}</div>
-                  <div className="mt-1 text-sm font-semibold text-foreground">{s.label}</div>
+      <Split
+        tone="white"
+        kicker="Our Approach"
+        title="We build systems, not just software"
+        media={
+          <div className="grid grid-cols-2 gap-4">
+            {stats.map((stat) => (
+              <div key={stat.label} className="rd-card rd-card-light flex flex-col gap-2 p-6">
+                <div className="text-[36px] font-medium leading-none tracking-[-0.03em] md:text-[44px]" style={{ color: 'var(--rd-accent)' }}>
+                  {stat.value}
                 </div>
-              ))}
-            </FadeIn>
-          </div>
-        </div>
-      </section>
-
-      {/* Mission */}
-      <section className="section-light py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-            <div>
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Approach</span>
-              <h2 className="mt-4 text-3xl font-bold leading-tight md:text-4xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
-                We build systems, not just software
-              </h2>
-              <p className="mt-4 leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-                Most development shops deliver code. We deliver outcomes. That means understanding
-                your business operations first, then architecting technology that eliminates bottlenecks,
-                connects your tools, and automates the work your team shouldn&apos;t be doing manually.
-              </p>
-              <p className="mt-4 leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
-                Whether you&apos;re running on Odoo, Salesforce, HubSpot, or a patchwork of spreadsheets,
-                we meet you where you are and build toward where you&apos;re going.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-2 gap-5">
-              {stats.map((stat) => (
-                <div key={stat.label} className="card-light rounded-2xl border p-6 text-center" style={{ backgroundColor: 'oklch(1 0 0)', borderColor: 'oklch(0.9 0.01 285)' }}>
-                  <div className="text-3xl font-bold text-primary">{stat.value}</div>
-                  <div className="mt-2 text-sm font-medium" style={{ color: 'oklch(0.45 0.02 285)' }}>{stat.label}</div>
+                <div className="text-[14px]" style={{ color: 'var(--rd-text-3)' }}>
+                  {stat.label}
                 </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Values */}
-      <section className="py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="text-center">
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">What We Stand For</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Principles that guide every engagement
-            </h2>
-          </div>
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {values.map((value) => (
-              <div key={value.title} className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                <div
-                  className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl"
-                  style={{ backgroundColor: `${value.color.replace(')', ' / 0.15)')}` }}
-                >
-                  <value.icon className="h-5 w-5" style={{ color: value.color }} />
-                </div>
-                <h3 className="text-base font-semibold text-foreground">{value.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-foreground/60">{value.description}</p>
               </div>
             ))}
           </div>
-        </div>
-      </section>
+        }
+        flip
+      >
+        <p>
+          Most development shops deliver code. We deliver outcomes. That means understanding
+          your business operations first, then architecting technology that eliminates bottlenecks,
+          connects your tools, and automates the work your team shouldn&apos;t be doing manually.
+        </p>
+        <p>
+          Whether you&apos;re running on Odoo, Salesforce, HubSpot, or a patchwork of spreadsheets,
+          we meet you where you are and build toward where you&apos;re going.
+        </p>
+      </Split>
 
-      {/* CTA */}
-      <section className="section-light py-24">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="text-3xl font-bold md:text-4xl text-balance" style={{ color: 'oklch(0.15 0.02 285)' }}>
-            Ready to build something real?
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl leading-relaxed" style={{ color: 'oklch(0.4 0.02 285)' }}>
+      <Section tone="paper" kicker="What We Stand For" title="Principles that guide every engagement">
+        <FeatureGrid cols={4} items={values.map((value) => ({ title: value.title, description: value.description }))} />
+      </Section>
+
+      <CtaBand
+        title="Ready to build something real?"
+        text={
+          <>
             Tell us about your systems and we&apos;ll come back with a clear plan --
             no sales pitch, just an engineering conversation.
-          </p>
-          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Link
-              href="/tools/ai-readiness-assessment"
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-            >
-              Get an Assessment <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="/contact"
-              className="text-sm font-medium underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary" style={{ color: 'oklch(0.3 0.02 285)' }}
-            >
-              Book a Call
-            </Link>
-          </div>
-        </div>
-      </section>
+          </>
+        }
+        action={<CtaLink href="/tools/ai-readiness-assessment">Get an Assessment</CtaLink>}
+        secondary={{ label: 'Book a Call', href: '/contact' }}
+      />
     </>
   )
 }

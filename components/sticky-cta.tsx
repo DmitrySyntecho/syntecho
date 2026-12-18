@@ -27,27 +27,30 @@ export function StickyCTA() {
         visible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
       )}
     >
-      <div className="border-t border-border/50 bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
-          <p className="hidden text-sm font-medium text-foreground/70 sm:block">
+      <div className="rd border-t backdrop-blur-md" style={{ background: 'rgba(13,11,26,0.92)', borderColor: 'var(--rd-line-dark)' }}>
+        <div className="rd-container flex items-center justify-between py-3">
+          <p className="hidden text-[14px] sm:block" style={{ color: 'var(--rd-on-dark-2)' }}>
             Ready to fix your systems? Get a free assessment.
           </p>
           <div className="flex flex-1 items-center justify-end gap-3">
             <Link
               href="/contact"
-              className="text-sm font-medium text-foreground/60 transition-colors hover:text-foreground"
+              className="text-[14px] font-medium transition-colors hover:text-white"
+              style={{ color: 'var(--rd-on-dark-2)' }}
             >
               Book a Call
             </Link>
             <Link
               href="/tools/ai-readiness-assessment"
-              className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90"
+              className="rd-btn rd-btn-primary rd-btn-sm"
             >
               Get an Assessment <ArrowRight className="h-3.5 w-3.5" />
             </Link>
             <button
+              type="button"
               onClick={() => setDismissed(true)}
-              className="ml-1 rounded-md p-1.5 text-foreground/40 transition-colors hover:text-foreground/70"
+              className="ml-1 grid h-9 w-9 place-items-center rounded-full transition-colors hover:text-white"
+              style={{ color: 'var(--rd-on-dark-3)' }}
               aria-label="Dismiss"
             >
               <X className="h-4 w-4" />

@@ -2,6 +2,9 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowRight } from 'lucide-react';
 import { CityServiceHero } from '@/components/city/city-service-hero';
+import { Section, Split, CheckList, FeatureGrid } from '@/components/redesign/kit/blocks';
+import { FaqList } from '@/components/redesign/kit/faq';
+import { Reveal } from '@/components/redesign/motion';
 
 export const metadata: Metadata = {
   alternates: {
@@ -22,7 +25,7 @@ export const metadata: Metadata = {
 
 export default function WebDevelopmentTampaPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+    <main>
       <CityServiceHero
         service="Web Development"
         serviceSlug="web-development"
@@ -39,148 +42,101 @@ export default function WebDevelopmentTampaPage() {
           'API integrations with your existing tools and platforms',
         ]}
       />
-      <section className="py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="prose prose-invert max-w-none mb-12 space-y-8">
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Web Development Services for Tampa Businesses</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">
-                Tampa is home to growing companies across finance, cybersecurity, and logistics. Syntecho specializes in
-                building custom websites and web applications tailored to these industries' demanding requirements —
-                from secure client portals for financial services firms and compliance-ready dashboards for
-                cybersecurity companies to real-time freight tracking platforms and logistics management interfaces.
-              </p>
-              <p className="text-foreground/70 leading-relaxed mb-4">
-                We build with modern stacks including React, Next.js, and Node.js, delivering performant and secure web
-                experiences that meet the high expectations of Tampa Bay's growing professional services market.
-              </p>
-            </section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Why Tampa Businesses Choose Syntecho</h2>
-              <ul className="list-disc pl-6 space-y-2 text-foreground/70">
-                <li>
-                  <strong>Industry Expertise:</strong> Deep experience serving finance, cybersecurity, and logistics
-                  businesses in Tampa and the surrounding area.
-                </li>
-                <li>
-                  <strong>Custom Solutions:</strong> We build web development solutions engineered specifically for your
-                  business needs.
-                </li>
-                <li>
-                  <strong>Proven Track Record:</strong> Trusted by businesses across the Tampa Bay area to deliver
-                  scalable technology.
-                </li>
-                <li>
-                  <strong>Full Ownership:</strong> You own all code and intellectual property. No vendor lock-in.
-                </li>
-                <li>
-                  <strong>Dedicated Support:</strong> Ongoing support and partnership throughout your project and
-                  beyond.
-                </li>
-              </ul>
-            </section>
+      <Split tone="white" kicker="Web development" title="Web Development Services for Tampa Businesses" scene="product-development">
+        <p>
+          Tampa is home to growing companies across finance, cybersecurity, and logistics. Syntecho specializes in building custom websites and web applications tailored to these industries' demanding requirements — from secure client portals for financial services firms and compliance-ready dashboards for cybersecurity companies to real-time freight tracking platforms and logistics management interfaces.
+        </p>
+        <p>
+          We build with modern stacks including React, Next.js, and Node.js, delivering performant and secure web experiences that meet the high expectations of Tampa Bay's growing professional services market.
+        </p>
+      </Split>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Industries We Serve in Tampa</h2>
-              <ul className="list-disc pl-6 space-y-3 text-foreground/70">
-                <li>
-                  <strong>Finance:</strong> Banks, wealth management firms, and fintech companies leveraging web
-                  development to build secure client-facing portals, regulatory-compliant reporting tools, and modern
-                  interfaces that replace outdated legacy systems.
-                </li>
-                <li>
-                  <strong>Cybersecurity:</strong> Security firms and managed service providers using web development to
-                  build threat intelligence dashboards, customer-facing security portals, and marketing platforms that
-                  demonstrate their expertise to enterprise clients.
-                </li>
-                <li>
-                  <strong>Logistics:</strong> Freight brokers, third-party logistics providers, and supply chain
-                  companies applying web development to create shipment tracking portals, carrier management tools, and
-                  customer-facing order visibility platforms.
-                </li>
-              </ul>
-            </section>
+      <Section tone="paper" kicker="Why Syntecho" title="Why Tampa Businesses Choose Syntecho">
+        <CheckList
+          items={[
+            <>
+              <strong>Industry Expertise:</strong> Deep experience serving finance, cybersecurity, and logistics businesses in Tampa and the surrounding area.
+            </>,
+            <>
+              <strong>Custom Solutions:</strong> We build web development solutions engineered specifically for your business needs.
+            </>,
+            <>
+              <strong>Proven Track Record:</strong> Trusted by businesses across the Tampa Bay area to deliver scalable technology.
+            </>,
+            <>
+              <strong>Full Ownership:</strong> You own all code and intellectual property. No vendor lock-in.
+            </>,
+            <>
+              <strong>Dedicated Support:</strong> Ongoing support and partnership throughout your project and beyond.
+            </>,
+          ]}
+        />
+      </Section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Other Services in Tampa</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <Link
-                  href="/tampa"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">Custom Software Development</h3>
-                  <p className="text-sm text-foreground/60">Custom software for Tampa businesses</p>
-                </Link>
-                <Link
-                  href="/mobile-app-development/tampa/"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">Mobile App Development</h3>
-                  <p className="text-sm text-foreground/60">iOS & Android apps for the Tampa Bay area</p>
-                </Link>
-                <Link
-                  href="/ai-software-development/tampa/"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">AI Software Development</h3>
-                  <p className="text-sm text-foreground/60">AI-powered solutions for Tampa businesses</p>
-                </Link>
-                <Link
-                  href="/it-consulting/tampa/"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">IT Consulting</h3>
-                  <p className="text-sm text-foreground/60">Strategic IT guidance for growing businesses</p>
-                </Link>
-                <Link
-                  href="/cloud-migration/tampa/"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">Cloud Migration</h3>
-                  <p className="text-sm text-foreground/60">Secure cloud adoption for Tampa Bay</p>
-                </Link>
-                <Link
-                  href="/data-analytics/tampa/"
-                  className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors"
-                >
-                  <h3 className="font-bold mb-1">Data Analytics</h3>
-                  <p className="text-sm text-foreground/60">Business intelligence and reporting</p>
-                </Link>
-              </div>
-            </section>
+      <Section tone="white" kicker="Industries" title="Industries We Serve in Tampa">
+        <FeatureGrid
+          items={[
+            {
+              title: "Finance",
+              description: "Banks, wealth management firms, and fintech companies leveraging web development to build secure client-facing portals, regulatory-compliant reporting tools, and modern interfaces that replace outdated legacy systems.",
+            },
+            {
+              title: "Cybersecurity",
+              description: "Security firms and managed service providers using web development to build threat intelligence dashboards, customer-facing security portals, and marketing platforms that demonstrate their expertise to enterprise clients.",
+            },
+            {
+              title: "Logistics",
+              description: "Freight brokers, third-party logistics providers, and supply chain companies applying web development to create shipment tracking portals, carrier management tools, and customer-facing order visibility platforms.",
+            },
+          ]}
+        />
+      </Section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-bold text-lg mb-2">Do you serve businesses in Tampa?</h3>
-                  <p className="text-foreground/70">
-                    Yes. Syntecho provides web development services to businesses throughout Tampa and the surrounding
-                    area. We offer flexible remote and on-site engagement models.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-2">How do I get started?</h3>
-                  <p className="text-foreground/70">
-                    Schedule a free consultation using the button below. We'll discuss your project requirements and
-                    provide a detailed proposal.
-                  </p>
-                </div>
-              </div>
-            </section>
-          </div>
+      <Section tone="paper" kicker="Other services" title="Other Services in Tampa">
+        <FeatureGrid
+          items={[
+            { title: "Custom Software Development", description: "Custom software for Tampa businesses", href: "/tampa" },
+            { title: "Mobile App Development", description: "iOS & Android apps for the Tampa Bay area", href: "/mobile-app-development/tampa/" },
+            { title: "AI Software Development", description: "AI-powered solutions for Tampa businesses", href: "/ai-software-development/tampa/" },
+            { title: "IT Consulting", description: "Strategic IT guidance for growing businesses", href: "/it-consulting/tampa/" },
+            { title: "Cloud Migration", description: "Secure cloud adoption for Tampa Bay", href: "/cloud-migration/tampa/" },
+            { title: "Data Analytics", description: "Business intelligence and reporting", href: "/data-analytics/tampa/" },
+          ]}
+        />
+      </Section>
 
-          <div className="flex gap-4 mt-12">
-            <Link
-              href="/contact"
-              className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2"
-            >
-              Get a Free Consultation <ArrowRight size={18} />
-            </Link>
-            <Link href="/web-development" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
-              View All Web Development Services
-            </Link>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <div className="flex flex-col gap-10">
+            <FaqList
+              schema={false}
+              items={[
+                {
+                  q: "Do you serve businesses in Tampa?",
+                  a: "Yes. Syntecho provides web development services to businesses throughout Tampa and the surrounding area. We offer flexible remote and on-site engagement models.",
+                },
+                {
+                  q: "How do I get started?",
+                  a: "Schedule a free consultation using the button below. We'll discuss your project requirements and provide a detailed proposal.",
+                },
+              ]}
+            />
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Link href="/contact" className="rd-btn rd-btn-primary">
+                Get a Free Consultation <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link href="/web-development" className="rd-btn rd-btn-outline">
+                View All Web Development Services
+              </Link>
+            </div>
           </div>
         </div>
       </section>

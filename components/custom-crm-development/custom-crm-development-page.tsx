@@ -1,5 +1,3 @@
-import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 import { ITCompanyHero } from '@/components/it-company/it-company-hero'
 import {
   CityHubCaseStudies,
@@ -28,7 +26,7 @@ import {
 } from '@/components/city/city-hub-tech-stack'
 import { CityHubTrustLine } from '@/components/city/city-hub-trust-line'
 import type { CityHubTrustStat } from '@/components/city/city-hub-trust-stats'
-import { FadeIn } from '@/components/fade-in'
+import { CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
 export interface CustomCRMDevelopmentPageConfig {
   hero: {
@@ -96,33 +94,12 @@ export function CustomCRMDevelopmentPage({ config }: { config: CustomCRMDevelopm
       <CityHubTechStack title={config.techStack.title} tabs={config.techStack.tabs} />
       {config.caseStudy ? <CityHubCaseStudies {...config.caseStudy} /> : null}
       <CityHubFaqSection title={config.faq.title} faqs={config.faq.items} />
-      <section className="border-t border-border/30 py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="rounded-2xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-10 lg:p-14">
-            <h2 className="text-3xl font-bold text-foreground text-balance lg:text-4xl">
-              {config.finalCta.title}
-            </h2>
-            <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-              {config.finalCta.description}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-              >
-                {config.finalCta.ctaLabel ?? config.hero.ctaLabel}
-                <ArrowRight className="h-5 w-5" />
-              </Link>
-              <Link
-                href="/work"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/30 bg-background/80 px-6 py-3 text-base font-medium text-foreground transition-all hover:border-primary/50 hover:bg-primary/5"
-              >
-                View Case Studies
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title={config.finalCta.title}
+        text={config.finalCta.description}
+        action={<CtaLink href="/contact">{config.finalCta.ctaLabel ?? config.hero.ctaLabel}</CtaLink>}
+        secondary={{ label: 'View Case Studies', href: '/work' }}
+      />
     </>
   )
 }

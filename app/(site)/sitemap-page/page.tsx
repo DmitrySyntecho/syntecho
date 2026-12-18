@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import { PageHero } from '@/components/redesign/kit/page-hero'
 
 export const metadata: Metadata = {
   title: 'Sitemap | Syntecho',
@@ -152,29 +153,20 @@ const sections = [
 
 export default function SitemapPage() {
   return (
-    <main className="bg-background pt-28 pb-20">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="mb-12">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary mb-3">Sitemap</p>
-          <h1 className="text-4xl font-bold text-foreground">All Pages</h1>
-          <p className="mt-3 text-muted-foreground max-w-xl">
-            A complete directory of all pages on Syntecho.com.
-          </p>
-        </div>
+    <main>
+      <PageHero kicker="Sitemap" title="All Pages" description="A complete directory of all pages on Syntecho.com." />
 
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="rd rd-white py-20 md:py-24">
+        <div className="rd-container grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {sections.map((section) => (
             <div key={section.title}>
-              <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-foreground mb-4 pb-2 border-b border-border/50">
+              <h2 className="mb-4 border-b pb-3 font-mono text-[13px]" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-accent)' }}>
                 {section.title}
               </h2>
-              <ul className="space-y-2">
+              <ul className="flex flex-col gap-2.5">
                 {section.links.map((link) => (
                   <li key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
-                    >
+                    <Link href={link.href} className="text-[15px] leading-snug transition-colors hover:text-[color:var(--rd-accent)]" style={{ color: 'var(--rd-text-2)' }}>
                       {link.name}
                     </Link>
                   </li>
@@ -183,7 +175,7 @@ export default function SitemapPage() {
             </div>
           ))}
         </div>
-      </div>
+      </section>
     </main>
   )
 }

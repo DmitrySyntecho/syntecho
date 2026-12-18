@@ -1,17 +1,22 @@
 'use client'
 
 import { useState } from 'react'
-import { X } from 'lucide-react'
+import { createPortal } from 'react-dom'
+import { ArrowRight, X } from 'lucide-react'
 import { FormWrapper } from './form-wrapper'
-import { FormConfig } from '@/lib/form-configs/types'
+import { FormConfig, FormData } from '@/lib/form-configs/types'
 
 interface FormModalProps {
   config: FormConfig
-  trigger: React.ReactNode
+  trigger?: React.ReactNode
+  /** Label for the default trigger button when no custom `trigger` is given. */
+  triggerLabel?: string
+  /** Accepted for callers that pass it; submission is handled by FormWrapper. */
+  onComplete?: (data: FormData) => void | Promise<void>
   onClose?: () => void
 }
 
-export function FormModal({ config, trigger, onClose }: FormModalProps) {
+export function FormModal({ config, trigger, triggerLabel, onClose }: FormModalProps) {
   const [isOpen, setIsOpen] = useState(false)
 
   const handleClose = () => {
@@ -21,28 +26,42 @@ export function FormModal({ config, trigger, onClose }: FormModalProps) {
 
   return (
     <>
-      <button onClick={() => setIsOpen(true)} className="w-full">
-        {trigger}
-      </button>
+      {trigger ? (
+        <button type="button" onClick={() => setIsOpen(true)} className="w-full">
+          {trigger}
+        </button>
+      ) : (
+        <button type="button" onClick={() => setIsOpen(true)} className="rd-btn rd-btn-primary rd-btn-sm">
+          {triggerLabel ?? config.title}
+          <ArrowRight className="h-4 w-4" />
+        </button>
+      )}
 
-      {isOpen && (
-        <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-background rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-            <div className="sticky top-0 flex justify-between items-center p-6 border-b border-border bg-background">
-              <h2 className="text-xl font-semibold text-foreground">{config.title}</h2>
+      {isOpen && createPortal(
+        <div className="rd fixed inset-0 z-[150] flex items-end justify-center p-0 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="form-modal-title">
+          <div className="rd-modal-backdrop absolute inset-0" onClick={handleClose} />
+          <div className="rd-modal-panel relative flex max-h-[92vh] w-full max-w-2xl flex-col overflow-hidden rounded-t-[24px] bg-white sm:rounded-[24px]">
+            <div className="flex items-center justify-between gap-4 border-b px-6 py-5 md:px-8" style={{ borderColor: 'var(--rd-line)' }}>
+              <h2 id="form-modal-title" className="text-[20px] font-medium leading-tight tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>
+                {config.title}
+              </h2>
               <button
+                type="button"
                 onClick={handleClose}
-                className="p-1 text-foreground/60 hover:text-foreground transition-colors"
+                aria-label="Close"
+                className="grid h-10 w-10 flex-none place-items-center rounded-full transition-colors hover:bg-[color:var(--rd-line)]"
+                style={{ background: 'var(--rd-paper)', color: 'var(--rd-text)' }}
               >
-                <X size={24} />
+                <X className="h-4 w-4" />
               </button>
             </div>
 
-            <div className="p-6">
+            <div className="overflow-y-auto px-6 py-7 md:px-8">
               <FormWrapper config={config} />
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </>
   )

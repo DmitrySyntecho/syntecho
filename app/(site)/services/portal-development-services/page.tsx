@@ -1,8 +1,8 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { LogIn, Users, FileText, Zap, Shield, TrendingUp, CheckCircle2, AlertCircle, BarChart3, Clock, Workflow, Lock, Code, Database, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
+import { Section, FeatureGrid, CheckList, Split, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,32 +20,26 @@ export const metadata: Metadata = {
 
 const portalTypes = [
   {
-    icon: Users,
     title: 'Client Portals',
     description: 'Self-service portals where clients track orders, manage accounts, submit requests, view status, access documents, and communicate with your team—improving satisfaction while reducing support costs.',
   },
   {
-    icon: Database,
     title: 'Vendor & Partner Portals',
     description: 'Collaboration platforms for vendors, suppliers, and partners. Order management, supply chain visibility, compliance documentation, performance metrics, and real-time communication.',
   },
   {
-    icon: Shield,
     title: 'Employee Portals',
     description: 'Internal portals for teams to access company information, submit requests, approve workflows, view performance data, manage schedules, and collaborate on projects.',
   },
   {
-    icon: FileText,
     title: 'Vendor Onboarding Portals',
     description: 'Structured workflows for vendor registration, compliance, documentation, and verification—automating onboarding and reducing manual coordination.',
   },
   {
-    icon: CheckCircle2,
     title: 'Operational Portals',
     description: 'Internal systems for operations teams to manage requests, approvals, task assignment, status tracking, document collection, and workflow execution.',
   },
   {
-    icon: BarChart3,
     title: 'Dashboard & Analytics Portals',
     description: 'Custom dashboards pulling data from multiple systems. Real-time KPIs, business intelligence, operational metrics, and executive reporting in one secure place.',
   },
@@ -149,7 +143,7 @@ const faqs = [
 
 export default function PortalDevelopmentPage() {
   return (
-    <main className="bg-background">
+    <main>
       <HeroWithAnimation
         title="Portal Development Services for Custom Business Portals"
         description="We design and build custom portals for clients, vendors, partners, employees, and operations teams so businesses can centralize communication, workflows, records, approvals, and self-service access in one secure system."
@@ -164,263 +158,97 @@ export default function PortalDevelopmentPage() {
       />
 
       {/* Section: Real Workflows */}
-      <section className="py-16 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-6 text-balance">
-              Custom Portal Development Built Around Real Workflows
-            </h2>
-            <p className="text-lg text-foreground/70 leading-relaxed mb-6">
-              Many businesses manage client communication, vendor coordination, onboarding, approvals, document collection, and status tracking through email, spreadsheets, shared drives, and disconnected tools. This creates scattered information, manual coordination, inconsistent processes, and limited visibility.
-            </p>
-            <p className="text-lg text-foreground/70 leading-relaxed">
-              A custom portal creates a single place where users can log in, complete tasks, submit information, track progress, and interact with your business through a structured workflow. The portal replaces email and spreadsheets with centralized management, enforces process consistency, provides real-time visibility, and scales with your business.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <Split tone="white" title="Custom Portal Development Built Around Real Workflows" scene="portal">
+        <p>
+          Many businesses manage client communication, vendor coordination, onboarding, approvals, document collection, and status tracking through email, spreadsheets, shared drives, and disconnected tools. This creates scattered information, manual coordination, inconsistent processes, and limited visibility.
+        </p>
+        <p>
+          A custom portal creates a single place where users can log in, complete tasks, submit information, track progress, and interact with your business through a structured workflow. The portal replaces email and spreadsheets with centralized management, enforces process consistency, provides real-time visibility, and scales with your business.
+        </p>
+      </Split>
 
       {/* Section: Portal Types */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Types of Portals We Build
-            </h2>
-          </FadeIn>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {portalTypes.map((type, index) => (
-              <FadeIn key={type.title} delay={0.05 * (index + 1)}>
-                <div className="bg-card rounded-lg border border-border p-6">
-                  <div className="flex gap-4 items-start">
-                    <type.icon size={24} className="text-primary flex-shrink-0 mt-1" />
-                    <div>
-                      <h3 className="font-semibold text-foreground mb-2">{type.title}</h3>
-                      <p className="text-sm text-foreground/70 leading-relaxed">{type.description}</p>
-                    </div>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" title="Types of Portals We Build">
+        <FeatureGrid items={portalTypes.map((type) => ({ title: type.title, description: type.description }))} />
+      </Section>
 
       {/* Section: What's Included */}
-      <section className="py-16 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-6 text-balance">
-              What Portal Development Services Can Include
-            </h2>
-            <p className="text-lg text-foreground/70 leading-relaxed mb-8">
-              Portal development services can include multiple components tailored to your business needs:
-            </p>
-          </FadeIn>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              'Secure login and role-based access control',
-              'Custom dashboards and real-time status tracking',
-              'Forms, submissions, and data collection workflows',
-              'Document upload, storage, and record access',
-              'Approval workflows with multi-step routing',
-              'System integrations connecting to ERP, CRM, and databases',
-            ].map((item, index) => (
-              <FadeIn key={item} delay={0.05 * (index + 1)}>
-                <div className="flex gap-3 items-start p-4 bg-background rounded-lg border border-border/50">
-                  <Zap size={18} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80">{item}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section
+        tone="white"
+        title="What Portal Development Services Can Include"
+        lead="Portal development services can include multiple components tailored to your business needs:"
+      >
+        <CheckList
+          items={[
+            'Secure login and role-based access control',
+            'Custom dashboards and real-time status tracking',
+            'Forms, submissions, and data collection workflows',
+            'Document upload, storage, and record access',
+            'Approval workflows with multi-step routing',
+            'System integrations connecting to ERP, CRM, and databases',
+          ]}
+        />
+      </Section>
 
       {/* Section: Use Cases */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Common Use Cases for Custom Portal Development
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {useCases.map((useCase, index) => (
-              <FadeIn key={useCase.title} delay={0.05 * (index + 1)}>
-                <div className="bg-card rounded-lg border border-border p-6">
-                  <h3 className="font-semibold text-foreground text-lg mb-2">{useCase.title}</h3>
-                  <p className="text-foreground/70 leading-relaxed">{useCase.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" title="Common Use Cases for Custom Portal Development">
+        <FeatureGrid items={useCases.map((useCase) => ({ title: useCase.title, description: useCase.description }))} />
+      </Section>
 
       {/* Section: Benefits */}
-      <section className="py-16 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Benefits of Portal Development Services
-            </h2>
-          </FadeIn>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {benefits.map((benefit, index) => (
-              <FadeIn key={benefit} delay={0.05 * (index + 1)}>
-                <div className="flex gap-4 items-start p-6 bg-background rounded-lg border border-border/50">
-                  <Shield size={20} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80 leading-relaxed">{benefit}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" title="Benefits of Portal Development Services">
+        <CheckList items={benefits} />
+      </Section>
 
       {/* Section: Our Approach */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Our Approach to Portal Development
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-4">
-            {approach.map((step, index) => (
-              <FadeIn key={step.step} delay={0.05 * (index + 1)}>
-                <div className="flex gap-6 items-start">
-                  <div className="flex-shrink-0">
-                    <div className="flex items-center justify-center h-10 w-10 rounded-full bg-primary/20 border border-primary/30">
-                      <span className="text-sm font-semibold text-primary">{index + 1}</span>
-                    </div>
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="font-semibold text-foreground mb-2">{step.step}</h3>
-                    <p className="text-foreground/70 leading-relaxed">{step.description}</p>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="dark" title="Our Approach to Portal Development">
+        <Steps items={approach.map((step) => ({ title: step.step, description: step.description }))} />
+      </Section>
 
       {/* Section: Related Services */}
-      <section className="py-16 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-8">Related Services</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {relatedServices.map((service) => (
-                <Link
-                  key={service.href}
-                  href={service.href}
-                  className="p-4 rounded-lg border border-border/50 hover:border-primary/30 hover:bg-primary/5 transition-all duration-200 group"
-                >
-                  <p className="text-foreground group-hover:text-primary font-medium flex items-center gap-2 transition-colors">
-                    {service.title}
-                    <ArrowRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <Section tone="white" title="Related Services">
+        <FeatureGrid items={relatedServices.map((service) => ({ title: service.title, href: service.href }))} />
+      </Section>
 
       {/* Section: Who This Is For */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-6 text-balance">
-              Who This Service Is For
-            </h2>
-            <p className="text-lg text-foreground/70 leading-relaxed mb-8">
-              Portal development services are ideal for businesses that need a secure, structured way for users to interact with workflows, records, approvals, communication, and business processes. This includes:
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {[
-                'Businesses onboarding clients or vendors at scale',
-                'Companies managing complex partner relationships',
-                'Organizations with approval-heavy workflows',
-                'Teams needing self-service user experiences',
-                'Businesses with too much portal work happening through email and spreadsheets',
-                'Companies needing secure access, document collection, and workflow visibility',
-              ].map((item) => (
-                <div key={item} className="flex gap-3 items-start p-4 bg-card rounded-lg border border-border/50">
-                  <CheckCircle2 size={18} className="text-primary flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground/80 text-sm">{item}</p>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <Section
+        tone="paper"
+        title="Who This Service Is For"
+        lead="Portal development services are ideal for businesses that need a secure, structured way for users to interact with workflows, records, approvals, communication, and business processes. This includes:"
+      >
+        <CheckList
+          items={[
+            'Businesses onboarding clients or vendors at scale',
+            'Companies managing complex partner relationships',
+            'Organizations with approval-heavy workflows',
+            'Teams needing self-service user experiences',
+            'Businesses with too much portal work happening through email and spreadsheets',
+            'Companies needing secure access, document collection, and workflow visibility',
+          ]}
+        />
+      </Section>
 
       {/* Section: FAQ */}
-      <section className="py-16 px-4 bg-card/30">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-balance">
-              Frequently Asked Questions
-            </h2>
-          </FadeIn>
-
-          <div className="space-y-6">
-            {faqs.map((faq, index) => (
-              <FadeIn key={faq.question} delay={0.05 * (index + 1)}>
-                <div className="bg-background rounded-lg border border-border p-6">
-                  <h3 className="font-semibold text-foreground text-lg mb-3">{faq.question}</h3>
-                  <p className="text-foreground/70 leading-relaxed">{faq.answer}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">Frequently Asked Questions</h2>
+          </Reveal>
+          <FaqList schema={false} items={faqs.map((faq) => ({ q: faq.question, a: faq.answer }))} />
         </div>
       </section>
 
       {/* Final CTA Section */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance">
-              Need a Portal That Makes It Easier for Users to Work With Your Business?
-            </h2>
-            <p className="text-lg text-foreground/70 mb-10 text-balance leading-relaxed">
-              Replace scattered tools and manual processes with a structured, scalable portal experience that centralizes communication, workflows, approvals, and visibility.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/qualify?type=portal-development"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-colors duration-200"
-              >
-                <Zap size={18} />
-                Book a Strategy Call
-              </Link>
-              <Link
-                href="/qualify?type=portal-development"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-border text-foreground font-semibold rounded-lg hover:bg-background/50 transition-colors duration-200"
-              >
-                Discuss Your Portal Project
-                <ArrowRight size={18} />
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Need a Portal That Makes It Easier for Users to Work With Your Business?"
+        text="Replace scattered tools and manual processes with a structured, scalable portal experience that centralizes communication, workflows, approvals, and visibility."
+        action={<CtaLink href="/qualify?type=portal-development">Book a Strategy Call</CtaLink>}
+        secondary={{ label: 'Discuss Your Portal Project', href: '/qualify?type=portal-development' }}
+      />
     </main>
   )
 }

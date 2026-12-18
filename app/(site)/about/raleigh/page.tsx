@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
-import { ArrowRight } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
 
 export const metadata: Metadata = {
   alternates: {
@@ -19,21 +18,14 @@ export const metadata: Metadata = {
 
 export default function AboutRaleighPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      <section className="py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">About Syntecho: Engineering Business Growth in Raleigh</h1>
-          <p className="text-xl text-foreground/70 mb-12">Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, Serving Raleigh, North Carolina.</p>
-          <div className="flex gap-4">
-            <Link href="/about" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              View About <ArrowRight size={18} />
-            </Link>
-            <Link href="/contact" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
-              Get in Touch
-            </Link>
-          </div>
-        </div>
-      </section>
+    <main>
+      <PageHero
+        title="About Syntecho: Engineering Business Growth in Raleigh"
+        description="Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, Serving Raleigh, North Carolina."
+        cta={{ label: "View About", href: '/about' }}
+        secondary={{ label: "Get in Touch", href: '/contact' }}
+        scene="about"
+      />
     </main>
   )
 }

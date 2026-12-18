@@ -1,6 +1,7 @@
-import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Zap, BarChart3 } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -27,33 +28,31 @@ export default function ToolsPage() {
   ]
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
-      <section className="py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold mb-6">Business Tools</h1>
-          <p className="text-xl text-foreground/70 mb-12">
-            Interactive tools to help you evaluate, estimate, and plan your projects.
-          </p>
+    <main>
+      <PageHero
+        title="Business Tools"
+        description="Interactive tools to help you evaluate, estimate, and plan your projects."
+        scene="tools"
+      />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {tools.map((tool, i) => {
-              const Icon = tool.icon
-              return (
-                <Link key={i} href={tool.href}>
-                  <div className="p-8 rounded-lg border border-border hover:border-primary hover:bg-primary/5 transition-all h-full">
-                    <Icon className="w-12 h-12 text-primary mb-4" />
-                    <h2 className="text-2xl font-bold mb-3">{tool.title}</h2>
-                    <p className="text-foreground/60">{tool.description}</p>
-                    <div className="mt-6 text-primary font-semibold flex items-center gap-2">
-                      Get Started →
-                    </div>
-                  </div>
-                </Link>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <Section tone="white">
+        <FeatureGrid
+          cols={2}
+          items={tools.map((tool) => ({
+            title: tool.title,
+            href: tool.href,
+            icon: tool.href.endsWith('calculator') ? 'tools' : 'ai',
+            description: (
+              <>
+                {tool.description}
+                <span className="mt-5 block font-medium" style={{ color: 'var(--rd-accent)' }}>
+                  Get Started →
+                </span>
+              </>
+            ),
+          }))}
+        />
+      </Section>
     </main>
   )
 }

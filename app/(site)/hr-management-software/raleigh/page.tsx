@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
+import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
 export const metadata: Metadata = {
   alternates: {
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function HrManagementSoftwareRaleighPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-background via-background/95 to-background">
+    <main>
       <CityServiceHero
         service="HR Management Software"
         serviceSlug="hr-management-software"
@@ -36,82 +37,79 @@ export default function HrManagementSoftwareRaleighPage() {
           'Employee self-service portals and mobile access',
         ]}
       />
-      <section className="py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="prose prose-invert max-w-none mb-12 space-y-8">
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">HR Management Software Services in Raleigh, North Carolina</h2>
-              <p className="text-foreground/70 leading-relaxed mb-4">Businesses in Research Triangle face unique challenges and opportunities. Syntecho's hr management software services are designed to help local companies automate workflows, scale operations, and gain competitive advantage through technology built specifically for your needs.</p>
-            </section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Why Raleigh Businesses Choose Syntecho</h2>
-              <ul className="list-disc pl-6 space-y-2 text-foreground/70">
-                <li><strong>Local Market Understanding:</strong> We understand the Research Triangle business landscape and the industries that drive it.</li>
-                <li><strong>Enterprise-Grade Quality:</strong> Software built to scale with your business, not limit it.</li>
-                <li><strong>Full Code Ownership:</strong> You own everything we build. No vendor lock-in, ever.</li>
-                <li><strong>Transparent Process:</strong> Regular updates, clear timelines, and predictable delivery.</li>
-                <li><strong>Ongoing Support:</strong> We don't disappear after launch — we grow with you.</li>
-              </ul>
-            </section>
+      <Section
+        tone="white"
+        title={<>HR Management Software Services in Raleigh, North Carolina</>}
+        lead={<>Businesses in Research Triangle face unique challenges and opportunities. Syntecho's hr management software services are designed to help local companies automate workflows, scale operations, and gain competitive advantage through technology built specifically for your needs.</>}
+      />
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Industries We Serve in Raleigh</h2>
-              <ul className="list-disc pl-6 space-y-3 text-foreground/70">
-                                <li><strong>Technology:</strong> Custom hr management software solutions tailored for technology companies in Raleigh.</li>
-                <li><strong>Biotech:</strong> Custom hr management software solutions tailored for biotech companies in Raleigh.</li>
-                <li><strong>Financial Services:</strong> Custom hr management software solutions tailored for financial services companies in Raleigh.</li>
-                <li><strong>Education:</strong> Custom hr management software solutions tailored for education companies in Raleigh.</li>
-                <li><strong>Healthcare:</strong> Custom hr management software solutions tailored for healthcare companies in Raleigh.</li>
-              </ul>
-            </section>
+      <Section
+        tone="paper"
+        title={<>Why Raleigh Businesses Choose Syntecho</>}
+      >
+        <FeatureGrid
+          items={[
+            { title: "Local Market Understanding", description: <>We understand the Research Triangle business landscape and the industries that drive it.</> },
+            { title: "Enterprise-Grade Quality", description: <>Software built to scale with your business, not limit it.</> },
+            { title: "Full Code Ownership", description: <>You own everything we build. No vendor lock-in, ever.</> },
+            { title: "Transparent Process", description: <>Regular updates, clear timelines, and predictable delivery.</> },
+            { title: "Ongoing Support", description: <>We don't disappear after launch — we grow with you.</> },
+          ]}
+        />
+      </Section>
 
-            <section>
-              <h2 className="text-3xl font-bold mt-8 mb-4">Related Services in Raleigh</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <Link href="/custom-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Custom Software Development</h3>
-                  <p className="text-sm text-foreground/60">Enterprise software built for your business</p>
-                </Link>
-                <Link href="/web-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">Web Development</h3>
-                  <p className="text-sm text-foreground/60">Scalable web platforms and applications</p>
-                </Link>
-                <Link href="/ai-software-development" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">AI Software Development</h3>
-                  <p className="text-sm text-foreground/60">Intelligent automation and AI-powered systems</p>
-                </Link>
-                <Link href="/it-consulting" className="p-4 rounded-lg border border-border hover:border-primary/50 transition-colors">
-                  <h3 className="font-bold mb-1">IT Consulting</h3>
-                  <p className="text-sm text-foreground/60">Strategic technology guidance for growth</p>
-                </Link>
-              </div>
-            </section>
-          </div>
+      <Section
+        tone="white"
+        title={<>Industries We Serve in Raleigh</>}
+      >
+        <CheckList
+          cols={1}
+          items={[
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Technology:</strong> Custom hr management software solutions tailored for technology companies in Raleigh.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Biotech:</strong> Custom hr management software solutions tailored for biotech companies in Raleigh.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Financial Services:</strong> Custom hr management software solutions tailored for financial services companies in Raleigh.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Education:</strong> Custom hr management software solutions tailored for education companies in Raleigh.</>,
+            <><strong className="font-medium" style={{ color: 'var(--rd-text)' }}>Healthcare:</strong> Custom hr management software solutions tailored for healthcare companies in Raleigh.</>,
+          ]}
+        />
+      </Section>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-            <div className="p-6 rounded-lg border border-border">
-              <MapPin className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Serving Raleigh</h3>
-              <p className="text-foreground/60 text-sm">Raleigh, Durham, and the Research Triangle</p>
-            </div>
-            <div className="p-6 rounded-lg border border-border">
-              <Phone className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Dedicated Support</h3>
-              <p className="text-foreground/60 text-sm">Direct access to your project team</p>
-            </div>
-            <div className="p-6 rounded-lg border border-border">
-              <Mail className="w-8 h-8 text-primary mb-4" />
-              <h3 className="font-bold mb-2">Quick Response</h3>
-              <p className="text-foreground/60 text-sm">Fast turnaround on all inquiries</p>
-            </div>
-          </div>
+      <Section
+        tone="paper"
+        title={<>Related Services in Raleigh</>}
+      >
+        <FeatureGrid
+          cols={2}
+          items={[
+            { title: "Custom Software Development", description: "Enterprise software built for your business", href: '/custom-software-development' },
+            { title: "Web Development", description: "Scalable web platforms and applications", href: '/web-development' },
+            { title: "AI Software Development", description: "Intelligent automation and AI-powered systems", href: '/ai-software-development' },
+            { title: "IT Consulting", description: "Strategic technology guidance for growth", href: '/it-consulting' },
+          ]}
+        />
+      </Section>
 
-          <div className="flex gap-4 mt-12">
-            <Link href="/contact" className="px-6 py-3 bg-primary text-primary-foreground rounded font-bold flex items-center gap-2">
-              Get a Free Consultation <ArrowRight size={18} />
+      <section className="rd rd-dark py-24 md:py-28">
+        <div className="rd-container flex flex-col gap-12">
+          <span className="rd-kicker">
+            <span className="rd-shard" aria-hidden="true" />
+            Next step
+          </span>
+          <FeatureGrid
+            dark
+            items={[
+            { title: "Serving Raleigh", description: <>Raleigh, Durham, and the Research Triangle</>, icon: 'travel' },
+            { title: "Dedicated Support", description: <>Direct access to your project team</>, icon: 'support' },
+            { title: "Quick Response", description: <>Fast turnaround on all inquiries</>, icon: 'contact' },
+            ]}
+          />
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Link href="/contact" className="rd-btn rd-btn-primary">
+              Get a Free Consultation
+              <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link href="/hr-management-software" className="px-6 py-3 border-2 border-primary text-primary rounded font-bold">
+            <Link href="/hr-management-software" className="rd-btn rd-btn-ghost">
               View HR Management Software
             </Link>
           </div>

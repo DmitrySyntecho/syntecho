@@ -1,37 +1,10 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronRight, Database, CreditCard, Users, BarChart3, Calculator, Plug } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
-import { ServiceFAQ } from '@/components/service-faq'
-
-// Breadcrumb component for SEO
-function Breadcrumb({ platform }: { platform: string }) {
-  return (
-    <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex items-center gap-2 text-sm text-muted-foreground" itemScope itemType="https://schema.org/BreadcrumbList">
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <Link href="/" itemProp="item" className="hover:text-primary transition-colors">
-            <span itemProp="name">Home</span>
-          </Link>
-          <meta itemProp="position" content="1" />
-        </li>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <Link href="/integrations" itemProp="item" className="hover:text-primary transition-colors">
-            <span itemProp="name">Integrations</span>
-          </Link>
-          <meta itemProp="position" content="2" />
-        </li>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <span itemProp="name" className="text-foreground/80">{platform}</span>
-          <meta itemProp="position" content="3" />
-        </li>
-      </ol>
-    </nav>
-  )
-}
+import { Database } from 'lucide-react'
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 type IntegrationData = {
   icon: typeof Database
@@ -153,247 +126,96 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
     notFound()
   }
 
-  const Icon = integration.icon
-
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-20">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,oklch(0.35_0.15_260/0.25),transparent_70%)]" />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <Breadcrumb platform={integration.title} />
-            <div className="flex items-start gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-primary/10 ring-1 ring-primary/20">
-                <Icon className="h-8 w-8 text-primary" />
-              </div>
-              <div>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">{integration.platformName} Platform</span>
-                <h1 className="mt-2 text-4xl font-bold tracking-tight text-foreground md:text-5xl text-balance">
-                  {integration.title}
-                </h1>
-              </div>
-            </div>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-              {integration.description}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-              >
-                Discuss Your {integration.platformName} Project <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Free Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHero
+        crumbs={[
+          { label: 'Home', href: '/' },
+          { label: 'Integrations', href: '/integrations' },
+          { label: integration.title },
+        ]}
+        kicker={<>{integration.platformName} Platform</>}
+        title={integration.title}
+        description={integration.description}
+        cta={{ label: `Discuss Your ${integration.platformName} Project`, href: '/contact' }}
+        secondary={{ label: 'Free Assessment', href: '/tools/ai-readiness-assessment' }}
+      />
 
       {/* Benefits */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Why Choose Us</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              {integration.platformName} Integration Benefits
-            </h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {integration.benefits.map((benefit, index) => (
-              <FadeIn key={benefit} delay={index * 60}>
-                <div className="flex items-start gap-3 rounded-xl border border-border/50 bg-card p-5">
-                  <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                  <span className="text-sm leading-relaxed text-foreground">{benefit}</span>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" kicker="Why Choose Us" title={<>{integration.platformName} Integration Benefits</>}>
+        <CheckList items={integration.benefits} />
+      </Section>
 
       {/* Services */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Services</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              {integration.platformName} Services We Provide
-            </h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {integration.services.map((service, index) => (
-              <FadeIn key={service.title} delay={index * 80}>
-                <div className="card-glow h-full rounded-2xl border border-border/50 bg-card p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{service.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Our Services" title={<>{integration.platformName} Services We Provide</>}>
+        <FeatureGrid items={integration.services} />
+      </Section>
 
       {/* Use Cases */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Use Cases</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Common {integration.platformName} Integration Scenarios
-            </h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {integration.useCases.map((useCase, index) => (
-              <FadeIn key={useCase.title} delay={index * 80}>
-                <div className="h-full rounded-2xl border border-border/50 bg-card p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{useCase.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{useCase.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="white" kicker="Use Cases" title={<>Common {integration.platformName} Integration Scenarios</>}>
+        <FeatureGrid items={integration.useCases} />
+      </Section>
 
       {/* Tech Stack */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Technology</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              {integration.platformName} Technology Stack
-            </h2>
-          </FadeIn>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {integration.techStack.map((tech, index) => (
-              <FadeIn key={tech} delay={index * 40}>
-                <span className="rounded-lg border border-border/50 bg-card px-4 py-2 text-sm font-medium text-foreground">
-                  {tech}
-                </span>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Technology" title={<>{integration.platformName} Technology Stack</>}>
+        <Reveal from="up" className="flex flex-wrap gap-2.5">
+          {integration.techStack.map((tech) => (
+            <span
+              key={tech}
+              className="rounded-[10px] bg-white px-4 py-2.5 text-[14px] font-medium"
+              style={{ boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-text)' }}
+            >
+              {tech}
+            </span>
+          ))}
+        </Reveal>
+      </Section>
 
       {/* Process */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Process</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              {integration.platformName} Implementation Process
-            </h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {integration.process.map((step, index) => (
-              <FadeIn key={step.step} delay={index * 80}>
-                <div className="h-full rounded-2xl border border-border/50 bg-card p-6">
-                  <div className="mb-3 flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">
-                    {index + 1}
-                  </div>
-                  <h3 className="text-lg font-semibold text-foreground">{step.step}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="dark" kicker="Our Process" title={<>{integration.platformName} Implementation Process</>}>
+        <Reveal from="up" stagger={0.1} as="ol" className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          {integration.process.map((step, index) => (
+            <li key={step.step} data-reveal-item className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+              <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <h3 className="rd-h3 text-white">{step.step}</h3>
+              <p className="rd-body" style={{ color: 'var(--rd-on-dark-2)' }}>
+                {step.description}
+              </p>
+            </li>
+          ))}
+        </Reveal>
+      </Section>
 
       {/* FAQs */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQ</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              {integration.platformName} Integration Questions
-            </h2>
-          </FadeIn>
-          <div className="mt-10">
-            <ServiceFAQ faqs={integration.faqs} />
-          </div>
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQ
+            </span>
+            <h2 className="rd-h2">{integration.platformName} Integration Questions</h2>
+          </Reveal>
+          <FaqList items={integration.faqs.map((f) => ({ q: f.question, a: f.answer }))} />
         </div>
       </section>
 
       {/* Related Services */}
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Related Services</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Explore More Services</h2>
-          </FadeIn>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {integration.relatedServices.map((service, index) => (
-              <FadeIn key={service.title} delay={index * 80}>
-                {service.href ? (
-                  <Link
-                    href={service.href}
-                    className="group card-glow flex items-center gap-4 rounded-2xl border border-border/50 bg-card p-5 transition-all hover:border-primary/30"
-                  >
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                      <Plug className="h-5 w-5 text-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">
-                        {service.title}
-                      </h3>
-                    </div>
-                  </Link>
-                ) : (
-                  <div className="card-glow flex items-center gap-4 rounded-2xl border border-border/50 bg-card p-5">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                      <Plug className="h-5 w-5 text-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-foreground">{service.title}</h3>
-                    </div>
-                  </div>
-                )}
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Related Services" title="Explore More Services">
+        <FeatureGrid items={integration.relatedServices.map((service) => ({ title: service.title, href: service.href }))} />
+      </Section>
 
       {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to get started with {integration.platformName}?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted-foreground">
-              Let us discuss your {integration.platformName} requirements. We will provide a clear plan, timeline, and budget.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
-              >
-                Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Get a Free Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title={<>Ready to get started with {integration.platformName}?</>}
+        text={<>Let us discuss your {integration.platformName} requirements. We will provide a clear plan, timeline, and budget.</>}
+        action={<CtaLink href="/contact">Book a Call</CtaLink>}
+        secondary={{ label: 'Get a Free Assessment', href: '/tools/ai-readiness-assessment' }}
+        scene="integrations"
+      />
     </>
   )
 }

@@ -1,41 +1,12 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { ArrowRight, Check, ChevronDown, Cog, Code, Workflow, LayoutDashboard, Headphones, ChevronRight, Users, Plug, Zap, CheckCircle2 } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
-import { ServiceFAQ } from '@/components/service-faq'
 import { EstimatorTeaser } from '@/components/estimator/estimator-teaser'
-
-// Breadcrumb component for SEO
-function Breadcrumb({ service }: { service: string }) {
-  return (
-    <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex items-center gap-2 text-sm text-muted-foreground" itemScope itemType="https://schema.org/BreadcrumbList">
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <Link href="/" itemProp="item" className="hover:text-primary transition-colors">
-            <span itemProp="name">Home</span>
-          </Link>
-          <meta itemProp="position" content="1" />
-        </li>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <Link href="/services" itemProp="item" className="hover:text-primary transition-colors">
-            <span itemProp="name">Services</span>
-          </Link>
-          <meta itemProp="position" content="2" />
-        </li>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
-          <span itemProp="name" className="text-foreground/80">{service}</span>
-          <meta itemProp="position" content="3" />
-        </li>
-      </ol>
-    </nav>
-  )
-}
+import { PageHero } from '@/components/redesign/kit/page-hero'
+import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { FaqList } from '@/components/redesign/kit/faq'
+import { Reveal } from '@/components/redesign/motion'
 
 type ServiceData = {
-  icon: typeof Cog
   title: string
   subtitle: string
   description: string
@@ -52,7 +23,6 @@ type ServiceData = {
 
 const servicesData: Record<string, ServiceData> = {
   'business-systems-engineering': {
-    icon: Cog,
     title: 'Business Systems Engineering',
     metaTitle: 'Business Systems Engineering | Syntecho',
     metaDescription: 'We audit your systems, design the ideal architecture, and connect your CRM, billing, and operations into a unified platform — no more data silos.',
@@ -88,7 +58,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'odoo-integration-services', 'custom-application-development'],
   },
   'custom-software-development-services': {
-    icon: Code,
     title: 'Custom Software Development Services Built Around Your Business',
     subtitle: 'We design and build custom software systems tailored to your workflows, team structure, reporting needs, and operational goals',
     description: 'Syntecho designs and builds custom software for companies that need better workflows, cleaner operations, stronger visibility, and systems that fit how the business actually runs. We specialize in internal business systems, client and vendor portals, workflow automation, dashboards and reporting, ERP/CRM integrations, and API-connected systems.',
@@ -157,7 +126,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'business-systems-engineering'],
   },
   'custom-application-development': {
-    icon: Code,
     title: 'Custom Application Development for Real Business Workflows',
     subtitle: 'We build custom applications that help businesses manage workflows, users, approvals, reporting, and operations with more structure and less friction',
     description: 'Syntecho builds custom applications for businesses that need internal apps, portals, workflow systems, dashboards, and integrated software built around real operations. We specialize in custom business applications, customer and vendor portals, workflow automation tools, reporting dashboards, and ERP/CRM-connected applications.',
@@ -226,7 +194,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'business-systems-engineering'],
   },
   'software-development-consulting': {
-    icon: Users,
     title: 'Software Development Consulting for Smarter System Decisions',
     subtitle: 'We help businesses define software priorities, evaluate existing systems, plan architecture, reduce implementation risk, and move toward the right solution with more clarity',
     description: 'Syntecho provides software development consulting services to help businesses plan systems, evaluate architecture, improve workflows, assess platforms, and define the right path for implementation. Consulting helps you understand your current environment, identify bottlenecks, evaluate options, define requirements, assess integrations, and plan phased implementation.',
@@ -295,7 +262,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'portal-development-services', 'business-systems-engineering'],
   },
   'odoo-integration-services': {
-    icon: Plug,
     title: 'Odoo Integration Services for Connected Business Operations',
     subtitle: 'We help businesses connect Odoo with the systems they already use so data, workflows, reporting, and operations move more cleanly across the business',
     description: 'Syntecho provides Odoo integration services for businesses that need Odoo connected with CRM, finance, eCommerce, portals, reporting, and custom operational workflows. We help you turn Odoo into an operational hub by integrating it cleanly with your entire tech stack.',
@@ -364,7 +330,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'api-integration-services', 'business-systems-engineering'],
   },
   'api-integration-services': {
-    icon: Plug,
     title: 'API Integration Services for Connected Business Systems',
     subtitle: 'We help businesses connect ERP, CRM, finance, portals, websites, dashboards, and custom applications so data and workflows move more reliably across the organization',
     description: 'Syntecho provides API integration services for businesses that need ERP, CRM, finance, portals, websites, dashboards, and operational systems connected through reliable workflows and data sync. We help you turn fragmented software environments into connected operational systems.',
@@ -433,7 +398,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'software-development-consulting', 'odoo-integration-services', 'portal-development-services', 'business-systems-engineering'],
   },
   'portal-development-services': {
-    icon: LayoutDashboard,
     title: 'Portal Development Services for Connected Business Workflows',
     subtitle: 'We build custom portals that help businesses manage customer, vendor, partner, and internal workflows with better visibility, cleaner coordination, and stronger system integration',
     description: 'Syntecho provides portal development services for businesses that need customer portals, vendor portals, partner portals, internal workflow portals, and portals connected to ERP, CRM, finance, and reporting systems. We help you centralize requests, documents, approvals, status tracking, communication, and workflows in connected portal experiences.',
@@ -502,7 +466,6 @@ const servicesData: Record<string, ServiceData> = {
     relatedServices: ['custom-software-development-services', 'custom-software-development-services', 'custom-application-development', 'software-development-consulting', 'odoo-integration-services', 'api-integration-services', 'automation-integrations'],
   },
   'ai-automation-services': {
-    icon: Zap,
     title: 'AI Automation Services for Business Workflows and Operations',
     subtitle: 'We help businesses design and implement AI automation systems that reduce manual work, improve process flow, connect tools, and support faster, more structured execution across operations',
     description: 'Syntecho provides AI automation services for businesses that want to improve workflows, reduce manual work, connect systems, and build practical AI-driven operational processes. We help businesses apply AI to workflows that matter: routing requests, organizing information, supporting approvals, handling repetitive actions, improving visibility, and helping teams move faster with less manual effort.',
@@ -603,299 +566,129 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
   const service = servicesData[slug]
   if (!service) notFound()
 
-  const Icon = service.icon
-
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="grid-pattern absolute inset-0" />
-          <div
-            className="absolute inset-0"
-            style={{
-              background: 'radial-gradient(ellipse 70% 50% at 50% 40%, oklch(0.58 0.23 290 / 0.15) 0%, transparent 70%)',
-            }}
-          />
-        </div>
-        <div className="relative mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <Breadcrumb service={service.title} />
-          </FadeIn>
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
-            {/* Left */}
-            <div className="flex flex-col gap-5">
-              <FadeIn delay={50}>
-                <div className="inline-flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                    <Icon className="h-6 w-6 text-primary" />
+      <PageHero
+        crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: service.title }]}
+        kicker={service.subtitle}
+        title={service.title}
+        description={service.description}
+        bullets={service.benefits.slice(0, 4)}
+        cta={{ label: 'Get a Free Consultation', href: '/contact' }}
+        secondary={{ label: 'All Services', href: '/services' }}
+        microcopy="No credit card required. Free 30-min call."
+        aside={
+          <div className="hidden lg:block">
+            <div className="rd-card rd-card-dark flex flex-col gap-6 p-8">
+              <div className="grid grid-cols-2 gap-3">
+                {[
+                  { value: '50+', label: 'Projects delivered' },
+                  { value: '99%', label: 'Client satisfaction' },
+                  { value: '4–8mo', label: 'Avg. time to launch' },
+                  { value: '24/7', label: 'Support coverage' },
+                ].map((s) => (
+                  <div key={s.label} className="rounded-[14px] p-4" style={{ boxShadow: '0 0 0 1px var(--rd-line-dark) inset' }}>
+                    <div className="text-[28px] font-medium leading-none tracking-[-0.03em] text-white">{s.value}</div>
+                    <div className="mt-2 text-[13px]" style={{ color: 'var(--rd-on-dark-3)' }}>
+                      {s.label}
+                    </div>
                   </div>
-                  <span className="text-sm font-medium text-primary">{service.subtitle}</span>
-                </div>
-              </FadeIn>
-              <FadeIn delay={100}>
-                <h1 className="text-4xl md:text-5xl lg:text-[3.2rem] font-bold text-foreground text-balance leading-[1.1] tracking-tight">
-                  {service.title}
-                </h1>
-              </FadeIn>
-              <FadeIn delay={180}>
-                <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                  {service.description}
-                </p>
-              </FadeIn>
-              <FadeIn delay={250}>
-                <ul className="space-y-2.5">
-                  {service.benefits.slice(0, 4).map((benefit) => (
-                    <li key={benefit} className="flex items-center gap-2.5 text-sm text-foreground/70">
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                      {benefit}
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-              <FadeIn delay={330}>
-                <div className="pt-2 flex flex-wrap gap-4">
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90"
-                  >
-                    Get a Free Consultation <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <Link
-                    href="/services"
-                    className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-                  >
-                    All Services
-                  </Link>
-                </div>
-                <p className="mt-3 text-xs text-muted-foreground">No credit card required. Free 30-min call.</p>
-              </FadeIn>
-            </div>
-
-            {/* Right: stats + process preview */}
-            <FadeIn delay={200} className="hidden lg:block">
-              <div className="rounded-2xl border border-border/50 bg-card/60 p-8 backdrop-blur-sm space-y-6">
-                <div className="grid grid-cols-2 gap-3">
-                  {[
-                    { value: '50+', label: 'Projects delivered' },
-                    { value: '99%', label: 'Client satisfaction' },
-                    { value: '4–8mo', label: 'Avg. time to launch' },
-                    { value: '24/7', label: 'Support coverage' },
-                  ].map((s) => (
-                    <div key={s.label} className="rounded-xl border border-border/40 bg-background/50 p-4">
-                      <div className="gradient-text-bright text-2xl font-bold">{s.value}</div>
-                      <div className="mt-0.5 text-xs text-muted-foreground">{s.label}</div>
-                    </div>
-                  ))}
-                </div>
-                <div className="border-t border-border/40 pt-5 space-y-3">
-                  <p className="text-xs font-medium uppercase tracking-[0.15em] text-primary">Our Process</p>
-                  {service.process.slice(0, 3).map((step, idx) => (
-                    <div key={step.step} className="flex items-start gap-3">
-                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/15 text-[10px] font-bold text-primary">
-                        {idx + 1}
-                      </span>
-                      <div>
-                        <p className="text-sm font-medium text-foreground">{step.step}</p>
-                        <p className="text-xs text-muted-foreground">{step.description}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
-
-      {/* Benefits */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
-            <FadeIn>
-              <div>
-                <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Benefits</span>
-                <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">What you get</h2>
-              </div>
-            </FadeIn>
-            <FadeIn delay={100}>
-              <ul className="space-y-4">
-                {service.benefits.map((benefit) => (
-                  <li key={benefit} className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-foreground/90">{benefit}</span>
-                  </li>
                 ))}
-              </ul>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
-
-      {/* Use Cases */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Use Cases</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Common applications</h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2">
-            {service.useCases.map((useCase, index) => (
-              <FadeIn key={useCase.title} delay={index * 80}>
-                <div className="card-glow rounded-2xl border border-border/50 bg-card p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{useCase.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{useCase.description}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Integrations */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Integrations</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Technologies we work with</h2>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <div className="mt-8 flex flex-wrap gap-3">
-              {service.integrations.map((integration) => (
-                <span
-                  key={integration}
-                  className="rounded-xl border border-border/50 bg-card px-4 py-2 text-sm font-medium text-foreground/80 transition-colors hover:border-primary/30 hover:text-primary"
-                >
-                  {integration}
+              </div>
+              <div className="flex flex-col gap-4 border-t pt-6" style={{ borderColor: 'var(--rd-line-dark)' }}>
+                <span className="rd-kicker">
+                  <span className="rd-shard" aria-hidden="true" />
+                  Our Process
                 </span>
-              ))}
+                {service.process.slice(0, 3).map((step, idx) => (
+                  <div key={step.step} className="flex items-start gap-4">
+                    <span className="font-mono text-[13px]" style={{ color: 'var(--rd-accent-soft)' }}>
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <div>
+                      <p className="text-[15px] font-medium text-white">{step.step}</p>
+                      <p className="mt-1 text-[13px] leading-snug" style={{ color: 'var(--rd-on-dark-3)' }}>
+                        {step.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Process */}
-      <section className="py-20">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute top-1/2 left-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/5 blur-[160px]" />
-        </div>
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Our Process</span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">How we deliver</h2>
-          </FadeIn>
-          <div className="mt-12 space-y-6">
-            {service.process.map((step, index) => (
-              <FadeIn key={step.step} delay={index * 80}>
-                <div className="card-glow flex items-start gap-6 rounded-2xl border border-border/50 bg-card p-6">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-sm font-bold text-primary">
-                    {String(index + 1).padStart(2, '0')}
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-foreground">{step.step}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{step.description}</p>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
           </div>
-        </div>
-      </section>
+        }
+      />
 
-      {/* FAQs */}
-      <section className="py-20">
-        <div className="mx-auto max-w-3xl px-6">
-          <FadeIn>
-            <div className="text-center">
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">FAQs</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Frequently asked questions</h2>
-            </div>
-          </FadeIn>
-          <FadeIn delay={100}>
-            <ServiceFAQ faqs={service.faqs} />
-          </FadeIn>
+      <Section tone="white" kicker="Benefits" title="What you get">
+        <CheckList items={service.benefits} />
+      </Section>
+
+      <Section tone="paper" kicker="Use Cases" title="Common applications">
+        <FeatureGrid cols={2} items={service.useCases.map((useCase) => ({ title: useCase.title, description: useCase.description }))} />
+      </Section>
+
+      <Section tone="white" kicker="Integrations" title="Technologies we work with">
+        <div className="flex flex-wrap gap-2.5 rounded-[18px] p-6 md:p-8" style={{ background: 'var(--rd-paper)' }}>
+          {service.integrations.map((integration) => (
+            <span
+              key={integration}
+              className="rounded-[10px] bg-white px-4 py-2.5 text-[14px] font-medium"
+              style={{ boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-text)' }}
+            >
+              {integration}
+            </span>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="dark" kicker="Our Process" title="How we deliver">
+        <Steps items={service.process.map((step) => ({ title: step.step, description: step.description }))} />
+      </Section>
+
+      <section className="rd rd-white py-24 md:py-28">
+        <div className="rd-container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <Reveal from="left" className="flex flex-col gap-5 lg:sticky lg:top-32 lg:self-start">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              FAQs
+            </span>
+            <h2 className="rd-h2">Frequently asked questions</h2>
+          </Reveal>
+          <FaqList items={service.faqs.map((f) => ({ q: f.question, a: f.answer }))} />
         </div>
       </section>
 
       {/* Related Services - Internal Linking for SEO */}
       {service.relatedServices && service.relatedServices.length > 0 && (
-        <section className="py-20 border-t border-border/30">
-          <div className="mx-auto max-w-7xl px-6">
-            <FadeIn>
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Related Services</span>
-              <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">Explore more services</h2>
-            </FadeIn>
-            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {service.relatedServices.map((relatedSlug, index) => {
-                const related = servicesData[relatedSlug]
-                if (!related) return null
-                const RelatedIcon = related.icon
-                return (
-                  <FadeIn key={relatedSlug} delay={index * 80}>
-                    <Link
-                      href={`/services/${relatedSlug}`}
-                      className="group card-glow flex items-start gap-4 rounded-2xl border border-border/50 bg-card p-5 transition-all hover:border-primary/30"
-                    >
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                        <RelatedIcon className="h-5 w-5 text-primary" />
-                      </div>
-                      <div>
-                        <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">{related.title}</h3>
-                        <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{related.subtitle}</p>
-                      </div>
-                    </Link>
-                  </FadeIn>
-                )
-              })}
-            </div>
-          </div>
-        </section>
+        <Section tone="paper" kicker="Related Services" title="Explore more services">
+          <FeatureGrid
+            items={service.relatedServices.flatMap((relatedSlug) => {
+              const related = servicesData[relatedSlug]
+              if (!related) return []
+              return [{ title: related.title, description: related.subtitle, href: `/services/${relatedSlug}` }]
+            })}
+          />
+        </Section>
       )}
 
       {/* Cost Estimator Teaser */}
-      <section className="py-16 bg-muted/30">
-        <div className="mx-auto max-w-4xl px-6">
-          <FadeIn>
-            <EstimatorTeaser 
-              variant="default"
-              headline="Get a Project Estimate"
-              description="Answer a few questions about your project scope, timeline, and requirements to get an instant cost estimate."
-              ctaText="Start Free Estimate"
-            />
-          </FadeIn>
+      <section className="rd rd-white py-16 md:py-20">
+        <div className="rd-container max-w-[960px]">
+          <EstimatorTeaser
+            variant="default"
+            headline="Get a Project Estimate"
+            description="Answer a few questions about your project scope, timeline, and requirements to get an instant cost estimate."
+            ctaText="Start Free Estimate"
+          />
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="relative py-24">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        </div>
-        <div className="relative mx-auto max-w-3xl px-6 text-center">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl text-balance">
-              Ready to get started with {service.title.toLowerCase()}?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted-foreground">
-              Let&apos;s talk about your project. We&apos;ll provide a clear plan, timeline, and budget.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-xl hover:shadow-primary/30"
-              >
-                Book a Call <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/tools/ai-readiness-assessment"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-7 py-3.5 text-sm font-semibold text-primary transition-all hover:bg-primary/10"
-              >
-                Get a Free Assessment
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title={`Ready to get started with ${service.title.toLowerCase()}?`}
+        text={<>Let&apos;s talk about your project. We&apos;ll provide a clear plan, timeline, and budget.</>}
+        action={<CtaLink href="/contact">Book a Call</CtaLink>}
+        secondary={{ label: 'Get a Free Assessment', href: '/tools/ai-readiness-assessment' }}
+      />
     </>
   )
 }

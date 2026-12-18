@@ -1,11 +1,9 @@
 import type { Metadata } from 'next'
-import { CheckCircle2, Code, Layers, Zap, TrendingUp, Shield, AlertCircle, BarChart3, Clock, Users, Workflow, Database } from 'lucide-react'
-import Link from 'next/link'
+import { CheckCircle2, Code, TrendingUp, AlertCircle, BarChart3, Clock, Users, Workflow, Database } from 'lucide-react'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
-import { FadeIn } from '@/components/fade-in'
-import { ArrowRight } from 'lucide-react'
+import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { BreadcrumbSchema } from '@/components/breadcrumb-schema'
 import { ServiceSchema } from '@/components/service-schema'
 
@@ -118,7 +116,7 @@ export default function CustomSoftwareDevelopmentPage() {
         serviceType="Custom Software Development"
       />
       
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="sr-only">
         <BreadcrumbSchema currentPageTitle="Custom Software Development" />
       </div>
 
@@ -136,119 +134,34 @@ export default function CustomSoftwareDevelopmentPage() {
         animationType="code"
       />
 
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              The Problem
-            </span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Why Off-the-Shelf Software Falls Short
-            </h2>
-            <p className="mt-2 text-lg text-muted-foreground">
-              Generic platforms limit your operations and force compromises
-            </p>
-          </FadeIn>
+      <Section tone="white" kicker="The Problem" title="Why Off-the-Shelf Software Falls Short" lead="Generic platforms limit your operations and force compromises">
+        <FeatureGrid items={problemsSolved.map((p) => ({ title: p.title, description: p.description }))} />
+      </Section>
 
-          <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {problemsSolved.map((problem, idx) => {
-              const Icon = problem.icon
-              return (
-                <FadeIn key={idx} delay={idx * 0.05}>
-                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 h-full hover:border-primary/50 hover:bg-primary/5 transition-all">
-                    <Icon className="h-10 w-10 text-primary mb-4" />
-                    <h3 className="text-lg font-bold text-foreground mb-2">{problem.title}</h3>
-                    <p className="text-muted-foreground">{problem.description}</p>
-                  </div>
-                </FadeIn>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <Section tone="paper" kicker="Solutions" title="Custom Software Systems We Build">
+        <FeatureGrid items={softwareTypes.map((t) => ({ title: t.title, description: t.description }))} />
+      </Section>
 
-      <section className="py-20 border-t border-border/30 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-              Solutions
-            </span>
-            <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-              Custom Software Systems We Build
-            </h2>
-          </FadeIn>
+      <Split tone="white" title="Why Choose Syntecho for Custom Software" scene="custom-software">
+        <CheckList
+          cols={1}
+          items={[
+            'Deep expertise in business systems architecture',
+            'End-to-end responsibility from design to deployment',
+            'Scalable systems that grow with you',
+            'Integration with your existing systems',
+            'Long-term partnership and support',
+            'Transparent process and communication',
+          ]}
+        />
+      </Split>
 
-          <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {softwareTypes.map((type, idx) => {
-              const Icon = type.icon
-              return (
-                <FadeIn key={idx} delay={idx * 0.05}>
-                  <div className="rounded-xl border border-border/50 bg-background/50 p-6 h-full hover:border-primary/50 hover:bg-primary/5 transition-all">
-                    <Icon className="h-10 w-10 text-primary mb-4" />
-                    <h3 className="text-lg font-bold text-foreground mb-2">{type.title}</h3>
-                    <p className="text-muted-foreground">{type.description}</p>
-                  </div>
-                </FadeIn>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn>
-            <h2 className="text-3xl font-bold text-foreground text-balance">
-              Why Choose Syntecho for Custom Software
-            </h2>
-          </FadeIn>
-
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {[
-              'Deep expertise in business systems architecture',
-              'End-to-end responsibility from design to deployment',
-              'Scalable systems that grow with you',
-              'Integration with your existing systems',
-              'Long-term partnership and support',
-              'Transparent process and communication',
-            ].map((benefit, idx) => (
-              <FadeIn key={idx} delay={idx * 0.05}>
-                <div className="flex gap-4">
-                  <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-0.5" />
-                  <p className="text-lg text-foreground">{benefit}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 border-t border-border/30">
-        <div className="mx-auto max-w-7xl px-6">
-          <FadeIn className="rounded-xl border border-border/50 bg-gradient-to-r from-primary/10 to-primary/5 p-12 md:p-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground text-balance">
-              Ready to Build Your Custom Software?
-            </h2>
-            <p className="mt-4 text-lg text-muted-foreground max-w-2xl">
-              Let's discuss how custom software can transform your operations and give you competitive advantage.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25"
-              >
-                Schedule a Discovery Call <ArrowRight className="h-5 w-5" />
-              </Link>
-              <Link
-                href="/work"
-                className="inline-flex items-center gap-2 rounded-xl border border-primary/50 px-6 py-3 text-base font-medium text-foreground transition-all hover:bg-primary/10"
-              >
-                View Our Work
-              </Link>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
+      <CtaBand
+        title="Ready to Build Your Custom Software?"
+        text="Let's discuss how custom software can transform your operations and give you competitive advantage."
+        action={<CtaLink href="/contact">Schedule a Discovery Call</CtaLink>}
+        secondary={{ label: 'View Our Work', href: '/work' }}
+      />
 
       <RelatedServices items={relatedServices} />
       <AreasWeServe />
