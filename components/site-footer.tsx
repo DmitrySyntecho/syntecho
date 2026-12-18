@@ -120,202 +120,125 @@ interface SiteFooterProps {
   contactContent?: FooterContactContent;
 }
 
+const COLS = ['Services', 'Industries', 'Resources', 'Company', 'Locations'] as const
+
 export function SiteFooter({ contactContent = defaultFooterContactContent }: SiteFooterProps) {
   return (
-    <footer className="border-t border-border/50 bg-background">
-      <div className="border-b border-border/50 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-6 py-16">
-          <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
-            <div>
-              <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-                {contactContent.eyebrow}
-              </span>
-              <h2 className="mt-3 text-2xl font-bold text-foreground">{contactContent.title}</h2>
-              <p className="mt-3 max-w-md text-muted-foreground">{contactContent.description}</p>
+    <footer className="rd">
+      <section className="rd-paper border-t py-20 md:py-24" style={{ borderColor: 'var(--rd-line)' }}>
+        <div className="rd-container grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+          <div className="flex flex-col gap-5">
+            <span className="rd-kicker">
+              <span className="rd-shard" aria-hidden="true" />
+              {contactContent.eyebrow}
+            </span>
+            <h2 className="rd-h2">{contactContent.title}</h2>
+            <p className="rd-lead max-w-md" style={{ color: 'var(--rd-text-2)' }}>
+              {contactContent.description}
+            </p>
+            <div className="mt-2 flex flex-col gap-3">
+              {contactContent.phoneDisplay && contactContent.phoneHref && (
+                <a href={contactContent.phoneHref} suppressHydrationWarning className="group flex items-center gap-3 text-[16px] font-medium" style={{ color: 'var(--rd-text)' }}>
+                  <span className="grid h-10 w-10 flex-none place-items-center rounded-[12px] bg-white" style={{ boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-accent)' }}>
+                    <Phone className="h-4 w-4" />
+                  </span>
+                  <span suppressHydrationWarning className="transition-colors group-hover:text-[color:var(--rd-accent)]">
+                    {contactContent.phoneDisplay}
+                  </span>
+                </a>
+              )}
+              {contactContent.addressHref && contactContent.addressLines?.length ? (
+                <a href={contactContent.addressHref} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-3 text-[15px]" style={{ color: 'var(--rd-text-2)' }}>
+                  <span className="grid h-10 w-10 flex-none place-items-center rounded-[12px] bg-white" style={{ boxShadow: '0 0 0 1px var(--rd-line) inset', color: 'var(--rd-accent)' }}>
+                    <MapPin className="h-4 w-4" />
+                  </span>
+                  <span className="pt-1 transition-colors group-hover:text-[color:var(--rd-text)]">
+                    {contactContent.addressLines.map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </span>
+                </a>
+              ) : null}
+            </div>
+          </div>
+          <ContactForm variant="compact" />
+        </div>
+      </section>
 
-              <div className="mt-8 space-y-4">
-                {contactContent.phoneDisplay && contactContent.phoneHref && (
-                  <a
-                    href={contactContent.phoneHref}
-                    suppressHydrationWarning
-                    className="flex items-center gap-3 text-sm text-foreground/70 transition-colors hover:text-primary"
-                  >
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <Phone className="h-4 w-4" />
-                    </div>
-                    <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
-                  </a>
-                )}
-                {contactContent.addressHref && contactContent.addressLines?.length ? (
-                  <a
-                    href={contactContent.addressHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-start gap-3 text-sm text-foreground/70 transition-colors hover:text-primary"
-                  >
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <MapPin className="h-4 w-4" />
-                    </div>
-                    <span>
-                      {contactContent.addressLines.map((line) => (
-                        <span key={line} className="block">
-                          {line}
-                        </span>
-                      ))}
-                    </span>
-                  </a>
-                ) : null}
-              </div>
+      <section className="rd-white">
+        <div className="rd-container py-16 md:py-20">
+          <div className="grid gap-12 md:grid-cols-3 lg:grid-cols-[1.3fr_repeat(5,1fr)] lg:gap-8">
+            <div className="flex flex-col gap-5 md:col-span-3 lg:col-span-1">
+              <Link href="/" aria-label="Syntecho home" className="inline-flex">
+                <Image src="/images/syntecho-logo.svg" alt="Syntecho, software development company" width={162} height={65} className="h-12 w-auto" />
+              </Link>
+              <p className="max-w-[300px] text-[15px] leading-relaxed" style={{ color: 'var(--rd-text-2)' }}>
+                We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
+              </p>
+              <Link href="/contact" className="rd-btn rd-btn-primary rd-btn-sm self-start">
+                Get a quote <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
 
-            <ContactForm variant="compact" />
-          </div>
-        </div>
-      </div>
-
-      <div className="mx-auto max-w-7xl px-6 py-16">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-6">
-          <div className="space-y-5 lg:col-span-1">
-            <Link href="/" aria-label="Syntecho home" className="inline-flex">
-              <Image src="/images/syntecho-logo.svg" alt="Syntecho, software development company" width={162} height={65} className="h-12 w-auto" />
-            </Link>
-            <p className="text-sm leading-relaxed text-foreground/70">
-              We build custom software, automation systems, and AI-driven infrastructure for growing businesses.
-            </p>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary/90"
-            >
-              Get a Quote <ArrowRight className="h-4 w-4" />
-            </Link>
+            {COLS.map((col) => (
+              <nav key={col} aria-label={col} className="flex flex-col gap-4">
+                <span className="font-mono text-[13px]" style={{ color: 'var(--rd-text-3)' }}>
+                  {col}
+                </span>
+                <ul className="flex flex-col gap-2.5">
+                  {footerColumns[col].map((link) => (
+                    <li key={link.href}>
+                      <Link href={link.href} className="text-[14px] leading-snug transition-colors hover:text-[color:var(--rd-accent)]" style={{ color: 'var(--rd-text)' }}>
+                        {link.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ))}
           </div>
 
-          <div>
-            <h4 className="mb-4 text-sm font-semibold text-foreground">Services</h4>
-            <ul className="space-y-2.5">
-              {footerColumns.Services.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-sm font-semibold text-foreground">Industries</h4>
-            <ul className="space-y-2.5">
-              {footerColumns.Industries.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-sm font-semibold text-foreground">Resources</h4>
-            <ul className="space-y-2.5">
-              {footerColumns.Resources.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-sm font-semibold text-foreground">Company</h4>
-            <ul className="space-y-2.5">
-              {footerColumns.Company.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-sm font-semibold text-foreground">Locations</h4>
-            <ul className="space-y-2.5">
-              {footerColumns.Locations.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-foreground/60 transition-colors hover:text-primary">
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-
-        <div className="mt-16 border-t border-border/50 pt-12">
-          <p className="max-w-3xl text-sm leading-relaxed text-foreground/70">
-            <strong>Leading Software Development Company in the USA</strong>
-            <br />
-            <br />
-            Syntecho is a full-cycle software development company specializing in custom software development, AI
-            software development, web development, mobile app development, IT consulting, and enterprise solutions for
-            businesses across the United States.
-          </p>
-        </div>
-
-        <div className="mt-5">
-          <a
-            href="https://www.designrush.com/agency/software-development/us"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-medium text-foreground/60 transition-colors hover:text-primary"
-          >
-            Designrush verified
-          </a>
-        </div>
-
-        {(contactContent.phoneDisplay && contactContent.phoneHref) || contactContent.addressLines?.length ? (
-          <div className="mt-12 flex flex-wrap gap-8 border-t border-border/50 pt-8 text-sm text-foreground/50">
-            {contactContent.phoneDisplay && contactContent.phoneHref && (
-              <a
-                href={contactContent.phoneHref}
-                suppressHydrationWarning
-                className="transition-colors hover:text-primary"
-              >
-                <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
+          <div className="mt-16 grid gap-6 border-t pt-10 lg:grid-cols-[1.4fr_1fr] lg:gap-16" style={{ borderColor: 'var(--rd-line)' }}>
+            <div className="flex flex-col gap-2">
+              <span className="text-[15px] font-medium" style={{ color: 'var(--rd-text)' }}>
+                Leading Software Development Company in the USA
+              </span>
+              <p className="max-w-[720px] text-[14px] leading-relaxed" style={{ color: 'var(--rd-text-2)' }}>
+                Syntecho is a full-cycle software development company specializing in custom software development, AI software development, web development, mobile app development, IT consulting, and enterprise solutions for businesses across the United States.
+              </p>
+            </div>
+            <div className="flex flex-col gap-2 text-[14px] lg:items-end lg:text-right" style={{ color: 'var(--rd-text-2)' }}>
+              {contactContent.phoneDisplay && contactContent.phoneHref && (
+                <a href={contactContent.phoneHref} suppressHydrationWarning className="transition-colors hover:text-[color:var(--rd-accent)]">
+                  <span suppressHydrationWarning>{contactContent.phoneDisplay}</span>
+                </a>
+              )}
+              {contactContent.addressLines?.length ? <span>{contactContent.addressLines.join(', ')}</span> : null}
+              <a href="https://www.designrush.com/agency/software-development/us" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-[color:var(--rd-accent)]">
+                Designrush verified
               </a>
-            )}
-            {contactContent.addressLines?.length && <span>{contactContent.addressLines.join(', ')}</span>}
+            </div>
           </div>
-        ) : null}
 
-        <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-8 sm:flex-row">
-          <p className="text-xs text-foreground/40">
-            &copy; {new Date().getFullYear()} Syntecho. All rights reserved. Serving clients across the United States.
-          </p>
-          <div className="flex items-center gap-3 text-xs">
-            <Link href="/privacy-policy" className="text-foreground/40 transition-colors hover:text-primary">
-              Privacy Policy
-            </Link>
-            <span className="text-foreground/20">|</span>
-            <Link href="/terms-of-service" className="text-foreground/40 transition-colors hover:text-primary">
-              Terms of Service
-            </Link>
-            <span className="text-foreground/20">|</span>
-            <Link href="/sitemap-page" className="text-foreground/40 transition-colors hover:text-primary">
-              Sitemap
-            </Link>
-            <span className="text-foreground/20">|</span>
-            <Link href="/styleguide" className="text-foreground/40 transition-colors hover:text-primary">
-              Style Guide
-            </Link>
+          <div className="mt-10 flex flex-col justify-between gap-4 border-t pt-8 text-[13px] sm:flex-row sm:items-center" style={{ borderColor: 'var(--rd-line)', color: 'var(--rd-text-3)' }}>
+            <p>&copy; {new Date().getFullYear()} Syntecho. All rights reserved. Serving clients across the United States.</p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              {[
+                ['Privacy Policy', '/privacy-policy'],
+                ['Terms of Service', '/terms-of-service'],
+                ['Sitemap', '/sitemap-page'],
+                ['Style Guide', '/styleguide'],
+              ].map(([label, href]) => (
+                <Link key={href} href={href} className="transition-colors hover:text-[color:var(--rd-accent)]">
+                  {label}
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
+      </section>
     </footer>
   );
 }

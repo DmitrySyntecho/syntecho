@@ -582,6 +582,21 @@
 .rd-prose strong { color: var(--rd-text); font-weight: 600; }
 .rd-prose p { margin: 0; max-width: none; font-size: inherit; color: inherit; }
 .rd-prose-tight p { margin: 0; max-width: none; font-size: 17px; line-height: 1.65; color: inherit; }
+.rd-modal-backdrop { background: rgba(13, 11, 26, 0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: rd-fade 0.4s var(--rd-ease) both; }
+.rd-modal-panel { box-shadow: 0 0 0 1px rgba(13,11,26,0.06), 0 40px 100px -30px rgba(13,11,26,0.6); animation: rd-sheet-up 0.6s var(--rd-ease) both; }
+@keyframes rd-sheet-up { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+.rd-option { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 14px; border-radius: 14px; text-align: left; font-size: 15px; font-weight: 500;
+  color: var(--rd-text); background: #fff; box-shadow: 0 0 0 1px var(--rd-line) inset; transition: box-shadow 0.3s var(--rd-ease), background-color 0.3s var(--rd-ease), transform 0.3s var(--rd-ease); }
+.rd-option:hover { box-shadow: 0 0 0 1px #b9a5f5 inset; background: #faf8ff; }
+.rd-option[data-selected] { box-shadow: 0 0 0 2px var(--rd-accent) inset; background: #f5f1ff; }
+.rd-field { display: flex; flex-direction: column; gap: 7px; }
+.rd-field > span { font-size: 13px; font-weight: 500; color: var(--rd-text-2); }
+.rd-field > span em { font-style: normal; color: var(--rd-accent); }
+.rd-field :is(input, textarea, select) { width: 100%; border-radius: 12px; background: #fff; padding: 13px 15px; font-size: 15px; line-height: 1.4; color: var(--rd-text);
+  box-shadow: 0 0 0 1px var(--rd-line) inset; border: 0; outline: none; transition: box-shadow 0.25s var(--rd-ease); resize: vertical; }
+.rd-field :is(input, textarea, select)::placeholder { color: #a4a1b6; }
+.rd-field :is(input, textarea, select):hover { box-shadow: 0 0 0 1px #c9c5da inset; }
+.rd-field :is(input, textarea, select):focus { box-shadow: 0 0 0 1.5px var(--rd-accent) inset, 0 0 0 4px rgba(124,58,237,0.14); }
 .rd-btn-sm { height: 40px; padding-inline: 18px; font-size: 14px; border-radius: 10px; }
 }
 
@@ -614,3 +629,13 @@
 
 /* HeadingGuard: while a heading is being fitted, its inner spans follow its size. */
 :is(h1, h2, h3)[data-fit] * { font-size: inherit !important; }
+
+/* Old forms (contact, qualify, estimator…): same field look as .rd-field until rebuilt. */
+.rd-skin :is(input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='hidden']), textarea, select):not(:where(.rd *)) {
+  border-radius: 12px !important; border: 0 !important; background: #fff !important; color: #0d0b1a;
+  box-shadow: 0 0 0 1px #e4e2ee inset !important; transition: box-shadow 0.25s cubic-bezier(0.22,1,0.36,1);
+}
+.rd-skin :is(input:not([type='checkbox']):not([type='radio']):not([type='range']), textarea, select):not(:where(.rd *)):focus {
+  outline: none !important; box-shadow: 0 0 0 1.5px #7c3aed inset, 0 0 0 4px rgba(124,58,237,0.14) !important;
+}
+.rd-skin label:not(:where(.rd *)) { font-weight: 500; }

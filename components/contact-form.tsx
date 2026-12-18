@@ -80,13 +80,13 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
   }
 
   const inputClass =
-    'w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20'
+    'w-full rounded-[12px] bg-white px-[15px] py-[13px] text-[15px] text-[color:var(--rd-text,#0d0b1a)] outline-none shadow-[inset_0_0_0_1px_#e4e2ee] transition-shadow placeholder:text-[#a4a1b6] hover:shadow-[inset_0_0_0_1px_#c9c5da] focus:shadow-[inset_0_0_0_1.5px_#7c3aed,0_0_0_4px_rgba(124,58,237,0.14)]'
 
-  const labelClass = 'mb-1.5 block text-sm font-medium text-foreground/80'
+  const labelClass = 'mb-[7px] block text-[13px] font-medium text-[#4d4a62]'
 
   if (status === 'success') {
     return (
-      <div className={cn('flex flex-col items-center justify-center gap-4 rounded-2xl border border-border bg-card p-12 text-center', className)}>
+      <div className={cn('flex flex-col items-center justify-center gap-4 rounded-[24px] bg-white p-12 text-center shadow-[0_0_0_1px_#e4e2ee]', className)}>
         <CheckCircle className="h-12 w-12 text-primary" />
         <div>
           <h3 className="text-xl font-bold text-foreground">Message received</h3>
@@ -109,7 +109,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
       onFocusCapture={markInteracted}
       onInputCapture={markInteracted}
       noValidate
-      className={cn('space-y-5 rounded-2xl border border-border bg-card p-8', className)}
+      className={cn('relative flex flex-col gap-5 rounded-[24px] bg-white p-6 shadow-[0_0_0_1px_#e4e2ee,0_30px_70px_-40px_rgba(45,22,110,0.35)] md:p-8', className)}
     >
       {/* Honeypot — hidden from real users, bots fill it */}
       <div aria-hidden="true" className="absolute left-[-9999px] top-0 h-0 w-0 overflow-hidden opacity-0 pointer-events-none" tabIndex={-1}>
@@ -122,13 +122,13 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label htmlFor="cf-name" className={labelClass}>
-                Name <span className="text-red-500">*</span>
+                Name <span className="text-[#7c3aed]">*</span>
               </label>
               <input id="cf-name" name="name" type="text" required autoComplete="name" placeholder="Jane Smith" className={inputClass} />
             </div>
             <div>
               <label htmlFor="cf-email" className={labelClass}>
-                Email <span className="text-red-500">*</span>
+                Email <span className="text-[#7c3aed]">*</span>
               </label>
               <input id="cf-email" name="email" type="email" required autoComplete="email" placeholder="jane@company.com" className={inputClass} />
             </div>
@@ -137,7 +137,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label htmlFor="cf-phone" className={labelClass}>
-                Phone <span className="text-red-500">*</span>
+                Phone <span className="text-[#7c3aed]">*</span>
               </label>
               <input id="cf-phone" name="phone" type="tel" inputMode="tel" required autoComplete="tel" placeholder="(561) 555-0142" className={inputClass} onInput={(e) => { e.currentTarget.value = formatUsPhone(e.currentTarget.value) }} />
             </div>
@@ -149,7 +149,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
 
           <div>
             <label htmlFor="cf-message" className={labelClass}>
-              How can we help? <span className="text-red-500">*</span>
+              How can we help? <span className="text-[#7c3aed]">*</span>
             </label>
             <textarea
               id="cf-message"
@@ -165,19 +165,19 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
         <>
           <div>
             <label htmlFor="cf-compact-name" className={labelClass}>
-              Name <span className="text-red-500">*</span>
+              Name <span className="text-[#7c3aed]">*</span>
             </label>
             <input id="cf-compact-name" name="name" type="text" required autoComplete="name" placeholder="Jane Smith" className={inputClass} />
           </div>
           <div>
             <label htmlFor="cf-compact-email" className={labelClass}>
-              Email <span className="text-red-500">*</span>
+              Email <span className="text-[#7c3aed]">*</span>
             </label>
             <input id="cf-compact-email" name="email" type="email" required autoComplete="email" placeholder="jane@company.com" className={inputClass} />
           </div>
           <div>
             <label htmlFor="cf-compact-phone" className={labelClass}>
-              Phone <span className="text-red-500">*</span>
+              Phone <span className="text-[#7c3aed]">*</span>
             </label>
             <input
               id="cf-compact-phone"
@@ -193,7 +193,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
           </div>
           <div>
             <label htmlFor="cf-compact-message" className={labelClass}>
-              Message <span className="text-red-500">*</span>
+              Message <span className="text-[#7c3aed]">*</span>
             </label>
             <textarea
               id="cf-compact-message"
@@ -218,7 +218,7 @@ export function ContactForm({ variant = 'full', className }: ContactFormProps) {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="btn-primary w-full gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+          className="rd-btn rd-btn-primary w-full disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {status === 'submitting' ? (
             <>

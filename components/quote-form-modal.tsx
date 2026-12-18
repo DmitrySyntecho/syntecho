@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { X, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
 import { getCtmEmbedUrl, prepareCtmAttribution, rescanCtm } from '@/lib/ctm-client'
 import { formatUsPhone } from '@/lib/format'
@@ -16,13 +17,13 @@ const steps = [
     question: "What best describes your project?",
     field: 'projectType',
     options: [
-      { label: 'Custom Software', icon: '⚙️', value: 'custom-software' },
-      { label: 'Web Application', icon: '🌐', value: 'web-app' },
-      { label: 'Mobile App', icon: '📱', value: 'mobile-app' },
-      { label: 'AI / Automation', icon: '🤖', value: 'ai-automation' },
-      { label: 'ERP / Odoo', icon: '🏢', value: 'erp-odoo' },
-      { label: 'Integration / API', icon: '🔗', value: 'integration' },
-      { label: 'Not sure yet', icon: '💡', value: 'unsure' },
+      { label: 'Custom Software', icon: 'custom', value: 'custom-software' },
+      { label: 'Web Application', icon: 'web', value: 'web-app' },
+      { label: 'Mobile App', icon: 'mobile', value: 'mobile-app' },
+      { label: 'AI / Automation', icon: 'ai', value: 'ai-automation' },
+      { label: 'ERP / Odoo', icon: 'erp', value: 'erp-odoo' },
+      { label: 'Integration / API', icon: 'workflows', value: 'integration' },
+      { label: 'Not sure yet', icon: 'discovery', value: 'unsure' },
     ],
   },
   {
@@ -30,13 +31,13 @@ const steps = [
     question: "What industry are you in?",
     field: 'industry',
     options: [
-      { label: 'Healthcare', icon: '🏥', value: 'healthcare' },
-      { label: 'Finance & Banking', icon: '💳', value: 'finance' },
-      { label: 'Logistics', icon: '🚚', value: 'logistics' },
-      { label: 'E-commerce', icon: '🛍️', value: 'ecommerce' },
-      { label: 'Real Estate', icon: '🏠', value: 'real-estate' },
-      { label: 'Manufacturing', icon: '🏭', value: 'manufacturing' },
-      { label: 'Other', icon: '📋', value: 'other' },
+      { label: 'Healthcare', icon: 'healthcare', value: 'healthcare' },
+      { label: 'Finance & Banking', icon: 'finance', value: 'finance' },
+      { label: 'Logistics', icon: 'logistics', value: 'logistics' },
+      { label: 'E-commerce', icon: 'ecommerce', value: 'ecommerce' },
+      { label: 'Real Estate', icon: 'realestate', value: 'real-estate' },
+      { label: 'Manufacturing', icon: 'enterprise', value: 'manufacturing' },
+      { label: 'Other', icon: 'professional', value: 'other' },
     ],
   },
   {
@@ -44,12 +45,12 @@ const steps = [
     question: "What's your estimated budget?",
     field: 'budget',
     options: [
-      { label: 'Under $25K', icon: '💰', value: 'under-25k' },
-      { label: '$25K – $75K', icon: '💰', value: '25k-75k' },
-      { label: '$75K – $150K', icon: '💰', value: '75k-150k' },
-      { label: '$150K – $300K', icon: '💰', value: '150k-300k' },
-      { label: '$300K+', icon: '💰', value: '300k-plus' },
-      { label: 'Not sure yet', icon: '🤔', value: 'unsure' },
+      { label: 'Under $25K', icon: '', value: 'under-25k' },
+      { label: '$25K – $75K', icon: '', value: '25k-75k' },
+      { label: '$75K – $150K', icon: '', value: '75k-150k' },
+      { label: '$150K – $300K', icon: '', value: '150k-300k' },
+      { label: '$300K+', icon: '', value: '300k-plus' },
+      { label: 'Not sure yet', icon: 'consulting', value: 'unsure' },
     ],
   },
   {
@@ -57,11 +58,11 @@ const steps = [
     question: "When do you need to get started?",
     field: 'timeline',
     options: [
-      { label: 'Immediately', icon: '🚀', value: 'immediately' },
-      { label: 'Within 1 month', icon: '📅', value: '1-month' },
-      { label: '1–3 months', icon: '📅', value: '1-3-months' },
-      { label: '3–6 months', icon: '📅', value: '3-6-months' },
-      { label: 'Just exploring', icon: '🔍', value: 'exploring' },
+      { label: 'Immediately', icon: '', value: 'immediately' },
+      { label: 'Within 1 month', icon: '', value: '1-month' },
+      { label: '1–3 months', icon: '', value: '1-3-months' },
+      { label: '3–6 months', icon: '', value: '3-6-months' },
+      { label: 'Just exploring', icon: '', value: 'exploring' },
     ],
   },
 ]
@@ -161,193 +162,187 @@ export function QuoteFormModal({ isOpen, onClose }: QuoteFormModalProps) {
     }
   }
 
-  return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="quote-form-title"
-    >
-      {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-black/60 backdrop-blur-sm"
-        onClick={onClose}
-      />
+  const stepNo = Math.min(currentStep + 1, totalSteps)
 
-      {/* Modal */}
-      <div className="relative w-full max-w-xl bg-white rounded-2xl shadow-2xl overflow-hidden">
-        {/* Close button */}
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-500 hover:bg-slate-200 transition-colors"
-          aria-label="Close"
-        >
-          <X className="h-4 w-4" />
-        </button>
+  return createPortal(
+    <div className="rd fixed inset-0 z-[150] flex items-end justify-center p-0 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="quote-form-title">
+      <div className="rd-modal-backdrop absolute inset-0" onClick={onClose} />
 
-        {/* Progress bar */}
-        {!submitted && (
-          <div className="h-1 bg-slate-100">
-            <div
-              className="h-full bg-violet-600 transition-all duration-500"
-              style={{ width: `${progress}%` }}
-            />
-          </div>
-        )}
+      <div className="rd-modal-panel relative flex max-h-[92vh] w-full max-w-[600px] flex-col overflow-hidden rounded-t-[24px] bg-white sm:rounded-[24px]">
+        <div className="flex items-center justify-between gap-4 px-6 pt-6 md:px-8 md:pt-7">
+          {!submitted ? (
+            <div className="flex flex-1 gap-1.5" aria-hidden="true">
+              {Array.from({ length: totalSteps }).map((_, i) => (
+                <span
+                  key={i}
+                  className="h-1 flex-1 rounded-full transition-colors duration-500"
+                  style={{ background: i <= currentStep ? 'var(--rd-accent)' : 'var(--rd-line)' }}
+                />
+              ))}
+            </div>
+          ) : (
+            <span />
+          )}
+          <button
+            onClick={onClose}
+            className="grid h-10 w-10 flex-none place-items-center rounded-full transition-colors hover:bg-[color:var(--rd-line)]"
+            style={{ background: 'var(--rd-paper)', color: 'var(--rd-text)' }}
+            aria-label="Close"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
 
-        <div className="p-8">
+        <div className="overflow-y-auto px-6 pb-7 pt-5 md:px-8 md:pb-8">
           {submitted ? (
-            /* Success state */
-            <div className="flex flex-col items-center gap-4 py-8 text-center">
-              <div className="flex h-16 w-16 items-center justify-center rounded-full bg-green-100">
-                <CheckCircle2 className="h-8 w-8 text-green-600" />
-              </div>
-              <h2 className="text-2xl font-bold text-slate-900">{"You're all set!"}</h2>
-              <p className="text-slate-600 max-w-sm">
-                {"We've received your details. A member of our team will reach out within 1 business day."}
+            <div className="flex flex-col items-center gap-5 py-8 text-center">
+              <span className="rd-icon h-16 w-16">
+                <CheckCircle2 className="h-7 w-7" style={{ color: 'var(--rd-signal)' }} />
+              </span>
+              <h2 className="text-[26px] font-medium tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>
+                {"You're all set!"}
+              </h2>
+              <p className="max-w-sm text-[16px] leading-relaxed" style={{ color: 'var(--rd-text-2)' }}>
+                {"We've received your request and will be in touch within 24 hours with a custom roadmap for your project."}
               </p>
-              <button
-                onClick={onClose}
-                className="mt-4 rounded-full bg-violet-600 px-8 py-3 text-sm font-semibold text-white hover:bg-violet-700 transition-colors"
-              >
+              <button onClick={onClose} className="rd-btn rd-btn-ink mt-2">
                 Close
               </button>
             </div>
           ) : isContactStep ? (
-            /* Contact info step */
-            <div>
-              <div className="mb-6">
-                <span className="text-xs font-semibold uppercase tracking-widest text-violet-600">
-                  Last step
+            <>
+              <div className="mb-6 flex flex-col gap-2">
+                <span className="rd-kicker">
+                  <span className="rd-shard" aria-hidden="true" />
+                  Step {stepNo} of {totalSteps}
                 </span>
-                <h2 id="quote-form-title" className="mt-1 text-2xl font-bold text-slate-900">
-                  Where should we send your quote?
+                <h2 id="quote-form-title" className="text-[26px] font-medium leading-tight tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>
+                  Where should we send your roadmap?
                 </h2>
               </div>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className="mb-1 block text-sm font-medium text-slate-700">
-                      Name <span className="text-red-500">*</span>
-                    </label>
+              <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <label className="rd-field">
+                    <span>
+                      Name <em>*</em>
+                    </span>
                     <input
                       type="text"
                       required
+                      autoComplete="name"
+                      placeholder="Jane Smith"
                       value={formData.name}
                       onChange={e => setFormData(p => ({ ...p, name: e.target.value }))}
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
-                      placeholder="John Smith"
                     />
-                  </div>
-                  <div>
-                    <label className="mb-1 block text-sm font-medium text-slate-700">
-                      Phone <span className="text-red-500">*</span>
-                    </label>
+                  </label>
+                  <label className="rd-field">
+                    <span>
+                      Phone <em>*</em>
+                    </span>
                     <input
                       type="tel"
                       inputMode="tel"
                       required
+                      autoComplete="tel"
+                      placeholder="(561) 555-0142"
                       value={formData.phone}
                       onChange={e => setFormData(p => ({ ...p, phone: formatUsPhone(e.target.value) }))}
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
-                      placeholder="(555) 000-0000"
                     />
-                  </div>
-                </div>
-                <div>
-                  <label className="mb-1 block text-sm font-medium text-slate-700">
-                    Work email <span className="text-red-500">*</span>
                   </label>
+                </div>
+                <label className="rd-field">
+                  <span>
+                    Work email <em>*</em>
+                  </span>
                   <input
                     type="email"
                     required
+                    autoComplete="email"
+                    placeholder="jane@company.com"
                     value={formData.email}
                     onChange={e => setFormData(p => ({ ...p, email: e.target.value }))}
-                    className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
-                    placeholder="john@company.com"
                   />
-                </div>
-                <div>
-                  <label className="mb-1 block text-sm font-medium text-slate-700">
-                    Anything else we should know?
-                  </label>
+                </label>
+                <label className="rd-field">
+                  <span>Anything else we should know?</span>
                   <textarea
+                    rows={3}
+                    placeholder="Current tools, deadlines, what is not working…"
                     value={formData.details}
                     onChange={e => setFormData(p => ({ ...p, details: e.target.value }))}
-                    rows={3}
-                    className="w-full resize-none rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/20"
-                    placeholder="Tell us about your project, timeline, or any questions..."
                   />
-                </div>
-                <div className="flex items-center justify-between pt-2">
+                </label>
+                {submitError && (
+                  <p className="rounded-[12px] px-4 py-3 text-[14px]" style={{ background: '#fdecec', color: '#b42318' }} role="alert">
+                    {submitError}
+                  </p>
+                )}
+                <div className="flex items-center justify-between gap-4 pt-2">
                   <button
                     type="button"
                     onClick={() => setCurrentStep(s => s - 1)}
-                    className="flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-700 transition-colors"
+                    className="inline-flex items-center gap-1.5 text-[14px] font-medium transition-colors hover:text-[color:var(--rd-text)]"
+                    style={{ color: 'var(--rd-text-3)' }}
                   >
                     <ArrowLeft className="h-4 w-4" />
                     Back
                   </button>
-                  <button
-                    type="submit"
-                    disabled={submitting}
-                    className="flex items-center gap-2 rounded-full bg-violet-600 px-8 py-3 text-sm font-semibold text-white hover:bg-violet-700 disabled:opacity-60 transition-colors"
-                  >
-                    {submitting ? 'Sending...' : 'Get My Quote'}
+                  <button type="submit" disabled={submitting} className="rd-btn rd-btn-primary disabled:opacity-60">
+                    {submitting ? 'Sending…' : 'Get my roadmap'}
                     {!submitting && <ArrowRight className="h-4 w-4" />}
                   </button>
                 </div>
-                {submitError && (
-                  <p className="text-sm text-red-600" role="alert">
-                    {submitError}
-                  </p>
-                )}
               </form>
-            </div>
+            </>
           ) : (
-            /* Question steps */
-            <div>
-              <div className="mb-2 flex items-center gap-2">
-                <span className="text-xs font-semibold uppercase tracking-widest text-violet-600">
-                  Step {currentStep + 1} of {totalSteps}
+            <>
+              <div className="mb-6 flex flex-col gap-2">
+                <span className="rd-kicker">
+                  <span className="rd-shard" aria-hidden="true" />
+                  Step {stepNo} of {totalSteps}
                 </span>
+                <h2 id="quote-form-title" className="text-[26px] font-medium leading-tight tracking-[-0.02em]" style={{ color: 'var(--rd-text)' }}>
+                  {steps[currentStep].question}
+                </h2>
               </div>
-              <h2 id="quote-form-title" className="mb-6 text-2xl font-bold text-slate-900">
-                {steps[currentStep].question}
-              </h2>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid gap-2.5 sm:grid-cols-2">
                 {steps[currentStep].options.map(opt => {
-                  const field = steps[currentStep].field as keyof FormData
-                  const isSelected = formData[field] === opt.value
+                  const selected = formData[steps[currentStep].field as keyof FormData] === opt.value
                   return (
                     <button
                       key={opt.value}
-                      onClick={() => selectOption(field, opt.value)}
-                      className={`flex items-center gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm font-medium transition-all ${
-                        isSelected
-                          ? 'border-violet-600 bg-violet-50 text-violet-700'
-                          : 'border-slate-200 bg-white text-slate-700 hover:border-violet-300 hover:bg-violet-50/50'
-                      }`}
+                      type="button"
+                      onClick={() => selectOption(steps[currentStep].field, opt.value)}
+                      className="rd-option"
+                      data-selected={selected || undefined}
                     >
-                      <span className="text-xl leading-none">{opt.icon}</span>
-                      <span>{opt.label}</span>
+                      {opt.icon ? (
+                        <span className="rd-icon h-10 w-10 flex-none rounded-[10px]">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={`/icons/home/${opt.icon}.svg`} alt="" width={28} height={28} />
+                        </span>
+                      ) : null}
+                      {opt.label}
                     </button>
                   )
                 })}
               </div>
               {currentStep > 0 && (
                 <button
+                  type="button"
                   onClick={() => setCurrentStep(s => s - 1)}
-                  className="mt-6 flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-700 transition-colors"
+                  className="mt-6 inline-flex items-center gap-1.5 text-[14px] font-medium transition-colors hover:text-[color:var(--rd-text)]"
+                  style={{ color: 'var(--rd-text-3)' }}
                 >
                   <ArrowLeft className="h-4 w-4" />
                   Back
                 </button>
               )}
-            </div>
+            </>
           )}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   )
 }
