@@ -4,7 +4,7 @@ import { useEffect } from 'react'
 import { usePathname } from 'next/navigation'
 
 const MAX_LINES = 3
-const MIN_PX: Record<string, number> = { H1: 24, H2: 20, H3: 14 }
+const MIN_PX: Record<string, number> = { H1: 22, H2: 16, H3: 13 }
 
 /** Lines of text only (icons and buttons inside the heading don't count). */
 function lineCount(el: HTMLElement) {

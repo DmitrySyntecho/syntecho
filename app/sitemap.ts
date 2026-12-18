@@ -2079,7 +2079,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       'ehr-software-development',
     ].flatMap((slug) => [
       { url: `${baseUrl}/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 },
-      ...['west-palm-beach', 'orlando', 'tampa', 'raleigh', 'nashville'].map((city) => ({
+      // it-services and ehr-software-development have no city pages; listing them sent crawlers to 404s
+      ...(['it-services', 'ehr-software-development'].includes(slug) ? [] : ['west-palm-beach', 'orlando', 'tampa', 'raleigh', 'nashville']).map((city) => ({
         url: `${baseUrl}/${slug}/${city}`,
         lastModified: new Date(),
         changeFrequency: 'monthly' as const,
