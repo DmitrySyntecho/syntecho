@@ -141,8 +141,13 @@
 @layer utilities {
   /* CTA Button System */
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-violet-600 text-white px-6 py-3 font-semibold hover:bg-violet-700 hover:-translate-y-0.5 transition-all;
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 52px; padding: 0 24px; border-radius: 12px;
+    background: #7c3aed; color: #fff; font-size: 15px; font-weight: 500; line-height: 1;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.18) inset, 0 0 0 1px rgba(124,58,237,0.6);
+    transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s cubic-bezier(0.22,1,0.36,1);
   }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 1px 0 rgba(255,255,255,0.24) inset, 0 0 0 1px #a78bfa, 0 8px 28px -6px rgba(124,58,237,0.65); }
   .btn-primary-full {
     @apply w-full rounded-full bg-violet-600 text-white px-6 py-3 font-semibold hover:bg-violet-700 hover:-translate-y-0.5 transition-all;
   }
@@ -564,4 +569,31 @@
 .rd-sheet-root[data-shown] .rd-sheet { transform: none; border-radius: 0; }
 .rd-sheet-root[data-shown] .rd-sheet > * { opacity: 1; transform: none; transition-delay: 0.3s; }
 .rd-btn-sm { height: 40px; padding-inline: 18px; font-size: 14px; border-radius: 10px; }
+}
+
+
+/* ──────────────────────────────────────────────────────────────
+   Safety layer for pages not yet rebuilt with the rd- kit.
+   Unlayered on purpose: it must beat the Tailwind utilities written
+   inline on old pages. Anything inside .rd is left alone.
+   ────────────────────────────────────────────────────────────── */
+.rd-skin :is(h1, h2, h3, h4):not(:where(.rd, .rd *)) { font-weight: 500; letter-spacing: -0.025em; text-wrap: balance; }
+.rd-skin :is(h1, h2):not(:where(.rd, .rd *)) { letter-spacing: -0.03em; line-height: 1.08; }
+.rd-skin .font-bold:not(:where(.rd, .rd *, h1, h2, h3, h4)),
+.rd-skin .font-extrabold:not(:where(.rd, .rd *, h1, h2, h3, h4)) { font-weight: 600; }
+.rd-skin .uppercase:not(:where(.rd, .rd *)) { text-transform: none; letter-spacing: 0; font-family: 'Geist Mono', 'Geist Mono Fallback', ui-monospace, monospace; }
+.rd-skin :is(.gradient-text, .gradient-text-purple, .gradient-text-bright, .bg-clip-text):not(:where(.rd, .rd *)) {
+  background: none !important; -webkit-text-fill-color: currentColor; color: #7c3aed;
+}
+.rd-skin [class*='from-primary'][class*='text-primary-foreground']:not(:where(.rd, .rd *)),
+.rd-skin [class*='from-violet'][class*='text-white']:is(a, button):not(:where(.rd, .rd *)) {
+  background-image: none !important; background-color: #7c3aed !important; border-radius: 12px;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.18) inset, 0 0 0 1px rgba(124,58,237,0.6) !important;
+}
+.rd-skin :is(.card-glow, .card-light-glow, .glow-purple):not(:where(.rd, .rd *)):hover { box-shadow: 0 18px 40px -24px rgba(45, 22, 110, 0.35) !important; }
+.rd-skin .animate-pulse:not(:where(.rd, .rd *)) { animation: none; }
+.rd-skin .grid-pattern, .rd-skin .dot-grid { background-image: none !important; }
+.rd-skin :is(.rounded-xl, .rounded-2xl, .rounded-lg)[class*='bg-violet-1']:has(> svg):not(:where(.rd, .rd *)),
+.rd-skin :is(.rounded-xl, .rounded-2xl, .rounded-lg)[class*='bg-primary/1']:has(> svg):not(:where(.rd, .rd *)) {
+  background: #0d0b1a !important; color: #a78bfa !important; box-shadow: none !important; --tw-ring-shadow: 0 0 #0000;
 }

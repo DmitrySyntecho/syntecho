@@ -349,6 +349,9 @@ const variantMap = {
 } as const
 
 export function DecorativeBgDark({ variant, opacity = 0.5 }: DecorativeBgDarkProps) {
+  // Redesign: decorative screenshot collages removed (visual noise).
+  return null
+
   const Lines = variantMap[variant]
 
   return (

@@ -4,6 +4,7 @@ import Script from 'next/script'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 import { SiteHeader } from '@/components/site-header'
+import { HeadingGuard } from '@/components/redesign/heading-guard'
 import { CTMScanner } from '@/components/ctm-scanner'
 import './globals.css'
 
@@ -186,6 +187,7 @@ export default function RootLayout({
           <SiteHeader />
           {children}
           <CTMScanner />
+          <HeadingGuard />
         </ThemeProvider>
       </body>
     </html>

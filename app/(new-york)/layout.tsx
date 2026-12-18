@@ -3,9 +3,9 @@ import { SiteFooter, newYorkFooterContactContent } from '@/components/site-foote
 
 export default function NewYorkGroupLayout({ children }: { children: ReactNode }) {
   return (
-    <>
+    <div className="rd-skin">
       {children}
       <SiteFooter contactContent={newYorkFooterContactContent} />
-    </>
+    </div>
   )
 }

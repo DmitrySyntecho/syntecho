@@ -387,6 +387,9 @@ function ChatElements() {
 /*  Main export                                                       */
 /* ------------------------------------------------------------------ */
 export function DecorativeBg({ variant = 'code', opacity = 0.45 }: DecorativeBgProps) {
+  // Redesign: decorative screenshot collages removed (visual noise).
+  return null
+
   return (
     <div
       className="pointer-events-none absolute inset-0 hidden overflow-hidden lg:block"

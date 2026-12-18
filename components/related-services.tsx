@@ -1,6 +1,8 @@
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { ArrowUpRight } from 'lucide-react'
+import { Reveal } from '@/components/redesign/motion'
+import { SectionHead } from '@/components/redesign/kit/section-head'
+import { MenuIcon } from '@/components/redesign/mega-menu'
 
 export interface RelatedItem {
   title: string
@@ -15,53 +17,29 @@ interface RelatedServicesProps {
   subtitle?: string
 }
 
-export function RelatedServices({
-  items,
-  title = 'Related Services',
-  subtitle = 'Explore more services',
-}: RelatedServicesProps) {
+export function RelatedServices({ items, title = 'Related Services', subtitle = 'Explore more services' }: RelatedServicesProps) {
   if (!items || items.length === 0) return null
 
   return (
-    <section className="py-20 border-t border-border/30">
-      <div className="mx-auto max-w-7xl px-6">
-        <FadeIn>
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-            Related
-          </span>
-          <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-            {title}
-          </h2>
-          {subtitle && (
-            <p className="mt-2 text-lg text-muted-foreground">{subtitle}</p>
-          )}
-        </FadeIn>
-
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item, index) => (
-            <FadeIn key={item.href} delay={index * 80}>
-              <Link
-                href={item.href}
-                className="group card-light-glow flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-8 transition-all h-full hover:border-violet-200 hover:shadow-lg"
-              >
-                {item.icon && (
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-100 text-violet-600 ring-1 ring-violet-200">
-                    {item.icon}
+    <section className="rd rd-paper py-24 md:py-28">
+      <div className="rd-container flex flex-col gap-12">
+        <SectionHead kicker="Related" title={title} lead={subtitle} />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((item, i) => (
+            <Reveal key={item.href} from={i % 3 === 0 ? 'left' : i % 3 === 2 ? 'right' : 'up'} delay={Math.floor(i / 3) * 0.1}>
+              <Link href={item.href} className="rd-card rd-card-light group flex h-full items-start gap-5 p-6">
+                <MenuIcon href={item.href} size={56} />
+                <div className="flex flex-1 flex-col gap-2">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="rd-h3 transition-colors duration-500 group-hover:text-[color:var(--rd-accent)]">{item.title}</h3>
+                    <ArrowUpRight className="h-5 w-5 flex-none transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" style={{ color: 'var(--rd-text-3)' }} />
                   </div>
-                )}
-                <div className="flex-1">
-                  <h3 className="font-semibold text-slate-900 group-hover:text-violet-600 transition-colors">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1 text-sm text-slate-600 line-clamp-2">
+                  <p className="rd-body" style={{ color: 'var(--rd-text-2)' }}>
                     {item.description}
                   </p>
-                  <div className="mt-3 flex items-center gap-1.5 text-sm font-semibold text-violet-600 opacity-0 group-hover:opacity-100 transition-opacity">
-                    Learn more <ArrowRight className="h-4 w-4" />
-                  </div>
                 </div>
               </Link>
-            </FadeIn>
+            </Reveal>
           ))}
         </div>
       </div>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { MapPin, ArrowRight } from 'lucide-react'
-import { FadeIn } from '@/components/fade-in'
+import { Reveal } from '@/components/redesign/motion'
+import { SectionHead } from '@/components/redesign/kit/section-head'
 
 export interface AreaLocation {
   name: string
@@ -19,38 +20,27 @@ export function AreasWeServe({
   subtitle = 'We provide software development services nationwide',
 }: AreasWeServeProps) {
   return (
-    <section className="py-20 border-t border-border/30">
-      <div className="mx-auto max-w-7xl px-6">
-        <FadeIn>
-          <span className="text-sm font-medium uppercase tracking-[0.2em] text-primary">
-            Locations
-          </span>
-          <h2 className="mt-4 text-3xl font-bold text-foreground text-balance">
-            {title}
-          </h2>
-          {subtitle && (
-            <p className="mt-2 text-lg text-muted-foreground">{subtitle}</p>
-          )}
-        </FadeIn>
-
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {locations.map((location) => (
-            <FadeIn key={location.href} delay={0.05}>
-              <Link
-                href={location.href}
-                className="group flex items-center justify-between rounded-xl border border-border/50 bg-background/50 p-5 transition-all hover:border-primary/50 hover:bg-primary/5"
-              >
-                <div className="flex items-center gap-3">
-                  <MapPin className="h-5 w-5 text-primary shrink-0" />
-                  <span className="font-medium text-foreground group-hover:text-primary transition-colors">
-                    {location.name}
-                  </span>
-                </div>
-                <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-all group-hover:translate-x-1 shrink-0" />
-              </Link>
-            </FadeIn>
+    <section className="rd rd-white py-24 md:py-28">
+      <div className="rd-container flex flex-col gap-12">
+        <SectionHead kicker="Locations" title={title} lead={subtitle} />
+        <Reveal from="up" stagger={0.05} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {locations.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              data-reveal-item
+              className="rd-card rd-card-light group flex items-center justify-between gap-3 px-5 py-4"
+            >
+              <span className="flex items-center gap-3">
+                <span className="grid h-9 w-9 place-items-center rounded-[10px]" style={{ background: 'var(--rd-paper)', color: 'var(--rd-accent)' }}>
+                  <MapPin className="h-4 w-4" />
+                </span>
+                <span className="text-[15px] font-medium transition-colors group-hover:text-[color:var(--rd-accent)]">{l.name}</span>
+              </span>
+              <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" style={{ color: 'var(--rd-text-3)' }} />
+            </Link>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   )
