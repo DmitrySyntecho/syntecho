@@ -12,7 +12,7 @@ export function TeamCertifications({ certificates, memberName }: TeamCertificati
   if (!visibleCertificates.length) return null
 
   return (
-    <details className="group relative mt-1 w-fit">
+    <details className="group relative mt-1 w-full md:w-fit">
       <summary
         className="flex w-fit cursor-pointer list-none items-center gap-2 rounded-full py-1.5 pl-1.5 pr-3.5 text-[14px] font-medium transition-colors hover:bg-[#f1ecff] focus:outline-none focus-visible:bg-[#f1ecff]"
         style={{ background: 'var(--rd-paper)', color: 'var(--rd-text)' }}
@@ -26,7 +26,7 @@ export function TeamCertifications({ certificates, memberName }: TeamCertificati
         <ChevronDown className="h-4 w-4 transition-transform duration-300 group-open:rotate-180" style={{ color: 'var(--rd-text-3)' }} />
       </summary>
 
-      <div className="pointer-events-none absolute left-0 top-full z-30 mt-2 w-[min(18rem,calc(100vw-5rem))] translate-y-1 opacity-0 transition-all duration-200 group-open:pointer-events-auto group-open:translate-y-0 group-open:opacity-100">
+      <div className="mt-2 hidden w-full group-open:block md:pointer-events-none md:absolute md:left-0 md:top-full md:z-30 md:block md:w-[min(18rem,calc(100vw-5rem))] md:translate-y-1 md:opacity-0 md:transition-all md:duration-200 md:group-open:pointer-events-auto md:group-open:translate-y-0 md:group-open:opacity-100">
         <div
           className="max-h-72 space-y-1.5 overflow-y-auto rounded-[16px] bg-white p-2"
           style={{ boxShadow: '0 0 0 1px var(--rd-line), 0 24px 50px -28px rgba(45,22,110,0.4)' }}

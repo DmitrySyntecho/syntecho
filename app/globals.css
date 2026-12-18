@@ -640,3 +640,7 @@
   outline: none !important; box-shadow: 0 0 0 1.5px #7c3aed inset, 0 0 0 4px rgba(124,58,237,0.14) !important;
 }
 .rd-skin label:not(:where(.rd *)) { font-weight: 500; }
+
+/* Team carousel on phones: hide the scrollbar, keep swipe + snap. */
+.rd-team-track { scrollbar-width: none; scroll-padding-inline: 20px; }
+.rd-team-track::-webkit-scrollbar { display: none; }
