@@ -5,6 +5,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/industries/construction-trades-software',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software for construction and trade businesses — field operations, project management, subcontractor portals, estimating systems, and job tracking platforms.',
   keywords: 'software development for construction, construction operations software, field operations software, subcontractor management software, construction project management software, job tracking software, trades business software, contractor software development',
   openGraph: {
+    images: ogImage('Software Development for Construction and Trades Businesses | Syntecho', '/industries/construction-trades-software'),
     title: 'Software Development for Construction and Trades Businesses | Syntecho',
     description: 'Field operations software, project management tools, subcontractor portals, and estimating systems for construction and trade businesses.',
     type: 'website',

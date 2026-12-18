@@ -5,6 +5,7 @@ import {
   odooIntegrationMagentoPageConfig,
 } from '@/lib/odoo-integration-custom-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-magento',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and Magento integration for US businesses. We connect your eCommerce store with Odoo ERP to sync orders, inventory & product catalogs.',
   openGraph: {
+    images: ogImage('Odoo Magento Integration Services in USA | Syntecho', '/odoo-integration-magento'),
     title: 'Odoo Magento Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and Magento integration for US businesses. We connect your eCommerce store with Odoo ERP to sync orders, inventory & product catalogs.',

@@ -3,7 +3,16 @@ import Link from 'next/link'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Prose } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Privacy Policy | Syntecho',
+    description: "Read Syntecho's privacy policy to understand how we collect, use, and protect your data.",
+    url: '/privacy-policy',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Privacy Policy | Syntecho', '/privacy-policy'),
+  },
   title: 'Privacy Policy | Syntecho',
   description: "Read Syntecho's privacy policy to understand how we collect, use, and protect your data.",
   robots: { index: true, follow: true },

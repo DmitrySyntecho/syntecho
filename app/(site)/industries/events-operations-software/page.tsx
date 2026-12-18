@@ -5,6 +5,7 @@ import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/industries/events-operations-software',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software for event companies — ticketing systems, attendee management, venue operations, registration and check-in tools, and real-time event analytics.',
   keywords: 'software development for events, event management software, ticketing platform development, attendee management software, venue operations software, event registration software, event operations platform, event tech development',
   openGraph: {
+    images: ogImage('Software Development for Events and Operations Businesses | Syntecho', '/industries/events-operations-software'),
     title: 'Software Development for Events and Operations Businesses | Syntecho',
     description: 'Ticketing systems, attendee management, venue operations software, and real-time analytics for event companies and operations teams.',
     type: 'website',

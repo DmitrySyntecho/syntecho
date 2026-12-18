@@ -5,6 +5,7 @@ import {
   odooIntegrationFreshdeskPageConfig,
 } from '@/lib/odoo-integration-custom-2-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-freshdesk',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and Freshdesk integration for US businesses. We sync support tickets with Odoo CRM to streamline your helpdesk and sales workflows.',
   openGraph: {
+    images: ogImage('Odoo Freshdesk Integration Services in USA | Syntecho', '/odoo-integration-freshdesk'),
     title: 'Odoo Freshdesk Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and Freshdesk integration for US businesses. We sync support tickets with Odoo CRM to streamline your helpdesk and sales workflows.',

@@ -108,6 +108,21 @@ export function RdHero() {
           sizes="100vw"
           className="object-cover object-[72%_30%] lg:object-[right_center]"
         />
+        {/* the same picture, alive: a 7 s seamless loop (first frame = last frame = hero.webp) */}
+        <video
+          className="absolute inset-0 h-full w-full object-cover object-[72%_30%] motion-reduce:hidden lg:object-[right_center]"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/images/home-redesign/hero.webp"
+          aria-hidden="true"
+          tabIndex={-1}
+        >
+          <source src="/video/hero-bird.webm" type="video/webm" />
+          <source src="/video/hero-bird.mp4" type="video/mp4" />
+        </video>
         <div
           className="absolute inset-0 hidden lg:block"
           style={{ background: 'linear-gradient(90deg, #0d0b1a 0%, #0d0b1a 34%, rgba(13,11,26,0.55) 58%, rgba(13,11,26,0) 78%)' }}

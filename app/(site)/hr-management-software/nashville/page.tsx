@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Nashville, Tennessee.',
   keywords: 'hr management software development in nashville, hr management software development in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('HR Management Software Development in Nashville | Syntecho', '/hr-management-software/nashville'),
     title: 'HR Management Software Development in Nashville | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Nashville, Tennessee.',
     type: 'website',

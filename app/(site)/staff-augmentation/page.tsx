@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, Split } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/staff-augmentation',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and specialists.',
   keywords: 'it staff augmentation services  staff augmentation',
   openGraph: {
+    images: ogImage('IT Staff Augmentation Services | Staff Augmentation | Syntecho', '/staff-augmentation'),
     title: 'IT Staff Augmentation Services | Staff Augmentation | Syntecho',
     description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and specialists.',
     type: 'website',

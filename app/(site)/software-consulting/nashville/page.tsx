@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: "Unlock your business potential with Syntecho's software consulting in Nashville, Tennessee. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in nashville, software consulting services in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Software Consulting Services in Nashville | Syntecho', '/software-consulting/nashville'),
     title: 'Software Consulting Services in Nashville | Syntecho',
     description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions Serving Nashville, Tennessee.',
     type: 'website',

@@ -13,6 +13,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero';
 import { Section, FeatureGrid, CtaBand, CtaLink, IconTile } from '@/components/redesign/kit/blocks';
 import { Reveal } from '@/components/redesign/motion';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/platforms',
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   keywords:
     'platform integration, ERP implementation, CRM customization, Odoo, NetSuite, Salesforce, HubSpot, enterprise integration',
   openGraph: {
+    images: ogImage('Enterprise Platform Integration | Syntecho', '/platforms'),
     title: 'Enterprise Platform Integration | Syntecho',
     description: 'Expert platform implementation and integration for enterprise systems',
     type: 'website',

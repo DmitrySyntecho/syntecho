@@ -5,6 +5,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
+import { ogImage } from '@/lib/og'
 
 type ServiceData = {
   title: string
@@ -549,11 +550,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: 'website',
       siteName: 'Syntecho',
       url: `https://www.syntecho.com/services/${slug}`,
+      images: ogImage(title, `/services/${slug}`),
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: ogImage(title, `/services/${slug}`),
     },
     alternates: {
       canonical: `/services/${slug}`,

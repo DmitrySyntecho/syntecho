@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITConsultingSmallBusinessPageClient } from './it-consulting-small-business-page-client'
 import { itConsultingSmallBusinessFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/small-business',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Expert IT consulting for small businesses. We help you choose the right technology, build cost-effective solutions & accelerate your digital transformation',
   openGraph: {
+    images: ogImage('IT Consulting for Small Business in USA | Syntecho', '/it-consulting/small-business'),
     title: 'IT Consulting for Small Business in USA | Syntecho',
     description:
       'Expert IT consulting for small businesses. We help you choose the right technology, build cost-effective solutions & accelerate your digital transformation',

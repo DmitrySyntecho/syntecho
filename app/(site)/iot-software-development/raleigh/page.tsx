@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and con Serving Raleigh, North Carolina.',
   keywords: 'iot software development company in raleigh, iot software development company in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('IoT Software Development Company in Raleigh | Syntecho', '/iot-software-development/raleigh'),
     title: 'IoT Software Development Company in Raleigh | Syntecho',
     description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and con Serving Raleigh, North Carolina.',
     type: 'website',

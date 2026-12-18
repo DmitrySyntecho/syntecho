@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dedicated-development-team/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialist Serving Raleigh, North Carolina.',
   keywords: 'dedicated software team in raleigh, dedicated software team in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Dedicated Software Team in Raleigh | Syntecho', '/dedicated-development-team/raleigh'),
     title: 'Dedicated Software Team in Raleigh | Syntecho',
     description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialist Serving Raleigh, North Carolina.',
     type: 'website',

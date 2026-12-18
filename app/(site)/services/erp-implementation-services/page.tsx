@@ -4,6 +4,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/erp-implementation-services',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'End-to-end ERP implementation services for Odoo, NetSuite, SAP, and custom ERP platforms. We handle planning, configuration, data migration, training, and go-live support.',
   keywords: 'erp implementation, erp implementation services, enterprise resource planning implementation, erp deployment, odoo implementation, netsuite implementation',
   openGraph: {
+    images: ogImage('ERP Implementation Services | Syntecho', '/services/erp-implementation-services'),
     title: 'ERP Implementation Services | Syntecho',
     description: 'End-to-end ERP implementation for Odoo, NetSuite, SAP, and custom platforms.',
     type: 'website',

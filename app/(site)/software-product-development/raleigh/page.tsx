@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-product-development/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Raleigh-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
   keywords: 'software product development company in raleigh, software product development company in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Software Product Development Company in Raleigh | Syntecho', '/software-product-development/raleigh'),
     title: 'Software Product Development Company in Raleigh | Syntecho',
     description: 'Syntecho is a Raleigh-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
     type: 'website',

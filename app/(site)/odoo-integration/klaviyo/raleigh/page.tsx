@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Split, Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/klaviyo/raleigh',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows and Serving Raleigh, North Carolina.',
   keywords: 'odoo klaviyo integration in raleigh, odoo klaviyo integration in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Odoo Klaviyo Integration in Raleigh | Syntecho', '/odoo-integration/klaviyo/raleigh'),
     title: 'Odoo Klaviyo Integration in Raleigh | Syntecho',
     description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows and Serving Raleigh, North Carolina.',
     type: 'website',

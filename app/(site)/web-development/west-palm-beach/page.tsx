@@ -6,6 +6,7 @@ import { Section, Split, CheckList, FeatureGrid } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq';
 import { Reveal } from '@/components/redesign/motion';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/west-palm-beach',
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   keywords:
     'web development West Palm Beach, web development South Florida, web development Boca Raton, web development Fort Lauderdale',
   openGraph: {
+    images: ogImage('Web Development Company in West Palm Beach | Syntecho', '/web-development/west-palm-beach'),
     title: 'Web Development Company in West Palm Beach | Syntecho',
     description:
       'Syntecho is a trusted web development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',

@@ -3,6 +3,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: 'Nearshore AI development for US businesses. We provide skilled AI engineers to build machine learning, NLP & automation solutions at competitive rates.',
   keywords: 'nearshore AI development, nearshore software development, AI development company, software outsourcing',
   openGraph: {
+    images: ogImage('Nearshore AI Development Company in USA | Syntecho', '/nearshore-ai-development'),
     title: 'Nearshore AI Development Company in USA | Syntecho',
     description: 'Nearshore AI development for US businesses. We provide skilled AI engineers to build machine learning, NLP & automation solutions at competitive rates.',
     type: 'website',

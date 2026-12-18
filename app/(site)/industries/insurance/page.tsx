@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Insurance Software Development | Custom Insurance Solutions | Syntecho',
+    description: 'Custom software for insurance companies. Policy management, claims processing, customer portals, underwriting workflows, and reporting systems.',
+    url: '/industries/insurance',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Insurance Software Development | Custom Insurance Solutions | Syntecho', '/industries/insurance'),
+  },
   alternates: {
     canonical: '/industries/insurance',
   },

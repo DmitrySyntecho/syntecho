@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITSecurityServicesPage } from '@/components/it-security-services/it-security-services-page'
 import { itSecurityServicesCityPages } from '@/lib/it-security-services-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = itSecurityServicesCityPages['new-york'].faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Protect your business with Syntecho's IT security services in New York, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
   openGraph: {
+    images: ogImage('IT Security Solutions & Services in New York | Syntecho', '/it-security-services/new-york'),
     title: 'IT Security Solutions & Services in New York | Syntecho',
     description:
       "Protect your business with Syntecho's IT security services in New York, safeguarding your infrastructure and sensitive data from evolving cyber threats.",

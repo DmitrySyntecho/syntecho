@@ -5,6 +5,7 @@ import {
   odooIntegration3cxPageConfig,
 } from '@/lib/odoo-integration-custom-2-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-3cx',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and 3CX integration for US businesses. We connect your phone system with Odoo CRM to log calls, track interactions & automate follow-ups.',
   openGraph: {
+    images: ogImage('Odoo 3CX Integration Services in USA | Syntecho', '/odoo-integration-3cx'),
     title: 'Odoo 3CX Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and 3CX integration for US businesses. We connect your phone system with Odoo CRM to log calls, track interactions & automate follow-ups.',

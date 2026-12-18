@@ -5,7 +5,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'How We Work | Our Software Development Process | Syntecho',
+    description: 'Our delivery model, discovery process, build methodology, and ongoing support. Transparent, structured, and built to reduce risk.',
+    url: '/how-we-work',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('How We Work | Our Software Development Process | Syntecho', '/how-we-work'),
+  },
   alternates: {
     canonical: '/how-we-work',
   },

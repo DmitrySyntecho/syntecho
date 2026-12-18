@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import { ArrowLeft, Route, Search, Rocket, Headphones } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
+import { ogImage } from '@/lib/og'
 
 type PhaseData = {
   icon: typeof Route
@@ -76,6 +77,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${data.title} - How We Work - Syntecho`,
     description: data.description,
+    openGraph: {
+      title: `${data.title} - How We Work - Syntecho`,
+      description: data.description,
+      type: 'website',
+      siteName: 'Syntecho',
+      images: ogImage(data.title, `/how-we-work/${slug}`),
+    },
   }
 }
 

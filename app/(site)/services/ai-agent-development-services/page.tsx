@@ -4,6 +4,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/ai-agent-development-services',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Build autonomous AI agents that handle scheduling, triage, customer interactions, and operational tasks — running 24/7 across your business systems.',
   keywords: 'ai agent development, autonomous agents, ai bots, chatbots, customer service agents, scheduling agents, ai agent services, intelligent automation',
   openGraph: {
+    images: ogImage('AI Agent Development | Autonomous Business Agents | Syntecho', '/services/ai-agent-development-services'),
     title: 'AI Agent Development | Autonomous Business Agents | Syntecho',
     description: 'Deploy autonomous AI agents that handle customer interactions, scheduling, triage, data entry, and operational workflows.',
     type: 'website',

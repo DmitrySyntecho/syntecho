@@ -11,6 +11,7 @@ import { RdFaq } from '@/components/redesign/home/faq'
 import { RdCta } from '@/components/redesign/home/cta'
 import { PointerLight } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata = {
   title: { absolute: 'Custom Software Development Company in USA | Syntecho' },
   description:
@@ -21,6 +22,7 @@ export const metadata = {
     canonical: 'https://www.syntecho.com',
   },
   openGraph: {
+    images: ogImage('Custom Software Development Company in USA | Syntecho', '/'),
     title: 'Custom Software Development Company in USA | Syntecho',
     description:
       'Discover a leading software development company in USA, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/staff-augmentation/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and s Serving Orlando, Florida.',
   keywords: 'staff augmentation in orlando, staff augmentation in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Staff Augmentation in Orlando | Syntecho', '/staff-augmentation/orlando'),
     title: 'Staff Augmentation in Orlando | Syntecho',
     description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and s Serving Orlando, Florida.',
     type: 'website',

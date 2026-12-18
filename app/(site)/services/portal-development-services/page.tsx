@@ -4,6 +4,7 @@ import { Section, FeatureGrid, CheckList, Split, Steps, CtaBand, CtaLink } from 
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/portal-development-services',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom client, vendor, partner, and employee portals with integrated workflows, dashboards, and secure role-based user access.',
   keywords: 'portal development services, portal development company, custom portal development, portal development solutions, web portal development services, custom portal development company, enterprise portal development, portal software development, portal application development',
   openGraph: {
+    images: ogImage('Portal Development Services for Custom Business Portals | Syntecho', '/services/portal-development-services'),
     title: 'Portal Development Services for Custom Business Portals | Syntecho',
     description: 'Build custom portals for clients, vendors, partners, and employees. Centralize workflows, approvals, document management, and secure user access.',
     type: 'website',

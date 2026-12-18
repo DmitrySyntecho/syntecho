@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITOutsourcingPage } from '@/components/it-outsourcing/it-outsourcing-page'
 import { itOutsourcingCityPages } from '@/lib/it-outsourcing-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'IT outsourcing Raleigh, technology outsourcing North Carolina, software outsourcing Raleigh, software development Raleigh',
   openGraph: {
+    images: ogImage('IT Outsourcing Company in Raleigh | Syntecho', '/it-outsourcing/raleigh'),
     title: 'IT Outsourcing Company in Raleigh | Syntecho',
     description:
       'Syntecho is a trusted it outsourcing company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',

@@ -4,7 +4,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'AI Automation Cost Guide | Implementation Pricing | Syntecho',
+    description: 'AI automation cost breakdown and pricing guide for businesses looking to streamline operations with practical AI-driven automation.',
+    url: '/resources/ai-automation-cost',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('AI Automation Cost Guide | Implementation Pricing | Syntecho', '/resources/ai-automation-cost'),
+  },
   alternates: {
     canonical: '/resources/ai-automation-cost',
   },

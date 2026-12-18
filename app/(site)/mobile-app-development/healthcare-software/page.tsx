@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { MobileAppDevelopmentHealthcarePageClient } from './mobile-app-development-healthcare-page-client'
 import { mobileAppDevelopmentHealthcareFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/healthcare-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom HIPAA-compliant mobile app development for healthcare providers. We build patient portals, EHR integrations & telemedicine apps tailored to your needs.',
   openGraph: {
+    images: ogImage('Healthcare Mobile App Development Services in USA | Syntecho', '/mobile-app-development/healthcare-software'),
     title: 'Healthcare Mobile App Development Services in USA | Syntecho',
     description:
       'Custom HIPAA-compliant mobile app development for healthcare providers. We build patient portals, EHR integrations & telemedicine apps tailored to your needs.',

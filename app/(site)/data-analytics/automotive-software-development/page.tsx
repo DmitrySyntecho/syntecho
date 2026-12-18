@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/automotive-software-development',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics for automotive companies. We build production dashboards, sales analytics & supply chain reporting tools tailored to your business.',
   openGraph: {
+    images: ogImage('Automotive Data Analytics Services in USA | Syntecho', '/data-analytics/automotive-software-development'),
     title: 'Automotive Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics for automotive companies. We build production dashboards, sales analytics & supply chain reporting tools tailored to your business.',

@@ -5,6 +5,7 @@ import {
   netsuiteSmallBusinessPageConfig,
 } from '@/lib/netsuite-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/netsuite-development/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom NetSuite ERP development for small businesses. We build tailored modules, integrations & workflows in NetSuite to automate your operations.',
   openGraph: {
+    images: ogImage('NetSuite ERP Development for Small Business in USA | Syntecho', '/netsuite-development/small-business'),
     title: 'NetSuite ERP Development for Small Business in USA | Syntecho',
     description:
       'Custom NetSuite ERP development for small businesses. We build tailored modules, integrations & workflows in NetSuite to automate your operations.',

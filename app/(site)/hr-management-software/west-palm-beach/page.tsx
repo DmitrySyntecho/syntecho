@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving West Palm Beach, Florida.',
   keywords: 'hr management software development in west palm beach, hr management software development in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('HR Management Software Development in West Palm Beach | Syntecho', '/hr-management-software/west-palm-beach'),
     title: 'HR Management Software Development in West Palm Beach | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving West Palm Beach, Florida.',
     type: 'website',

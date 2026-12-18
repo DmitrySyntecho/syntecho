@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentSmallBusinessPageClient } from './web-development-small-business-page-client'
 import { webDevelopmentSmallBusinessFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/small-business',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Affordable custom web development for small businesses. We build websites and web apps tailored to your business goals, budget & target audience.',
   openGraph: {
+    images: ogImage('Web Development for Small Business in USA | Syntecho', '/web-development/small-business'),
     title: 'Web Development for Small Business in USA | Syntecho',
     description:
       'Affordable custom web development for small businesses. We build websites and web apps tailored to your business goals, budget & target audience.',

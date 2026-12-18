@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/careers/nashville',
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants. Serving Nashville, Tennessee.',
   keywords: 'join our tech team in nashville, join our tech team in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Join Our Tech Team in Nashville | Syntecho', '/careers/nashville'),
     title: 'Join Our Tech Team in Nashville | Syntecho',
     description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants. Serving Nashville, Tennessee.',
     type: 'website',

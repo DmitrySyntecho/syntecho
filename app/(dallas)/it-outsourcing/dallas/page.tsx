@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITOutsourcingPage } from '@/components/it-outsourcing/it-outsourcing-page'
 import { itOutsourcingCityPages } from '@/lib/it-outsourcing-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = itOutsourcingCityPages.dallas.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform your IT operations with Syntecho's outsourcing services in Dallas. Partner with dedicated teams and managed IT support to drive business growth.",
   openGraph: {
+    images: ogImage('IT Outsourcing Company in Dallas| Syntecho', '/it-outsourcing/dallas'),
     title: 'IT Outsourcing Company in Dallas| Syntecho',
     description:
       "Transform your IT operations with Syntecho's outsourcing services in Dallas. Partner with dedicated teams and managed IT support to drive business growth.",

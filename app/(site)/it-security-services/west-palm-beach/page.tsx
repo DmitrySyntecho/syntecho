@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITSecurityServicesPage } from '@/components/it-security-services/it-security-services-page'
 import { itSecurityServicesCityPages } from '@/lib/it-security-services-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'it security services West Palm Beach, it security services South Florida, it security services Boca Raton, it security services Fort Lauderdale',
   openGraph: {
+    images: ogImage('IT Security Services Company in West Palm Beach | Syntecho', '/it-security-services/west-palm-beach'),
     title: 'IT Security Services Company in West Palm Beach | Syntecho',
     description:
       'Syntecho provides it security services in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',

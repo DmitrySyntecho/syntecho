@@ -3,7 +3,16 @@ import { Zap, BarChart3 } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Tools | Syntecho',
+    description: 'Business tools and calculators to help you evaluate and plan your software and AI projects.',
+    url: '/tools',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Tools | Syntecho', '/tools'),
+  },
   alternates: {
     canonical: '/tools',
   },

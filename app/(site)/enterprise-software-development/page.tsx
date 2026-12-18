@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { EnterpriseSoftwareDevelopmentPageClient } from './enterprise-software-development-page-client'
 import { enterpriseSoftwareDevelopmentFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'enterprise software development, enterprise software development company, enterprise software solutions, custom enterprise software, enterprise modernization',
   openGraph: {
+    images: ogImage('Enterprise Software Development Company in USA | Syntecho', '/enterprise-software-development'),
     title: 'Enterprise Software Development Company in USA | Syntecho',
     description:
       'Transform your business with Syntecho, the premier enterprise software development company in the USA, specializing in custom software solutions.',

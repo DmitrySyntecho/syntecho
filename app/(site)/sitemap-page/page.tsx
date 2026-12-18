@@ -2,7 +2,16 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Sitemap | Syntecho',
+    description: 'A complete list of all pages on Syntecho.com — custom software development, AI solutions, ERP services, and more.',
+    url: '/sitemap-page',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Sitemap | Syntecho', '/sitemap-page'),
+  },
   title: 'Sitemap | Syntecho',
   description: 'A complete list of all pages on Syntecho.com — custom software development, AI solutions, ERP services, and more.',
   alternates: { canonical: '/sitemap-page' },

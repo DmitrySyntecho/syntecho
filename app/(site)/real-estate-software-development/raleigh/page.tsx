@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { RealEstateSoftwareDevelopmentPage } from '@/components/real-estate-software-development/real-estate-software-development-page'
 import { realEstateCityPages } from '@/lib/real-estate-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development/raleigh',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: "Transform your real estate business with Syntecho's custom software in Raleigh, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development compa in raleigh, real estate software development compa in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Real Estate Software Development Compa in Raleigh | Syntecho', '/real-estate-software-development/raleigh'),
     title: 'Real Estate Software Development Compa in Raleigh | Syntecho',
     description: 'Syntecho is a Raleigh-based trusted real estate software development company offering custom property management, CRM, and real estate platform solutions.',
     type: 'website',

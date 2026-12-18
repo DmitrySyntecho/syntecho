@@ -6,6 +6,7 @@ import {
   insuranceMainPageConfig,
 } from '@/lib/insurance-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/insurance-software-development',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho for insurance software in the USA. We help carriers and brokers automate underwriting, claims, and deliver better client experiences.',
   openGraph: {
+    images: ogImage('Insurance Software Development Company in USA | Syntecho', '/insurance-software-development'),
     title: 'Insurance Software Development Company in USA | Syntecho',
     description:
       'Partner with Syntecho for insurance software in the USA. We help carriers and brokers automate underwriting, claims, and deliver better client experiences.',

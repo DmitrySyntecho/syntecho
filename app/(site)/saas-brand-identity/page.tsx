@@ -3,6 +3,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies build a strong brand identity through UI/UX design, visual systems, and product design services tailored for software products.',
   keywords: 'SaaS brand identity, SaaS branding, SaaS UI/UX design, brand development',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for SaaS Companies | Syntecho', '/saas-brand-identity'),
     title: 'Who Develops Brand Identity for SaaS Companies | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services.',
     type: 'website',

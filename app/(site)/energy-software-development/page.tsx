@@ -6,6 +6,7 @@ import {
   energyMainPageConfig,
 } from '@/lib/energy-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/energy-software-development',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "Transform how your business manages energy with Syntecho's custom software in the USA. Track consumption, optimize efficiency, and reduce energy costs.",
   openGraph: {
+    images: ogImage('Custom Energy Management Software Development in USA | Syntecho', '/energy-software-development'),
     title: 'Custom Energy Management Software Development in USA | Syntecho',
     description:
       "Transform how your business manages energy with Syntecho's custom software in the USA. Track consumption, optimize efficiency, and reduce energy costs.",

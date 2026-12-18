@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Healthcare Software Development Company in USA | Syntecho',
   description: 'Syntecho specializes in healthcare software development in the USA. Partner with us to enhance patient care and streamline operations effectively.',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     canonical: '/healthcare-software-development',
   },
   openGraph: {
+    images: ogImage('Healthcare Software Development Company in USA | Syntecho', '/healthcare-software-development'),
     title: 'Healthcare Software Development Company in USA | Syntecho',
     description: 'Syntecho specializes in healthcare software development in the USA. Partner with us to enhance patient care and streamline operations effectively.',
     type: 'website',

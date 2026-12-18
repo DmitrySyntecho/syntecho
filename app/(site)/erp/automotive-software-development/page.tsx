@@ -2,12 +2,14 @@ import type { Metadata } from 'next'
 import { ERPSoftwareDevelopmentPage } from '@/components/erp-software-development/erp-software-development-page'
 import { erpIndustryPages } from '@/lib/erp-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: { canonical: '/erp/automotive-software-development' },
   title: 'Automotive ERP Development Services in USA | Syntecho',
   description:
     'Custom ERP solutions for automotive companies. We build dealer management, parts inventory, production planning & supply chain systems from scratch.',
   openGraph: {
+    images: ogImage('Automotive ERP Development Services in USA | Syntecho', '/erp/automotive-software-development'),
     title: 'Automotive ERP Development Services in USA | Syntecho',
     description:
       'Custom ERP solutions for automotive companies. We build dealer management, parts inventory, production planning & supply chain systems from scratch.',

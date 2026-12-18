@@ -5,6 +5,7 @@ import {
   odooIntegrationSmallBusinessPageConfig,
 } from '@/lib/odoo-integration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo integration services for small businesses. We connect Odoo ERP with your tools, automate workflows & streamline operations on a tight budget.',
   openGraph: {
+    images: ogImage('Odoo Integration for Small Business in USA | Syntecho', '/odoo-integration/small-business'),
     title: 'Odoo Integration for Small Business in USA | Syntecho',
     description:
       'Custom Odoo integration services for small businesses. We connect Odoo ERP with your tools, automate workflows & streamline operations on a tight budget.',

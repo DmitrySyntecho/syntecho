@@ -6,6 +6,7 @@ import { Section, Split, CheckList, FeatureGrid } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq';
 import { Reveal } from '@/components/redesign/motion';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/orlando',
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     'Elevate your online presence with our expert web development company in Orlando, focused on creating scalable digital products that drive success',
   keywords: 'web development Orlando, web development FL, software development Orlando',
   openGraph: {
+    images: ogImage('Web Development Company in Orlando | Syntecho', '/web-development/orlando'),
     title: 'Web Development Company in Orlando | Syntecho',
     description:
       'Syntecho is a trusted web development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',

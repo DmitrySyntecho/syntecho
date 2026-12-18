@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/staff-augmentation/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineer Serving Raleigh, North Carolina.',
   keywords: 'staff augmentation in raleigh, staff augmentation in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Staff Augmentation in Raleigh | Syntecho', '/staff-augmentation/raleigh'),
     title: 'Staff Augmentation in Raleigh | Syntecho',
     description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineer Serving Raleigh, North Carolina.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/fintech-software-development',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics for fintech companies. We build financial reporting dashboards, risk analytics tools & real-time transaction monitoring systems.',
   openGraph: {
+    images: ogImage('Fintech Data Analytics Services in USA | Syntecho', '/data-analytics/fintech-software-development'),
     title: 'Fintech Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics for fintech companies. We build financial reporting dashboards, risk analytics tools & real-time transaction monitoring systems.',

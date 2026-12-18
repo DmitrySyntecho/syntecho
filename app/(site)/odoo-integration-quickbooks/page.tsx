@@ -5,6 +5,7 @@ import {
   odooIntegrationQuickbooksPageConfig,
 } from '@/lib/odoo-integration-custom-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-quickbooks',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and QuickBooks integration for US businesses. We sync financial data, automate accounting workflows & eliminate manual data entry between systems.',
   openGraph: {
+    images: ogImage('Odoo QuickBooks Integration Services in USA | Syntecho', '/odoo-integration-quickbooks'),
     title: 'Odoo QuickBooks Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and QuickBooks integration for US businesses. We sync financial data, automate accounting workflows & eliminate manual data entry between systems.',

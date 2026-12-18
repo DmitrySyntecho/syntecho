@@ -3,6 +3,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in Odoo integration services in the USA, connecting your business systems for streamlined workflows and unified data management.',
   keywords: 'Odoo integration, Odoo ERP integration, Odoo Shopify integration, Odoo API integration',
   openGraph: {
+    images: ogImage('Odoo Integration Services in USA | Syntecho', '/odoo-integration'),
     title: 'Odoo Integration Services in USA | Syntecho',
     description: 'Syntecho specializes in Odoo integration services in the USA, connecting your business systems for streamlined workflows and unified data management.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITCompanyDallasPageClient } from './it-company-dallas-page-client'
 import { itCompanyDallasFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-company/dallas',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'it company dallas, it services dallas, it solutions company dallas, software and it services dallas, managed it services dallas',
   openGraph: {
+    images: ogImage('IT Company in Dallas — IT Services, Solutions & Software in Dallas | Syntecho', '/it-company/dallas'),
     title: 'IT Company in Dallas — IT Services, Solutions & Software in Dallas | Syntecho',
     description:
       'Transform your business with our comprehensive IT services and strategic consulting in Dallas. Partner with us for innovative and effective solutions.',

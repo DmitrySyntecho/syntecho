@@ -7,6 +7,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/custom-software-development-services',
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   description: 'Custom software development for companies outgrowing off-the-shelf tools. We build operational systems, internal tools, and platforms built around your business.',
   keywords: 'custom software development, custom software development services, custom software development company, bespoke software development, enterprise software development, business software development, custom business software, software development services',
   openGraph: {
+    images: ogImage('Custom Software Development Services for Enterprise Growth | Syntecho', '/services/custom-software-development-services'),
     title: 'Custom Software Development Services for Enterprise Growth | Syntecho',
     description: 'Build strategic custom software systems that give you competitive advantage. From operational platforms to specialized business systems.',
     type: 'website',

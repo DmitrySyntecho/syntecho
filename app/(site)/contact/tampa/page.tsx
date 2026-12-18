@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/contact/tampa',
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Get in touch with Syntecho for custom software development, IT consulting, and system integration. Book a free strategy call today. Serving Tampa, Florida.',
   keywords: 'get a free consultation in tampa, get a free consultation in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Get a Free Consultation in Tampa | Syntecho', '/contact/tampa'),
     title: 'Get a Free Consultation in Tampa | Syntecho',
     description: 'Get in touch with Syntecho for custom software development, IT consulting, and system integration. Book a free strategy call today. Serving Tampa, Florida.',
     type: 'website',

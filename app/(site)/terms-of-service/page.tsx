@@ -5,7 +5,16 @@ import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Prose } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Terms of Service | Syntecho',
+    description: "Read the terms of service and legal agreements for using Syntecho's website and software development services.",
+    url: '/terms-of-service',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Terms of Service | Syntecho', '/terms-of-service'),
+  },
   title: 'Terms of Service | Syntecho',
   description: "Read the terms of service and legal agreements for using Syntecho's website and software development services.",
   alternates: {

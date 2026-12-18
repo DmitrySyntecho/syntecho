@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design serv Serving Nashville, Tennessee.',
   keywords: 'who develops brand identity for saas in nashville, who develops brand identity for saas in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for SaaS in Nashville | Syntecho', '/saas-brand-identity/nashville'),
     title: 'Who Develops Brand Identity for SaaS in Nashville | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design serv Serving Nashville, Tennessee.',
     type: 'website',

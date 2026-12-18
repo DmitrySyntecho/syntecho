@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain Serving West Palm Beach, Florida.',
   keywords: 'inventory management software devel in west palm beach, inventory management software devel in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Inventory Management Software Devel in West Palm Beach | Syntecho', '/inventory-management-software/west-palm-beach'),
     title: 'Inventory Management Software Devel in West Palm Beach | Syntecho',
     description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain Serving West Palm Beach, Florida.',
     type: 'website',

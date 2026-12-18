@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { EmbeddedSoftwareDevelopmentPage } from '@/components/embedded-software-development/embedded-software-development-page'
 import { embeddedCityPages } from '@/lib/embedded-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = embeddedCityPages.chicago.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Discover precision-engineered embedded software development in Chicago with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',
   openGraph: {
+    images: ogImage('Embedded Software Development Company in Chicago | Syntecho', '/embedded-software-development/chicago'),
     title: 'Embedded Software Development Company in Chicago | Syntecho',
     description:
       'Discover precision-engineered embedded software development in Chicago with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',

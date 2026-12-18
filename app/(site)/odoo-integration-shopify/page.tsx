@@ -5,6 +5,7 @@ import {
   odooIntegrationShopifyPageConfig,
 } from '@/lib/odoo-integration-custom-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-shopify',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and Shopify integration in the USA. We sync your eCommerce store with Odoo ERP to automate orders, inventory & customer data seamlessly.',
   openGraph: {
+    images: ogImage('Odoo Shopify Integration Services in USA | Syntecho', '/odoo-integration-shopify'),
     title: 'Odoo Shopify Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and Shopify integration in the USA. We sync your eCommerce store with Odoo ERP to automate orders, inventory & customer data seamlessly.',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in Tampa, Florida. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for...',
   keywords: 'telemedicine software development compan in tampa, telemedicine software development compan in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Compan in Tampa | Syntecho', '/telemedicine-software-development/tampa'),
     title: 'Telemedicine Software Development Compan in Tampa | Syntecho',
     description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and remote pat Serving Tampa, Florida.',
     type: 'website',

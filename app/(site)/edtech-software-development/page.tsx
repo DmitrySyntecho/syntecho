@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/edtech-software-development',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'EdTech software development company building custom LMS platforms, student portals, assessments, and e-learning products for growing teams at scale.',
   keywords: 'edtech software development company',
   openGraph: {
+    images: ogImage('EdTech Software Development Company | Syntecho', '/edtech-software-development'),
     title: 'EdTech Software Development Company | Syntecho',
     description: 'EdTech software development company building custom LMS platforms, student portals, assessments, and e-learning products for growing teams at scale.',
     type: 'website',

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { HeroWithAnimation } from '@/components/hero-with-animation';
 import { RelatedServices } from '@/components/related-services';
 import { AreasWeServe } from '@/components/areas-we-serve';
+import { ogImage } from '@/lib/og'
 
 const platforms = {
   shopify: 'Shopify',
@@ -58,6 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ platform:
       description,
       type: 'website',
       url: `https://www.syntecho.com${canonicalPath}`,
+      images: ogImage(title, canonicalPath),
     },
   };
 }

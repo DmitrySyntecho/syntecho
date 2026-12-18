@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DallasPageClient } from './dallas-page-client'
 import { dallasFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dallas',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'software development company in dallas, custom software development dallas, enterprise software development dallas, software developer dallas',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Dallas | Syntecho', '/dallas'),
     title: 'Custom Software Development Company in Dallas | Syntecho',
     description:
       'Discover a leading software development company in Dallas, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',

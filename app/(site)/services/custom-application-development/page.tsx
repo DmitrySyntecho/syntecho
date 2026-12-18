@@ -4,6 +4,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/custom-application-development',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom web and business applications, workflow systems, internal tools, and portals tailored to how your business actually operates.',
   keywords: 'custom application development, custom application development company, custom application development services, custom application development solutions, custom application development company usa, custom application software development, application development services, business application development services, custom app development company',
   openGraph: {
+    images: ogImage('Custom Application Development Services for Tailored Business Software | Syntecho', '/services/custom-application-development'),
     title: 'Custom Application Development Services for Tailored Business Software | Syntecho',
     description: 'Build custom applications tailored to your business workflows, processes, and operations. Replace spreadsheets and disconnected tools with connected business software.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-product-development',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
   keywords: 'software product development company',
   openGraph: {
+    images: ogImage('Software Product Development Company | Syntecho', '/software-product-development'),
     title: 'Software Product Development Company | Syntecho',
     description: 'Syntecho is a trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
     type: 'website',

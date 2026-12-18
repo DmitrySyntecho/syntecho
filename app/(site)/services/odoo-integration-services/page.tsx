@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/odoo-integration-services',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho connects Odoo with CRM, finance, eCommerce, portals, reporting, and custom operational workflows for fully integrated business operations.',
   keywords: 'odoo integration services, odoo integration, odoo integrations, odoo integrator, odoo api integration, connect odoo, odoo erp integration, odoo integration consultants',
   openGraph: {
+    images: ogImage('Odoo Integration Services for Connected Operations | Syntecho', '/services/odoo-integration-services'),
     title: 'Odoo Integration Services for Connected Operations | Syntecho',
     description: 'Connect Odoo with your entire tech stack. CRM, finance, eCommerce, portals, and reporting integrated seamlessly.',
     type: 'website',

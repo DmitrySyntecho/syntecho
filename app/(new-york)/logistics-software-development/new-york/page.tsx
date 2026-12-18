@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { LogisticsSoftwareDevelopmentNewYorkPageClient } from './logistics-software-development-new-york-page-client'
 import { logisticsSoftwareDevelopmentNewYorkFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/logistics-software-development/new-york',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Transform your logistics operations with Syntecho, a premier software development company in New York, specializing in tailored solutions for your business needs.',
   openGraph: {
+    images: ogImage('Logistics Software Development Company in New York | Syntecho', '/logistics-software-development/new-york'),
     title: 'Logistics Software Development Company in New York | Syntecho',
     description:
       'Transform your logistics operations with Syntecho, a premier software development company in New York, specializing in tailored solutions for your business needs.',

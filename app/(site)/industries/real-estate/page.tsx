@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Real Estate Software Development | Property Management Solutions | Syntecho',
+    description: 'Custom software for real estate companies. Property management, tenant portals, lease tracking, maintenance coordination, and financial reporting.',
+    url: '/industries/real-estate',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Real Estate Software Development | Property Management Solutions | Syntecho', '/industries/real-estate'),
+  },
   alternates: {
     canonical: '/industries/real-estate',
   },

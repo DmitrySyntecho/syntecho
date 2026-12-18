@@ -3,7 +3,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'What Is AI Automation? | Syntecho',
+    description: 'Understand AI automation: how it works, where it creates business value, and how to implement it in your operations without replacing existing systems.',
+    url: '/resources/what-is-ai-automation',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('What Is AI Automation? | Syntecho', '/resources/what-is-ai-automation'),
+  },
   alternates: {
     canonical: '/resources/what-is-ai-automation',
   },

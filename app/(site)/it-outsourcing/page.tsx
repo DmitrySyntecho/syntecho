@@ -3,6 +3,7 @@ import { AreasWeServe } from '@/components/areas-we-serve'
 import { ITOutsourcingPage } from '@/components/it-outsourcing/it-outsourcing-page'
 import { itOutsourcingMainFaqs, itOutsourcingMainPageConfig } from '@/lib/it-outsourcing-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Transform your IT operations with Syntecho's outsourcing services in the USA. Partner with dedicated teams and managed IT support to drive business growth.",
   openGraph: {
+    images: ogImage('IT Outsourcing Company in USA | Syntecho', '/it-outsourcing'),
     title: 'IT Outsourcing Company in USA | Syntecho',
     description:
       "Transform your IT operations with Syntecho's outsourcing services in the USA. Partner with dedicated teams and managed IT support to drive business growth.",

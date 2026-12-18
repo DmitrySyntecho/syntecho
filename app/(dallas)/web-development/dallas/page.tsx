@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentDallasPageClient } from './web-development-dallas-page-client'
 import { webDevelopmentDallasFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/dallas',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'Elevate your online presence with our expert web development company in Dallas, focused on creating scalable digital products that drive success.',
   keywords: 'web development Dallas, custom web application development Dallas, web development company Dallas',
   openGraph: {
+    images: ogImage('Web Development Company in Dallas | Syntecho', '/web-development/dallas'),
     title: 'Web Development Company in Dallas | Syntecho',
     description:
       'Elevate your online presence with our expert web development company in Dallas, focused on creating scalable digital products that drive success.',

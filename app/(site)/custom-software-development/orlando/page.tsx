@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-software-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted custom software development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Orlando, software development Orlando FL, app development Orlando, custom software Orlando, software company Orlando',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Orlando | Syntecho', '/custom-software-development/orlando'),
     title: 'Custom Software Development Company in Orlando | Syntecho',
     description: 'Syntecho is a trusted custom software development company in Orlando, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',

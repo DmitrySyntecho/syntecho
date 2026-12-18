@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/staff-augmentation/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and spe Serving Tampa, Florida.',
   keywords: 'staff augmentation in tampa, staff augmentation in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Staff Augmentation in Tampa | Syntecho', '/staff-augmentation/tampa'),
     title: 'Staff Augmentation in Tampa | Syntecho',
     description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled engineers and spe Serving Tampa, Florida.',
     type: 'website',

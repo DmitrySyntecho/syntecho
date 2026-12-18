@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentChicagoPageClient } from './web-development-chicago-page-client'
 import { webDevelopmentChicagoFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/chicago',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'Elevate your online presence with our expert web development company in Chicago, focused on creating scalable digital products that drive success.',
   keywords: 'web development Chicago, custom web application development Chicago, web development company Chicago',
   openGraph: {
+    images: ogImage('Web Development Company in Chicago | Syntecho', '/web-development/chicago'),
     title: 'Web Development Company in Chicago | Syntecho',
     description:
       'Elevate your online presence with our expert web development company in Chicago, focused on creating scalable digital products that drive success.',

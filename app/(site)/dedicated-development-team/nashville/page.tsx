@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dedicated-development-team/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists o Serving Nashville, Tennessee.',
   keywords: 'dedicated software team in nashville, dedicated software team in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Dedicated Software Team in Nashville | Syntecho', '/dedicated-development-team/nashville'),
     title: 'Dedicated Software Team in Nashville | Syntecho',
     description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists o Serving Nashville, Tennessee.',
     type: 'website',

@@ -4,7 +4,16 @@ import { Zap, Cog, BarChart3, Brain, Lock } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, IconTile } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Business System Solutions | Syntecho',
+    description: 'Enterprise business system solutions from Syntecho: Sales Automation, Operations Management, ERP Implementation, Client Portals, Business Intelligence, and AI Business Automation.',
+    url: '/solutions',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Business System Solutions | Syntecho', '/solutions'),
+  },
   alternates: {
     canonical: '/solutions',
   },

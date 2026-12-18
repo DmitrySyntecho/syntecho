@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: "Unlock your business potential with Syntecho's software consulting in Orlando, Florida. We plan, architect, and deliver complex software initiatives with...",
   keywords: 'software consulting services in orlando, software consulting services in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Software Consulting Services in Orlando | Syntecho', '/software-consulting/orlando'),
     title: 'Software Consulting Services in Orlando | Syntecho',
     description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions that driv Serving Orlando, Florida.',
     type: 'website',

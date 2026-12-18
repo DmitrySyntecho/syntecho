@@ -3,6 +3,7 @@ import { AreasWeServe } from '@/components/areas-we-serve'
 import { CloudMigrationPage } from '@/components/cloud-migration/cloud-migration-page'
 import { cloudMigrationMainFaqs, cloudMigrationMainPageConfig } from '@/lib/cloud-migration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/cloud-migration',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Elevate your infrastructure with Syntecho's cloud migration services in the USA, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",
   openGraph: {
+    images: ogImage('Cloud Migration Company in USA | Syntecho', '/cloud-migration'),
     title: 'Cloud Migration Company in USA | Syntecho',
     description:
       "Elevate your infrastructure with Syntecho's cloud migration services in the USA, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",

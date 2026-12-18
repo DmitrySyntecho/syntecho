@@ -5,6 +5,7 @@ import {
   itSecurityEnterprisePageConfig,
 } from '@/lib/it-security-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security/enterprise',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom enterprise cybersecurity solutions. We develop security architecture, conduct audits, implement threat monitoring & protect your critical business data.',
   openGraph: {
+    images: ogImage('Enterprise Cybersecurity Services in USA | Syntecho', '/it-security/enterprise'),
     title: 'Enterprise Cybersecurity Services in USA | Syntecho',
     description:
       'Custom enterprise cybersecurity solutions. We develop security architecture, conduct audits, implement threat monitoring & protect your critical business data.',

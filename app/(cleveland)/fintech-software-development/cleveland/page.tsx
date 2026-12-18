@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { FintechSoftwareDevelopmentClevelandPageClient } from './fintech-software-development-cleveland-page-client'
 import { fintechSoftwareDevelopmentClevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/fintech-software-development/cleveland',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Unlock your fintech potential with Syntecho, a premier software development company in Cleveland. Experience innovation and excellence in every project.',
   openGraph: {
+    images: ogImage('Fintech Software Development Company in Cleveland| Syntecho', '/fintech-software-development/cleveland'),
     title: 'Fintech Software Development Company in Cleveland| Syntecho',
     description:
       'Unlock your fintech potential with Syntecho, a premier software development company in Cleveland. Experience innovation and excellence in every project.',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in custom travel software in West Palm Beach, helping hospitality businesses build scalable booking platforms and seamless digital...',
   keywords: 'travel software development company in west palm beach, travel software development company in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Travel Software Development Company in West Palm Beach | Syntecho', '/travel-software-development/west-palm-beach'),
     title: 'Travel Software Development Company in West Palm Beach | Syntecho',
     description: 'Syntecho is a trusted travel software development company offering custom booking engines, travel portals, and reservation man Serving West Palm Beach, Florida.',
     type: 'website',

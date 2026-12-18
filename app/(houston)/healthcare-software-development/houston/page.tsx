@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { HealthcareSoftwareDevelopmentHoustonPageClient } from './healthcare-software-development-houston-page-client'
 import { healthcareSoftwareDevelopmentHoustonFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/healthcare-software-development/houston',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'healthcare software development Houston, medical software development Houston, telehealth software Houston',
   openGraph: {
+    images: ogImage('Healthcare Software Development Company in Houston| Syntecho', '/healthcare-software-development/houston'),
     title: 'Healthcare Software Development Company in Houston| Syntecho',
     description:
       'Syntecho specializes in healthcare software development in Houston. Partner with us to enhance patient care and streamline operations effectively.',

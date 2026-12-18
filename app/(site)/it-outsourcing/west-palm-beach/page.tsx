@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITOutsourcingPage } from '@/components/it-outsourcing/it-outsourcing-page'
 import { itOutsourcingCityPages } from '@/lib/it-outsourcing-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'it outsourcing West Palm Beach, it outsourcing South Florida, it outsourcing Boca Raton, it outsourcing Fort Lauderdale',
   openGraph: {
+    images: ogImage('IT Outsourcing Company in West Palm Beach | Syntecho', '/it-outsourcing/west-palm-beach'),
     title: 'IT Outsourcing Company in West Palm Beach | Syntecho',
     description:
       'Syntecho is a trusted it outsourcing company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',

@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/odoo-consulting',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides Odoo consulting services for ERP implementation, system optimization, module configuration, and strategy for businesses adopting Odoo.',
   keywords: 'odoo consulting, odoo consultant, odoo implementation, odoo erp implementation, odoo erp consulting, odoo services, odoo configuration, odoo optimization',
   openGraph: {
+    images: ogImage('Odoo Consulting Services for ERP Implementation | Syntecho', '/services/odoo-consulting'),
     title: 'Odoo Consulting Services for ERP Implementation | Syntecho',
     description: 'Strategic Odoo consulting for implementation, optimization, and business system configuration.',
     type: 'website',

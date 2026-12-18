@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsConsultingCityPages } from '@/lib/data-analytics-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = dataAnalyticsConsultingCityPages['new-york'].faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform your data into strategic insights with Syntecho's analytics consulting in New York. We help you make smarter, faster business decisions.",
   openGraph: {
+    images: ogImage('Data Analytics Consulting firm in New York | Syntecho', '/data-analytics-consulting/new-york'),
     title: 'Data Analytics Consulting firm in New York | Syntecho',
     description:
       "Transform your data into strategic insights with Syntecho's analytics consulting in New York. We help you make smarter, faster business decisions.",

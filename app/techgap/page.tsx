@@ -1,8 +1,17 @@
 import type { Metadata, Viewport } from 'next'
 import { CardClient } from './card-client'
+import { ogImage } from '@/lib/og'
 import './techgap.css'
 
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Syntecho',
+    description: 'Save my contact — then see what your business is still doing by hand. A free business scan from Syntecho.',
+    url: '/techgap',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Syntecho', '/techgap'),
+  },
   title: 'Syntecho',
   description:
     'Save my contact — then see what your business is still doing by hand. A free business scan from Syntecho.',

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ogImage } from '@/lib/og'
 
 export const metadata: Metadata = {
   alternates: {
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     title: 'For Consulting Firms - Syntecho',
     description: 'Partnership opportunities for consulting firms to expand service offerings',
     type: 'website',
+    images: ogImage('For Consulting Firms', '/for-consulting-firms'),
   },
 }
 

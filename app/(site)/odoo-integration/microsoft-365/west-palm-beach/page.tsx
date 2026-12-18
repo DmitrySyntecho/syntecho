@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Split, Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/microsoft-365/west-palm-beach',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Seamlessly connect Odoo with Microsoft 365. Syntecho provides custom Odoo Microsoft 365 integration services to automate Serving West Palm Beach, Florida.',
   keywords: 'odoo microsoft 365 integration in west palm beach, odoo microsoft 365 integration in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Odoo Microsoft 365 Integration in West Palm Beach | Syntecho', '/odoo-integration/microsoft-365/west-palm-beach'),
     title: 'Odoo Microsoft 365 Integration in West Palm Beach | Syntecho',
     description: 'Seamlessly connect Odoo with Microsoft 365. Syntecho provides custom Odoo Microsoft 365 integration services to automate Serving West Palm Beach, Florida.',
     type: 'website',

@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'IT Company & IT Consulting Services | Syntecho',
   description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     canonical: '/it-services',
   },
   openGraph: {
+    images: ogImage('IT Company & IT Consulting Services | Syntecho', '/it-services'),
     title: 'IT Company & IT Consulting Services | Syntecho',
     description: 'Syntecho is a trusted IT company providing expert IT consulting, IT support, and managed IT services for businesses of all sizes. Get a free consultation today.',
     type: 'website',

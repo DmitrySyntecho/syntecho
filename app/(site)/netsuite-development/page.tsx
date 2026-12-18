@@ -3,6 +3,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/netsuite-development',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: "Unlock the full potential of NetSuite with Syntecho's services in the USA. We configure and optimize your NetSuite ERP for peak business performance.",
   keywords: 'NetSuite developer, NetSuite development, NetSuite API development, NetSuite customization, ERP implementation',
   openGraph: {
+    images: ogImage('NetSuite Development Services in USA | Syntecho', '/netsuite-development'),
     title: 'NetSuite Development Services in USA | Syntecho',
     description: "Unlock the full potential of NetSuite with Syntecho's services in the USA. We configure and optimize your NetSuite ERP for peak business performance.",
     type: 'website',

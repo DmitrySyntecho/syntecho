@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentClevelandPageClient } from './web-development-cleveland-page-client'
 import { webDevelopmentClevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/cleveland',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'Elevate your online presence with our expert web development company in Cleveland, focused on creating scalable digital products that drive success.',
   keywords: 'web development Cleveland, custom web application development Cleveland, web development company Cleveland',
   openGraph: {
+    images: ogImage('Web Development Company in Cleveland | Syntecho', '/web-development/cleveland'),
     title: 'Web Development Company in Cleveland | Syntecho',
     description:
       'Elevate your online presence with our expert web development company in Cleveland, focused on creating scalable digital products that drive success.',

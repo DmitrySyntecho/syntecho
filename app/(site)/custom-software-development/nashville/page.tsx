@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-software-development/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted custom software development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Nashville, software development Nashville TN, app development Nashville, custom software Tennessee, software company Nashville',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Nashville | Syntecho', '/custom-software-development/nashville'),
     title: 'Custom Software Development Company in Nashville | Syntecho',
     description: 'Syntecho is a trusted custom software development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',
     type: 'website',

@@ -6,6 +6,7 @@ import { Section, Split, CheckList, FeatureGrid } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq';
 import { Reveal } from '@/components/redesign/motion';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/nashville',
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   keywords:
     'web development Nashville, web development Tennessee, web development Music City, software development Nashville',
   openGraph: {
+    images: ogImage('Web Development Company in Nashville | Syntecho', '/web-development/nashville'),
     title: 'Web Development Company in Nashville | Syntecho',
     description:
       'Syntecho is a trusted web development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',

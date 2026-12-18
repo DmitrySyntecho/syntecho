@@ -5,6 +5,7 @@ import {
   odooIntegrationHubspotPageConfig,
 } from '@/lib/odoo-integration-custom-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-hubspot',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and HubSpot integration for US businesses. We sync CRM data, automate marketing workflows & unify your sales pipeline with Odoo ERP.',
   openGraph: {
+    images: ogImage('Odoo HubSpot Integration Services in USA | Syntecho', '/odoo-integration-hubspot'),
     title: 'Odoo HubSpot Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and HubSpot integration for US businesses. We sync CRM data, automate marketing workflows & unify your sales pipeline with Odoo ERP.',

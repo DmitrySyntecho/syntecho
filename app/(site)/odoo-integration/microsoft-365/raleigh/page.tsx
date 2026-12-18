@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Split, Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/microsoft-365/raleigh',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Seamlessly connect Odoo with Microsoft 365. Syntecho provides custom Odoo Microsoft 365 integration services to automate your w Serving Raleigh, North Carolina.',
   keywords: 'odoo microsoft 365 integration in raleigh, odoo microsoft 365 integration in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Odoo Microsoft 365 Integration in Raleigh | Syntecho', '/odoo-integration/microsoft-365/raleigh'),
     title: 'Odoo Microsoft 365 Integration in Raleigh | Syntecho',
     description: 'Seamlessly connect Odoo with Microsoft 365. Syntecho provides custom Odoo Microsoft 365 integration services to automate your w Serving Raleigh, North Carolina.',
     type: 'website',

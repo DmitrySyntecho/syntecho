@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { EnterpriseSoftwareDevelopmentClevelandPageClient } from './enterprise-software-development-cleveland-page-client'
 import { enterpriseSoftwareDevelopmentClevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/enterprise-software-development/cleveland',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'enterprise software development Cleveland, enterprise app development Cleveland, legacy modernization Cleveland',
   openGraph: {
+    images: ogImage('Enterprise Software Development Company in Cleveland | Syntecho', '/enterprise-software-development/cleveland'),
     title: 'Enterprise Software Development Company in Cleveland | Syntecho',
     description:
       'Transform your business with Syntecho, the premier enterprise software development company in Cleveland, specializing in custom software solutions.',

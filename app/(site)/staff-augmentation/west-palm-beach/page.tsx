@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/staff-augmentation/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled enginee Serving West Palm Beach, Florida.',
   keywords: 'staff augmentation in west palm beach, staff augmentation in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Staff Augmentation in West Palm Beach | Syntecho', '/staff-augmentation/west-palm-beach'),
     title: 'Staff Augmentation in West Palm Beach | Syntecho',
     description: 'Syntecho provides IT staff augmentation services to help businesses quickly scale their development teams with skilled enginee Serving West Palm Beach, Florida.',
     type: 'website',

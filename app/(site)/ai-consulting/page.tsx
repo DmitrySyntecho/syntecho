@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { AIConsultingPage } from '@/components/ai-consulting/ai-consulting-page'
 import { aiConsultingMainFaqs, aiConsultingMainPageConfig } from '@/lib/ai-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-consulting',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Transform your business with expert AI consulting. Our AI consultants help companies develop and implement AI strategies tailored for your goals. Contact us.',
   openGraph: {
+    images: ogImage('AI Consulting Company in USA | AI Consultants & Agency Syntecho', '/ai-consulting'),
     title: 'AI Consulting Company in USA | AI Consultants & Agency Syntecho',
     description:
       'Transform your business with expert AI consulting. Our AI consultants help companies develop and implement AI strategies tailored for your goals. Contact us.',

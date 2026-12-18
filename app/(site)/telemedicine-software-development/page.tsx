@@ -4,6 +4,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in the USA. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',
   keywords: 'telemedicine software development, telehealth platform, remote care software, virtual healthcare',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Company in USA | Syntecho', '/telemedicine-software-development'),
     title: 'Telemedicine Software Development Company in USA | Syntecho',
     description: 'Partner with Syntecho for telemedicine software development in the USA. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',
     type: 'website',

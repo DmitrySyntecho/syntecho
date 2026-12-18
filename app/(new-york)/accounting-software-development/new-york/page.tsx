@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { AccountingSoftwareDevelopmentPage } from '@/components/accounting-software-development/accounting-software-development-page'
 import { accountingCityPages } from '@/lib/accounting-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = accountingCityPages['new-york'].faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Syntecho specializes in custom accounting software in New York for finance teams and enterprises seeking tailored financial management and reporting solutions.',
   openGraph: {
+    images: ogImage('Custom Accounting Software Development in New York | Syntecho', '/accounting-software-development/new-york'),
     title: 'Custom Accounting Software Development in New York | Syntecho',
     description:
       'Syntecho specializes in custom accounting software in New York for finance teams and enterprises seeking tailored financial management and reporting solutions.',

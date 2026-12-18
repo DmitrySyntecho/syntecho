@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { MobileAppDevelopmentEnterprisePageClient } from './mobile-app-development-enterprise-page-client'
 import { mobileAppDevelopmentEnterpriseFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/enterprise',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom enterprise mobile app development services. We build scalable, secure business apps with ERP integrations, SSO & enterprise-grade architecture.',
   openGraph: {
+    images: ogImage('Enterprise Mobile App Development Company in USA | Syntecho', '/mobile-app-development/enterprise'),
     title: 'Enterprise Mobile App Development Company in USA | Syntecho',
     description:
       'Custom enterprise mobile app development services. We build scalable, secure business apps with ERP integrations, SSO & enterprise-grade architecture.',

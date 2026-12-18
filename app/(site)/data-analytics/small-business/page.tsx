@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/small-business',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics solutions for small businesses. We build affordable dashboards, reporting tools & BI platforms to help you make smarter decisions.',
   openGraph: {
+    images: ogImage('Data Analytics for Small Business in USA | Syntecho', '/data-analytics/small-business'),
     title: 'Data Analytics for Small Business in USA | Syntecho',
     description:
       'Custom data analytics solutions for small businesses. We build affordable dashboards, reporting tools & BI platforms to help you make smarter decisions.',

@@ -5,6 +5,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/industries/marketing-agencies-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software for marketing agencies — client reporting portals, campaign management systems, approval workflows, and operational platforms built for agency scale.',
   keywords: 'software development for marketing agencies, marketing agency software, agency management software, client reporting portal for agencies, campaign management software, agency operations software, custom software for marketing agencies',
   openGraph: {
+    images: ogImage('Software Development for Marketing Agencies | Syntecho', '/industries/marketing-agencies-software-development'),
     title: 'Software Development for Marketing Agencies | Syntecho',
     description: 'Custom operational systems, client portals, and campaign management tools built for agency operations.',
     type: 'website',

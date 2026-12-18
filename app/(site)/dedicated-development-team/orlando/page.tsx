@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dedicated-development-team/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists on de Serving Orlando, Florida.',
   keywords: 'dedicated software team in orlando, dedicated software team in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Dedicated Software Team in Orlando | Syntecho', '/dedicated-development-team/orlando'),
     title: 'Dedicated Software Team in Orlando | Syntecho',
     description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists on de Serving Orlando, Florida.',
     type: 'website',

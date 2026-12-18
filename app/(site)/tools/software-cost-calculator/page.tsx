@@ -5,7 +5,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Software Cost Calculator | Syntecho',
+    description: 'Calculate the cost of your custom software development project with our interactive cost calculator.',
+    url: '/tools/software-cost-calculator',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Software Cost Calculator | Syntecho', '/tools/software-cost-calculator'),
+  },
   alternates: {
     canonical: '/tools/software-cost-calculator',
   },

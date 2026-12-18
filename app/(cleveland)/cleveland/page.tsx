@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ClevelandPageClient } from './cleveland-page-client'
 import { clevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/cleveland',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'software development company in cleveland, custom software development cleveland, enterprise software development cleveland, software developer cleveland',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Cleveland | Syntecho', '/cleveland'),
     title: 'Custom Software Development Company in Cleveland | Syntecho',
     description:
       'Discover a leading software development company in Cleveland, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',

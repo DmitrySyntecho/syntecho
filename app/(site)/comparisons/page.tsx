@@ -5,7 +5,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { IconTile, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Product Comparisons | Syntecho',
+    description: 'Compare different software solutions and platforms to understand what is best for your business.',
+    url: '/comparisons',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Product Comparisons | Syntecho', '/comparisons'),
+  },
   alternates: {
     canonical: '/comparisons',
   },

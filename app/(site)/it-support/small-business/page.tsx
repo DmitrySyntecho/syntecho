@@ -5,6 +5,7 @@ import {
   itSupportSmallBusinessPageConfig,
 } from '@/lib/it-support-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-support/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Reliable & affordable IT support services for small businesses. We provide tech support, help desk & IT management for small companies. Get a free quote.',
   openGraph: {
+    images: ogImage('IT Support for Small Business | Affordable IT Services Syntecho', '/it-support/small-business'),
     title: 'IT Support for Small Business | Affordable IT Services Syntecho',
     description:
       'Reliable & affordable IT support services for small businesses. We provide tech support, help desk & IT management for small companies. Get a free quote.',

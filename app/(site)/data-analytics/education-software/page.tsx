@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/education-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics for educational institutions. We develop student performance dashboards, enrollment analytics & learning outcome reporting platforms.',
   openGraph: {
+    images: ogImage('Education Data Analytics Services in USA | Syntecho', '/data-analytics/education-software'),
     title: 'Education Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics for educational institutions. We develop student performance dashboards, enrollment analytics & learning outcome reporting platforms.',

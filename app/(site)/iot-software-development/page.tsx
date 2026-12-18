@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
   keywords: 'IoT software development, Internet of Things, IoT applications, connected devices, IoT platforms',
   openGraph: {
+    images: ogImage('IoT Software Development Company | Syntecho', '/iot-software-development'),
     title: 'IoT Software Development Company | Syntecho',
     description: 'Syntecho delivers custom IoT solutions, connected device platforms, and smart system integrations for enterprise businesses.',
     type: 'website',

@@ -2,12 +2,14 @@ import type { Metadata } from 'next'
 import { ERPSoftwareDevelopmentPage } from '@/components/erp-software-development/erp-software-development-page'
 import { erpIndustryPages } from '@/lib/erp-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: { canonical: '/erp/real-estate-software' },
   title: 'Real Estate ERP Development Services in USA | Syntecho',
   description:
     'Custom ERP solutions for real estate businesses. We build property management, lease tracking & financial reporting systems integrated with your existing tools.',
   openGraph: {
+    images: ogImage('Real Estate ERP Development Services in USA | Syntecho', '/erp/real-estate-software'),
     title: 'Real Estate ERP Development Services in USA | Syntecho',
     description:
       'Custom ERP solutions for real estate businesses. We build property management, lease tracking & financial reporting systems integrated with your existing tools.',

@@ -5,6 +5,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
+import { ogImage } from '@/lib/og'
 
 type AIServiceData = {
   icon: typeof Brain
@@ -230,6 +231,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${service.title} - AI Automation - Syntecho`,
     description: service.description,
+    openGraph: {
+      title: `${service.title} - AI Automation - Syntecho`,
+      description: service.description,
+      type: 'website',
+      siteName: 'Syntecho',
+      images: ogImage(service.title, `/ai-automation/${slug}`),
+    },
   }
 }
 

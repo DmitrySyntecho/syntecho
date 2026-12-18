@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in West Palm Beach, Florida. We deliver HIPAA-compliant, secure, and scalable virtual care...',
   keywords: 'telemedicine software development c in west palm beach, telemedicine software development c in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Telemedicine Software Development C in West Palm Beach | Syntecho', '/telemedicine-software-development/west-palm-beach'),
     title: 'Telemedicine Software Development C in West Palm Beach | Syntecho',
     description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, Serving West Palm Beach, Florida.',
     type: 'website',

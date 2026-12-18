@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Nashville-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
   keywords: 'nearshore ai software development co in nashville, nearshore ai software development co in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Nearshore AI Software Development Co in Nashville | Syntecho', '/nearshore-ai-development/nashville'),
     title: 'Nearshore AI Software Development Co in Nashville | Syntecho',
     description: 'Syntecho is a Nashville-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
     type: 'website',

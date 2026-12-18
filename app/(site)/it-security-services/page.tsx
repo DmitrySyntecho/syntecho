@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe, type AreaLocation } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security-services',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: "Protect your business with Syntecho's IT security services in the USA, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
   keywords: 'IT security services, cybersecurity, security consulting, penetration testing, security audit',
   openGraph: {
+    images: ogImage('IT Security Solutions & Services in USA| Syntecho', '/it-security-services'),
     title: 'IT Security Solutions & Services in USA| Syntecho',
     description: "Protect your business with Syntecho's IT security services in the USA, safeguarding your infrastructure and sensitive data from evolving cyber threats.",
     type: 'website',

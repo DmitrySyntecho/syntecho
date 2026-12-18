@@ -6,6 +6,7 @@ import { Section, FeatureGrid, Split, CheckList, Steps, CtaBand, CtaLink } from 
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/ai-automation-services',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides AI automation services to streamline workflows, reduce manual work, connect systems, and build practical AI-driven operational processes for growing businesses.',
   keywords: 'ai automation services, ai automation company, ai automation agency, business process automation ai, ai workflow automation services, artificial intelligence automation services, ai business automation, ai automation solutions, ai automation consulting',
   openGraph: {
+    images: ogImage('AI Automation Services for Smarter Business Workflows | Syntecho', '/services/ai-automation-services'),
     title: 'AI Automation Services for Smarter Business Workflows | Syntecho',
     description: 'Design and implement AI automation systems that reduce manual work, improve speed, connect workflows, and make operations more consistent across teams and systems.',
     type: 'website',

@@ -5,6 +5,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Locations | Syntecho',
   description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: '/locations',
   },
   openGraph: {
+    images: ogImage('Locations | Syntecho', '/locations'),
     title: 'Locations | Syntecho',
     description: 'View all locations served by Syntecho. We provide custom software development and IT consulting services across the United States.',
     type: 'website',

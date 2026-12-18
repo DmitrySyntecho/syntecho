@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Tampa-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
   keywords: 'nearshore ai software development compan in tampa, nearshore ai software development compan in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Nearshore AI Software Development Compan in Tampa | Syntecho', '/nearshore-ai-development/tampa'),
     title: 'Nearshore AI Software Development Compan in Tampa | Syntecho',
     description: 'Syntecho is a Tampa-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { RealEstateSoftwareDevelopmentPage } from '@/components/real-estate-software-development/real-estate-software-development-page'
 import { realEstateCityPages } from '@/lib/real-estate-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = realEstateCityPages.dallas.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform your real estate business with Syntecho's custom software in Dallas, built to streamline listings, client management, and transaction workflows.",
   openGraph: {
+    images: ogImage('Real Estate Software Development Company in Dallas | Syntecho', '/real-estate-software-development/dallas'),
     title: 'Real Estate Software Development Company in Dallas | Syntecho',
     description:
       "Transform your real estate business with Syntecho's custom software in Dallas, built to streamline listings, client management, and transaction workflows.",

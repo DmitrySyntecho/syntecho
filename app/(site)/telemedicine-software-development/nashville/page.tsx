@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in Nashville, Tennessee. We deliver HIPAA-compliant, secure, and scalable virtual care solutions...',
   keywords: 'telemedicine software development co in nashville, telemedicine software development co in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Co in Nashville | Syntecho', '/telemedicine-software-development/nashville'),
     title: 'Telemedicine Software Development Co in Nashville | Syntecho',
     description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and remo Serving Nashville, Tennessee.',
     type: 'website',

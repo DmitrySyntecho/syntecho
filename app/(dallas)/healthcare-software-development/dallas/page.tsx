@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { HealthcareSoftwareDevelopmentDallasPageClient } from './healthcare-software-development-dallas-page-client'
 import { healthcareSoftwareDevelopmentDallasFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/healthcare-software-development/dallas',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'healthcare software development Dallas, medical software development Dallas, telehealth software Dallas',
   openGraph: {
+    images: ogImage('Healthcare Software Development Company in Dallas| Syntecho', '/healthcare-software-development/dallas'),
     title: 'Healthcare Software Development Company in Dallas| Syntecho',
     description:
       'Syntecho specializes in healthcare software development in Dallas. Partner with us to enhance patient care and streamline operations effectively.',

@@ -5,6 +5,7 @@ import {
   odooIntegrationWoocommercePageConfig,
 } from '@/lib/odoo-integration-custom-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-woocommerce',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and WooCommerce integration for US businesses. We automate order syncing, inventory management & customer data flow between platforms.',
   openGraph: {
+    images: ogImage('Odoo WooCommerce Integration Services in USA | Syntecho', '/odoo-integration-woocommerce'),
     title: 'Odoo WooCommerce Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and WooCommerce integration for US businesses. We automate order syncing, inventory management & customer data flow between platforms.',

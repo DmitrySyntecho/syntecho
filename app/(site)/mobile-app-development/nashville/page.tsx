@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { MobileAppDevelopmentPage } from '@/components/mobile-app/mobile-app-development-page'
 import { mobileAppDevelopmentCityPages } from '@/lib/mobile-app-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'mobile app development Nashville, app development Tennessee, iOS Android Nashville, software development Nashville',
   openGraph: {
+    images: ogImage('Mobile App Development Company in Nashville | Syntecho', '/mobile-app-development/nashville'),
     title: 'Mobile App Development Company in Nashville | Syntecho',
     description:
       'Syntecho is a trusted mobile app development company in Nashville, Tennessee. We build scalable, secure software solutions for local businesses.',

@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/resources/software-development-cost',
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
     'project estimation tool',
   ],
   openGraph: {
+    images: ogImage('Free Software Development Cost Estimator | Syntecho', '/resources/software-development-cost'),
     title: 'Free Software Development Cost Estimator | Syntecho',
     description: 'Get an instant budget and timeline estimate for your software project. No obligation, no sales pitch - just helpful numbers.',
     type: 'website',

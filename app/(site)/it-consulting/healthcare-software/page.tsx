@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITConsultingHealthcarePageClient } from './it-consulting-healthcare-page-client'
 import { itConsultingHealthcareFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/healthcare-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Expert IT consulting for healthcare organizations. We help design and modernize healthcare software with HIPAA-compliant architecture and clear strategy',
   openGraph: {
+    images: ogImage('IT Consulting for Healthcare Industry in USA | Syntecho', '/it-consulting/healthcare-software'),
     title: 'IT Consulting for Healthcare Industry in USA | Syntecho',
     description:
       'Expert IT consulting for healthcare organizations. We help design and modernize healthcare software with HIPAA-compliant architecture and clear strategy',

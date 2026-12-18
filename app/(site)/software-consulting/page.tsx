@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: "Unlock your business potential with Syntecho's software consulting in the USA. We plan, architect, and deliver complex software initiatives with precision.",
   keywords: 'software consulting, software development consulting, technology consulting, software architecture, digital transformation consulting',
   openGraph: {
+    images: ogImage('Software Consulting Company in USA | Syntecho', '/software-consulting'),
     title: 'Software Consulting Company in USA | Syntecho',
     description: "Unlock your business potential with Syntecho's software consulting in the USA. We plan, architect, and deliver complex software initiatives with precision.",
     type: 'website',

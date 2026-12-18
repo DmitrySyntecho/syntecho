@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in custom travel software in Tampa, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development company in tampa, travel software development company in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Travel Software Development Company in Tampa | Syntecho', '/travel-software-development/tampa'),
     title: 'Travel Software Development Company in Tampa | Syntecho',
     description: 'Syntecho is a Tampa-based trusted travel software development company offering custom booking engines, travel portals, and reservation management solutions.',
     type: 'website',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Raleigh, North Carolina.',
   keywords: 'inventory management software developm in raleigh, inventory management software developm in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Inventory Management Software Developm in Raleigh | Syntecho', '/inventory-management-software/raleigh'),
     title: 'Inventory Management Software Developm in Raleigh | Syntecho',
     description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Raleigh, North Carolina.',
     type: 'website',

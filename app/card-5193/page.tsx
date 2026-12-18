@@ -1,11 +1,20 @@
 import type { Metadata, Viewport } from 'next'
 import { ConferenceCard } from '../card/conference-card'
 import { PEOPLE } from '../card/people'
+import { ogImage } from '@/lib/og'
 import '../card/card.css'
 
 const person = PEOPLE.halina
 
 export const metadata: Metadata = {
+  openGraph: {
+    title: `${person.name} · Syntecho`,
+    description: 'Save my contact and text me — Syntecho. We close the technology gap.',
+    url: '/card-5193',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage(`${person.name} · Syntecho`, '/card-5193'),
+  },
   title: `${person.name} · Syntecho`,
   description: 'Save my contact and text me — Syntecho. We close the technology gap.',
   robots: {

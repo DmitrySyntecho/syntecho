@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Split, Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/klaviyo/orlando',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows and sync y Serving Orlando, Florida.',
   keywords: 'odoo klaviyo integration in orlando, odoo klaviyo integration in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Odoo Klaviyo Integration in Orlando | Syntecho', '/odoo-integration/klaviyo/orlando'),
     title: 'Odoo Klaviyo Integration in Orlando | Syntecho',
     description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows and sync y Serving Orlando, Florida.',
     type: 'website',

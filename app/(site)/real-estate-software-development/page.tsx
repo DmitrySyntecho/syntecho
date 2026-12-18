@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/real-estate-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: "Transform your real estate business with Syntecho's custom software in the USA, built to streamline listings, client management, and transaction workflows.",
   keywords: 'real estate software development, real estate software, property management software, real estate CRM, rental platform, real estate marketplace',
   openGraph: {
+    images: ogImage('Real Estate Software Development Company in USA | Syntecho', '/real-estate-software-development'),
     title: 'Real Estate Software Development Company in USA | Syntecho',
     description: "Transform your real estate business with Syntecho's custom software in the USA, built to streamline listings, client management, and transaction workflows.",
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { EducationSoftwareDevelopmentPage } from '@/components/education-software-development/education-software-development-page'
 import { educationCityPages } from '@/lib/education-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = educationCityPages['new-york'].faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho, a trusted education software company in New York. We build digital learning platforms for schools, universities, and EdTech innovators.',
   openGraph: {
+    images: ogImage('Education Software Development Company in New York | Syntecho', '/education-software-development/new-york'),
     title: 'Education Software Development Company in New York | Syntecho',
     description:
       'Partner with Syntecho, a trusted education software company in New York. We build digital learning platforms for schools, universities, and EdTech innovators.',

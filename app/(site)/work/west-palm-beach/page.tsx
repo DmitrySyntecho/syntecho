@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/work/west-palm-beach',
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving West Palm Beach, Florida.',
   keywords: 'custom software case studies in west palm beach, custom software case studies in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Custom Software Case Studies in West Palm Beach | Syntecho', '/work/west-palm-beach'),
     title: 'Custom Software Case Studies in West Palm Beach | Syntecho',
     description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving West Palm Beach, Florida.',
     type: 'website',

@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Mobile App Development Company in USA| Syntecho',
   description: 'Partner with a leading mobile app development company in USA. We specialize in creating exceptional iOS and Android experiences that drive results.',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     canonical: '/mobile-app-development',
   },
   openGraph: {
+    images: ogImage('Mobile App Development Company in USA| Syntecho', '/mobile-app-development'),
     title: 'Mobile App Development Company in USA| Syntecho',
     description: 'Partner with a leading mobile app development company in USA. We specialize in creating exceptional iOS and Android experiences that drive results.',
     type: 'website',

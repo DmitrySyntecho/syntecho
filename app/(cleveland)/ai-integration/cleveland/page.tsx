@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { AIIntegrationPage } from '@/components/ai-integration/ai-integration-page'
 import { aiIntegrationCityPages } from '@/lib/ai-integration-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = aiIntegrationCityPages.cleveland.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Unlock the power of AI with Syntecho's integration services in Cleveland, embedding intelligent automation and machine learning into your business systems.",
   openGraph: {
+    images: ogImage('Ai Integration Services in Cleveland | Syntecho', '/ai-integration/cleveland'),
     title: 'Ai Integration Services in Cleveland | Syntecho',
     description:
       "Unlock the power of AI with Syntecho's integration services in Cleveland, embedding intelligent automation and machine learning into your business systems.",

@@ -5,6 +5,7 @@ import {
   aiConsultingSmallBusinessPageConfig,
 } from '@/lib/ai-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-consulting/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'AI consulting for small businesses. We identify automation opportunities, build custom AI tools & integrate intelligent solutions into your operations.',
   openGraph: {
+    images: ogImage('AI Consulting Services for Small Business in USA | Syntecho', '/ai-consulting/small-business'),
     title: 'AI Consulting Services for Small Business in USA | Syntecho',
     description:
       'AI consulting for small businesses. We identify automation opportunities, build custom AI tools & integrate intelligent solutions into your operations.',

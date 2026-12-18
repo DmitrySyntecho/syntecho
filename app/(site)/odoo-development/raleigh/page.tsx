@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-development/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Raleigh-based trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
   keywords: 'odoo erp development in raleigh, odoo erp development in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Odoo ERP Development in Raleigh | Syntecho', '/odoo-development/raleigh'),
     title: 'Odoo ERP Development in Raleigh | Syntecho',
     description: 'Syntecho is a Raleigh-based trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
     type: 'website',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Raleigh, North Carolina.',
   keywords: 'hr management software development in raleigh, hr management software development in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('HR Management Software Development in Raleigh | Syntecho', '/hr-management-software/raleigh'),
     title: 'HR Management Software Development in Raleigh | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Raleigh, North Carolina.',
     type: 'website',

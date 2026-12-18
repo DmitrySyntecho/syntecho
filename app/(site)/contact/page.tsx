@@ -6,7 +6,16 @@ import { Reveal } from '@/components/redesign/motion'
 import { ContactForm } from '@/components/contact-form'
 import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Contacts | Syntecho',
+    description: 'Get in touch with Syntecho for custom software development, IT consulting, and system integration. Book a free strategy call today.',
+    url: '/contact',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Contacts | Syntecho', '/contact'),
+  },
   alternates: {
     canonical: '/contact',
   },

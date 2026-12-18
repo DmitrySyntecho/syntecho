@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-software-development/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted custom software development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Raleigh, software development Raleigh NC, app development Raleigh, custom software Durham, software company Research Triangle',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Raleigh | Syntecho', '/custom-software-development/raleigh'),
     title: 'Custom Software Development Company in Raleigh | Syntecho',
     description: 'Syntecho is a trusted custom software development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',

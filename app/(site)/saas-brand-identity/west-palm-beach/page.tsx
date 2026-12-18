@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX Serving West Palm Beach, Florida.',
   keywords: 'who develops brand identity for saa in west palm beach, who develops brand identity for saa in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for Saa in West Palm Beach | Syntecho', '/saas-brand-identity/west-palm-beach'),
     title: 'Who Develops Brand Identity for Saa in West Palm Beach | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX Serving West Palm Beach, Florida.',
     type: 'website',

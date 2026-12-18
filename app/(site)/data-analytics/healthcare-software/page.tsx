@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/healthcare-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics for healthcare organizations. We develop BI dashboards, clinical reporting & predictive analytics platforms for medical data.',
   openGraph: {
+    images: ogImage('Healthcare Data Analytics Services in USA | Syntecho', '/data-analytics/healthcare-software'),
     title: 'Healthcare Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics for healthcare organizations. We develop BI dashboards, clinical reporting & predictive analytics platforms for medical data.',

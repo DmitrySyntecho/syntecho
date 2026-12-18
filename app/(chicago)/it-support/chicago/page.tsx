@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITSupportPage } from '@/components/it-support/it-support-page'
 import { itSupportCityFaqs, itSupportCityPages } from '@/lib/it-support-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-support/chicago',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Expert IT support services in Chicago, Illinois. We offer remote & on-site technical support for businesses of all sizes. Get a free consultation today.',
   openGraph: {
+    images: ogImage('IT Support in Chicago, IL | IT Company & Services Syntecho', '/it-support/chicago'),
     title: 'IT Support in Chicago, IL | IT Company & Services Syntecho',
     description:
       'Expert IT support services in Chicago, Illinois. We offer remote & on-site technical support for businesses of all sizes. Get a free consultation today.',

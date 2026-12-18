@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/real-estate-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics solutions for real estate companies. We develop market trend analysis, property performance dashboards & predictive analytics tools.',
   openGraph: {
+    images: ogImage('Real Estate Data Analytics Services in USA | Syntecho', '/data-analytics/real-estate-software'),
     title: 'Real Estate Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics solutions for real estate companies. We develop market trend analysis, property performance dashboards & predictive analytics tools.',

@@ -5,6 +5,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
+import { ogImage } from '@/lib/og'
 
 type IntegrationData = {
   icon: typeof Database
@@ -106,11 +107,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: 'website',
       siteName: 'Syntecho',
       url: `https://www.syntecho.com/integrations/${slug}`,
+      images: ogImage(integration.metaTitle, `/integrations/${slug}`),
     },
     twitter: {
       card: 'summary_large_image',
       title: integration.metaTitle,
       description: integration.metaDescription,
+      images: ogImage(integration.metaTitle, `/integrations/${slug}`),
     },
     alternates: {
       canonical: `https://www.syntecho.com/integrations/${slug}`,

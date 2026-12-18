@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/automotive-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
   keywords: 'automotive software development, connected vehicles, fleet management, telematics, vehicle diagnostics',
   openGraph: {
+    images: ogImage('Automotive Software Development Company | Syntecho', '/automotive-software-development'),
     title: 'Automotive Software Development Company | Syntecho',
     description: 'Syntecho is a leading automotive software development company offering custom automotive software development for connected vehicles and automotive enterprises.',
     type: 'website',

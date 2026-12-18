@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { CloudMigrationPage } from '@/components/cloud-migration/cloud-migration-page'
 import { cloudMigrationCityPages } from '@/lib/cloud-migration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/cloud-migration/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'cloud migration West Palm Beach, cloud migration South Florida, cloud migration Boca Raton, cloud migration Fort Lauderdale',
   openGraph: {
+    images: ogImage('Cloud Migration Company in West Palm Beach | Syntecho', '/cloud-migration/west-palm-beach'),
     title: 'Cloud Migration Company in West Palm Beach | Syntecho',
     description:
       'Syntecho is a trusted cloud migration company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',

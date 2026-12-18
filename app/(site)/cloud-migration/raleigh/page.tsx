@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { CloudMigrationPage } from '@/components/cloud-migration/cloud-migration-page'
 import { cloudMigrationCityPages } from '@/lib/cloud-migration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/cloud-migration/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'cloud migration Raleigh, cloud adoption North Carolina, AWS migration Raleigh, software development Raleigh',
   openGraph: {
+    images: ogImage('Cloud Migration Company in Raleigh | Syntecho', '/cloud-migration/raleigh'),
     title: 'Cloud Migration Company in Raleigh | Syntecho',
     description:
       'Syntecho is a trusted cloud migration company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',

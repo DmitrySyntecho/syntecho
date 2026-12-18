@@ -5,6 +5,7 @@ import {
   aiAgentDevelopmentMainPageConfig,
 } from '@/lib/ai-agent-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-agent-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho for AI agent development in the USA, building autonomous systems that automate complex processes and elevate business performance.',
   openGraph: {
+    images: ogImage('Ai Agent Development Company in USA | Syntecho', '/ai-agent-development'),
     title: 'Ai Agent Development Company in USA | Syntecho',
     description:
       'Partner with Syntecho for AI agent development in the USA, building autonomous systems that automate complex processes and elevate business performance.',

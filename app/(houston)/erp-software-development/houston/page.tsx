@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ERPSoftwareDevelopmentPage } from '@/components/erp-software-development/erp-software-development-page'
 import { erpCityPages } from '@/lib/erp-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = erpCityPages.houston.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform your operations with Syntecho's custom ERP solutions in Houston, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   openGraph: {
+    images: ogImage('ERP Software Development Services in Houston | Syntecho', '/erp-software-development/houston'),
     title: 'ERP Software Development Services in Houston | Syntecho',
     description:
       "Transform your operations with Syntecho's custom ERP solutions in Houston, unifying business workflows to drive efficiency, visibility, and long-term growth.",

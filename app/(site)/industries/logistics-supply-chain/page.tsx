@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Logistics & Supply Chain Software Development | Syntecho',
+    description: 'Custom software development for logistics and supply chain companies. Route optimization, fleet management, shipment tracking, and operational automation.',
+    url: '/industries/logistics-supply-chain',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Logistics & Supply Chain Software Development | Syntecho', '/industries/logistics-supply-chain'),
+  },
   alternates: {
     canonical: '/industries/logistics-supply-chain',
   },

@@ -3,6 +3,7 @@ import { AreasWeServe } from '@/components/areas-we-serve'
 import { OffshoreSoftwareDevelopmentPage } from '@/components/offshore-software-development/offshore-software-development-page'
 import { offshoreMainFaqs, offshoreMainPageConfig } from '@/lib/offshore-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/offshore-software-development',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     'Discover a trusted offshore software development company in the USA, delivering scalable solutions with expert engineering talent and seamless collaboration.',
   openGraph: {
+    images: ogImage('Offshore Software Development Company in USA | Syntecho', '/offshore-software-development'),
     title: 'Offshore Software Development Company in USA | Syntecho',
     description:
       'Discover a trusted offshore software development company in the USA, delivering scalable solutions with expert engineering talent and seamless collaboration.',

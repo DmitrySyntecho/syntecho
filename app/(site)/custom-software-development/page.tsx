@@ -7,6 +7,7 @@ import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/comp
 import { BreadcrumbSchema } from '@/components/breadcrumb-schema'
 import { ServiceSchema } from '@/components/service-schema'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Custom Software Development Company | Syntecho',
   description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     canonical: '/custom-software-development',
   },
   openGraph: {
+    images: ogImage('Custom Software Development Company | Syntecho', '/custom-software-development'),
     title: 'Custom Software Development Company | Syntecho',
     description: 'Syntecho delivers scalable enterprise software, AI-powered applications, mobile apps, and digital transformation solutions.',
     type: 'website',

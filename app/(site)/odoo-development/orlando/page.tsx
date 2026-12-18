@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Orlando-based trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
   keywords: 'odoo erp development in orlando, odoo erp development in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Odoo ERP Development in Orlando | Syntecho', '/odoo-development/orlando'),
     title: 'Odoo ERP Development in Orlando | Syntecho',
     description: 'Syntecho is a Orlando-based trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
     type: 'website',

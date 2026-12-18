@@ -5,6 +5,7 @@ import { ArrowRight, Briefcase, Megaphone, Stethoscope, DollarSign, HardHat, Cal
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
+import { ogImage } from '@/lib/og'
 
 type IndustryData = {
   icon: typeof Briefcase
@@ -289,6 +290,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${data.title} Software Development - Syntecho`,
     description: data.description,
+    openGraph: {
+      title: `${data.title} Software Development - Syntecho`,
+      description: data.description,
+      type: 'website',
+      siteName: 'Syntecho',
+      images: ogImage(`${data.title} Software Development`, `/industries/${slug}`),
+    },
   }
 }
 

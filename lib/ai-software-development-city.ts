@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import type { AIDocumentContent } from '@/lib/ai-software-development-document-content'
 import { aiSoftwareDocumentContentBySlug } from '@/lib/ai-software-development-document-content'
+import { ogImage } from '@/lib/og'
 
 export interface AICityIndustry {
   title: string
@@ -478,6 +479,7 @@ export function getAICityMetadata(config: AICityPageConfig): Metadata {
       description,
       type: 'website',
       url,
+      images: ogImage(title, `/ai-software-development/${config.slug}`),
     },
   }
 }

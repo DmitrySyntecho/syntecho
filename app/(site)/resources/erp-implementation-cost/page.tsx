@@ -4,7 +4,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'ERP Implementation Cost Guide | ERP Pricing | Syntecho',
+    description: 'ERP implementation cost breakdown. Understand pricing for Odoo, NetSuite, and custom ERP systems. See ROI potential and budget planning guide.',
+    url: '/resources/erp-implementation-cost',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('ERP Implementation Cost Guide | ERP Pricing | Syntecho', '/resources/erp-implementation-cost'),
+  },
   alternates: {
     canonical: '/resources/erp-implementation-cost',
   },

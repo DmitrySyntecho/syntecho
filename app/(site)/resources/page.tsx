@@ -4,6 +4,7 @@ import { urlFor } from '@/lib/sanity/image'
 import { ResourcesContent } from './resources-content'
 import { type BlogPost, posts as mockPosts } from '@/lib/blog-data'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Resources & Insights | Software Development Blog | Syntecho',
   description: 'Read the latest insights on custom software development, IT consulting, AI automation, and digital transformation from the Syntecho team.',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: '/resources',
   },
   openGraph: {
+    images: ogImage('Resources & Insights | Software Development Blog | Syntecho', '/resources'),
     title: 'Resources & Insights | Software Development Blog | Syntecho',
     description: 'Read the latest insights on custom software development, IT consulting, AI automation, and digital transformation from the Syntecho team.',
     type: 'website',

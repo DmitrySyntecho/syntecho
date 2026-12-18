@@ -2,12 +2,14 @@ import type { Metadata } from 'next'
 import { ERPSoftwareDevelopmentPage } from '@/components/erp-software-development/erp-software-development-page'
 import { erpIndustryPages } from '@/lib/erp-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: { canonical: '/erp/energy-software' },
   title: 'Energy ERP Development Services in USA | Syntecho',
   description:
     'Custom ERP solutions for energy companies. We develop asset management, resource planning & regulatory compliance systems tailored to the energy sector.',
   openGraph: {
+    images: ogImage('Energy ERP Development Services in USA | Syntecho', '/erp/energy-software'),
     title: 'Energy ERP Development Services in USA | Syntecho',
     description:
       'Custom ERP solutions for energy companies. We develop asset management, resource planning & regulatory compliance systems tailored to the energy sector.',

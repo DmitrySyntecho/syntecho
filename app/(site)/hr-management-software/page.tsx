@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
   keywords: 'HR management software, HRIS, payroll system, employee management, human resources platform',
   openGraph: {
+    images: ogImage('HR Management Software Development | Syntecho', '/hr-management-software'),
     title: 'HR Management Software Development | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses.',
     type: 'website',

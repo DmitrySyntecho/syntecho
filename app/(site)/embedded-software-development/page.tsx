@@ -6,6 +6,7 @@ import {
   embeddedMainPageConfig,
 } from '@/lib/embedded-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/embedded-software-development',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     'Discover precision-engineered embedded software development in the USA with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',
   openGraph: {
+    images: ogImage('Embedded Software Development Company in USA | Syntecho', '/embedded-software-development'),
     title: 'Embedded Software Development Company in USA | Syntecho',
     description:
       'Discover precision-engineered embedded software development in the USA with Syntecho, delivering expert firmware and IoT solutions for connected hardware.',

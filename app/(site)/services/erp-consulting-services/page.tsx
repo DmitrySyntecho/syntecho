@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/erp-consulting-services',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'ERP consulting for Odoo, NetSuite, SAP and custom ERP systems — helping businesses select, implement, integrate, and optimize their ERP platform.',
   keywords: 'erp consulting, erp consulting services, erp implementation consulting, enterprise resource planning consulting, odoo consulting, netsuite consulting',
   openGraph: {
+    images: ogImage('ERP Consulting Services for Enterprise Systems | Syntecho', '/services/erp-consulting-services'),
     title: 'ERP Consulting Services for Enterprise Systems | Syntecho',
     description: 'Strategic ERP consulting for system selection, implementation, integration, and optimization.',
     type: 'website',

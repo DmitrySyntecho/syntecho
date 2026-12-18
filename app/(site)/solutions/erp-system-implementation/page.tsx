@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'ERP System Implementation | Syntecho',
+    description: 'Enterprise resource planning system implementation and integration for large organizations.',
+    url: '/solutions/erp-system-implementation',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('ERP System Implementation | Syntecho', '/solutions/erp-system-implementation'),
+  },
   alternates: {
     canonical: '/solutions/erp-system-implementation',
   },

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITConsultingClevelandPageClient } from './it-consulting-cleveland-page-client'
 import { itConsultingClevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/cleveland',
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   description:
     'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based in Cleveland',
   openGraph: {
+    images: ogImage('IT service company in Cleveland | Syntecho', '/it-consulting/cleveland'),
     title: 'IT service company in Cleveland | Syntecho',
     description:
       'Unlock the potential of your business with our specialized IT consulting and managed services. Improve efficiency and security with our committed team based in Cleveland',

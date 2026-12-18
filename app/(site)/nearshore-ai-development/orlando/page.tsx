@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Orlando-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
   keywords: 'nearshore ai software development comp in orlando, nearshore ai software development comp in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Nearshore AI Software Development Comp in Orlando | Syntecho', '/nearshore-ai-development/orlando'),
     title: 'Nearshore AI Software Development Comp in Orlando | Syntecho',
     description: 'Syntecho is a Orlando-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
     type: 'website',

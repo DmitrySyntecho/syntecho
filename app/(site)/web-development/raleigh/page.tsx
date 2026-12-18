@@ -6,6 +6,7 @@ import { Section, Split, CheckList, FeatureGrid } from '@/components/redesign/ki
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/raleigh/',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Elevate your online presence with our expert web development company in Raleigh, focused on creating scalable digital products that drive success',
   keywords: 'web development Raleigh, web development North Carolina, web development Research Triangle, software development Raleigh',
   openGraph: {
+    images: ogImage('Web Development Company in Raleigh | Syntecho', '/web-development/raleigh'),
     title: 'Web Development Company in Raleigh | Syntecho',
     description: 'Syntecho is a trusted web development company in Raleigh, North Carolina. We build scalable, secure software solutions for local businesses.',
     type: 'website',

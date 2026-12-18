@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Orlando, Florida.',
   keywords: 'hr management software development in orlando, hr management software development in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('HR Management Software Development in Orlando | Syntecho', '/hr-management-software/orlando'),
     title: 'HR Management Software Development in Orlando | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Orlando, Florida.',
     type: 'website',

@@ -4,7 +4,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'What Is an ERP System? | Syntecho',
+    description: 'Understand what ERP systems are, how they work, and why businesses use them. Compare ERP, CRM, and accounting software.',
+    url: '/resources/what-is-erp-system',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('What Is an ERP System? | Syntecho', '/resources/what-is-erp-system'),
+  },
   alternates: {
     canonical: '/resources/what-is-erp-system',
   },

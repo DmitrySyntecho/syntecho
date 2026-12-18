@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsIndustryPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/logistics-software',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom data analytics for logistics businesses. We build supply chain dashboards, route analytics & delivery performance reporting platforms.',
   openGraph: {
+    images: ogImage('Logistics Data Analytics Services in USA | Syntecho', '/data-analytics/logistics-software'),
     title: 'Logistics Data Analytics Services in USA | Syntecho',
     description:
       'Custom data analytics for logistics businesses. We build supply chain dashboards, route analytics & delivery performance reporting platforms.',

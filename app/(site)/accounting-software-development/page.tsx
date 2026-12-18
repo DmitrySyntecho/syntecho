@@ -6,6 +6,7 @@ import {
   accountingMainPageConfig,
 } from '@/lib/accounting-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/accounting-software-development',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     'Syntecho specializes in custom accounting software in the USA for finance teams and enterprises seeking tailored financial management and reporting solutions.',
   openGraph: {
+    images: ogImage('Custom Accounting Software Development in USA | Syntecho', '/accounting-software-development'),
     title: 'Custom Accounting Software Development in USA | Syntecho',
     description:
       'Syntecho specializes in custom accounting software in the USA for finance teams and enterprises seeking tailored financial management and reporting solutions.',

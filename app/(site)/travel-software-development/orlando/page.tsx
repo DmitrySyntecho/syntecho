@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in custom travel software in Orlando, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development company in orlando, travel software development company in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Travel Software Development Company in Orlando | Syntecho', '/travel-software-development/orlando'),
     title: 'Travel Software Development Company in Orlando | Syntecho',
     description: 'Syntecho is a Orlando-based trusted travel software development company offering custom booking engines, travel portals, and reservation management solutions.',
     type: 'website',

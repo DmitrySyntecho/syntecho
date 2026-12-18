@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design s Serving Raleigh, North Carolina.',
   keywords: 'who develops brand identity for saas c in raleigh, who develops brand identity for saas c in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for SaaS C in Raleigh | Syntecho', '/saas-brand-identity/raleigh'),
     title: 'Who Develops Brand Identity for SaaS C in Raleigh | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design s Serving Raleigh, North Carolina.',
     type: 'website',

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dedicated-development-team/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialis Serving West Palm Beach, Florida.',
   keywords: 'dedicated software team in west palm beach, dedicated software team in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Dedicated Software Team in West Palm Beach | Syntecho', '/dedicated-development-team/west-palm-beach'),
     title: 'Dedicated Software Team in West Palm Beach | Syntecho',
     description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialis Serving West Palm Beach, Florida.',
     type: 'website',

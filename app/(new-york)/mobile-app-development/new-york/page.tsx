@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { MobileAppDevelopmentNewYorkPageClient } from './mobile-app-development-new-york-page-client'
 import { mobileAppDevelopmentNewYorkFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/new-york',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'mobile app development New York, app development NYC, iOS Android development New York',
   openGraph: {
+    images: ogImage('Mobile App Development Company in New York | Syntecho', '/mobile-app-development/new-york'),
     title: 'Mobile App Development Company in New York | Syntecho',
     description:
       'Partner with a leading mobile app development company in New York. We specialize in creating exceptional iOS and Android experiences that drive results.',

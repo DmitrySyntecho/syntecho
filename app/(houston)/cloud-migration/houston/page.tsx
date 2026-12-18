@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { CloudMigrationPage } from '@/components/cloud-migration/cloud-migration-page'
 import { cloudMigrationCityPages } from '@/lib/cloud-migration-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = cloudMigrationCityPages.houston.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Elevate your infrastructure with Syntecho's cloud migration services in Houston, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",
   openGraph: {
+    images: ogImage('Cloud Migration Company in Houston | Syntecho', '/cloud-migration/houston'),
     title: 'Cloud Migration Company in Houston | Syntecho',
     description:
       "Elevate your infrastructure with Syntecho's cloud migration services in Houston, ensuring secure and efficient transitions to AWS, Azure, and Google Cloud.",

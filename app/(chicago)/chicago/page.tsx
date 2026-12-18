@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { ChicagoPageClient } from './chicago-page-client';
 import { chicagoFaqs } from './content';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/chicago',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'software development company in chicago, custom software development chicago, enterprise software development chicago, software developer chicago',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Chicago | Syntecho', '/chicago'),
     title: 'Custom Software Development Company in Chicago | Syntecho',
     description:
       'Discover a leading software development company in Chicago, dedicated to driving business growth through innovative solutions and expert services tailored to your needs.',

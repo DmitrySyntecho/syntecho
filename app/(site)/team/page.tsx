@@ -7,6 +7,7 @@ import { Reveal } from '@/components/redesign/motion'
 import { TeamCertifications } from '@/components/team/team-certifications'
 import { TEAM_MEMBERS } from '@/lib/team-members'
 
+import { ogImage } from '@/lib/og'
 const pageTitle = 'Meet the Syntecho Team | Senior Engineers & Consultants'
 const pageDescription =
   'Meet the people behind Syntecho: senior engineers, architects, and consultants who lead delivery from discovery to launch and support.'
@@ -18,11 +19,13 @@ export const metadata: Metadata = {
     canonical: '/team',
   },
   openGraph: {
+    images: ogImage(pageTitle, '/team'),
     title: pageTitle,
     description: pageDescription,
     url: 'https://www.syntecho.com/team',
   },
   twitter: {
+    images: ogImage(pageTitle, '/team'),
     title: pageTitle,
     description: pageDescription,
   },

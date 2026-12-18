@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { FintechSoftwareDevelopmentPage } from '@/components/fintech-software-development/fintech-software-development-page'
 import { fintechSoftwareDevelopmentCityPages } from '@/lib/fintech-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/fintech-software-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'fintech software development company in tampa, fintech software development company in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Fintech Software Development Company in Tampa | Syntecho', '/fintech-software-development/tampa'),
     title: 'Fintech Software Development Company in Tampa | Syntecho',
     description:
       'Syntecho is a Tampa-based leading fintech software development company offering custom payment systems, banking platforms, and financial technology solutions.',

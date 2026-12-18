@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-product-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Tampa-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
   keywords: 'software product development company in tampa, software product development company in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Software Product Development Company in Tampa | Syntecho', '/software-product-development/tampa'),
     title: 'Software Product Development Company in Tampa | Syntecho',
     description: 'Syntecho is a Tampa-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
     type: 'website',

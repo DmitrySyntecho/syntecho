@@ -5,6 +5,7 @@ import {
   odooIntegrationSapPageConfig,
 } from '@/lib/odoo-integration-custom-2-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-sap',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and SAP integration for US enterprises. We build bidirectional data sync, migrate from SAP to Odoo & connect both systems for seamless workflows.',
   openGraph: {
+    images: ogImage('Odoo SAP Integration Services in USA | Syntecho', '/odoo-integration-sap'),
     title: 'Odoo SAP Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and SAP integration for US enterprises. We build bidirectional data sync, migrate from SAP to Odoo & connect both systems for seamless workflows.',

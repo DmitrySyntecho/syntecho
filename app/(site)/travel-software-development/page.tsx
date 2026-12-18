@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/travel-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in custom travel software in the USA, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   keywords: 'travel software development, booking system, travel reservation, tourism software, hospitality platform',
   openGraph: {
+    images: ogImage('Travel Software Development Company in USA | Syntecho', '/travel-software-development'),
     title: 'Travel Software Development Company in USA | Syntecho',
     description: 'Syntecho specializes in custom travel software in the USA, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { AIAutomationPage } from '@/components/ai-automation/ai-automation-page'
 import { aiAutomationCityPages } from '@/lib/ai-automation-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = aiAutomationCityPages.chicago.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform your workflows with Syntecho's AI automation in Chicago. We help organizations automate tasks, streamline operations, and improve efficiency.",
   openGraph: {
+    images: ogImage('Ai Automation Services in Chicago | Syntecho', '/ai-automation/chicago'),
     title: 'Ai Automation Services in Chicago | Syntecho',
     description:
       "Transform your workflows with Syntecho's AI automation in Chicago. We help organizations automate tasks, streamline operations, and improve efficiency.",

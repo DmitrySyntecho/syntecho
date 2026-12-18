@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { PageHero } from '@/components/redesign/kit/page-hero';
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks';
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: 'https://syntecho.com/services',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   keywords:
     'software development services, custom software development, software consulting, web application development, SaaS development',
   openGraph: {
+    images: ogImage('Software Development Services | Syntecho', '/services'),
     title: 'Software Development Services | Syntecho',
     description: 'Full-cycle software engineering services for growing businesses',
     type: 'website',

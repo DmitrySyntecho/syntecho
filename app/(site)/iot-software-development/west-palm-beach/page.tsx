@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and co Serving West Palm Beach, Florida.',
   keywords: 'iot software development company in west palm beach, iot software development company in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('IoT Software Development Company in West Palm Beach | Syntecho', '/iot-software-development/west-palm-beach'),
     title: 'IoT Software Development Company in West Palm Beach | Syntecho',
     description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and co Serving West Palm Beach, Florida.',
     type: 'website',

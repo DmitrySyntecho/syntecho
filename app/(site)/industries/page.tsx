@@ -5,7 +5,16 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { CtaBand, CtaLink, IconTile } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Industry-Specific Software Solutions | Syntecho',
+    description: 'Syntecho provides industry-specific software solutions for professional services, marketing agencies, healthcare, finance, construction, events, logistics, real estate, and insurance.',
+    url: '/industries',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Industry-Specific Software Solutions | Syntecho', '/industries'),
+  },
   alternates: {
     canonical: '/industries',
   },

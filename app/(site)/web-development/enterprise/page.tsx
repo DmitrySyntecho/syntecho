@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentEnterprisePageClient } from './web-development-enterprise-page-client'
 import { webDevelopmentEnterpriseFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/enterprise',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Custom enterprise web development services. We build complex, scalable web platforms with advanced integrations, security & high-performance architecture.',
   openGraph: {
+    images: ogImage('Enterprise Web Development Company in USA | Syntecho', '/web-development/enterprise'),
     title: 'Enterprise Web Development Company in USA | Syntecho',
     description:
       'Custom enterprise web development services. We build complex, scalable web platforms with advanced integrations, security & high-performance architecture.',

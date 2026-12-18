@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { TravelSoftwareDevelopmentPage } from '@/components/travel-software-development/travel-software-development-page'
 import { travelCityPages } from '@/lib/travel-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = travelCityPages.dallas.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Syntecho specializes in custom travel software in Dallas, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',
   openGraph: {
+    images: ogImage('Travel Software Development Company in Dallas | Syntecho', '/travel-software-development/dallas'),
     title: 'Travel Software Development Company in Dallas | Syntecho',
     description:
       'Syntecho specializes in custom travel software in Dallas, helping hospitality businesses build scalable booking platforms and seamless digital experiences.',

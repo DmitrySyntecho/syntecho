@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services. Serving Tampa, Florida.',
   keywords: 'who develops brand identity for saas com in tampa, who develops brand identity for saas com in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for SaaS Com in Tampa | Syntecho', '/saas-brand-identity/tampa'),
     title: 'Who Develops Brand Identity for SaaS Com in Tampa | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services. Serving Tampa, Florida.',
     type: 'website',

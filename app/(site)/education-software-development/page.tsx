@@ -6,6 +6,7 @@ import {
   educationMainPageConfig,
 } from '@/lib/education-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/education-software-development',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho, a trusted education software company in the USA. We build digital learning platforms for schools, universities, and EdTech innovators.',
   openGraph: {
+    images: ogImage('Education Software Development Company in USA | Syntecho', '/education-software-development'),
     title: 'Education Software Development Company in USA | Syntecho',
     description:
       'Partner with Syntecho, a trusted education software company in the USA. We build digital learning platforms for schools, universities, and EdTech innovators.',

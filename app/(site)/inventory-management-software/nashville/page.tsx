@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Nashville, Tennessee.',
   keywords: 'inventory management software develo in nashville, inventory management software develo in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('Inventory Management Software Develo in Nashville | Syntecho', '/inventory-management-software/nashville'),
     title: 'Inventory Management Software Develo in Nashville | Syntecho',
     description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Nashville, Tennessee.',
     type: 'website',

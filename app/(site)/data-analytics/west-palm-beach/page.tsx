@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-page'
 import { dataAnalyticsCityPages } from '@/lib/data-analytics-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'data analytics West Palm Beach, data analytics South Florida, data analytics Boca Raton, data analytics Fort Lauderdale',
   openGraph: {
+    images: ogImage('Data Analytics Company in West Palm Beach | Syntecho', '/data-analytics/west-palm-beach'),
     title: 'Data Analytics Company in West Palm Beach | Syntecho',
     description:
       'Syntecho provides data analytics in West Palm Beach, FL. Serving healthcare, finance, and real estate businesses. Get a free consultation.',

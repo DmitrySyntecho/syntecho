@@ -5,6 +5,7 @@ import {
   aiIntegrationMainPageConfig,
 } from '@/lib/ai-integration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-integration',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     "Unlock the power of AI with Syntecho's integration services in the USA, embedding intelligent automation and machine learning into your business systems.",
   openGraph: {
+    images: ogImage('Ai Integration Services in USA | Syntecho', '/ai-integration'),
     title: 'Ai Integration Services in USA | Syntecho',
     description:
       "Unlock the power of AI with Syntecho's integration services in the USA, embedding intelligent automation and machine learning into your business systems.",

@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve';
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/fintech-software-development',
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   keywords:
     'fintech software development, fintech development company, banking software development, financial software, payment systems, financial technology',
   openGraph: {
+    images: ogImage('Fintech Software Development Company in USA | Syntecho', '/fintech-software-development'),
     title: 'Fintech Software Development Company in USA | Syntecho',
     description:
       'Unlock your fintech potential with Syntecho, a premier software development company in the USA. Experience innovation and excellence in every project.',

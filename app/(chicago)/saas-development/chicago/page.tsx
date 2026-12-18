@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { SaaSDevelopmentChicagoPageClient } from './saas-development-chicago-page-client'
 import { saasDevelopmentChicagoFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-development/chicago',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'saas development Chicago, SaaS product development Chicago, multi-tenant software Chicago',
   openGraph: {
+    images: ogImage('SaaS Development Agency in Chicago | Syntecho', '/saas-development/chicago'),
     title: 'SaaS Development Agency in Chicago | Syntecho',
     description:
       'Partner with Syntecho, the premier SaaS development agency in Chicago. We create scalable, user-friendly applications that empower your business to succeed.',

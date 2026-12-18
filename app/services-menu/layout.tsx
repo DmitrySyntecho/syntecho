@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ogImage } from '@/lib/og'
 
 export const metadata: Metadata = {
   title: 'Services Menu - Complete Pricing & Timeline | Syntecho',
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Services Menu - Syntecho',
     description: 'Complete engineering services menu with pricing and timelines',
     type: 'website',
+    images: ogImage('Services Menu - Complete Pricing & Timeline', '/services-menu'),
   },
 }
 

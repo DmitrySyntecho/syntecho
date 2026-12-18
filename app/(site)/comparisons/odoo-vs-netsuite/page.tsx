@@ -1,7 +1,16 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Odoo vs NetSuite Comparison | Syntecho',
+    description: 'Compare Odoo vs NetSuite on features, pricing, ease of use, customization, and best use cases to choose the right ERP for your business.',
+    url: '/comparisons/odoo-vs-netsuite',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Odoo vs NetSuite Comparison | Syntecho', '/comparisons/odoo-vs-netsuite'),
+  },
   alternates: {
     canonical: '/comparisons/odoo-vs-netsuite',
   },

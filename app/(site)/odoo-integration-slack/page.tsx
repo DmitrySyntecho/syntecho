@@ -5,6 +5,7 @@ import {
   odooIntegrationSlackPageConfig,
 } from '@/lib/odoo-integration-custom-2-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-slack',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and Slack integration for US businesses. We automate ERP notifications, approvals & team alerts directly in your Slack workspace.',
   openGraph: {
+    images: ogImage('Odoo Slack Integration Services in USA | Syntecho', '/odoo-integration-slack'),
     title: 'Odoo Slack Integration Services in USA | Syntecho',
     description:
       'Custom Odoo and Slack integration for US businesses. We automate ERP notifications, approvals & team alerts directly in your Slack workspace.',

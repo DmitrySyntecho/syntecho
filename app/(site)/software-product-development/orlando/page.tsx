@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-product-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a Orlando-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
   keywords: 'software product development company in orlando, software product development company in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Software Product Development Company in Orlando | Syntecho', '/software-product-development/orlando'),
     title: 'Software Product Development Company in Orlando | Syntecho',
     description: 'Syntecho is a Orlando-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
     type: 'website',

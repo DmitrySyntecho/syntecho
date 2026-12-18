@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
   keywords: 'odoo erp development in west palm beach, odoo erp development in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Odoo ERP Development in West Palm Beach | Syntecho', '/odoo-development/west-palm-beach'),
     title: 'Odoo ERP Development in West Palm Beach | Syntecho',
     description: 'Syntecho is a trusted Odoo development company offering custom Odoo ERP development, module customization, and Odoo implementation services.',
     type: 'website',

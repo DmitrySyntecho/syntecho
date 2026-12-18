@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { SoftwareConsultingPage } from '@/components/software-consulting/software-consulting-page'
 import { softwareConsultingCityPages } from '@/lib/software-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = softwareConsultingCityPages.houston.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Unlock your business potential with Syntecho's software consulting in Houston. We plan, architect, and deliver complex software initiatives with precision.",
   openGraph: {
+    images: ogImage('Software Consulting Company in Houston | Syntecho', '/software-consulting/houston'),
     title: 'Software Consulting Company in Houston | Syntecho',
     description:
       "Unlock your business potential with Syntecho's software consulting in Houston. We plan, architect, and deliver complex software initiatives with precision.",

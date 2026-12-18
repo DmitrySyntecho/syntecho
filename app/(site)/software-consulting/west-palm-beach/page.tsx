@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: "Unlock your business potential with Syntecho's software consulting in West Palm Beach, Florida. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in west palm beach, software consulting services in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Software Consulting Services in West Palm Beach | Syntecho', '/software-consulting/west-palm-beach'),
     title: 'Software Consulting Services in West Palm Beach | Syntecho',
     description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions t Serving West Palm Beach, Florida.',
     type: 'website',

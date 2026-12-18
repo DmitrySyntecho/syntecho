@@ -3,7 +3,16 @@ import { Target, Zap, Users, Shield } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, Split, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'About US | Syntecho',
+    description: 'Learn about Syntecho, a leading software development company dedicated to building custom software, automating operations, and integrating systems.',
+    url: '/about',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('About US | Syntecho', '/about'),
+  },
   alternates: {
     canonical: '/about',
   },

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-product-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a West Palm Beach-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
   keywords: 'software product development compan in west palm beach, software product development compan in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Software Product Development Compan in West Palm Beach | Syntecho', '/software-product-development/west-palm-beach'),
     title: 'Software Product Development Compan in West Palm Beach | Syntecho',
     description: 'Syntecho is a West Palm Beach-based trusted software product development company offering end-to-end product engineering, from ideation to launch and beyond.',
     type: 'website',

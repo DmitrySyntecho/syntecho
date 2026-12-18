@@ -7,6 +7,7 @@ import { SiteHeader } from '@/components/site-header'
 import { HeadingGuard } from '@/components/redesign/heading-guard'
 import { CTMScanner } from '@/components/ctm-scanner'
 import './globals.css'
+import { ogImage } from '@/lib/og'
 
 const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
@@ -28,20 +29,13 @@ export const metadata: Metadata = {
     siteName: 'Syntecho',
     title: 'Software Development Company | Syntecho',
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-    images: [
-      {
-        url: 'https://syntecho.com/syntecho_og_image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Syntecho - Software Development Company',
-      },
-    ],
+    images: ogImage('Software Development Company', '/'),
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Software Development Company | Syntecho',
     description: 'Syntecho builds scalable enterprise software, AI solutions, mobile apps, and IT consulting services for growing businesses.',
-    images: ['https://syntecho.com/syntecho_og_image.png'],
+    images: ogImage('Software Development Company', '/'),
   },
   // Icons are provided via the Next.js file convention: app/icon.svg,
   // app/apple-icon.png, app/favicon.ico. Next emits versioned (cache-busted)

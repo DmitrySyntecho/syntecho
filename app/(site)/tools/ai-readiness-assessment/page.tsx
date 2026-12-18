@@ -3,7 +3,16 @@ import Link from 'next/link'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'AI Readiness Assessment | Syntecho',
+    description: 'Free assessment tool to evaluate your business readiness for AI automation and identify opportunities to reduce manual work.',
+    url: '/tools/ai-readiness-assessment',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('AI Readiness Assessment | Syntecho', '/tools/ai-readiness-assessment'),
+  },
   alternates: {
     canonical: '/tools/ai-readiness-assessment',
   },

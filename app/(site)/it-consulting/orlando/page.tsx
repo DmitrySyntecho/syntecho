@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITConsultingPage } from '@/components/it-consulting/it-consulting-page'
 import { itConsultingCityPages } from '@/lib/it-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-consulting/orlando',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'IT consulting in Orlando for hospitality, tourism, and simulation teams planning systems, architecture, and digital transformation across Central Florida.',
   keywords: 'it consulting Orlando, it consulting FL, software development Orlando',
   openGraph: {
+    images: ogImage('IT Consulting Company in Orlando | Syntecho', '/it-consulting/orlando'),
     title: 'IT Consulting Company in Orlando | Syntecho',
     description:
       'IT consulting in Orlando for hospitality, tourism, and simulation teams planning systems, architecture, and digital transformation across Central Florida.',

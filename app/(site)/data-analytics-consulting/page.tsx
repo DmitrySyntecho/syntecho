@@ -3,6 +3,7 @@ import { HeroWithAnimation } from '@/components/hero-with-animation'
 import { RelatedServices, type RelatedItem } from '@/components/related-services'
 import { AreasWeServe, type AreaLocation } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description: "Transform your data into strategic insights with Syntecho's analytics consulting in the USA. We help you make smarter, faster business decisions.",
   keywords: 'data analytics consulting, data analytics services, business intelligence consulting',
   openGraph: {
+    images: ogImage('Data Analytics Consulting firm in USA | Syntecho', '/data-analytics-consulting'),
     title: 'Data Analytics Consulting firm in USA | Syntecho',
     description: "Transform your data into strategic insights with Syntecho's analytics consulting in the USA. We help you make smarter, faster business decisions.",
     type: 'website',

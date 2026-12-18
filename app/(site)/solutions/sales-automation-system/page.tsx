@@ -5,6 +5,7 @@ import { Section, FeatureGrid, Split, CheckList, Steps, CtaBand, CtaLink } from 
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/solutions/sales-automation-system',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom sales automation platform for pipeline management, revenue operations, and deal acceleration. Build your competitive advantage in sales execution.',
   keywords: 'sales automation system, sales automation platform, revenue operations, pipeline management, sales enablement, deal acceleration, sales efficiency',
   openGraph: {
+    images: ogImage('Sales Automation System | Revenue Operations Platform | Syntecho', '/solutions/sales-automation-system'),
     title: 'Sales Automation System | Revenue Operations Platform | Syntecho',
     description: 'Custom sales automation platform for revenue operations and deal acceleration. Reduce sales cycle length and improve forecast accuracy.',
     type: 'website',

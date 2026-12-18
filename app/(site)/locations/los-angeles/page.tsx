@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Software Development Company in Los Angeles | Syntecho',
+    description: 'Syntecho provides custom software development, AI automation, and digital transformation services for businesses in Los Angeles and Southern California.',
+    url: '/locations/los-angeles',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Software Development Company in Los Angeles | Syntecho', '/locations/los-angeles'),
+  },
   alternates: { canonical: '/locations/los-angeles' },
   title: 'Software Development Company in Los Angeles | Syntecho',
   description: 'Syntecho provides custom software development, AI automation, and digital transformation services for businesses in Los Angeles and Southern California.',

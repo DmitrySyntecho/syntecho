@@ -5,6 +5,7 @@ import {
   customCrmDevelopmentPageConfig,
 } from '@/lib/custom-crm-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-crm-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Need a custom CRM system? Our team of CRM developers builds tailored CRM software solutions for your business. Contact us for a free discovery call.',
   openGraph: {
+    images: ogImage('Custom CRM Development Company | CRM Software Developers Syntecho', '/custom-crm-development'),
     title: 'Custom CRM Development Company | CRM Software Developers Syntecho',
     description:
       'Need a custom CRM system? Our team of CRM developers builds tailored CRM software solutions for your business. Contact us for a free discovery call.',

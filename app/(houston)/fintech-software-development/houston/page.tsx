@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { FintechSoftwareDevelopmentHoustonPageClient } from './fintech-software-development-houston-page-client'
 import { fintechSoftwareDevelopmentHoustonFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/fintech-software-development/houston',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Unlock your fintech potential with Syntecho, a premier software development company in Houston. Experience innovation and excellence in every project.',
   openGraph: {
+    images: ogImage('Fintech Software Development Company in Houston | Syntecho', '/fintech-software-development/houston'),
     title: 'Fintech Software Development Company in Houston | Syntecho',
     description:
       'Unlock your fintech potential with Syntecho, a premier software development company in Houston. Experience innovation and excellence in every project.',

@@ -14,6 +14,7 @@ import {
   type BlogPost,
 } from '@/lib/blog-data'
 import type { SanityPost, SanityRelatedPost } from '../queries'
+import { ogImage as ogCard } from '@/lib/og'
 
 /* Allow slugs not returned by generateStaticParams to be rendered on-demand */
 export const dynamicParams = true
@@ -90,14 +91,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         openGraph: {
           title: seo?.openGraphTitle || title,
           description: seo?.openGraphDescription || description,
-          images: ogImage ? [{ url: ogImage, width: 1200, height: 630 }] : undefined,
+          images: ogImage ? [{ url: ogImage, width: 1200, height: 630 }] : ogCard(meta.title, `/resources/${slug}`),
           type: 'article',
         },
         twitter: {
           card: 'summary_large_image',
           title: seo?.openGraphTitle || title,
           description: seo?.openGraphDescription || description,
-          images: ogImage ? [ogImage] : undefined,
+          images: ogImage ? [ogImage] : ogCard(meta.title, `/resources/${slug}`),
         },
       }
 
@@ -124,6 +125,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${mockPost.title} | Syntecho Resources`,
     description: mockPost.description,
+    openGraph: {
+      title: `${mockPost.title} | Syntecho Resources`,
+      description: mockPost.description,
+      type: 'article',
+      images: ogCard(mockPost.title, `/resources/${slug}`),
+    },
   }
 }
 

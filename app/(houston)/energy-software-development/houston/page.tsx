@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { EnergySoftwareDevelopmentPage } from '@/components/energy-software-development/energy-software-development-page'
 import { energyCityPages } from '@/lib/energy-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = energyCityPages.houston.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Transform how your business manages energy with Syntecho's custom software in Houston. Track consumption, optimize efficiency, and reduce energy costs.",
   openGraph: {
+    images: ogImage('Custom Energy Management Software Development in Houston | Syntecho', '/energy-software-development/houston'),
     title: 'Custom Energy Management Software Development in Houston | Syntecho',
     description:
       "Transform how your business manages energy with Syntecho's custom software in Houston. Track consumption, optimize efficiency, and reduce energy costs.",

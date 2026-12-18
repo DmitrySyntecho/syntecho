@@ -3,6 +3,7 @@ import { DataAnalyticsPage } from '@/components/data-analytics/data-analytics-pa
 import { dataAnalyticsMainFaqs, dataAnalyticsMainPageConfig } from '@/lib/data-analytics-document-content'
 import { AreasWeServe } from '@/components/areas-we-serve'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Transform your data into strategic insights with Syntecho's analytics services. Serving businesses across the USA, we help you make informed decisions.",
   openGraph: {
+    images: ogImage('Data Analytics Services Company in USA | Syntecho', '/data-analytics'),
     title: 'Data Analytics Services Company in USA | Syntecho',
     description:
       "Transform your data into strategic insights with Syntecho's analytics services. Serving businesses across the USA, we help you make informed decisions.",

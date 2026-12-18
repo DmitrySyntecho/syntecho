@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'AI Business Automation System | Syntecho',
+    description: 'AI-powered workflow automation systems for intelligent business process automation.',
+    url: '/solutions/ai-business-automation-system',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('AI Business Automation System | Syntecho', '/solutions/ai-business-automation-system'),
+  },
   alternates: {
     canonical: '/solutions/ai-business-automation-system',
   },

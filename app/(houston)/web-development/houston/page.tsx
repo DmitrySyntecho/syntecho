@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { WebDevelopmentHoustonPageClient } from './web-development-houston-page-client'
 import { webDevelopmentHoustonFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/web-development/houston',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'Elevate your online presence with our expert web development company in Houston, focused on creating scalable digital products that drive success.',
   keywords: 'web development Houston, custom web application development Houston, web development company Houston',
   openGraph: {
+    images: ogImage('Web Development Company in Houston | Syntecho', '/web-development/houston'),
     title: 'Web Development Company in Houston | Syntecho',
     description:
       'Elevate your online presence with our expert web development company in Houston, focused on creating scalable digital products that drive success.',

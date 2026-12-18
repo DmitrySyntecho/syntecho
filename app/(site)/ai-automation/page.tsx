@@ -5,6 +5,7 @@ import {
   aiAutomationMainPageConfig,
 } from '@/lib/ai-automation-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ai-automation',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     "Transform your workflows with Syntecho's AI automation in the USA. We help organizations automate tasks, streamline operations, and improve efficiency.",
   openGraph: {
+    images: ogImage('Ai Automation Services in USA | Syntecho', '/ai-automation'),
     title: 'Ai Automation Services in USA | Syntecho',
     description:
       "Transform your workflows with Syntecho's AI automation in the USA. We help organizations automate tasks, streamline operations, and improve efficiency.",

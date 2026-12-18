@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/nearshore-ai-development/west-palm-beach',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a West Palm Beach-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
   keywords: 'nearshore ai software development c in west palm beach, nearshore ai software development c in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Nearshore AI Software Development C in West Palm Beach | Syntecho', '/nearshore-ai-development/west-palm-beach'),
     title: 'Nearshore AI Software Development C in West Palm Beach | Syntecho',
     description: 'Syntecho is a West Palm Beach-based nearshore AI-powered software development company offering front-end, back-end, and AI development services.',
     type: 'website',

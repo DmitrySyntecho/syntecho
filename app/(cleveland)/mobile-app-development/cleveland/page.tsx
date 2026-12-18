@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { MobileAppDevelopmentClevelandPageClient } from './mobile-app-development-cleveland-page-client'
 import { mobileAppDevelopmentClevelandFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/mobile-app-development/cleveland',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Partner with a leading mobile app development company in Cleveland. We specialize in creating exceptional iOS and Android experiences that drive results.',
   openGraph: {
+    images: ogImage('Mobile App Development Company in Cleveland| Syntecho', '/mobile-app-development/cleveland'),
     title: 'Mobile App Development Company in Cleveland| Syntecho',
     description:
       'Partner with a leading mobile app development company in Cleveland. We specialize in creating exceptional iOS and Android experiences that drive results.',

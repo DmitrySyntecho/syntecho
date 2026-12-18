@@ -5,6 +5,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/industries/finance-lending-operations-software',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software for lenders and financial services firms — loan origination platforms, borrower portals, underwriting tools, and compliance workflow automation.',
   keywords: 'software development for finance, lending operations software, loan origination software development, borrower portal development, fintech software development, financial services software, custom lending software, underwriting software development',
   openGraph: {
+    images: ogImage('Software Development for Finance and Lending Operations | Syntecho', '/industries/finance-lending-operations-software'),
     title: 'Software Development for Finance and Lending Operations | Syntecho',
     description: 'Loan origination platforms, borrower portals, underwriting tools, and compliance workflows for lenders and financial services firms.',
     type: 'website',

@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'Web Development Company in USA | Syntecho',
   description: 'Elevate your online presence with our expert web development company in the USA, focused on creating scalable digital products that drive success.',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     canonical: '/web-development',
   },
   openGraph: {
+    images: ogImage('Web Development Company in USA | Syntecho', '/web-development'),
     title: 'Web Development Company in USA | Syntecho',
     description: 'Elevate your online presence with our expert web development company in the USA, focused on creating scalable digital products that drive success.',
     type: 'website',

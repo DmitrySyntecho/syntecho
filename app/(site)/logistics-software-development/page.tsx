@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/logistics-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Transform your logistics operations with Syntecho, a premier software development company in the USA, specializing in tailored solutions for your business needs.',
   keywords: 'logistics software development, logistics software, supply chain software, fleet management, warehouse management, transportation software, logistics platform',
   openGraph: {
+    images: ogImage('Logistics Software Development Company in USA | Syntecho', '/logistics-software-development'),
     title: 'Logistics Software Development Company in USA | Syntecho',
     description: 'Transform your logistics operations with Syntecho, a premier software development company in the USA, specializing in tailored solutions for your business needs.',
     type: 'website',

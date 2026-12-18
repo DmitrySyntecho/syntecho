@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-software-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted custom software development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development Tampa, software development Tampa FL, app development Tampa, custom software Tampa, software company Tampa Bay',
   openGraph: {
+    images: ogImage('Custom Software Development Company in Tampa | Syntecho', '/custom-software-development/tampa'),
     title: 'Custom Software Development Company in Tampa | Syntecho',
     description: 'Syntecho is a trusted custom software development company in Tampa, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',

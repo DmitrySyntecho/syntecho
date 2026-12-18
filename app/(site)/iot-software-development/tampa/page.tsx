@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
   keywords: 'iot software development company in tampa, iot software development company in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('IoT Software Development Company in Tampa | Syntecho', '/iot-software-development/tampa'),
     title: 'IoT Software Development Company in Tampa | Syntecho',
     description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connected systems solutions.',
     type: 'website',

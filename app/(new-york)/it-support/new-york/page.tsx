@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITSupportPage } from '@/components/it-support/it-support-page'
 import { itSupportCityFaqs, itSupportCityPages } from '@/lib/it-support-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-support/new-york',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Professional IT support services in New York City. Remote & on-site technical support for NYC businesses. Contact our IT experts for a free quote.',
   openGraph: {
+    images: ogImage('IT Support in NYC | New York IT Company & Services Syntecho', '/it-support/new-york'),
     title: 'IT Support in NYC | New York IT Company & Services Syntecho',
     description:
       'Professional IT support services in New York City. Remote & on-site technical support for NYC businesses. Contact our IT experts for a free quote.',

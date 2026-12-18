@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/work/orlando',
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving Orlando, Florida.',
   keywords: 'custom software case studies in orlando, custom software case studies in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Custom Software Case Studies in Orlando | Syntecho', '/work/orlando'),
     title: 'Custom Software Case Studies in Orlando | Syntecho',
     description: 'Custom software development, ERP integrations, and IT consulting for growing businesses. Serving Orlando, Florida.',
     type: 'website',

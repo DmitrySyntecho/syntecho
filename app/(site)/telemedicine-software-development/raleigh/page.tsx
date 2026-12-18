@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in Raleigh, North Carolina. We deliver HIPAA-compliant, secure, and scalable virtual care...',
   keywords: 'telemedicine software development comp in raleigh, telemedicine software development comp in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Comp in Raleigh | Syntecho', '/telemedicine-software-development/raleigh'),
     title: 'Telemedicine Software Development Comp in Raleigh | Syntecho',
     description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and r Serving Raleigh, North Carolina.',
     type: 'website',

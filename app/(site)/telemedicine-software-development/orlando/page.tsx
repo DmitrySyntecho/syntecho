@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/telemedicine-software-development/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Partner with Syntecho for telemedicine software development in Orlando, Florida. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for...',
   keywords: 'telemedicine software development comp in orlando, telemedicine software development comp in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Comp in Orlando | Syntecho', '/telemedicine-software-development/orlando'),
     title: 'Telemedicine Software Development Comp in Orlando | Syntecho',
     description: 'Syntecho is a leading telemedicine software development company offering custom telehealth platforms, video consultation, and remote p Serving Orlando, Florida.',
     type: 'website',

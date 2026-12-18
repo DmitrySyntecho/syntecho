@@ -4,6 +4,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/comparisons/custom-software-vs-saas',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Compare custom software vs SaaS solutions. Understand the tradeoffs in cost, flexibility, scalability, and control to make the right choice for your business.',
   keywords: 'custom software vs saas, custom software development, saas vs custom development, custom built software',
   openGraph: {
+    images: ogImage('Custom Software vs SaaS Comparison | Syntecho', '/comparisons/custom-software-vs-saas'),
     title: 'Custom Software vs SaaS Comparison | Syntecho',
     description: 'Make an informed decision between custom software development and SaaS platforms.',
     type: 'website',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { NetSuiteDevelopmentPage } from '@/components/netsuite-development/netsuite-development-page'
 import { netsuiteCityPages } from '@/lib/netsuite-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = netsuiteCityPages.chicago.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Unlock the full potential of NetSuite with Syntecho's services in Chicago. We configure and optimize your NetSuite ERP for peak business performance.",
   openGraph: {
+    images: ogImage('NetSuite Development Services in Chicago | Syntecho', '/netsuite-development/chicago'),
     title: 'NetSuite Development Services in Chicago | Syntecho',
     description:
       "Unlock the full potential of NetSuite with Syntecho's services in Chicago. We configure and optimize your NetSuite ERP for peak business performance.",

@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/hr-management-software/tampa',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Tampa, Florida.',
   keywords: 'hr management software development in tampa, hr management software development in tampa tampa, software development tampa',
   openGraph: {
+    images: ogImage('HR Management Software Development in Tampa | Syntecho', '/hr-management-software/tampa'),
     title: 'HR Management Software Development in Tampa | Syntecho',
     description: 'Syntecho builds custom HRMS solutions to automate HR workflows, payroll, and employee lifecycle management for businesses. Serving Tampa, Florida.',
     type: 'website',

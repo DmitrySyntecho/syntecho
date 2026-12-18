@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/software-consulting/raleigh',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: "Unlock your business potential with Syntecho's software consulting in Raleigh, North Carolina. We plan, architect, and deliver complex software initiatives...",
   keywords: 'software consulting services in raleigh, software consulting services in raleigh raleigh, software development raleigh',
   openGraph: {
+    images: ogImage('Software Consulting Services in Raleigh | Syntecho', '/software-consulting/raleigh'),
     title: 'Software Consulting Services in Raleigh | Syntecho',
     description: 'Syntecho offers expert software consulting services to help businesses design, build, and optimize custom software solutions th Serving Raleigh, North Carolina.',
     type: 'website',

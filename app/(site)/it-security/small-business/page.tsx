@@ -5,6 +5,7 @@ import {
   itSecuritySmallBusinessPageConfig,
 } from '@/lib/it-security-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-security/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Affordable IT security services for small businesses. We implement cybersecurity solutions to protect your data, network & systems from modern threats.',
   openGraph: {
+    images: ogImage('Cybersecurity Services for Small Business in USA | Syntecho', '/it-security/small-business'),
     title: 'Cybersecurity Services for Small Business in USA | Syntecho',
     description:
       'Affordable IT security services for small businesses. We implement cybersecurity solutions to protect your data, network & systems from modern threats.',

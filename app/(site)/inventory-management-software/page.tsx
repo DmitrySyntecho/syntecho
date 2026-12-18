@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
   keywords: 'inventory management software, inventory tracking, warehouse management, stock management, fulfillment',
   openGraph: {
+    images: ogImage('Inventory Management Software Development | Syntecho', '/inventory-management-software'),
     title: 'Inventory Management Software Development | Syntecho',
     description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain.',
     type: 'website',

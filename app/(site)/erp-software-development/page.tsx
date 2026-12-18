@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/erp-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: "Transform your operations with Syntecho's custom ERP solutions in the USA, unifying business workflows to drive efficiency, visibility, and long-term growth.",
   keywords: 'ERP software development, ERP software development company, enterprise resource planning, business software, Odoo implementation, business automation',
   openGraph: {
+    images: ogImage('ERP Software Development Services in USA | Syntecho', '/erp-software-development'),
     title: 'ERP Software Development Services in USA | Syntecho',
     description: "Transform your operations with Syntecho's custom ERP solutions in the USA, unifying business workflows to drive efficiency, visibility, and long-term growth.",
     type: 'website',

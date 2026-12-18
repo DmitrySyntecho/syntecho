@@ -17,7 +17,16 @@ import {
   applyHref,
 } from '@/lib/careers'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Careers at Syntecho | Remote Software, AI, and Marketing Roles',
+    description: 'Join Syntecho and work across software, automation, and digital marketing solutions designed to help businesses scale into million-dollar companies. Fully remote roles.',
+    url: '/careers',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Careers at Syntecho | Remote Software, AI, and Marketing Roles', '/careers'),
+  },
   alternates: { canonical: '/careers' },
   title: 'Careers at Syntecho | Remote Software, AI, and Marketing Roles',
   description:

@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/block
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/custom-software-development/west-palm-beach',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a trusted custom software development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
   keywords: 'custom software development West Palm Beach, software development Boca Raton, app development Fort Lauderdale, software development South Florida, custom software development Florida',
   openGraph: {
+    images: ogImage('Custom SW Dev Company in West Palm Beach | Syntecho', '/custom-software-development/west-palm-beach'),
     title: 'Custom SW Dev Company in West Palm Beach | Syntecho',
     description: 'Syntecho is a trusted custom software development company in West Palm Beach, Florida. We build scalable, secure software solutions for local businesses.',
     type: 'website',

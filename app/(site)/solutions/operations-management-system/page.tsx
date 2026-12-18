@@ -3,7 +3,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, Split, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Operations Management System | Syntecho',
+    description: 'Custom operations management systems for order fulfillment, scheduling, and logistics automation.',
+    url: '/solutions/operations-management-system',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Operations Management System | Syntecho', '/solutions/operations-management-system'),
+  },
   alternates: {
     canonical: '/solutions/operations-management-system',
   },

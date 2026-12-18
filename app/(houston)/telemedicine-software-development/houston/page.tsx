@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { TelemedicineSoftwareDevelopmentPage } from '@/components/telemedicine-software-development/telemedicine-software-development-page'
 import { telemedicineCityPages } from '@/lib/telemedicine-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = telemedicineCityPages.houston.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho for telemedicine software development in Houston. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',
   openGraph: {
+    images: ogImage('Telemedicine Software Development Company in Houston | Syntecho', '/telemedicine-software-development/houston'),
     title: 'Telemedicine Software Development Company in Houston | Syntecho',
     description:
       'Partner with Syntecho for telemedicine software development in Houston. We deliver HIPAA-compliant, secure, and scalable virtual care solutions for providers.',

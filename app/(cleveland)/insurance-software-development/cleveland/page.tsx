@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { InsuranceSoftwareDevelopmentPage } from '@/components/insurance-software-development/insurance-software-development-page'
 import { insuranceCityPages } from '@/lib/insurance-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 const faqs = insuranceCityPages.cleveland.faq.items
 
 export const metadata: Metadata = {
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Partner with Syntecho for insurance software in Cleveland. We help carriers and brokers automate underwriting, claims, and deliver better client experiences.',
   openGraph: {
+    images: ogImage('Insurance Software Development Company in Cleveland | Syntecho', '/insurance-software-development/cleveland'),
     title: 'Insurance Software Development Company in Cleveland | Syntecho',
     description:
       'Partner with Syntecho for insurance software in Cleveland. We help carriers and brokers automate underwriting, claims, and deliver better client experiences.',

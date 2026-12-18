@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/api-integration-services',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides API integration services that help businesses connect software, automate data flow, reduce manual work, and improve how systems work together across operations.',
   keywords: 'api integration services, api integration company, api integration solutions, business api integration, custom api integration, system integration services, software api integration, enterprise api integration',
   openGraph: {
+    images: ogImage('API Integration Services | Syntecho', '/services/api-integration-services'),
     title: 'API Integration Services | Syntecho',
     description: 'Connect your business systems with practical API integration solutions',
     type: 'website',

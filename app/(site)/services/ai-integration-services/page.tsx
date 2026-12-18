@@ -6,6 +6,7 @@ import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/services/ai-integration-services',
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides AI integration services that connect AI tools, models, and automation into your existing business systems, workflows, and applications.',
   keywords: 'ai integration services, ai integration company, integrate ai into business, ai system integration, business ai integration, ai api integration, ai workflow integration',
   openGraph: {
+    images: ogImage('AI Integration Services | Syntecho', '/services/ai-integration-services'),
     title: 'AI Integration Services | Syntecho',
     description: 'Connect AI tools, models, and automation into your existing business systems and workflows.',
     type: 'website',

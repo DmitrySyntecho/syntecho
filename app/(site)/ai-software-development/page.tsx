@@ -4,6 +4,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'AI Software Development Company in USA | Syntecho',
   description: 'Syntecho specializes in AI software development in USA, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: '/ai-software-development',
   },
   openGraph: {
+    images: ogImage('AI Software Development Company in USA | Syntecho', '/ai-software-development'),
     title: 'AI Software Development Company in USA | Syntecho',
     description: 'Syntecho specializes in AI software development in USA, offering innovative solutions tailored to your needs. Transform your business with our expertise!',
     type: 'website',

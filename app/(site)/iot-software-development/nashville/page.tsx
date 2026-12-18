@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/iot-software-development/nashville',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connec Serving Nashville, Tennessee.',
   keywords: 'iot software development company in nashville, iot software development company in nashville nashville, software development nashville',
   openGraph: {
+    images: ogImage('IoT Software Development Company in Nashville | Syntecho', '/iot-software-development/nashville'),
     title: 'IoT Software Development Company in Nashville | Syntecho',
     description: 'Syntecho is a leading IoT software development company offering custom IoT application development, device integration, and connec Serving Nashville, Tennessee.',
     type: 'website',

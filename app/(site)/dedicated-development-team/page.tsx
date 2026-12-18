@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/dedicated-development-team',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists on demand.',
   keywords: 'dedicated development team  dedicated software team',
   openGraph: {
+    images: ogImage('Dedicated Development Team | Dedicated Software Team | Syntecho', '/dedicated-development-team'),
     title: 'Dedicated Development Team | Dedicated Software Team | Syntecho',
     description: 'Syntecho provides dedicated development teams for businesses that need skilled software engineers, designers, and QA specialists on demand.',
     type: 'website',

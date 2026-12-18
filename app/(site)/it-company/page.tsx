@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ITCompanyPageClient } from './it-company-page-client'
 import { itCompanyFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-company',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   keywords:
     'it company usa, it services usa, it solutions company usa, software and it services usa, managed it services usa',
   openGraph: {
+    images: ogImage('IT Company in USA — IT Services, Solutions & Software in USA | Syntecho', '/it-company'),
     title: 'IT Company in USA — IT Services, Solutions & Software in USA | Syntecho',
     description:
       'Transform your business with our comprehensive IT services and strategic consulting in USA. Partner with us for innovative and effective solutions.',

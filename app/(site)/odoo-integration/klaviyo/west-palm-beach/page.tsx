@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Split, Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration/klaviyo/west-palm-beach',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows an Serving West Palm Beach, Florida.',
   keywords: 'odoo klaviyo integration in west palm beach, odoo klaviyo integration in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Odoo Klaviyo Integration in West Palm Beach | Syntecho', '/odoo-integration/klaviyo/west-palm-beach'),
     title: 'Odoo Klaviyo Integration in West Palm Beach | Syntecho',
     description: 'Seamlessly connect Odoo with Klaviyo. Syntecho provides custom Odoo Klaviyo integration services to automate your workflows an Serving West Palm Beach, Florida.',
     type: 'website',

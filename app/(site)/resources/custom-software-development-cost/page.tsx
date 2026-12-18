@@ -5,6 +5,7 @@ import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/resources/custom-software-development-cost',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software development costs range from $25K to $500K+ depending on scope and complexity. Use our free calculator to get a personalized project estimate.',
   keywords: 'custom software development cost, software development costs, software development pricing, how much does custom software cost',
   openGraph: {
+    images: ogImage('Custom Software Development Cost Calculator | Syntecho', '/resources/custom-software-development-cost'),
     title: 'Custom Software Development Cost Calculator | Syntecho',
     description: 'Get an accurate cost estimate for your custom software project in minutes.',
     type: 'website',

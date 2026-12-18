@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/careers/west-palm-beach',
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants. Serving West Palm Beach, Florida.',
   keywords: 'join our tech team in west palm beach, join our tech team in west palm beach west palm beach, software development west palm beach',
   openGraph: {
+    images: ogImage('Join Our Tech Team in West Palm Beach | Syntecho', '/careers/west-palm-beach'),
     title: 'Join Our Tech Team in West Palm Beach | Syntecho',
     description: 'Explore career opportunities at Syntecho. We are hiring talented software developers, engineers, and IT consultants. Serving West Palm Beach, Florida.',
     type: 'website',

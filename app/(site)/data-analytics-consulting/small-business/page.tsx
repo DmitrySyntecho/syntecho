@@ -5,6 +5,7 @@ import {
   dataAnalyticsConsultingSmallBusinessPageConfig,
 } from '@/lib/data-analytics-consulting-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/data-analytics-consulting/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Data analytics consulting for small businesses. We set up data infrastructure, build reporting dashboards & turn raw data into clear growth decisions.',
   openGraph: {
+    images: ogImage('Data Analytics Consulting for Small Business in USA | Syntecho', '/data-analytics-consulting/small-business'),
     title: 'Data Analytics Consulting for Small Business in USA | Syntecho',
     description:
       'Data analytics consulting for small businesses. We set up data infrastructure, build reporting dashboards & turn raw data into clear growth decisions.',

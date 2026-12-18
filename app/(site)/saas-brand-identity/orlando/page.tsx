@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/saas-brand-identity/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services Serving Orlando, Florida.',
   keywords: 'who develops brand identity for saas c in orlando, who develops brand identity for saas c in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Who Develops Brand Identity for SaaS C in Orlando | Syntecho', '/saas-brand-identity/orlando'),
     title: 'Who Develops Brand Identity for SaaS C in Orlando | Syntecho',
     description: 'Syntecho helps SaaS companies develop brand identity through expert SaaS brand identity development agencies and UI/UX design services Serving Orlando, Florida.',
     type: 'website',

@@ -5,6 +5,7 @@ import {
   odooIntegrationGooglePageConfig,
 } from '@/lib/odoo-integration-custom-2-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/odoo-integration-google',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Custom Odoo and Google Workspace integration for US businesses. We sync Calendar, Drive, Gmail & Sheets with Odoo ERP for unified team operations.',
   openGraph: {
+    images: ogImage('Odoo Google Workspace Integration in USA | Syntecho', '/odoo-integration-google'),
     title: 'Odoo Google Workspace Integration in USA | Syntecho',
     description:
       'Custom Odoo and Google Workspace integration for US businesses. We sync Calendar, Drive, Gmail & Sheets with Odoo ERP for unified team operations.',

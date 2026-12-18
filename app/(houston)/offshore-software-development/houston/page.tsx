@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { OffshoreSoftwareDevelopmentPage } from '@/components/offshore-software-development/offshore-software-development-page'
 import { offshoreCityPages, offshoreHoustonFaqs } from '@/lib/offshore-software-development-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/offshore-software-development/houston',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Discover a trusted offshore software development company in Houston, delivering scalable solutions with expert engineering talent and seamless collaboration.',
   openGraph: {
+    images: ogImage('Offshore Software Development Company in Houston | Syntecho', '/offshore-software-development/houston'),
     title: 'Offshore Software Development Company in Houston | Syntecho',
     description:
       'Discover a trusted offshore software development company in Houston, delivering scalable solutions with expert engineering talent and seamless collaboration.',

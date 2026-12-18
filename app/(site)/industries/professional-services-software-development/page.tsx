@@ -5,6 +5,7 @@ import { Section, FeatureGrid, CheckList, Steps, CtaBand, CtaLink } from '@/comp
 import { FaqList } from '@/components/redesign/kit/faq'
 import { Reveal } from '@/components/redesign/motion'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/industries/professional-services-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Custom software for professional services firms — law firms, consulting practices, staffing agencies, and advisory businesses that need scalable operational systems.',
   keywords: 'software development for professional services, professional services software, law firm software development, consulting firm software, professional services operations software, custom software for professional services firms',
   openGraph: {
+    images: ogImage('Software Development for Professional Services Firms | Syntecho', '/industries/professional-services-software-development'),
     title: 'Software Development for Professional Services Firms | Syntecho',
     description: 'Custom operational systems, client portals, and workflow software built for professional services businesses.',
     type: 'website',

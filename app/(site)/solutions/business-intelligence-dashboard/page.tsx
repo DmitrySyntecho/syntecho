@@ -2,7 +2,16 @@ import type { Metadata } from 'next'
 import { PageHero } from '@/components/redesign/kit/page-hero'
 import { Section, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Business Intelligence Dashboard | Syntecho',
+    description: 'Custom financial reporting and business intelligence dashboards for data visualization and analytics.',
+    url: '/solutions/business-intelligence-dashboard',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Business Intelligence Dashboard | Syntecho', '/solutions/business-intelligence-dashboard'),
+  },
   alternates: {
     canonical: '/solutions/business-intelligence-dashboard',
   },

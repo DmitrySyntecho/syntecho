@@ -5,6 +5,7 @@ import { RelatedServices, type RelatedItem } from '@/components/related-services
 import { AreasWeServe } from '@/components/areas-we-serve'
 import { Section, FeatureGrid, Split, CheckList, CtaBand, CtaLink } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/ecommerce-software-development',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description: 'Syntecho specializes in ecommerce software in the USA, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
   keywords: 'ecommerce software development, online store, shopping cart, payment processing, inventory management',
   openGraph: {
+    images: ogImage('Ecommerce Software Development Services in USA | Syntecho', '/ecommerce-software-development'),
     title: 'Ecommerce Software Development Services in USA | Syntecho',
     description: 'Syntecho specializes in ecommerce software in the USA, delivering scalable solutions to help businesses drive conversions and grow digital revenue.',
     type: 'website',

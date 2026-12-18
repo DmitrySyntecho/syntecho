@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { CityServiceHero } from '@/components/city/city-service-hero'
 import { Section, FeatureGrid, CheckList } from '@/components/redesign/kit/blocks'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/inventory-management-software/orlando',
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Orlando, Florida.',
   keywords: 'inventory management software developm in orlando, inventory management software developm in orlando orlando, software development orlando',
   openGraph: {
+    images: ogImage('Inventory Management Software Developm in Orlando | Syntecho', '/inventory-management-software/orlando'),
     title: 'Inventory Management Software Developm in Orlando | Syntecho',
     description: 'Syntecho builds custom inventory management software to streamline stock control, reduce waste, and optimize your supply chain. Serving Orlando, Florida.',
     type: 'website',

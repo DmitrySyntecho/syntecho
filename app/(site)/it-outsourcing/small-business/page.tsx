@@ -5,6 +5,7 @@ import {
   itOutsourcingSmallBusinessPageConfig,
 } from '@/lib/it-outsourcing-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/it-outsourcing/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Flexible IT outsourcing for small businesses. We provide dedicated tech teams and managed IT services tailored to your budget and business goals.',
   openGraph: {
+    images: ogImage('IT Outsourcing for Small Business in USA | Syntecho', '/it-outsourcing/small-business'),
     title: 'IT Outsourcing for Small Business in USA | Syntecho',
     description:
       'Flexible IT outsourcing for small businesses. We provide dedicated tech teams and managed IT services tailored to your budget and business goals.',

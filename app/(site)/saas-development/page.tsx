@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { SaaSDevelopmentPageClient } from './saas-development-page-client'
 import { saasDevelopmentFaqs } from './content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   title: 'SaaS Development Agency in USA | Syntecho',
   description:
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: '/saas-development',
   },
   openGraph: {
+    images: ogImage('SaaS Development Agency in USA | Syntecho', '/saas-development'),
     title: 'SaaS Development Agency in USA | Syntecho',
     description:
       'Partner with Syntecho, the premier SaaS development agency in the USA. We create scalable, user-friendly applications that empower your business to succeed.',

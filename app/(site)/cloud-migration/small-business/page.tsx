@@ -5,6 +5,7 @@ import {
   cloudMigrationSmallBusinessPageConfig,
 } from '@/lib/cloud-migration-document-content'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
   alternates: {
     canonical: '/cloud-migration/small-business',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Cloud migration services for small businesses. We safely move your data and applications to the cloud with minimal downtime and maximum security.',
   openGraph: {
+    images: ogImage('Cloud Migration Services for Small Business in USA | Syntecho', '/cloud-migration/small-business'),
     title: 'Cloud Migration Services for Small Business in USA | Syntecho',
     description:
       'Cloud migration services for small businesses. We safely move your data and applications to the cloud with minimal downtime and maximum security.',

@@ -4,7 +4,16 @@ import { Section, FeatureGrid, CtaBand, CtaLink } from '@/components/redesign/ki
 import { Reveal } from '@/components/redesign/motion'
 import { Shield, Lock, Eye, Server, FileCheck, RefreshCw } from 'lucide-react'
 
+import { ogImage } from '@/lib/og'
 export const metadata: Metadata = {
+  openGraph: {
+    title: 'Security & Compliance | Syntecho',
+    description: 'How Syntecho protects client data, ensures compliance, and maintains enterprise-grade security across all projects and platforms.',
+    url: '/security',
+    siteName: 'Syntecho',
+    type: 'website',
+    images: ogImage('Security & Compliance | Syntecho', '/security'),
+  },
   alternates: {
     canonical: '/security',
   },
