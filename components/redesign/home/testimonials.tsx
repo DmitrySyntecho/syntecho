@@ -102,7 +102,7 @@ export function RdTestimonials() {
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-6">
             {/* stage */}
             <div
-              className="relative aspect-video overflow-hidden rounded-[24px]"
+              className="relative aspect-video overflow-hidden rounded-[24px] lg:aspect-auto lg:h-full lg:min-h-[400px]"
               style={{ background: '#08060f', boxShadow: '0 0 0 1px rgba(13,11,26,0.08), 0 40px 100px -40px rgba(45, 22, 110, 0.55)' }}
               onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
               onTouchEnd={(e) => {
