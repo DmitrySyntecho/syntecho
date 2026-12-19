@@ -64,6 +64,7 @@ const chrome = spawn(
     '--headless=new',
     '--disable-gpu',
     '--hide-scrollbars',
+    '--autoplay-policy=no-user-gesture-required',
     '--no-first-run',
     '--no-default-browser-check',
     '--disable-extensions',
